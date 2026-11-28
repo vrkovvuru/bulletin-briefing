@@ -1,6 +1,35 @@
 {
-  "generated": "2026-11-28T21:41:55.460280Z",
+  "generated": "2026-11-28T23:40:50.306845Z",
   "summaries": [
+    {
+      "summary": "Victorian Coalition led by Jess Wilson won a majority government, marking a historic defeat for Labor.",
+      "significance": "The Coalition's majority win marks a historic defeat for Labor, signaling a significant shift in Victorian politics.",
+      "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+      "points": [
+        "Labor suffered a 'stunning and catastrophic rejection' according to Paterson.",
+        "One Nation expects to win 3-4 seats.",
+        "Jess Wilson's Coalition secured a majority government after Labor's 12-year rule."
+      ]
+    },
+    {
+      "summary": "PocketBase has moved off GitHub and is now read-only.",
+      "significance": "PocketBase's move off GitHub to a new home changes where users track updates and releases, requiring them to subscribe to a new location.",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "points": [
+        "Repository was archived by the owner on Oct 26, 2026.",
+        "No GitHub mirror will be maintained by the owner.",
+        "Users must resubscribe to the new location for updates."
+      ]
+    },
+    {
+      "summary": "Donald Knuth announces a moratorium on bug reports due to an overwhelming number of submissions.",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "points": [
+        "Knuth has welcomed error reports for over fifty years.",
+        "Increase in reports attributed to the productivity boost from LLMs.",
+        "Majority of recent reports are duplicates of already known issues."
+      ]
+    },
     {
       "summary": "Spain holds snap elections, potentially leading to the first right-wing government in 50 years amid economic frustrations.",
       "significance": "The potential shift to right-wing governance in Spain marks a significant political change in a long-standing left-leaning country, reflecting economic frustrations.",
@@ -3718,33 +3747,6 @@
         "Muru aims to serve ASGI and WSGI Python apps, building on Dumpleton's 20 years of experience with mod_wsgi.",
         "Dumpleton published 20 detailed updates on Muru's development between November 4 and November 21, 2026.",
         "The project emphasizes AI assistance, with Dumpleton focusing on refining and ensuring trustworthiness."
-      ]
-    },
-    {
-      "summary": "Iranian president claims the country is enduring a harsh 'silent economic war'.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/iran-faces-a-silent-economic-war-says-iranian-president?traffic_source=rss",
-      "points": [
-        "President Masoud Pezeshkian states the economic challenges are tougher than military conflicts.",
-        "No specific details provided on the nature or sources of the economic pressures."
-      ]
-    },
-    {
-      "summary": "Bahrain claims Iran attacked a civilian industrial site near Manama, causing a fire.",
-      "significance": "Bahrain alleges Iran attacked an industrial site, escalating tensions in the region's conflict dynamics.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/bahrain-says-iranian-attack-hits-industrial-facility?traffic_source=rss",
-      "points": [
-        "Bahrain\u2019s Ministry of Interior reported the attack on an industrial facility.",
-        "Officials issued a 'potential threat' alert, advising calm.",
-        "The attack resulted in a fire at the industrial site near Manama."
-      ]
-    },
-    {
-      "summary": "France will face South Africa in the Nations Championship final after defeating Argentina.",
-      "url": "https://www.theguardian.com/sport/2026/nov/21/france-beat-argentina-to-set-up-nations-championship-final-with-south-africa",
-      "points": [
-        "France defeated Argentina 45-17 in Paris, securing a spot in the final.",
-        "The Nations Championship grand final between France and South Africa is set for next Sunday in London.",
-        "France finished with 26 points, including five wins out of six matches, topping the northern hemisphere table."
       ]
     }
   ]
