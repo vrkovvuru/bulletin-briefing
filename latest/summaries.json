@@ -1,6 +1,54 @@
 {
-  "generated": "2026-11-28T15:41:46.469862Z",
+  "generated": "2026-11-28T17:41:31.199803Z",
   "summaries": [
+    {
+      "summary": "Four deaths and one disappearance in six months at Panther beach in California raise safety concerns.",
+      "significance": "The article highlights the need for increased safety measures at Panther beach following multiple deaths and a disappearance, affecting visitors and local authorities.",
+      "url": "https://www.theguardian.com/us-news/2026/nov/28/california-panther-beach-danger",
+      "points": [
+        "Four deaths and one disappearance occurred at Panther beach within six months.",
+        "Panther beach, located between Santa Cruz and Half Moon Bay, features 50ft shale cliffs.",
+        "The beach attracts young people seeking adventure, despite dangerous large waves."
+      ]
+    },
+    {
+      "summary": "Google ordered to stop building a Belgian datacentre due to unapproved planning modifications.",
+      "significance": "Belgian authorities order Google to halt datacentre construction due to lack of approved planning permits, highlighting regulatory non-compliance by tech giants.",
+      "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
+      "points": [
+        "Belgian authorities ordered Google to halt construction over lack of proper planning permit.",
+        "Inspectors found the building almost complete despite refusal of the permit modification.",
+        "The datacentre is located in the south of Belgium, in the Wallonia region."
+      ]
+    },
+    {
+      "summary": "EPA reports no elevated lead levels in Iowa's drinking water after the detonation of lead azide.",
+      "url": "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa",
+      "points": [
+        "EPA found no signs of increased lead levels in Iowa\u2019s drinking water post-detonation.",
+        "Detonation of the nation\u2019s entire stockpile of lead azide occurred on 25 November.",
+        "Event took place at the Iowa army ammunition plant in Middletown, Iowa."
+      ]
+    },
+    {
+      "summary": "Police arrested over 30 individuals in Southampton in connection with a child sexual abuse investigation.",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/28/child-sexual-abuse-investigation-southampton",
+      "points": [
+        "33 people have been arrested as part of the inquiry.",
+        "One man will be sentenced in January for assaulting a 17-year-old girl.",
+        "Another man faces trial next month for raping a 15-year-old."
+      ]
+    },
+    {
+      "summary": "Malicious GGUF LLM models with hidden malware on Hugging Face have affected over 2400 victims.",
+      "significance": "This story matters because it reveals a sophisticated malware distribution method through seemingly benign AI model files, affecting over 2400 victims on Hugging Face.",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "points": [
+        "Malware travels inside the model file, appended after the last tensor where loaders never read.",
+        "Largest campaign uploaded two GGUF models with a Windows remote access trojan hidden at the end of each file.",
+        "As of 27 November, the models had over 2400 downloads, though the number of affected users is likely lower."
+      ]
+    },
     {
       "summary": "US EPA reports no increase in lead contamination following the controlled detonation of lead azide in Iowa.",
       "significance": "The EPA's findings reassure about environmental safety post-detonation, addressing public concerns over lead contamination following the Iowa explosion.",
@@ -3695,53 +3743,6 @@
         "White Australia party raised $200,000 on GiveSendGo for a legal battle.",
         "GiveSendGo hosts 68 Australian fundraisers by far-right groups.",
         "Platform claims it does not condone racism or hate speech."
-      ]
-    },
-    {
-      "summary": "Jared Schurr charged with strangling a woman on a hiking trail and later killing his co-worker with a crossbow.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/21/louisiana-mississippi-hiking-trail-crossbow-murder-charges",
-      "points": [
-        "Jared Schurr, 36, arrested in Mississippi after a police chase.",
-        "Lizeht Rodriguez, 24, was strangled on a hiking trail north of New Orleans.",
-        "Woodrow Scott, 37, was killed with a crossbow two days after Rodriguez's death."
-      ]
-    },
-    {
-      "summary": "Trump orders federal contractors to consult the White House before responding to congressional inquiries.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/21/trump-contractors-congress-executive-order",
-      "points": [
-        "Contractors must coordinate with White House on congressional requests or face contract termination.",
-        "White House aims to withhold communications deemed privileged.",
-        "Order issued as Democrats are expected to increase oversight efforts."
-      ]
-    },
-    {
-      "summary": "LookAtMyQuant is a quantization compiler that compresses models while minimizing output damage, achieving significant size reductions with minimal performance loss.",
-      "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
-      "points": [
-        "Qwen3.5-4B compressed to 1.23 GB, solving 330 of 540 math problems.",
-        "Qwen3.8-27B reduced from 53.7 GB to 7.2 GB, maintaining high performance on various benchmarks.",
-        "The method uses post-training quantization with trellis codes and 4,000 steps of distillation."
-      ]
-    },
-    {
-      "summary": "A new tool, gopgext, allows building PostgreSQL extensions using Go code and TinyGo.",
-      "significance": "gopgext enables building PostgreSQL extensions with Go, simplifying development but remains experimental with potential risks for production use.",
-      "url": "https://jespino.github.io/gopgext/",
-      "points": [
-        "gopgext automates creation of C glue, install scripts, and control files for extensions.",
-        "Tool is experimental; using it in production can lead to server crashes or data corruption.",
-        "Supports mapping of Go types to SQL types including sets, rows, timestamps, UUIDs, and JSON."
-      ]
-    },
-    {
-      "summary": "llm-gemini 0.38.1 release fixes support for xhigh reasoning level in Gemini 4 Hydrogen and Neon models.",
-      "significance": "The update to llm-gemini 0.38.1 corrects reasoning level support for Gemini 4 models, significantly impacting output quality and cost.",
-      "url": "https://simonwillison.net/2026/Nov/20/llm-gemini/",
-      "points": [
-        "Gemini 4 Hydrogen's xhigh setting uses 31,477 output tokens, costing 23.61 cents.",
-        "Hydrogen at high level uses 5,311 tokens, costing 3.99 cents.",
-        "xhigh setting in Hydrogen produces results competitive with Gemini 4 Neon."
       ]
     }
   ]
