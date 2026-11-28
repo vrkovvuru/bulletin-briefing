@@ -1,6 +1,45 @@
 {
-  "generated": "2026-11-28T17:41:31.199803Z",
+  "generated": "2026-11-28T19:41:22.255670Z",
   "summaries": [
+    {
+      "summary": "Costa Rica barred UN rapporteur Francesca Albanese from entering the country on national security grounds.",
+      "significance": "Costa Rica's action against UN rapporteur escalates tensions over Palestinian territories' human rights issues.",
+      "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+      "points": [
+        "Albanese, a critic of Israeli actions in Gaza and West Bank, was denied entry at San José airport.",
+        "Her visit was intended to receive an honorary doctorate from the University of Costa Rica.",
+        "UN human rights chief criticized Costa Rica's decision to bar Albanese."
+      ]
+    },
+    {
+      "summary": "Police forces are under investigation after a woman died in a car crash following a pursuit in Staffordshire.",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/28/woman-21-killed-car-crash-staffordshire-police-pursuit",
+      "points": [
+        "21-year-old woman killed in collision involving a Seat Ibiza and Vauxhall Astra.",
+        "Incident occurred in Hednesford, West Midlands, on Friday night.",
+        "Staffordshire and West Mercia police forces are being investigated by IOPC."
+      ]
+    },
+    {
+      "summary": "Donald Knuth suspends error bounties in his books due to an influx of AI-generated reports.",
+      "significance": "The story matters because it highlights the impact of AI-generated content on traditional reward systems for error reporting in academic publishing.",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "points": [
+        "Knuth has welcomed error reports for over fifty years.",
+        "Most recent reports are repeats of already known issues.",
+        "Knuth is overwhelmed and hopes to update error lists soon."
+      ]
+    },
+    {
+      "summary": "Advanced AI models now excel at generating code-defined images, offering more flexibility and utility compared to traditional image models.",
+      "significance": "This story highlights how code-driven AI illustrations offer greater flexibility and editability compared to traditional image models, impacting design and creative industries.",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "points": [
+        "Gemini 4 Neon successfully created an editable SVG poster for the Kakapo recovery project.",
+        "Code-driven images can be edited directly, avoiding the glitches common in bitmap graphics.",
+        "LLMs like Claude can now generate compelling designs and presentations using code-driven images."
+      ]
+    },
     {
       "summary": "Four deaths and one disappearance in six months at Panther beach in California raise safety concerns.",
       "significance": "The article highlights the need for increased safety measures at Panther beach following multiple deaths and a disappearance, affecting visitors and local authorities.",
@@ -3706,43 +3745,6 @@
         "Kaz Therese and Brianna met in 2013 on an arts project in Mount Druitt.",
         "Brianna joined the strategic leadership team, painting gutters pink with local kids.",
         "The article is part of a series titled \"The moment I knew."
-      ]
-    },
-    {
-      "summary": "Arsenal and Newcastle United played to a 2-2 draw in the Premier League.",
-      "url": "https://www.theguardian.com/football/live/2026/nov/21/newcastle-united-v-arsenal-premier-league-live",
-      "points": [
-        "Charles Antaki discusses Arsenal's inconsistent front three: Eze, Havertz, Madueke.",
-        "Antaki prefers three reliable goal scorers over the current inconsistent trio.",
-        "The match ended in a draw, with both teams scoring two goals each."
-      ]
-    },
-    {
-      "summary": "Queensland's LNP government faces criticism over the state's health system, linked to preventable deaths.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/22/queensland-health-ambulance-deaths-lnp-labor-ntwnfb",
-      "points": [
-        "Anonymous sources criticize Labor leader Steven Miles at the start of a parliamentary week.",
-        "Speculation suggests Miles' leadership could end before Christmas due to poor performance.",
-        "The government is now taking responsibility after two years in office, shifting from blaming predecessors."
-      ]
-    },
-    {
-      "summary": "Australian \"clean\" beauty company Copini Beauty faces investigation after offering cigarettes at a lip gloss launch event.",
-      "significance": "An Australian \"clean\" beauty company faces investigation after apparently offering cigarettes at a product launch, contradicting their commitment to non-irritating ingredients.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/22/cigarette-platter-bondi-copini-beauty-event-investigation",
-      "points": [
-        "Event held in Bondi, Sydney, in early November.",
-        "Cigarettes were displayed on a silver platter without health warnings.",
-        "Company referred to New South Wales health regulators for investigation."
-      ]
-    },
-    {
-      "summary": "Australian neo-Nazis and other far-right groups have raised significant funds via the crowdfunding platform GiveSendGo.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/22/australian-neo-nazis-among-far-right-groups-raising-hundreds-of-thousands-via-global-crowdfunding-platform-ntwnfb",
-      "points": [
-        "White Australia party raised $200,000 on GiveSendGo for a legal battle.",
-        "GiveSendGo hosts 68 Australian fundraisers by far-right groups.",
-        "Platform claims it does not condone racism or hate speech."
       ]
     }
   ]
