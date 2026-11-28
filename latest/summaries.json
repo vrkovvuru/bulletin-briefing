@@ -1,6 +1,62 @@
 {
-  "generated": "2026-11-28T13:42:29.665192Z",
+  "generated": "2026-11-28T15:41:46.469862Z",
   "summaries": [
+    {
+      "summary": "US EPA reports no increase in lead contamination following the controlled detonation of lead azide in Iowa.",
+      "significance": "The EPA's findings reassure about environmental safety post-detonation, addressing public concerns over lead contamination following the Iowa explosion.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss",
+      "points": [
+        "EPA monitored for 30 hours post-detonation and collected over 3,200 samples.",
+        "Detonation involved nearly 5 tonnes of lead azide in 68 degrading drums.",
+        "Army engineers conducted the controlled explosion in Middletown, Iowa, 150 miles southwest of Des Moines."
+      ]
+    },
+    {
+      "summary": "Violent clashes occurred between police and protesters in Tirana on Albania's Independence Day.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
+      "points": [
+        "Clashes happened during ongoing protests demanding the prime minister's resignation.",
+        "Protests have been continuing for months.",
+        "Violence erupted in Tirana, the capital city of Albania."
+      ]
+    },
+    {
+      "summary": "Taiwan\u2019s ruling Democratic Progressive Party (DPP) secured a significant victory in local elections, winning nine out of 22 mayoral and county magistrate races.",
+      "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+      "points": [
+        "DPP won at least nine of 22 mayoral and county magistrate races.",
+        "This is nearly double the number of constituencies controlled previously.",
+        "The outcome is expected to anger Beijing."
+      ]
+    },
+    {
+      "summary": "Macy\u2019s Thanksgiving Day parade was held two days late in New York City due to severe storms.",
+      "significance": "The rescheduled parade marks the first postponement in Macy\u2019s Thanksgiving Day parade's 100-year history, affecting performers' schedules and reflecting the east coast's recovery from severe storms.",
+      "url": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
+      "points": [
+        "Parade postponed for the first time in its 100-year history.",
+        "Severe storms caused power outages and travel disruptions.",
+        "Bands adjusted schedules, hotel stays, and travel for the rescheduled event."
+      ]
+    },
+    {
+      "summary": "High-security prisoner escapes from officer by using soap to slip out of cuffs during hospital visit.",
+      "url": "https://www.theguardian.com/society/2026/nov/28/high-security-prisoner-used-soap-to-escape-despite-being-handcuffed-and-chained-to-officer",
+      "points": [
+        "Prisoner was detained at HMP Manchester, a high-security jail.",
+        "The 36-year-old inmate was handcuffed and chained to an officer.",
+        "Escape lasted 13 hours before the prisoner was recaptured."
+      ]
+    },
+    {
+      "summary": "Audible has removed the direct download option for purchased audiobooks on its US website.",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "points": [
+        "Removal announced on August 11, 2026, affecting US users only.",
+        "Users can now only stream audiobooks via Cloud Player or use AudibleSync for Windows.",
+        "International markets, like Canada, still offer the download option."
+      ]
+    },
     {
       "summary": "Alexandria Ocasio-Cortez's egg freezing announcement highlights the growing trend among women, despite varied outcomes and high costs.",
       "significance": "The story highlights the increasing popularity and varied outcomes of egg freezing among women, influenced by high-profile endorsements.",
@@ -3686,63 +3742,6 @@
         "Gemini 4 Hydrogen's xhigh setting uses 31,477 output tokens, costing 23.61 cents.",
         "Hydrogen at high level uses 5,311 tokens, costing 3.99 cents.",
         "xhigh setting in Hydrogen produces results competitive with Gemini 4 Neon."
-      ]
-    },
-    {
-      "summary": "World urged to avoid a disappointing Cop31 as talks extend past deadline with EU pushing for fossil fuels mention.",
-      "significance": "The story matters as it highlights the potential failure of Cop31 to achieve significant outcomes on climate action, affecting global efforts to address climate change.",
-      "url": "https://www.theguardian.com/environment/live/2026/nov/21/cop31-climate-deal-latest-news-updates",
-      "points": [
-        "EU has backing of 130 countries to mention fossil fuels in UN climate summit outcome.",
-        "Conference centre less crowded, with closed food stalls and sparse attendees.",
-        "Talks extend past deadline, risking one of the most disappointing Cops ever."
-      ]
-    },
-    {
-      "summary": "US Vice President Vance avoids endorsing Trump's claim about Iran being close to a nuclear weapon.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/21/vance-trump-iran-nuclear-weapon",
-      "points": [
-        "Vance stated it's not his role to second-guess the president during a White House news conference.",
-        "Trump claimed Iran was close to obtaining a nuclear weapon in February.",
-        "Trump expressed dissatisfaction with Vance's previous statement linking midterm losses to the Iran war."
-      ]
-    },
-    {
-      "summary": "International talks at the UN on controlling autonomous weapons failed due to Russian objections.",
-      "significance": "The collapse of UN talks on autonomous weapons highlights the influence of individual states, like Russia, in blocking international agreements on AI warfare.",
-      "url": "https://www.theguardian.com/technology/2026/nov/21/international-talks-control-ai-autonomous-weapons-collapse",
-      "points": [
-        "Talks in Geneva collapsed just before 5am after Russian 'filibustering'.",
-        "Majority of states wanted to move towards a legally binding treaty.",
-        "Need for consensus led to adopting a much weaker option instead."
-      ]
-    },
-    {
-      "summary": "A method for managing TODOs using empty commits in JJ, a version control system.",
-      "url": "https://bwc9876.dev/blog/jj_todo/",
-      "points": [
-        "Uses empty commits for TODO items, allowing easy reordering and dependency management.",
-        "TODOs remain local, ensuring they don't get pushed to remote repositories.",
-        "Requires rebasing the TODO base forward, which avoids conflicts due to the commits being empty."
-      ]
-    },
-    {
-      "summary": "A new C# fork compiles to native programs without a.NET runtime or garbage collector.",
-      "url": "https://onurgumus.github.io/zero-csharp/index.html",
-      "points": [
-        "Hello world example is 11 KB on Windows and 40 KB on Linux with no additional installation.",
-        "Supports cross-platform development, running on Linux, macOS, Windows, WebAssembly, and DOS.",
-        "Uses memory arenas for allocation, freeing all at once, with a small library for basic functions."
-      ]
-    },
-    {
-      "summary": "PostgreSQL 19 was released with notable delays due to addressing vulnerabilities, featuring a new \"read-your-writes\" consistency command.",
-      "significance": "PostgreSQL 19 introduces \"read-your-writes\" consistency with WAIT FOR LSN, enhancing data consistency for applications using standby reads.",
-      "url": "https://simonwillison.net/2026/Nov/19/postgresql-19/",
-      "points": [
-        "PostgreSQL 19's release was delayed by two months from the usual September date.",
-        "New feature \"WAIT FOR LSN\" ensures read-your-writes consistency on standbys.",
-        "MediaWiki uses a similar pattern for consistency with MySQL replication."
       ]
     }
   ]
