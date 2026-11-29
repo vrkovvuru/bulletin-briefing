@@ -1,6 +1,53 @@
 {
-  "generated": "2026-11-29T15:42:20.549203Z",
+  "generated": "2026-11-29T17:41:29.175459Z",
   "summaries": [
+    {
+      "summary": "Thames Water creditors plan to offer the UK government a \"golden share\" as part of a rescue package for the debt-ridden water firm.",
+      "significance": "The proposed \"golden share\" offer gives the UK government influence over Thames Water's future, as creditors seek to finalize a rescue package for the debt-ridden utility.",
+      "url": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
+      "points": [
+        "Consortium led by US hedge funds to offer enhanced deal as early as Monday.",
+        "\"Golden share\" would give UK government influence over Thames Water's future.",
+        "Thames Water is the UK's largest water company facing significant debt issues."
+      ]
+    },
+    {
+      "summary": "Beaver releases in England may halt after two beavers died from bovine tuberculosis, a disease deadly to cattle.",
+      "url": "https://www.theguardian.com/world/2026/nov/29/beaver-releases-in-england-in-doubt-after-two-found-dead-with-disease-lethal-to-cattle",
+      "points": [
+        "Farmers demand review of wild beaver releases due to bovine tuberculosis cases.",
+        "Bovine tuberculosis justifies mass culling of badgers, also carriers of bTB.",
+        "Two released beavers found dead with bovine tuberculosis in England."
+      ]
+    },
+    {
+      "summary": "US travelers faced busy airports and adverse weather conditions during the Thanksgiving holiday weekend.",
+      "url": "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend",
+      "points": [
+        "Over 17 million passengers were screened during the holiday period.",
+        "Weather warnings included rainfall, thunderstorms, and heavy winds across multiple regions.",
+        "Travelers faced potential delays due to adverse weather and previous technology failures."
+      ]
+    },
+    {
+      "summary": "Researchers demonstrate a method called TrojanMaxxing to insert backdoors into vision-language models using weight-space programming.",
+      "significance": "This story matters because it demonstrates that backdoors can be inserted into VLMs without training, simply by using weight-space programming, potentially compromising model security.",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "points": [
+        "Claude Opus 5.5 and Mythos 5.2 agents achieve 93%-100% attack success rates on content moderation.",
+        "The method maintains clean accuracy while inserting backdoors without any optimization or training.",
+        "TrojanMaxxing reframes backdoor insertion as a weight-space programming task, allowing targeted edits to model weights."
+      ]
+    },
+    {
+      "summary": "Regular use of failover mechanisms ensures they work effectively during emergencies.",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "points": [
+        "Frequent failover exercises help identify and address architectural issues.",
+        "Using failover during software releases can automate and familiarize teams with the process.",
+        "Automated failure detection and recovery should be tested separately for unexpected failures."
+      ]
+    },
     {
       "summary": "Margaret Atwood opposes a proposed communications tower on Pelee Island, vital for migratory birds.",
       "significance": "Margaret Atwood's involvement highlights public opposition to a tower that could harm migratory birds on Pelee Island.",
@@ -3699,52 +3746,6 @@
         "Jacqui Lambie argues swearing is part of Australian parliament tradition.",
         "Garth Hamilton stormed out, shouting \"fucking bullshit,\" deemed a \"new low\" by Speaker Milton Dick.",
         "The incident occurred in June, highlighting the rising trend of swearing in parliament."
-      ]
-    },
-    {
-      "summary": "Report urges Australia to reduce fossil fuel imports and invest in electric vehicles and clean refineries.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/23/australia-urged-to-wean-off-imported-fossil-fuels-amid-global-supply-shocks",
-      "points": [
-        "Grattan Institute recommends capping diesel tax credits for businesses.",
-        "Proposal includes subsidies for electric vehicles aimed at less affluent individuals.",
-        "Plan suggests building new refineries that operate with cleaner technologies."
-      ]
-    },
-    {
-      "summary": "A browser game lets players act as subagents for an AI manager, completing tasks within a 90-second timeframe.",
-      "url": "https://github.com/gulivan/worker755",
-      "points": [
-        "Players interact with real LLMs like Claude, GPT, and Gemini.",
-        "Free shifts are available with a starter credit, while additional shifts cost between $10 to $200.",
-        "The game uses a secure system where AI model keys are only sent to the game server when a shift starts."
-      ]
-    },
-    {
-      "summary": "A Russian cargo ship, the Sparta II, hit by a drone attack in the Gulf of Finland, remains on fire as rescue efforts continue.",
-      "significance": "War spilling into Baltic Sea; attack on Russia-bound ship highlights conflict's geographic expansion and involvement of multiple nations in rescue efforts.",
-      "url": "https://www.bbc.co.uk/news/articles/cj752ddve27ko?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "The Sparta II was en route to Kaliningrad when it was attacked on Saturday morning.",
-        "Finnish authorities suspect Ukraine was behind the attack, though Kyiv has not commented.",
-        "Rescue and firefighting efforts involve Finnish, Estonian, and Russian assets."
-      ]
-    },
-    {
-      "summary": "A major fire and explosion occurred at a fuel station in Awoyaya, near Lagos, Nigeria.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/22/major-fire-erupts-at-a-fuel-station-in-lagos?traffic_source=rss",
-      "points": [
-        "The incident triggered a fireball that caused panic among onlookers.",
-        "The fuel station is located along a highway on the outskirts of Lagos.",
-        "No specific casualties or damages were mentioned in the article."
-      ]
-    },
-    {
-      "summary": "Theresa May criticizes Andy Burnham's EU plans, insisting Brexit is final.",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6l8y3x1x4o?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "May urges Burnham to \"accept Brexit and move on\" from the EU.",
-        "Burnham proposes \"brainstorming\" future UK-EU relations, including potential rejoining.",
-        "May warns against reopening negotiations, citing the extensive time and effort required."
       ]
     }
   ]
