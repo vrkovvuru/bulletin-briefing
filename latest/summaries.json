@@ -1,6 +1,25 @@
 {
-  "generated": "2026-11-29T21:40:52.833812Z",
+  "generated": "2026-11-29T23:40:45.157372Z",
   "summaries": [
+    {
+      "summary": "Spain's conservative and far-right parties won a majority, ending Pedro Sánchez's eight-year tenure.",
+      "significance": "The story marks the first entry of the far right into a Spanish government since Franco's dictatorship, signaling a significant shift to the right in Spanish politics.",
+      "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
+      "points": [
+        "Conservative PP and far-right Vox secured enough seats to form a new government.",
+        "This marks the first time the far-right will enter a Spanish government since Franco's dictatorship.",
+        "Sánchez called the snap election in October, which backfired, due to opposition blocking housing crisis legislation."
+      ]
+    },
+    {
+      "summary": "US regulators shut down United Fidelity Bank, the seventh US bank failure of 2026.",
+      "url": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
+      "points": [
+        "United Fidelity Bank had branches in four states and the US Virgin Islands.",
+        "The bank was deemed in \u201cunsafe or unsound condition to transact business\u201d.",
+        "This is the biggest US bank failure since 2024."
+      ]
+    },
     {
       "summary": "France narrowly defeats South Africa in the Nations Championship final with a late try.",
       "significance": "France's victory in the Nations Championship finale not only crowns them world No. 1 but also marks a significant win for the Northern Hemisphere in the Hemisphere Challenge.",
@@ -3730,24 +3749,6 @@
         "ATProto's handle specification requires at least two segments, each 1-63 characters, with the whole handle up to 253 characters.",
         "When a user changes their handle, only the domain part can change, not the first part, and the new handle doesn't have to relate to the old one.",
         "The protocol is case-sensitive for handles but case-insensitive for DID methods, requiring lowercase storage and API usage for handles."
-      ]
-    },
-    {
-      "summary": "Liverpool plays Manchester United in the Premier League with a 4:30 PM GMT kick-off.",
-      "url": "https://www.theguardian.com/football/live/2026/nov/22/liverpool-v-manchester-united-premier-league-live",
-      "points": [
-        "Kick-off time set for 4:30 PM GMT.",
-        "Ian Copestake expresses mixed feelings about attending the match in Liverpool.",
-        "Copestake mentions needing a break to look after his mother."
-      ]
-    },
-    {
-      "summary": "Theresa May's endorsement of Brexit reminiscent of 2018 stirs discomfort among Conservatives.",
-      "significance": "Theresa May's Brexit advocacy reminds Conservatives of their contentious past, complicating their response to Labour's push for closer EU ties.",
-      "url": "https://www.theguardian.com/politics/2026/nov/22/theresa-may-blast-from-the-past-tories-brexit",
-      "points": [
-        "Andy Burnham's pursuit of closer EU ties challenges Conservatives.",
-        "Conservatives reflexively oppose closer EU ties but face internal conflict."
       ]
     }
   ]
