@@ -1,6 +1,107 @@
 {
-  "generated": "2026-11-29T13:43:02.530442Z",
+  "generated": "2026-11-29T15:42:20.549203Z",
   "summaries": [
+    {
+      "summary": "Margaret Atwood opposes a proposed communications tower on Pelee Island, vital for migratory birds.",
+      "significance": "Margaret Atwood's involvement highlights public opposition to a tower that could harm migratory birds on Pelee Island.",
+      "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
+      "points": [
+        "Tower, 183-metre tall, proposed by Chicago-based financial firm DRW.",
+        "Structure aims to transmit stock market data fractions of a second faster.",
+        "Pelee Island is one of North America\u2019s most critical stopovers for migratory birds."
+      ]
+    },
+    {
+      "summary": "Poll shows majority of UK voters from various parties want Labour to take stronger action on child poverty.",
+      "url": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
+      "points": [
+        "87% of Green voters and 74% of Reform voters support further action.",
+        "Over 2,000 people were polled by the Child Poverty Action Group (CPAG).",
+        "Campaigners want Andy Burnham to address child poverty in his upcoming 10-year plan."
+      ]
+    },
+    {
+      "summary": "A poll indicates over 20% of Conservative voters might switch to Labour to prevent Reform UK's success.",
+      "url": "https://www.theguardian.com/politics/2026/nov/29/tory-voters-will-back-labour-to-block-reform-survey-finds",
+      "points": [
+        "22% of Tory voters willing to vote Labour in key seats.",
+        "Compass report highlights potential for tactical voting.",
+        "Study suggests significant advantage for Labour in upcoming election."
+      ]
+    },
+    {
+      "summary": "Victorian Liberals' victory is seen as a model for federal Liberals to challenge Labor, focusing on economic concerns.",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor",
+      "points": [
+        "Victorian Liberals won despite Labor's national advantage, highlighting a potential strategy shift.",
+        "Federal Liberals aim to use voters' economic worries, like inflation and unemployment, to their advantage.",
+        "The playbook suggests a disciplined focus on unity and economic issues to defeat the Labor government."
+      ]
+    },
+    {
+      "summary": "Greens lead in Victoria's lower house, potentially becoming the official opposition as Labor faces a significant defeat.",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/with-victoria-entering-uncharted-territory-are-the-greens-ready-to-be-opposition-while-labor-becomes-a-party-of-activism",
+      "points": [
+        "Greens currently lead in seats, though Labor may overtake with further counts.",
+        "Outgoing Labor MP suggested extreme activism, chaining to infrastructure.",
+        "Labor faces loss of parliamentary resources and prestige if Greens become opposition."
+      ]
+    },
+    {
+      "summary": "Farmers and traditional owners in the NT unite to oppose plans for the region to host numerous datacenters.",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb",
+      "points": [
+        "Alliance formed to prevent Northern Territory from becoming a datacenter 'dumping ground'.",
+        "Proposal includes a hyperscale datacenter campus 370km south of Katherine.",
+        "NT's business minister Robyn Cahill previously made viral claims about groundwater use and Earth's magnetic poles."
+      ]
+    },
+    {
+      "summary": "Britons are increasingly buying Christmas trees and festive food earlier, with a significant rise in sales this November.",
+      "url": "https://www.theguardian.com/business/2026/nov/29/christmas-earlier-order-trees-party-food-november",
+      "points": [
+        "Christmas tree purchases at RHS plant centres up 70.5% compared to 2024.",
+        "Sales increased by 31.6% compared to the previous year.",
+        "Mince pies are also notably popular this early season."
+      ]
+    },
+    {
+      "summary": "UK manufacturers demand significant electricity price reforms to boost industry and economy.",
+      "url": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
+      "points": [
+        "Made UK proposes moving policy costs from electricity bills to general taxation.",
+        "Suggested reform could reduce average household bills by £350.",
+        "A medium-sized manufacturer could save £500,000 annually under proposed changes."
+      ]
+    },
+    {
+      "summary": "A proposal tracker for Go updates provides summaries of accepted and implemented proposals, offering a quicker overview than GitHub.",
+      "significance": "This story matters as it provides a more accessible and efficient way for developers to track and understand upcoming changes in Go, improving their ability to stay updated without diving into lengthy GitHub discussions.",
+      "url": "https://antonz.org/go-proposals/",
+      "points": [
+        "The tracker includes a weekly digest and an RSS feed for updates.",
+        "Summaries are generated by an LLM and reviewed to ensure accuracy.",
+        "The site uses plain HTML and CSS for faster loading compared to GitHub."
+      ]
+    },
+    {
+      "summary": "The article suggests using a shared two-factor authentication code among family members to prevent scams.",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "points": [
+        "Uses Time-based One Time Passcode (TOTP) technology for verification.",
+        "Involves sharing a QR code for a TOTP that changes every 30 seconds.",
+        "Highlights five failure modes, including device theft and man-in-the-middle attacks."
+      ]
+    },
+    {
+      "summary": "A software engineer published a free book on quantum computing aimed at fellow engineers.",
+      "url": "https://leanpub.com/quantum-computing-for-software-engineers",
+      "points": [
+        "Book titled \"Quantum Computing for Software Engineers\" is free or pay-what-you-want.",
+        "Author has 4.5 years of experience in developing superconducting quantum computers.",
+        "The book covers topics from quantum physics basics to industry landscapes and hybrid computation."
+      ]
+    },
     {
       "summary": "Sudan's ongoing conflict has led to widespread displacement and detention, tearing families apart and leaving thousands missing.",
       "significance": "The story highlights the human cost of Sudan's conflict, affecting families through displacement and detentions, and underscores the ongoing crisis of missing persons.",
@@ -3644,107 +3745,6 @@
         "May urges Burnham to \"accept Brexit and move on\" from the EU.",
         "Burnham proposes \"brainstorming\" future UK-EU relations, including potential rejoining.",
         "May warns against reopening negotiations, citing the extensive time and effort required."
-      ]
-    },
-    {
-      "summary": "South Africa\u2019s banned rugby coach Rassie Erasmus sparks controversy with his online commentary during a match against Ireland.",
-      "url": "https://www.theguardian.com/sport/2026/nov/22/rassie-erasmus-weird-watchalong-south-africa-rugby-union",
-      "points": [
-        "Erasmus received a six-match World Rugby ban for his \"match-fixing\" claims.",
-        "His watchalong platform, Watchwithrassie.com, became an internet sensation despite controversial content.",
-        "The incident was dubbed \"RassieGate 3.0\" by former player Bryan Habana."
-      ]
-    },
-    {
-      "summary": "Diego's physical symptoms, initially feared to be a stroke, were found to be psychosomatic, highlighting the impact of psychological health on physical symptoms.",
-      "url": "https://www.theguardian.com/science/2026/nov/22/how-can-we-explain-psychosomatic-illnesses",
-      "points": [
-        "Diego experienced visual disturbances and leg weakness, initially fearing a stroke like his mother.",
-        "After tests, it was determined his symptoms were psychosomatic, not caused by physical damage.",
-        "Psychosomatic illnesses occur when psychological health affects bodily functions, defying typical physical causation."
-      ]
-    },
-    {
-      "summary": "NFL player Jaylen Harrell allegedly assaulted a rideshare driver before a crash that seriously injured him.",
-      "significance": "The story highlights potential off-field issues for NFL players, as police investigate an assault by a Tennessee Titans linebacker before a crash that left him injured.",
-      "url": "https://www.theguardian.com/sport/2026/nov/22/titans-jaylen-harrell-reportedly-assaulted-driver-before-crash-that-left-player-seriously-injured",
-      "points": [
-        "Tampa police report Harrell assaulted the driver at 8:45am Friday.",
-        "Incident occurred in Tampa, leaving Harrell with serious injuries.",
-        "Car swerved, hit another vehicle, and crashed into a utility pole."
-      ]
-    },
-    {
-      "summary": "Man with schizophrenia killed three elderly men after being released by police despite signs of mental distress.",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/22/man-who-killed-three-during-psychotic-episode-had-been-released-after-catalogue-of-failures-investigation-finds-alexander-lewis-ranwell",
-      "points": [
-        "Alexander Lewis-Ranwell arrested and released twice by police in 48 hours before killings.",
-        "Victims were Anthony Payne, 80, and twin brothers Roger and Dick Carter, 84.",
-        "Investigation found \"catalogue of failures\" by police and medical professionals."
-      ]
-    },
-    {
-      "summary": "British right-wing parties distance themselves from Trump after he called Putin 'a friend'.",
-      "url": "https://www.theguardian.com/politics/2026/nov/22/british-right-reform-tory-party-distances-itself-from-trump-putin-friend-post",
-      "points": [
-        "Reform UK deputy leader labels Putin 'a murderous dictator'.",
-        "Trump posted a photo with Putin captioned \"My friend\".",
-        "Incident occurred after Trump met with Chinese president Xi Jinping at an APEC summit."
-      ]
-    },
-    {
-      "summary": "UK science union expresses loss of confidence in UKRI CEO over proposed funding cuts.",
-      "url": "https://www.theguardian.com/education/2026/nov/22/prospect-union-leader-uk-funding-agency-science-research-ukri",
-      "points": [
-        "Prospect union's Mike Clancy wrote to UKRI CEO Ian Chapman criticizing leadership.",
-        "Concerns stem from plans involving major cuts to science and research funding.",
-        "Letter highlights ongoing dispute over funding changes for projects and facilities."
-      ]
-    },
-    {
-      "summary": "ICE conducted a large-scale raid in Memphis, detaining over 120 people during 9/01 Day celebrations.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/22/memphis-tn-ice-detained",
-      "points": [
-        "Over 121 individuals were detained in one of the largest single-day ICE raids in the US in 2026.",
-        "The raid occurred just before 9/01 Day, a festive day in Memphis mirroring the city\u2019s 901 area code.",
-        "Local businesses offered $9.01 specials as part of the celebration, which extended into the weekend."
-      ]
-    },
-    {
-      "summary": "Cloned number plate victims in England and Wales will get a new reporting tool due to a rise in criminals evading detection.",
-      "url": "https://www.theguardian.com/money/2026/nov/22/cloned-number-plate-victims-england-and-wales-new-reporting-tool",
-      "points": [
-        "Victims like Sandra Yarwood received 32 driving fines totaling £2,560 for a cloned vehicle.",
-        "Yarwood's case involved a fraudulent vehicle operating across five London boroughs.",
-        "The initiative aims to address the steep rise in criminals using cloned plates to avoid penalties."
-      ]
-    },
-    {
-      "summary": "Conservative media debates distancing from Trump post-Democratic Congressional win.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/22/conservative-media-trump-midterm-elections-results",
-      "points": [
-        "Democrats flipped Congress two weeks prior to article.",
-        "Conservative media avoids blaming Trump, citing voter misunderstanding of economic strength.",
-        "Larry Kudlow suggests Trump's early success wasn't effectively communicated later."
-      ]
-    },
-    {
-      "summary": "Arizona grandfather Jay Stewart found missing toddler Vella Campillo under a bush in the desert.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/22/arizona-grandfather-toddler-missing-desert",
-      "points": [
-        "Jay Stewart volunteered and found two-year-old Vella Campillo within hours.",
-        "Vella was found curled up under a bush, wearing only a diaper.",
-        "Stewart described the moment of finding Vella as unforgettable at a news conference."
-      ]
-    },
-    {
-      "summary": "A researcher planted 2 million digital tripwires into AI services to test data leakage, revealing widespread privacy breaches.",
-      "significance": "The story reveals widespread failures in protecting customer data within the AI supply chain, affecting privacy and security.",
-      "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-      "points": [
-        "Evidence of breaches in three AI providers where attackers reused AWS keys \"tens of thousands\" of times.",
-        "Resellers logged and passed along prompts, violating privacy settings like \"Zero Data Retention.\"",
-        "A Chinese AI lab fetched secret URLs from over half of the prompts sent, even those marked for no data collection."
       ]
     }
   ]
