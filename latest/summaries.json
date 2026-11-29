@@ -1,6 +1,62 @@
 {
-  "generated": "2026-11-29T17:41:29.175459Z",
+  "generated": "2026-11-29T19:42:15.823493Z",
   "summaries": [
+    {
+      "summary": "Nvidia CEO Jensen Huang to be questioned by Democrats on information shared with Alice Huang amid concerns over China's access to US chip technology.",
+      "significance": "Lawmakers seek to determine if Nvidia CEO shared sensitive information with Alice Huang, addressing concerns over China's access to advanced US technology.",
+      "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+      "points": [
+        "House intelligence committee will question Jensen Huang next week.",
+        "Concerns revolve around potential access by China to top US chip technology.",
+        "Incoming committee chair Jim Himes will lead the questioning."
+      ]
+    },
+    {
+      "summary": "Spanish voters participated in a snap general election for both houses of parliament.",
+      "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+      "points": [
+        "Prime Minister Pedro Sánchez called for the snap election.",
+        "Polls closed at 20.00 Madrid time, with first results expected an hour later.",
+        "A prime minister needs 176 votes for an absolute majority in the first round of investiture debate."
+      ]
+    },
+    {
+      "summary": "A privacy-focused European company developed a \u20ac1 email service but faces EU cybersecurity regulations that complicate its launch.",
+      "significance": "This story highlights the privacy risks for European publishers using US-based email services and the challenges of providing EU-focused alternatives due to European laws.",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "points": [
+        "The service would offer email inboxes for \u20ac1 a month, with servers in Europe.",
+        "EU cybersecurity directive (NIS2) classifies email providers as critical entities, regardless of size.",
+        "The regulation requires registration, risk analysis, and incident reporting, complicating the launch."
+      ]
+    },
+    {
+      "summary": "Post-quantum cryptography methods are inadvertently bypassing government censorship efforts, particularly in Turkey.",
+      "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
+      "points": [
+        "Turkey's ISPs, like Turk Telekom, use deep packet inspection (DPI) to censor internet traffic.",
+        "Post-quantum cryptography significantly increases packet sizes, causing them to be split and bypass DPI.",
+        "The increase in size is over 3x, due to the inclusion of post-quantum algorithms like X25519."
+      ]
+    },
+    {
+      "summary": "Tufte CSS sidenotes can cause issues with browser reader modes and mobile devices.",
+      "url": "https://kyo.iroiro.party/en/posts/why-not-tufte-css/",
+      "points": [
+        "Sidenotes can disrupt text selection and copying on web pages.",
+        "Inline sidenotes may not work well with screen readers and text-mode browsers.",
+        "The \"⊕\" symbol for collapsed sidenotes can be confusing and tempting to click."
+      ]
+    },
+    {
+      "summary": "Nearly 2 billion credentials were exposed in a publicly accessible database, posing a significant cybersecurity threat.",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "points": [
+        "Cybersecurity researcher Jeremiah Fowler discovered the leak, which is over 13 times larger than a previous exposure.",
+        "The database included thousands of Tor.onion addresses, potentially providing access to dark web services.",
+        "The credentials could put individuals and businesses at risk, including exposing financial and social media accounts."
+      ]
+    },
     {
       "summary": "Thames Water creditors plan to offer the UK government a \"golden share\" as part of a rescue package for the debt-ridden water firm.",
       "significance": "The proposed \"golden share\" offer gives the UK government influence over Thames Water's future, as creditors seek to finalize a rescue package for the debt-ridden utility.",
@@ -3690,62 +3746,6 @@
         "By 2028, over 100 million people could use the Open Social Web, connecting through interoperable networks like Mastodon and Eurosky\u2019s Mu.",
         "The Fediverse, active since 2008, includes over 42,000 instances and 13 million users, while ATmosphere has around 43 million registered accounts.",
         "The Alliance plans a roadmap with political support, funding, and governance to overcome challenges and establish the OSW by 2027."
-      ]
-    },
-    {
-      "summary": "OpenAI advocates for using perplexity as a metric to measure AI progress and establish safety standards, providing transparency into their own model development.",
-      "url": "https://openai.com/index/perplexity-and-intelligence/",
-      "points": [
-        "OpenAI publishes internal perplexity measurements for models like GPT-4 to promote industry-wide safety standards.",
-        "GPT-4, with a log-perplexity of ~0.91, showed proficiency in chain-of-thought reasoning, marking a significant advancement.",
-        "The article suggests that by 2027, AI could produce a similar avalanche of fundamental advancements in deep learning research as seen in mathematics."
-      ]
-    },
-    {
-      "summary": "The article explores how the wellness industry capitalizes on menopause by promoting unverified products like mushrooms and magnets.",
-      "significance": "The story highlights cynical exploitation of menopausal women by the wellness industry, raising questions about the efficacy and motives behind marketed products.",
-      "url": "https://www.theguardian.com/society/2026/nov/22/wellness-industry-cynically-exploiting-menopause-women",
-      "points": [
-        "Wellness event in London offers products ranging from tequila shots to mushroom coffee.",
-        "Lion\u2019s mane mushrooms saw a 400% increase in searches after a Clarkson\u2019s Farm episode.",
-        "Products like magnets for underwear are marketed to alleviate menopause symptoms without scientific backing."
-      ]
-    },
-    {
-      "summary": "Oobah Butler's new show \"Scams for a Better Tomorrow\" satirically targets industries and the powerful, promising entertaining and provocative content.",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/nov/22/oobah-butler-scams-for-a-better-tomorrow-review-hbo-max",
-      "points": [
-        "Show launches on TV, likening Butler to Nathan Fielder in documentary-making style",
-        "Butler satirizes the rich and powerful without needing high-profile subjects",
-        "Described as wildly entertaining with audacious pranks that are highly amusing"
-      ]
-    },
-    {
-      "summary": "Jilly Cooper accused of plagiarizing works of two contemporaries in her 1978 novel, Prudence.",
-      "significance": "The accusation of plagiarism against bestselling author Jilly Cooper could redefine perceptions of her work and influence literary standards on originality.",
-      "url": "https://www.theguardian.com/books/2026/nov/22/rivals-author-jilly-cooper-accused-plagiarism",
-      "points": [
-        "Accusations involve similarities in dialogue and narrative structure.",
-        "Alleged plagiarism from Cyra McFadden's The Serial and Josephine Tey's The Franchise Affair.",
-        "Cooper's novel Prudence, part of her fifth romance series, published in 1978."
-      ]
-    },
-    {
-      "summary": "Trusted messengers are crucial in addressing the measles outbreak in an Amish community in central New York.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/22/measles-amish-outbreak",
-      "points": [
-        "Tristan Sharratt, a nurse practitioner, became a trusted messenger after a friend's referral.",
-        "Sharratt now serves hundreds of members in the Amish community.",
-        "Trusted messengers can include neighbors, co-workers, and long-distance drivers."
-      ]
-    },
-    {
-      "summary": "Australian parliament sets a new record for swearing, with MPs like Jacqui Lambie defending the use of profanity.",
-      "url": "https://www.theguardian.com/news/2026/nov/23/potty-mouthed-mps-ranked-as-australian-parliament-sets-new-swearing-record",
-      "points": [
-        "Jacqui Lambie argues swearing is part of Australian parliament tradition.",
-        "Garth Hamilton stormed out, shouting \"fucking bullshit,\" deemed a \"new low\" by Speaker Milton Dick.",
-        "The incident occurred in June, highlighting the rising trend of swearing in parliament."
       ]
     }
   ]
