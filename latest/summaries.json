@@ -1,6 +1,45 @@
 {
-  "generated": "2026-11-29T03:41:24.100338Z",
+  "generated": "2026-11-29T05:41:17.439548Z",
   "summaries": [
+    {
+      "summary": "Former Philippine president Rodrigo Duterte's ICC trial begins, facing charges of crimes against humanity for his \"war on drugs\".",
+      "significance": "This story marks the first trial of an Asian leader at the ICC for crimes against humanity, stemming from a deadly anti-drug campaign.",
+      "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+      "points": [
+        "Duterte is the first Asian leader to face trial at the ICC.",
+        "His \"war on drugs\" is accused of causing thousands of deaths.",
+        "The 81-year-old was arrested in Manila and is being held in the Netherlands."
+      ]
+    },
+    {
+      "summary": "Victorian Labor faces criticism over its election loss, accused of hubris and poor candidate selection.",
+      "significance": "The story highlights Victorian Labor Party's need for significant internal reforms following their lowest primary vote since federation.",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/29/labor-reckoning-victorian-election-result-party-insiders-hubris",
+      "points": [
+        "Kos Samaras, a former Victorian Labor official, calls for a campaign review.",
+        "Labor\u2019s primary vote is at its lowest since federation.",
+        "Party urged to repair relationship with union movement."
+      ]
+    },
+    {
+      "summary": "Jess Wilson's Coalition won the Victorian election, aiming to boost police numbers and introduce harsher laws.",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/29/coffee-office-and-photos-with-the-police-commissioner-jess-wilson-straight-to-work-after-victorian-election-win",
+      "points": [
+        "Coalition secured 50 seats, ending 12 years of Labor rule.",
+        "Wilson plans to add 3,000 officers to Victoria\u2019s police force.",
+        "New government will introduce harsher sentencing laws for child offenders."
+      ]
+    },
+    {
+      "summary": "BugStage is a Git web server and discussion board tailored for single-maintainers to manage and share open-source projects.",
+      "significance": "BugStage offers a tailored Git web server and discussion board, aiding single-maintainers in managing open-source projects with a focus on ease of use and small contributions.",
+      "url": "https://bugstage.dev",
+      "points": [
+        "Provides a convenient interface for users to report bugs, suggest improvements, and subscribe to project events.",
+        "Currently lacks CI/CD support but allows for custom build flows using PocketBase server-side hooks and Web APIs.",
+        "Suitable for single-maintainers due to limited permissions for external collaborators and moderators."
+      ]
+    },
     {
       "summary": "Federal regulators closed United Fidelity Bank, the largest U.S. bank failure since 2024.",
       "significance": "The closure of United Fidelity Bank marks the largest U.S. bank failure since 2024, highlighting ongoing challenges in the banking sector and affecting nearly $6 billion in assets.",
@@ -3708,44 +3747,6 @@
         "24 bodies recovered from the accident site as of Saturday.",
         "The vessel capsized due to a mechanical failure in Bayelsa State.",
         "Police took the vessel\u2019s manager into custody, while the driver fled."
-      ]
-    },
-    {
-      "summary": "A user details the process of setting up NixOS on a RISC-V board from Zhihe Computing, encountering and resolving several technical issues.",
-      "significance": "This story details the successful implementation of NixOS on a RISC-V board, highlighting the current capabilities and challenges in RISC-V support within NixOS.",
-      "url": "https://feyor.sh/blog/nixos-bringup-on-an-alibaba-riscv-board/",
-      "points": [
-        "The board has 8 cores clocked at 1.9 GHz and extensive I/O capabilities.",
-        "Two main issues were encountered: ministream configuration and OOM errors during compilation.",
-        "The user resolved OOM issues by reducing build parallelism to 1 core."
-      ]
-    },
-    {
-      "summary": "Inference providers faced data policy issues, leading to actions by OpenRouter to enhance security measures.",
-      "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
-      "points": [
-        "OpenRouter off-boarded three providers due to data policy violations.",
-        "125 endpoints lost Zero Data Retention eligibility as a precaution.",
-        "Security event involved prompt leakage in June and July of 2026."
-      ]
-    },
-    {
-      "summary": "Moviegoers evacuated a cinema during a 6.7-magnitude earthquake in Peru while watching a Hunger Games film.",
-      "significance": "The video captures public reaction during a natural disaster, illustrating immediate responses to seismic events in populated areas.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/22/moviegoers-head-for-the-exits-as-quake-strikes-peru?traffic_source=rss",
-      "points": [
-        "6.7-magnitude earthquake struck Peru on Friday.",
-        "Video captures evacuation during the Hunger Games movie screening.",
-        "Moviegoers rushed out of the cinema in response to the quake."
-      ]
-    },
-    {
-      "summary": "Suffolk village residents voted to symbolically \"leave the UK\" in protest against plans to house asylum seekers nearby.",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/21/suffolk-village-votes-to-leave-the-uk-over-plans-to-house-asylum-seekers-nearby",
-      "points": [
-        "257 residents voted for independence, 16 against, and one spoiled ballot.",
-        "Government plans involve housing 930 asylum seekers at a nearby former military base.",
-        "Local MP claims opposition parties are exploiting legitimate concerns to incite racial discord."
       ]
     }
   ]
