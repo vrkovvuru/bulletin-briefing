@@ -1,6 +1,80 @@
 {
-  "generated": "2026-11-29T05:41:17.439548Z",
+  "generated": "2026-11-29T13:43:02.530442Z",
   "summaries": [
+    {
+      "summary": "Sudan's ongoing conflict has led to widespread displacement and detention, tearing families apart and leaving thousands missing.",
+      "significance": "The story highlights the human cost of Sudan's conflict, affecting families through displacement and detentions, and underscores the ongoing crisis of missing persons.",
+      "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss",
+      "points": [
+        "Hussam Sid Ahmed has been searching for his mother, Omaima Mohamed, who disappeared in Khartoum in mid-August.",
+        "The conflict between SAF and RSF has displaced about 13 million people and resulted in tens of thousands of deaths.",
+        "The ICRC has registered about 11,000 active cases of missing people in Sudan since the fighting began 43 months ago."
+      ]
+    },
+    {
+      "summary": "Deutsche Bank estimates Andy Burnham\u2019s EU reset deal will add 0.16% to GDP by 2040, less than the government's forecast.",
+      "significance": "Deutsche Bank analysis suggests UK-EU reset deal will add only 0.16% to GDP by 2040, contrary to government's 0.34% forecast.",
+      "url": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
+      "points": [
+        "Deutsche Bank predicts 0.16% GDP boost by 2040.",
+        "Government claims deal could be worth £17bn annually.",
+        "Deal aims to cut costs and create opportunities for young people."
+      ]
+    },
+    {
+      "summary": "Menopause hormone therapy prescriptions have surged 141%, leading to shortages, especially of estrogen patches.",
+      "url": "https://www.theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages",
+      "points": [
+        "Prescriptions for menopause hormone treatments increased by 141%.",
+        "Shortages are particularly affecting supplies of estrogen patches.",
+        "Surge attributed to social media influence and FDA warning changes."
+      ]
+    },
+    {
+      "summary": "UK education secretary warns of increased cyber-attack risks following a major DWP system hack.",
+      "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+      "points": [
+        "Lucy Powell cautions cyber-attacks on UK government departments may increase.",
+        "Millions unable to access Department for Work and Pensions online services.",
+        "Powell declines to speculate on Russia's involvement in the cyber-attack."
+      ]
+    },
+    {
+      "summary": "Education secretary Lucy Powell criticizes Channel 4's decision to air a documentary featuring Huw Edwards, amid calls from abuse survivors to cancel it.",
+      "url": "https://www.theguardian.com/media/2026/nov/29/channel-4-huw-edwards-documentary-lucy-powell",
+      "points": [
+        "Lucy Powell stated she would not watch the documentary.",
+        "Powell argued victims of sexual abuse have not received similar powerful platforms.",
+        "Survivors of sexual abuse are calling for Channel 4 to cancel the documentary."
+      ]
+    },
+    {
+      "summary": "Google Antigravity CLI version 1.5.17 consumes 4 times more Gemini quota per token when using a custom agent compared to version 1.5.16.",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "points": [
+        "Version 1.5.17 consumes 4x more quota per token with custom agents.",
+        "The issue affects the Gemini model and was not documented in the release notes.",
+        "Users report their 5-hour usage limits being drained much faster, in some cases within minutes."
+      ]
+    },
+    {
+      "summary": "Source code of classic Borland DOS compilers recovered and made readable from original binaries.",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "points": [
+        "Project starts with Borland C++ 2.0's BCC.EXE and aims to rebuild 22 executables.",
+        "Repository includes 298 sources, verified through 1836 compiles against original binaries.",
+        "Recovered sources are for study and are derived from Borland's copyrighted programs."
+      ]
+    },
+    {
+      "summary": "Researchers propose a method to emulate high-precision matrix operations using lower-precision arithmetic, optimizing for fewer low-precision GEMMs.",
+      "significance": "The article introduces schemes that enable faster computations on GPUs using lower precision formats compared to native FP64, up to 83x faster on B300.",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "points": [
+        "The method provides the first FP6 schemes and an FP8 scheme with fewer GEMMs than previous ones.",
+        "Implemented on Blackwell GPUs, the schemes run up to 83x faster than native FP64."
+      ]
+    },
     {
       "summary": "Former Philippine president Rodrigo Duterte's ICC trial begins, facing charges of crimes against humanity for his \"war on drugs\".",
       "significance": "This story marks the first trial of an Asian leader at the ICC for crimes against humanity, stemming from a deadly anti-drug campaign.",
@@ -3671,82 +3745,6 @@
         "Evidence of breaches in three AI providers where attackers reused AWS keys \"tens of thousands\" of times.",
         "Resellers logged and passed along prompts, violating privacy settings like \"Zero Data Retention.\"",
         "A Chinese AI lab fetched secret URLs from over half of the prompts sent, even those marked for no data collection."
-      ]
-    },
-    {
-      "summary": "Mexico's military released images of alleged cartel boss 'El Chapo Isidro' after his arrest in Sinaloa.",
-      "significance": "The arrest and release of images of 'El Chapo Isidro' signify a significant blow to drug trafficking operations between Mexico and the US.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/22/first-images-of-mexican-cartel-boss-el-chapo-isidro-after-arrest?traffic_source=rss",
-      "points": [
-        "Fausto Isidro Meza-Flores was one of the FBI\u2019s 10 most wanted fugitives.",
-        "Accused of two decades of drug trafficking into the US and across Mexico.",
-        "Arrest occurred in a shootout in Sinaloa."
-      ]
-    },
-    {
-      "summary": "Displaced Darfur families struggle with winter as aid cuts affect Sudan.",
-      "url": "https://www.aljazeera.com/features/2026/11/22/displaced-from-darfur-sudan-families-face-volatile-winter-as-aid-cuts-loom?traffic_source=rss",
-      "points": [
-        "Over 8.5 million internally displaced people in Sudan need emergency shelter and basic items.",
-        "Only 10 percent of those in need receive prioritized assistance due to funding shortages.",
-        "Khartoum state hosts 414,252 internally displaced people, lacking adequate blankets and warm clothing for winter."
-      ]
-    },
-    {
-      "summary": "The article discusses the threat posed by Trump and Putin's alliance to Europe, with a focus on Estonia's historical context and current vulnerabilities.",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/22/donald-trump-vladimir-putin-europe-ukraine-strongmen",
-      "points": [
-        "Trump and Putin's alliance poses a significant threat to Europe's future.",
-        "Estonia, with a population of 1.4 million, faces risks from its much larger neighbor, Russia.",
-        "A plaque at Stenbock House in Tallinn commemorates 10 Estonian government leaders killed by Soviet forces in 1940."
-      ]
-    },
-    {
-      "summary": "South Korea's education minister resigned due to an AI-assisted cheating scandal involving university entrance exams.",
-      "url": "https://www.theguardian.com/world/2026/nov/22/south-korea-education-minister-resigns-after-ai-cheating-scandal-engulfs-university-exams",
-      "points": [
-        "Choi Kyo-jin resigned, citing inadequate preparation for the entrance exams.",
-        "The scandal began after the top scorer in a national tax accountant exam confessed to using a camera and smartphone.",
-        "The cheating fears emerged just days before the crucial university entrance exam, known as the suneung."
-      ]
-    },
-    {
-      "summary": "Man found dead after 12 days in Sydney bushland; suspected hit-and-run victim.",
-      "significance": "The story highlights the severe delay in discovering Joshua Howard's body, potentially indicating issues in community vigilance and local search response protocols.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/22/police-say-man-whose-body-lay-undiscovered-in-sydney-bushland-for-12-days-was-killed-in-suspected-hit-and-run-ntwnfb",
-      "points": [
-        "Joshua Howard, 31, last seen at Parramatta bus interchange around 10pm on November 7.",
-        "Twin brother says he feels like \"half a person\" after the incident.",
-        "Howard believed to have been struck by a car and thrown over a guardrail while walking home from a party."
-      ]
-    },
-    {
-      "summary": "Mexican military arrested \"El Chapo Isidro\", one of FBI\u2019s 10 most wanted fugitives, during a raid in Sinaloa.",
-      "url": "https://www.theguardian.com/world/2026/nov/21/alleged-mexican-drug-cartel-boss-el-chapo-isidro-meza-flores-arrested",
-      "points": [
-        "El Chapo Isidro, Fausto Isidro Meza Flores, evaded capture for over a decade.",
-        "Raid occurred in Guasave, Sinaloa, involving a gun battle that caused panic.",
-        "Two other alleged gang leaders were also arrested during the operation."
-      ]
-    },
-    {
-      "summary": "Toyota, Nissan, and Honda will standardize parts to reduce production costs.",
-      "significance": "Three major Japanese automakers standardizing parts to lower production costs could reduce expenses and potentially lead to more competitive pricing.",
-      "url": "https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/",
-      "points": [
-        "Japan Automobile Manufacturers Association chairman Koji Sato announced the decision in Tokyo.",
-        "Initial standardization includes steel quality criteria, plastics protocols, and wiring harness color-coding.",
-        "Efforts aim to start next year, initially involving domestic suppliers."
-      ]
-    },
-    {
-      "summary": "At least 24 people died when a boat carrying mourners to a funeral capsized in Nigeria.",
-      "significance": "The accident highlights ongoing safety issues with Nigeria's water transport, following a pattern of deadly boat incidents due to overcrowding and poor maintenance.",
-      "url": "https://www.aljazeera.com/news/2026/11/22/overturned-boat-carrying-mourners-to-funeral-kills-at-least-four-in-nigeria?traffic_source=rss",
-      "points": [
-        "24 bodies recovered from the accident site as of Saturday.",
-        "The vessel capsized due to a mechanical failure in Bayelsa State.",
-        "Police took the vessel\u2019s manager into custody, while the driver fled."
       ]
     }
   ]
