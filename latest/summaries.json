@@ -1,6 +1,35 @@
 {
-  "generated": "2026-11-29T01:40:44.680859Z",
+  "generated": "2026-11-29T03:41:24.100338Z",
   "summaries": [
+    {
+      "summary": "Federal regulators closed United Fidelity Bank, the largest U.S. bank failure since 2024.",
+      "significance": "The closure of United Fidelity Bank marks the largest U.S. bank failure since 2024, highlighting ongoing challenges in the banking sector and affecting nearly $6 billion in assets.",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+      "points": [
+        "First Citizens Bank will take over United Fidelity's nearly $6 billion in assets.",
+        "United Fidelity's collapse is the seventh U.S. bank failure this year, costing $1.83 billion to the Deposit Insurance Fund.",
+        "Frank B. Holding, Jr., CEO of First Citizens, called the acquisition \"financially and strategically compelling."
+      ]
+    },
+    {
+      "summary": "Greens leader suggests party could become official opposition in Victoria, following significant gains.",
+      "significance": "The Greens' potential rise to official opposition signals a significant shift in Victorian politics, challenging the Labor party's traditional role and positioning the Greens to hold the Coalition accountable.",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+      "points": [
+        "Greens and Victorian Socialists have a combined vote slightly higher than Labor.",
+        "Greens experienced a 15% swing and could secure up to eight seats in Melbourne.",
+        "Labor received its worst primary vote in over a century, losing voters to the Greens."
+      ]
+    },
+    {
+      "summary": "Kmart played monthly music tapes over their PA system from 1991 to 1999.",
+      "url": "https://www.attentionshoppers.net/",
+      "points": [
+        "Tape-Athon Corporation leased tapes to Kmart from 1991 until July.",
+        "Tower Sound & Communications took over in December 1991, providing monthly and weekly tapes.",
+        "A former employee uploaded the tapes to the Internet Archive, preserving the music."
+      ]
+    },
     {
       "summary": "A Nigerian artist's beat went viral on TikTok, leading to a cultural movement despite his exclusion from a music video.",
       "url": "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
@@ -3717,35 +3746,6 @@
         "257 residents voted for independence, 16 against, and one spoiled ballot.",
         "Government plans involve housing 930 asylum seekers at a nearby former military base.",
         "Local MP claims opposition parties are exploiting legitimate concerns to incite racial discord."
-      ]
-    },
-    {
-      "summary": "Victoria faces electricity shortages after Yallourn coal plant closes in 2028, with no adequate plans from major parties.",
-      "significance": "Victoria faces potential power shortages and bill increases post-2028 due to the closure of Yallourn coal plant, with no adequate plans from major parties.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/22/victoria-election-2026-what-are-parties-promising-energy-policy",
-      "points": [
-        "Yallourn coal plant, supplying 20% of Victoria\u2019s energy, closes in 2028.",
-        "Both Labor and Coalition lack detailed plans to address the power shortfall.",
-        "Experts warn of potential power shortages and increased electricity bills."
-      ]
-    },
-    {
-      "summary": "Rev. Fred Nile, former NSW politician and leader of the rightwing Christian Democratic party, has died at 92.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/22/fred-nile-former-nsw-politician-and-figurehead-of-the-rightwing-christian-democratic-party-dies-aged-92",
-      "points": [
-        "Served as a member of the NSW legislative council for over 40 years.",
-        "Entered state\u2019s upper house in 1981 and retired post 2023 election loss.",
-        "Advocated against drug use, abortion, and homosexuality but supported expunging homosexual convictions later."
-      ]
-    },
-    {
-      "summary": "The article discusses the evolving landscape of Rust GUI development, highlighting challenges and advancements in creating high-performance user interfaces.",
-      "significance": "The story highlights the growing viability and interest in using Rust for GUI development, driven by performance needs and AI advancements, affecting developers and the future of GUI applications.",
-      "url": "https://linebender.org/blog/next-100-guis/",
-      "points": [
-        "Zed editor, built on GPUI framework, demonstrates the practicality of Rust UI.",
-        "Discord is among the projects adopting Rust for UI, particularly GPUI for desktop.",
-        "Text layout and accessibility have seen significant improvements, with solutions like AccessKit now widely used."
       ]
     }
   ]
