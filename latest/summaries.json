@@ -1,6 +1,15 @@
 {
-  "generated": "2026-11-28T23:40:50.306845Z",
+  "generated": "2026-11-29T01:40:44.680859Z",
   "summaries": [
+    {
+      "summary": "A Nigerian artist's beat went viral on TikTok, leading to a cultural movement despite his exclusion from a music video.",
+      "url": "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
+      "points": [
+        "Lawal Habeeb Kola, a student in Ilorin, produced beats that gained popularity on TikTok in 2022.",
+        "His beat became viral after a hypeman added ad-libbed vocals to it.",
+        "Despite his beat's success, Kola was excluded from a music video shoot in Lagos."
+      ]
+    },
     {
       "summary": "Victorian Coalition led by Jess Wilson won a majority government, marking a historic defeat for Labor.",
       "significance": "The Coalition's majority win marks a historic defeat for Labor, signaling a significant shift in Victorian politics.",
@@ -3737,16 +3746,6 @@
         "Zed editor, built on GPUI framework, demonstrates the practicality of Rust UI.",
         "Discord is among the projects adopting Rust for UI, particularly GPUI for desktop.",
         "Text layout and accessibility have seen significant improvements, with solutions like AccessKit now widely used."
-      ]
-    },
-    {
-      "summary": "Muru Graham Dumpleton introduces Muru, an AI-assisted Rust server for Python web applications, detailing its development over three weeks.",
-      "significance": "Muru, an AI-assisted Rust server for Python apps, aims to improve upon mod_wsgi, offering better tools for both development and production, as detailed by its creator over three weeks.",
-      "url": "https://simonwillison.net/2026/Nov/21/muru/",
-      "points": [
-        "Muru aims to serve ASGI and WSGI Python apps, building on Dumpleton's 20 years of experience with mod_wsgi.",
-        "Dumpleton published 20 detailed updates on Muru's development between November 4 and November 21, 2026.",
-        "The project emphasizes AI assistance, with Dumpleton focusing on refining and ensuring trustworthiness."
       ]
     }
   ]
