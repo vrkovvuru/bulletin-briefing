@@ -1,6 +1,71 @@
 {
-  "generated": "2026-11-30T21:42:52.360295Z",
+  "generated": "2026-11-30T23:41:54.266954Z",
   "summaries": [
+    {
+      "summary": "Doha\u2019s Al Janoub Stadium, previously used for the 2022 FIFA World Cup, will host the 2027 FIBA Basketball World Cup after transformation.",
+      "significance": "Al Janoub Stadium becomes the first venue to host both FIFA Football World Cup and FIBA Basketball World Cup, showcasing versatile stadium design.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue?traffic_source=rss",
+      "points": [
+        "Al Janoub Stadium will be the first venue to host both FIFA World Cup and FIBA Basketball World Cup.",
+        "The stadium has been reinvented into an 8,200-seat basketball arena."
+      ]
+    },
+    {
+      "summary": "Victoria's new premier Jess Wilson plans to scrap the state's treaty with First Nations within 100 days, despite opposition.",
+      "significance": "The article highlights that scrapping the treaty will not save costs, according to former commissioner Gelling Warl, challenging the new premier's plans.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/01/victoria-election-jess-wilson-pledge-to-scrap-first-nations-treaty-ntwnfb",
+      "points": [
+        "Premier Jess Wilson aims to repeal Victoria\u2019s treaty within the first 100 days.",
+        "Wilson plans to replace the treaty with a new department and advisory council.",
+        "Former treaty commissioner Gellung Warl seeks a meeting to discuss the treaty's future."
+      ]
+    },
+    {
+      "summary": "A man stole Meta smart glasses but recorded his own face, aiding police in Canada to identify him.",
+      "url": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada",
+      "points": [
+        "Man walked into an eyewear store in Innisfil, Ontario.",
+        "Attempted to steal Ray-Ban Meta glasses by trying them on.",
+        "Accidentally recorded his face, giving police a \"clear view\" for identification."
+      ]
+    },
+    {
+      "summary": "Education Secretary Lucy Powell proposes major curriculum changes in England, targeting Michael Gove's legacy.",
+      "url": "https://www.theguardian.com/education/2026/nov/30/powell-education-curriculum-analysis-gove-legacy",
+      "points": [
+        "Powell criticizes resting on past laurels set by Michael Gove over a decade ago.",
+        "Proposals aim to address recent successes in Pisa international rankings.",
+        "Changes represent the biggest overhaul to the English curriculum in over a decade."
+      ]
+    },
+    {
+      "summary": "Criminal inquiry into Post Office Horizon scandal focuses on 15 suspects, with 12 already interviewed.",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/30/criminal-inquiry-post-office-horizon-scandal-suspects",
+      "points": [
+        "15 key suspects identified in the Post Office Horizon IT scandal investigation.",
+        "12 out of 15 suspects have been interviewed under caution.",
+        "Commander Stephen Clayman leads a 135-strong team for 'extensive and meticulous' investigation."
+      ]
+    },
+    {
+      "summary": "Anthropic's research on lattice cryptography reveals potential vulnerabilities in structured lattices but strengthens unstructured ones, with implications for post-quantum security.",
+      "significance": "Anthropic's findings on lattice cryptography provide insights that could affect the post-quantum security of cryptographic standards, influencing ongoing transitions to more secure systems.",
+      "url": "https://cirg.org/statements/1/?dedupe",
+      "points": [
+        "Anthropic's attack algorithm requires vastly more computation than previous attacks on NIST's structured-lattice standards.",
+        "The attack's asymptotic running time is significantly costly, far beyond practical quantum computation.",
+        "Researchers recommend adopting the highest security levels for current NIST standards and prioritizing the standardization of diverse cryptosystems."
+      ]
+    },
+    {
+      "summary": "An improved UTF-8 automaton is detailed, focusing on efficient validation and error recovery.",
+      "url": "https://orlp.net/blog/utf8-dfa/",
+      "points": [
+        "The automaton supports quick branchless validation, enhancing performance.",
+        "It allows parallel validation, increasing speed by nearly double.",
+        "Error recovery is simplified by tracking consumed bytes for direct correction."
+      ]
+    },
     {
       "summary": "Rihanna discusses the traumatic experience of a drive-by shooting at her Los Angeles home where a bullet narrowly missed her head.",
       "significance": "Rihanna's public comments on the shooting incident at her home highlight the trauma faced by high-profile individuals and the potential danger to their families.",
@@ -3681,73 +3746,6 @@
         "Alpöge joked about a 250,000+ page proof, which was misunderstood by the public.",
         "He mentions Tao's advice against joking in papers, noting his own Big Lebowski reference.",
         "Alpöge emphasizes that complex arguments are inputs for defining mathematical objects, suggesting current setups might be flawed."
-      ]
-    },
-    {
-      "summary": "Research shows VP is a proper subset of VNP for circuits in every field, though it does not settle the P vs NP question.",
-      "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
-      "points": [
-        "VP is a proper subset of VNP, and VNP is not contained in the closure of VP.",
-        "The result was discovered by an AI model named Claude.",
-        "The paper and its Lean 4 formalization were both written by AI models,未经人类数学家验证。"
-      ]
-    },
-    {
-      "summary": "A new Datasette plugin, datasette-charts 0.1a0, offers advanced data visualization capabilities.",
-      "significance": "The new Datasette plugin enables comprehensive data visualization by considering all rows, enhancing data analysis capabilities beyond previous limitations.",
-      "url": "https://simonwillison.net/2026/Nov/23/datasette-charts/",
-      "points": [
-        "The plugin supports multiple chart types using D3, Observable Plot, and topojson-client.",
-        "It processes all rows in a dataset, unlike previous plugins that only handled up to 100 rows.",
-        "Charts are customizable and their state can be shared via URL fragments."
-      ]
-    },
-    {
-      "summary": "Australian Treasurer Jim Chalmers announces a budget update that will save more than it spends, avoiding drastic cuts.",
-      "significance": "The story highlights the Australian government's plan to achieve a budget surplus without drastic cuts, affecting fiscal policy and public spending.",
-      "url": "https://www.theguardian.com/australia-news/live/2026/nov/24/labor-penny-wong-us-china-anthony-albanese-final-sitting-week-ntwnfb",
-      "points": [
-        "Jim Chalmers states the budget will have a modest net save.",
-        "The government plans substantial savings across multiple portfolios.",
-        "Global market volatility is highlighted as a factor influencing the budget approach."
-      ]
-    },
-    {
-      "summary": "London police seized 893kg of cocaine hidden in oranges, making eight arrests.",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/23/metropolitan-police-seize-cocaine-hidden-boxes-oranges-new-spitalfields",
-      "points": [
-        "893kg of cocaine found hidden in boxes of oranges at New Spitalfields Market.",
-        "Eight individuals were arrested as part of the operation against an organized crime group.",
-        "This seizure is one of the largest in the history of the Metropolitan police."
-      ]
-    },
-    {
-      "summary": "Yann LeCun claims Dario exaggerates AI dangers to push for OSS model illegality and maintain control.",
-      "significance": "The story highlights how efforts to regulate open-source AI models could be motivated by personal interests rather than genuine safety concerns, potentially limiting public access to diverse knowledge.",
-      "url": "https://twitter.com/ylecun/status/2124550037912920090",
-      "points": [
-        "Yann LeCun states Dario left OpenAI due to lack of control.",
-        "LeCun compares Dario's actions to the Ottoman Empire banning Arabic printing presses.",
-        "LeCun criticizes those loudly warning about AI not volunteering to shut down their own data centers."
-      ]
-    },
-    {
-      "summary": "Trump's intervention led Nvidia to reinstate Jensen Huang as CEO after his resignation over extramarital affairs.",
-      "significance": "Trump's intervention reinstates Jensen Huang as Nvidia CEO, highlighting political influence in corporate decisions.",
-      "url": "https://www.theguardian.com/technology/2026/nov/23/jensen-huang-reinstated-as-nvidia-chief-executive",
-      "points": [
-        "Trump claimed he \"convinced\" Nvidia's board to reinstate Huang.",
-        "Huang resigned due to reports of affairs, including with an alleged Chinese spy.",
-        "The reversal occurred less than two weeks after Huang's initial resignation."
-      ]
-    },
-    {
-      "summary": "Over 12,000 evacuate Manchester concert due to an unknown substance causing health issues.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/23/thousands-flee-manchester-concert-after-unknown-substance-released?traffic_source=rss",
-      "points": [
-        "Over 12,000 people evacuated from Co-op Live arena.",
-        "Incident occurred during US rapper Don Toliver\u2019s performance.",
-        "Police launched an investigation into the substance release."
       ]
     }
   ]
