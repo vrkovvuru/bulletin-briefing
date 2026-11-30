@@ -1,6 +1,108 @@
 {
-  "generated": "2026-11-30T05:41:24.455306Z",
+  "generated": "2026-11-30T13:43:27.118209Z",
   "summaries": [
+    {
+      "summary": "PM urges Channel 4 to heed critics of an upcoming interview with Huw Edwards.",
+      "significance": "The story highlights political pressure on media outlets regarding controversial content, affecting journalistic freedom and public discourse.",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Andy Burnham warns hearing perpetrators can drown out victims' voices.",
+        "Channel 4's documentary about Edwards, who pleaded guilty in 2024, airs Tuesday.",
+        "PM states it's not his place to dictate broadcast content to Channel 4."
+      ]
+    },
+    {
+      "summary": "Wilson Pickett's \"Mustang Sally\" turns 60, tracing its roots from a children's rhyme to a soul staple.",
+      "url": "https://www.theguardian.com/music/2026/nov/30/history-mustang-sally-wilson-pickett-commitments-mack-rice-music-soul",
+      "points": [
+        "Recorded in October 1966 at Fame studio, Muscle Shoals, Alabama.",
+        "Features session players including guitarist Jimmy Johnson, keyboardist Spooner Oldham.",
+        "Wilson Pickett's vocal and Oldham's Hammond M100 Spinet organ improvisations highlight the track."
+      ]
+    },
+    {
+      "summary": "Ineos Automotive, owned by Jim Ratcliffe, criticizes its exclusion from a £2bn army vehicle deal due to missing a deadline.",
+      "significance": "Ineos criticizes its exclusion from a £2bn army vehicle deal, labeling the decision as shortsighted due to missing a deadline.",
+      "url": "https://www.theguardian.com/business/2026/nov/30/jim-ratcliffe-ineos-criticises-land-rover-deal",
+      "points": [
+        "Ineos missed the deadline to submit a test vehicle for the contract.",
+        "The contract involves building up to 9,000 vehicles for UK armed forces.",
+        "Other competitors for the contract include Jaguar Land Rover and General Motors."
+      ]
+    },
+    {
+      "summary": "Victoria faces a 500-megawatt power shortfall by June 2029, earlier than expected due to Snowy 2.0 delays.",
+      "url": "https://www.theguardian.com/environment/2026/dec/01/jess-wilson-coalition-victoria-energy-power-supply-shortage",
+      "points": [
+        "AEMO forecasts electricity supply gaps in Victoria starting June 2029.",
+        "Snowy 2.0 delays contribute to the earlier-than-expected energy shortfall.",
+        "The shortfall requires over 500 megawatts of new power generation capacity."
+      ]
+    },
+    {
+      "summary": "Train delays and cancellations expected due to heavy rain warnings across the UK.",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/30/train-delays-cancellations-heavy-rain-warning-uk-england-scotland-wales",
+      "points": [
+        "Amber weather warning for heavy rain issued for Wales on Tuesday and Wednesday.",
+        "Up to 150mm of rain possible on higher ground.",
+        "Yellow warnings in place for most of the UK for the first half of the week."
+      ]
+    },
+    {
+      "summary": "Vistry Group's shares fell 67% as it seeks a £500m cash injection due to a worsening housing market.",
+      "url": "https://www.theguardian.com/business/2026/nov/30/vistry-shares-housebuilder-cash-injection-ftse-250-loss",
+      "points": [
+        "Vistry's market value dropped to £212.6m after the crash.",
+        "The company anticipates a higher debt and larger annual loss than forecasted.",
+        "Vistry is crucial to Labour\u2019s affordable homes programme."
+      ]
+    },
+    {
+      "summary": "Nvdriver is an open-source Rust Linux kernel driver for Nvidia GPUs, offering full hardware control and removing proprietary software locks.",
+      "significance": "Nvdriver offers full hardware control and removes artificial software locks from NVIDIA's proprietary driver, affecting users' ability to utilize GPU features without restrictions.",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "points": [
+        "Supports GPUs from Maxwell to Blackwell, including RTX 20/30/40/50 series.",
+        "Passes 77/77 CUDA Parity Suite checks and supports 25.781 Gbps NVLink 2.0.",
+        "Enables features like Resizable BAR and unlocks NVENC sessions without NVIDIA's restrictions."
+      ]
+    },
+    {
+      "summary": "Researchers developed a language model where an LLM writes the initial weights as code, achieving significant improvements in perplexity and accuracy.",
+      "url": "https://weights-as-code.pages.dev/",
+      "points": [
+        "The model uses 31.8B tokens to create a 7.96 GiB bank of sparse tables, comprising over 97% of the model's stored bytes.",
+        "The table model reaches a word-level perplexity of 46.4 on held-out documents, 11% lower than a parameter-matched model.",
+        "The external edit layer answers 99.9% of edited questions and 97.4% of their paraphrases, with minimal impact on perplexity."
+      ]
+    },
+    {
+      "summary": "Roc 0.1.0, a programming language eight years in the making, is released with notable performance and usability features.",
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "points": [
+        "Roc compiles to standalone binaries and WebAssembly, with hot reloading included.",
+        "Roc's performance benchmarks show a median slowdown of 2.6% on an M1 MacBook Pro compared to C's libdeflate.",
+        "The language aims for fast feedback loops, with median build times of 1s for small projects on an M5 MacBook Pro."
+      ]
+    },
+    {
+      "summary": "A global trading firm announces the start of their Advent of Code event on December 1st.",
+      "url": "https://adventofcode.com/2026/",
+      "points": [
+        "Event starts December 1st at midnight EST (UTC-5).",
+        "Firm operates in New York, London, Hong Kong, Singapore, and Amsterdam.",
+        "Uses machine learning, statistics, distributed systems, and programmable hardware for trading."
+      ]
+    },
+    {
+      "summary": "The article discusses advancements in AI for robotics and autonomous scientific experiments, highlighting the current capabilities and limitations of AI systems in these areas.",
+      "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+      "points": [
+        "WorldLeague benchmark shows top AI system Claude Fable 5.2 achieving a success score of 21.67% in simulated robot tasks.",
+        "MatScope tests reveal AI systems struggle with fully autonomous science experiments, with success rates ranging from 13.5% to 19%.",
+        "Despite improvements, AI systems still face challenges in transferring knowledge and updating predictions based on new data in scientific tasks."
+      ]
+    },
     {
       "summary": "Polly Bennett, a movement director, discusses her crucial but often overlooked role in transforming actors for film roles.",
       "significance": "Polly Bennett's work as a movement director significantly impacts actors' performances, as evidenced by Rami Malek's Oscar win, but remains largely unrecognized in Hollywood.",
@@ -3649,111 +3751,6 @@
         "Four babies' deaths, including Baby R, examined in joint coronial inquest in Lismore.",
         "Three babies died after free births, one during a home birth between 2022 and 2024.",
         "Doula urged client to attend a birth centre but the birth occurred without medical professionals."
-      ]
-    },
-    {
-      "summary": "XNU Linux allows running macOS userspace on Linux by loading the macOS kernel into an unmodified arm64 Linux kernel.",
-      "significance": "This story matters as it enables running macOS userspace applications natively on Linux, bridging two major operating systems without a hypervisor.",
-      "url": "https://github.com/AFK-surf/xnulinux",
-      "points": [
-        "macOS processes run natively alongside Linux processes on the same CPUs.",
-        "macOS 27.2.1 boots to the desktop with auto-login in 31\u201348 seconds.",
-        "The system supports apps like Safari, Notes, Calculator, and TextEdit without crashes during a 30-minute stress test."
-      ]
-    },
-    {
-      "summary": "Two attempts to prove the Riemann Hypothesis were made, one by Levent Alpöge and Claude, and the other by Alessandro Masullo.",
-      "url": "https://johncarlosbaez.wordpress.com/2026/11/22/masullo-on-the-riemann-hypothesis/",
-      "points": [
-        "Masullo's proof strategy involves a 940-page manuscript focusing on the logarithmic derivative of the Riemann zeta function.",
-        "Alpöge and Claude's proof exists as 17 million lines of Lean code.",
-        "Masullo aims to prove the generalized Riemann Hypothesis for L-functions of general number fields."
-      ]
-    },
-    {
-      "summary": "South Korea\u2019s stock market experiences sharp losses amid growing concerns over the sustainability of the AI boom.",
-      "significance": "South Korea\u2019s stock market tumbles reflect growing investor fears over the sustainability of the AI boom, affecting tech investments globally.",
-      "url": "https://www.aljazeera.com/news/2026/11/23/south-koreas-stock-market-tumbles-as-ai-bubble-fears-mount?traffic_source=rss",
-      "points": [
-        "Kospi fell as much as 3.7 percent in early trading on Monday.",
-        "On Friday, the Kospi closed down 5.2 percent.",
-        "Investors worry tech firms may not sustain multi-trillion-dollar AI investments."
-      ]
-    },
-    {
-      "summary": "Pochettino's Manchester United suffered a 4-0 defeat against Liverpool, marking the worst opening result since Ferguson's departure.",
-      "url": "https://www.theguardian.com/football/2026/nov/22/mauricio-pochettino-matthijs-de-ligt-harry-maguire-manchester-united-liverpool-premier-league",
-      "points": [
-        "Manchester United lost 4-0 to Liverpool under Pochettino.",
-        "It's the poorest opening result for a post-Ferguson manager.",
-        "Pochettino's decision to pick De Ligt over Maguire backfired."
-      ]
-    },
-    {
-      "summary": "Prosecution argues that Beau Lamarre-Condon executed Sydney couple Jesse Baird and Luke Davies and lied about it.",
-      "significance": "Prosecution argues accused lied about self-defense, claiming the deaths were an \"execution,\" highlighting the severity of Beau Lamarre-Condon's alleged crimes.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/23/beau-lamarre-condon-trail-executed-jesse-baird-prosecution-argues-ntwnfb",
-      "points": [
-        "Prosecution claims Lamarre-Condon is a \"proven and persistent liar\".",
-        "Accused used his police service weapon to kill the couple.",
-        "The murders took place in Baird\u2019s Paddington home on February 19, 2024."
-      ]
-    },
-    {
-      "summary": "A developer created a styled HTML <select> box page to standardize appearance across browsers.",
-      "url": "https://simonwillison.net/2026/Nov/22/select-styling/",
-      "points": [
-        "The developer used Claude Fable 5.2 to build the page.",
-        "Favorite CSS includes `appearance: none` and specific padding and border settings.",
-        "Screenshots were taken in three browsers to showcase the styling."
-      ]
-    },
-    {
-      "summary": "Most world governments rejected a meaningless agreement at Cop31 in Antalya, standing against big fossil fuel producers.",
-      "significance": "Most of the world\u2019s governments rejected a meaningless agreement at Cop31, marking a stand against major fossil fuel producers.",
-      "url": "https://www.theguardian.com/environment/commentisfree/2026/nov/23/cop31-climate-summit-no-agreement",
-      "points": [
-        "Countries refused an agreement that barely acknowledged the climate emergency.",
-        "Saudi Arabia's influence as a fossil fuel producer requires special attention.",
-        "Australia's role as co-chair was deemed ineffective and not to be repeated."
-      ]
-    },
-    {
-      "summary": "Australian music journalist and broadcaster Molly Meldrum died at 83.",
-      "significance": "Molly Meldrum's death marks the loss of a key figure in promoting Australian music globally and nurturing local talent.",
-      "url": "https://www.theguardian.com/music/2026/nov/23/molly-meldrum-dies-aged-83",
-      "points": [
-        "Meldrum died peacefully in a Melbourne hospital on Monday.",
-        "He was known for promoting Australian music internationally.",
-        "Tributes have been paid by numerous artists including Human Nature and Jason Donovan."
-      ]
-    },
-    {
-      "summary": "Australia's climate minister faces criticism over fossil fuels disagreement at UN climate talks in Turkey.",
-      "url": "https://www.theguardian.com/environment/2026/nov/23/cop31-left-chris-bowen-stuck-between-petrostates-and-climate-reality-but-the-failure-to-say-the-f-word-is-not-his-alone",
-      "points": [
-        "Anthony Albanese dismissed criticisms over not naming fossil fuels in his UN speech.",
-        "Disagreement over fossil fuels was deemed an unbridgeable issue at the talks.",
-        "Chris Bowen, Australia\u2019s climate change minister, will face criticism for his role."
-      ]
-    },
-    {
-      "summary": "GitHub Actions accepts invalid YAML, complicating workflow parsing.",
-      "significance": "This story highlights a technical limitation in GitHub Actions, affecting users who rely on YAML for workflow configurations, making parsing difficult due to invalid YAML acceptance.",
-      "url": "https://yossarian.net/til/post/github-actions-accepts-invalid-yaml/",
-      "points": [
-        "YAML flow-style nodes must be indented more than parent block collections.",
-        "GitHub's underlying parser likely accepts non-conforming YAML.",
-        "Updating to the newest parser version doesn't solve the issue due to YAML's test suite limitations."
-      ]
-    },
-    {
-      "summary": "A guide to setting up local AI models like Qwen and Inkling on personal hardware for private use.",
-      "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-      "points": [
-        "Qwen3.8-27B with 4-bit quantization fits on a 32GB RTX 5090 with room for context.",
-        "Unsloth Desktop simplifies setup, requiring no terminal commands or subscriptions.",
-        "Inkling 2 Mini, released November 17, 2026, is a 26.4B parameter model fitting on 32GB cards."
       ]
     }
   ]
