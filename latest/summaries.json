@@ -1,6 +1,35 @@
 {
-  "generated": "2026-11-30T03:41:28.511082Z",
+  "generated": "2026-11-30T05:41:24.455306Z",
   "summaries": [
+    {
+      "summary": "Polly Bennett, a movement director, discusses her crucial but often overlooked role in transforming actors for film roles.",
+      "significance": "Polly Bennett's work as a movement director significantly impacts actors' performances, as evidenced by Rami Malek's Oscar win, but remains largely unrecognized in Hollywood.",
+      "url": "https://www.theguardian.com/stage/2026/nov/30/movement-director-polly-bennett-saltburn-bohemian-rhapsody-elvis-beatles",
+      "points": [
+        "Polly Bennett credits with helping Rami Malek win an Oscar",
+        "Austin Butler's portrayal of Elvis and Timothée Chalamet as Bob Dylan enhanced by Bennett",
+        "Bennett and Ellen Kane established a network to advocate for movement directors' recognition"
+      ]
+    },
+    {
+      "summary": "Union chief criticizes Mahmood\u2019s migration changes, arguing they will penalize exploited foreign care workers.",
+      "url": "https://www.theguardian.com/society/2026/nov/30/shabana-mahmood-migration-changes-punish-exploited-care-workers-union-chief",
+      "points": [
+        "Unison estimates up to 100,000 care workers may face a 10-year wait for settled status.",
+        "Care workers currently exploited by 'rogue bosses' could be excluded from fast-track settlement.",
+        "The changes would extend the qualification period for indefinite leave to remain from five to ten years."
+      ]
+    },
+    {
+      "summary": "Sudoku puzzles have unstated rules that can help solve them, though some consider their use controversial.",
+      "significance": "The story matters because it reveals unstated rules and advanced solving techniques in Sudoku, affecting how enthusiasts approach and solve puzzles.",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "points": [
+        "Unique Rectangles and Bivalue Universal Graves (BUG) are techniques based on the assumption of puzzle validity.",
+        "A \"deadly pattern\" in Sudoku allows for multiple solutions, which is avoided by using the unstated rule.",
+        "The iOS app \":) Sudoku +\" offers puzzles where these techniques can be applied, particularly on \"Annoying\" or \"Devious\" difficulty levels."
+      ]
+    },
     {
       "summary": "Spain\u2019s conservative leader Alberto Núñez Feijoo declared victory, claiming a combined majority with far-right Vox.",
       "significance": "Feijoo's claimed victory signals potential significant policy shifts in Spain as the conservative People's Party and far-right Vox secure a combined parliamentary majority.",
@@ -3725,34 +3754,6 @@
         "Qwen3.8-27B with 4-bit quantization fits on a 32GB RTX 5090 with room for context.",
         "Unsloth Desktop simplifies setup, requiring no terminal commands or subscriptions.",
         "Inkling 2 Mini, released November 17, 2026, is a 26.4B parameter model fitting on 32GB cards."
-      ]
-    },
-    {
-      "summary": "Gliver, a live-hackable desktop environment written in Guile Scheme, offers a customizable and exploratory user experience but has some missing features.",
-      "url": "https://dustycloud.org/blog/gliver-completes-the-guix-desktop/",
-      "points": [
-        "Gliver uses Guile Scheme, the same language as Guix, to encourage users to understand and modify its code.",
-        "The default theme is customizable, but black and white are the default colors.",
-        "Some expected UI features, like prompts for launching shell commands, are not yet implemented."
-      ]
-    },
-    {
-      "summary": "A Russian warship sank in Benghazi, Libya, after a suspected Ukrainian sea drone attack.",
-      "significance": "The sinking of the Russian warship in Benghazi escalates tensions in the conflict, highlighting the expanding reach of drone attacks attributed to Ukraine.",
-      "url": "https://www.theguardian.com/world/2026/nov/22/blast-russian-ship-suspected-drone-attack-benghazi-libya",
-      "points": [
-        "The Merkury, a Russian navy corvette, was struck and sank.",
-        "The attack occurred during the early hours of Sunday.",
-        "The vessel was docked to refuel and take on supplies."
-      ]
-    },
-    {
-      "summary": "Labor plans to extend PBS medicine price freeze until 2030; Cop summit ends without final agreement on climate policy.",
-      "url": "https://www.theguardian.com/australia-news/live/2026/nov/23/anthony-albanese-digital-duty-of-care-labor-greens-coalition-one-nation-angus-taylor-pauline-hanson-penny-wong-ai-ntwnfb",
-      "points": [
-        "Labor extends PBS medicine price freeze until 2030.",
-        "Cop summit fails to reach final agreement on climate policy.",
-        "Increased defence engagement seen between Australia, Japan, and the Philippines."
       ]
     }
   ]
