@@ -1,6 +1,107 @@
 {
-  "generated": "2026-11-30T15:42:03.087417Z",
+  "generated": "2026-11-30T17:43:01.298362Z",
   "summaries": [
+    {
+      "summary": "England's government announced significant changes to the school curriculum and GCSE assessments, starting in 2028.",
+      "significance": "The changes affect England's education system, introducing new GCSE subjects and reducing exam times, potentially altering student subject choices and assessment methods.",
+      "url": "https://www.bbc.co.uk/news/articles/cqz0kxx24zrro?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "New GCSE subjects including AI and healthcare will be introduced from September 2029.",
+        "Exam time will be reduced by about 10%, equivalent to around three hours on average.",
+        "Progress 8, a school accountability measure, will be changed to give students more subject choice freedom."
+      ]
+    },
+    {
+      "summary": "Trump welcomes Zelenskyy's proposal to halt fighting along the current front line, revealed in an Al Jazeera interview.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/is-russia-ukraine-deal-closer-after-zelenskyys-al-jazeera-interview?traffic_source=rss",
+      "points": [
+        "US President Donald Trump welcomed Zelenskyy\u2019s proposal.",
+        "Zelenskyy proposed halting fighting along the current front line."
+      ]
+    },
+    {
+      "summary": "Former Philippine president Rodrigo Duterte's trial begins at the ICC over alleged crimes against humanity during his \"war on drugs\".",
+      "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+      "points": [
+        "Duterte, 81, is the first Asian leader to face trial at the ICC in The Hague.",
+        "He has pleaded not guilty to charges related to the \"war on drugs\" campaign.",
+        "Duterte was arrested by the new Manila government and detained in the Netherlands."
+      ]
+    },
+    {
+      "summary": "Spain's election defeat of Pedro Sánchez's government signals a shift to rightwing policies and inclusion of the far-right Vox party.",
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/spain-elections-ending-eight-years-of-progress-pedro-sanchez",
+      "points": [
+        "Pedro Sánchez\u2019s defeat ends eight years of progressive politics in Spain.",
+        "Far-right party Vox likely to join a rightwing coalition led by the People\u2019s Party (PP).",
+        "Victory rallies featured chants reminiscent of Donald Trump\u2019s rallies, including \"lock him up\" cries."
+      ]
+    },
+    {
+      "summary": "Congress reconvenes for a busy week including Nvidia CEO Jensen Huang's hearings and a vote for Senate leader.",
+      "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+      "points": [
+        "Nvidia CEO Jensen Huang to face hearings in both House and Senate.",
+        "Melania Trump to host event for children adopted from foster care and military children.",
+        "First Lady's Christmas decorations feature a gingerbread White House tribute to her bee hive project."
+      ]
+    },
+    {
+      "summary": "US energy projects are becoming more polluting despite plans to fast-track approvals for various infrastructure.",
+      "significance": "The story highlights a shift towards dirtier energy projects as the US considers fast-tracking approvals, potentially undermining environmental protections.",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/affordable-energy-projects-environment-gas-datacenters",
+      "points": [
+        "Gas projects show the most recent growth among upcoming energy projects.",
+        "A bill passed by the Senate will soon be voted on by the House to speed up infrastructure building.",
+        "The bill aims to cut environmental reviews and limit community and judicial power to stop projects."
+      ]
+    },
+    {
+      "summary": "UK PM Burnham urges global AI regulation to prevent harm, as Anthropic delays new model for safety.",
+      "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
+      "points": [
+        "Burnham calls for international action on AI during UK\u2019s G20 presidency.",
+        "Anthropic delays next AI model for security checks to mitigate risks.",
+        "Burnham warns AI's rapid development could lead to significant harm."
+      ]
+    },
+    {
+      "summary": "GCSE exam time in England to be reduced by three hours as part of a curriculum overhaul emphasizing practical skills.",
+      "url": "https://www.theguardian.com/education/2026/nov/30/gcse-exam-time-cut-england-curriculum-education",
+      "points": [
+        "Education secretary Lucy Powell requested Ofqual to review and cut exam times.",
+        "The change aims to reduce the exam burden on students and focus more on practical skills.",
+        "Powell warns teaching GCSE topics earlier could turn schools into \u201cearly exam factories.\u201d"
+      ]
+    },
+    {
+      "summary": "Pregnant New Mexico prisoner Rebecca Taylor escaped custody, stole a transport vehicle, and was on the run for four days.",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/new-mexico-prison-escape",
+      "points": [
+        "Rebecca Taylor, 26, stole a Dodge Journey transport vehicle during a stop at a fast-food restaurant.",
+        "Taylor escaped after a prenatal appointment and was captured four days later on Sunday evening.",
+        "The escape occurred while en route back to the Western New Mexico correctional facility in Grants from Albuquerque."
+      ]
+    },
+    {
+      "summary": "U.S. public sector cyber defenders can use Claude Mythos 5.2 in AWS GovCloud to find and fix vulnerabilities.",
+      "significance": "This story matters because it enables U.S. public sector cyber defenders to identify and fix vulnerabilities more efficiently using advanced AI in a secure cloud environment, enhancing national cybersecurity.",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "points": [
+        "Claude Mythos 5.2 is the first advanced cybersecurity model available in AWS GovCloud (US).",
+        "Booz Allen used Claude Mythos Preview to review eight production systems across 138 repositories in twelve days.",
+        "Access to Mythos 5.2 in AWS GovCloud (US) is limited to verified organizations through the Cyber Verification Program (CVP)."
+      ]
+    },
+    {
+      "summary": "A CDN77 investigation revealed that hidden TCP throttling in the Linux kernel was causing random slowdowns in download speeds.",
+      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "points": [
+        "The issue was linked to the cgroup memory controller, which throttles every connection when under memory pressure.",
+        "The problem affected nginx, causing download speeds to drop for hours before recovering on their own.",
+        "Memory pressure was detected when reclaim fell short, setting a flag that throttled all connections within the cgroup for at least one second."
+      ]
+    },
     {
       "summary": "North Korean leader Kim Jong-un is invited to China for a state visit by Chinese President Xi Jinping.",
       "significance": "The state visit signals potential shifts in North Korea's diplomatic alignments amid speculation of a Trump-Kim summit.",
@@ -3645,111 +3746,6 @@
         "Javokhir Sindarov from Uzbekistan won the Candidates Tournament as an underdog.",
         "Gukesh Dommaraju from India is Sindarov's opponent in the championship.",
         "Sindarov secured his title shot with impressive early wins using an attacking style."
-      ]
-    },
-    {
-      "summary": "Trump supports Huang's return as Nvidia CEO, asserting no national security risks.",
-      "significance": "Trump's endorsement of Huang's return to Nvidia boosts stock markets, particularly AI stocks, signaling confidence in tech leadership post-security concerns.",
-      "url": "https://www.theguardian.com/us-news/live/2026/nov/23/donald-trump-democrats-republicans-presidential-primary-midterms-house-latest-news-updates",
-      "points": [
-        "Nvidia\u2019s stock surged 31% following Huang's reinstatement.",
-        "S+P 500 gained 4.5%, recovering from last week's severe losses.",
-        "Trump praised Huang, calling him a \"Great Patriot and National Treasure."
-      ]
-    },
-    {
-      "summary": "A project allows running Windows XP's shell as a Linux desktop on Wine.",
-      "url": "https://github.com/mikuta0407/win4wine",
-      "points": [
-        "Uses files extracted from a Windows XP ISO to run XP's shell on Linux.",
-        "Supports integration of Linux applications within XP's window frames and taskbar.",
-        "Includes XP's sound, keyboard layout switching, and notification area icons."
-      ]
-    },
-    {
-      "summary": "A GitHub project turns MacBook trackpads into speakers using their haptic motors.",
-      "significance": "This story matters as it demonstrates innovative use of MacBook trackpads to produce sound, potentially opening new avenues for accessibility and creative applications.",
-      "url": "https://github.com/os6/nospeaker",
-      "points": [
-        "NO SPEAKER operates the trackpad motor up to 4,000 times per second to produce sound.",
-        "Requires a Force Touch trackpad from 2015 MacBooks or newer and macOS 12 or later.",
-        "The loudest and clearest notes are around 1 kHz, covering the most important part of a voice."
-      ]
-    },
-    {
-      "summary": "Article covers advancements in AI research including Huawei's AscendGYM benchmark for chip optimization, Lawrence Livermore's SciResearch-Eval for AI-driven scientific experiments, and a mention of a new AI startup.",
-      "significance": "AscendGYM enables Chinese researchers to optimize Huawei's chip performance independently, mitigating the impact of Western semiconductor export controls.",
-      "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-      "points": [
-        "Chinese researchers release AscendGYM, a benchmark for optimizing Huawei's Ascend NPUs, with Opus 5 performing best in tests.",
-        "Lawrence Livermore National Laboratory introduces SciResearch-Eval, testing AI's ability to handle uncertainty in scientific experiments, with GPT-6 Astra and Claude Fable 5.2 showing reliability.",
-        "Mention of a new AI startup by Stanford professors aiming to redefine the AI model frontier, though details are incomplete."
-      ]
-    },
-    {
-      "summary": "Ukraine claims to have struck Russian ships off Libya's coast using drones.",
-      "significance": "The story matters as it shows Ukraine's extended reach in striking Russian assets, potentially escalating tensions beyond the borders of Ukraine.",
-      "url": "https://www.bbc.co.uk/news/videos/c6wy93q5wwqvo?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Ukraine's President Zelensky shared video of the strikes on social media.",
-        "A Russian warship was sunk, and a weapons-carrying cargo ship was also targeted.",
-        "The Kremlin warned of escalating tensions but did not comment directly on the attacks."
-      ]
-    },
-    {
-      "summary": "The COP31 climate summit in Turkey failed to reach a central agreement, highlighting deep geopolitical divisions despite clear evidence of climate change impacts.",
-      "url": "https://www.bbc.co.uk/news/articles/cm75237wlp3lo?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "The summit, the longest in UN history, failed to finalize the Antalya Pacts due to disagreements over fossil fuels and funding.",
-        "Global temperatures are expected to exceed 1.5C above pre-industrial levels, a threshold agreed upon in the 2015 Paris Climate Agreement.",
-        "The draft agreement acknowledged the failure to meet climate targets and introduced carbon dioxide removal (CDR) for the first time.",
-        "Rich nations failed to specify additional funding for developing countries to adapt to climate change, despite a commitment to triple the figure by 2035."
-      ]
-    },
-    {
-      "summary": "Spain\u2019s far-right Vox party, which won 0.2% of the vote in 2016, is now on track for nearly 20% and could join the next government.",
-      "url": "https://www.theguardian.com/world/2026/nov/23/vox-party-spain-far-right-mocked-to-mainstream",
-      "points": [
-        "Vox leader Santiago Abascal's viral 2015 video of riding a horse through Andalucía foreshadowed political breakthrough.",
-        "In 2015, Vox won just 0.2% of the national vote.",
-        "Three weeks after the viral video, Vox won 12 seats in Andalucía\u2019s regional parliament in 2015."
-      ]
-    },
-    {
-      "summary": "The Trump administration admitted deporting a US citizen to Mexico, mistakenly identifying him as an undocumented immigrant.",
-      "significance": "The story highlights a significant legal and administrative failure by the Trump administration in wrongly deporting a US citizen, potentially leading to policy changes and compensation claims.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/23/trump-administration-deported-citizen-mexico",
-      "points": [
-        "Brian José Morales García, from Austin, Texas, was deported.",
-        "The DoJ admitted the mistake in court and requested dismissal of Morales García's lawsuit.",
-        "Morales García is seeking damages for being wrongly deported."
-      ]
-    },
-    {
-      "summary": "A fire at a confectionery factory in Indonesia killed at least 24 people and left about 30 missing.",
-      "url": "https://www.theguardian.com/world/2026/nov/22/fire-confectionary-factory-indonesia-jakarta",
-      "points": [
-        "24 people confirmed dead in the fire at PT Fonusa Agung Mulia factory.",
-        "About 30 individuals are still missing as rescuers search unstable structures.",
-        "The factory is located in Cikande, Banten province, approximately 50km west of Jakarta."
-      ]
-    },
-    {
-      "summary": "Rishi Sunak aligns with former Tory PMs in criticizing Keir Starmer's stance on rejoining the EU, calling it a distraction.",
-      "url": "https://www.theguardian.com/politics/live/2026/nov/23/andy-burnham-brexit-europe-eu-uk-summit-deal-commons-cbi-farage-badenoch-haigh-politics-latest-news-updates",
-      "points": [
-        "Rishi Sunak states the EU debate is a 'huge distraction' for the government.",
-        "Louise Haigh appoints Juergen Maier as northern economy and reindustrialisation commissioner.",
-        "New commissioner aims to boost business confidence and create jobs in industrial areas."
-      ]
-    },
-    {
-      "summary": "Kremlin warns of escalation after Albania denies Ukrainian drones launched from its territory sank Russian ships, NATO stresses support for Ukraine.",
-      "url": "https://www.theguardian.com/world/live/2026/nov/23/russia-ukraine-war-zelenskyy-libya-benghazi-drone-attack-ship-merkury-un-nato-europe-latest-news-updates",
-      "points": [
-        "Zelenskyy claims Ukraine responsible for sinking the Merkury warship and attacking the MV Angara cargo vessel.",
-        "NATO\u2019s Rutte emphasizes the necessity of securing crucial supplies and air defence weapons to Ukraine.",
-        "Rutte warns of ongoing threats including arson, drone attacks, sabotage, and cyber-attacks, stressing long-term commitment."
       ]
     }
   ]
