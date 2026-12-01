@@ -1,6 +1,82 @@
 {
-  "generated": "2026-12-01T19:43:08.098011Z",
+  "generated": "2026-12-01T21:42:18.834323Z",
   "summaries": [
+    {
+      "summary": "Chuck Schumer was re-elected as Senate Democratic leader, defeating Chris Van Hollen.",
+      "significance": "Schumer's re-election as Senate leader maintains Democratic leadership continuity despite calls for change post-midterms.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer",
+      "points": [
+        "Schumer received 38 votes, while Van Hollen got 12.",
+        "This is Schumer's fourth term as leader since 2017.",
+        "Van Hollen argued leadership change was needed to fulfill election promises."
+      ]
+    },
+    {
+      "summary": "Spain's far right, led by Vox, secured a significant victory, altering the country's political landscape.",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/01/fascism-spain-election-vox",
+      "points": [
+        "Vox, an ultranationalist party, won 52 seats in Spain's election.",
+        "The conservative Popular party secured at least 132 seats, forming a right-wing majority.",
+        "Pedro Sánchez, a critic of Israel\u2019s policies, resigned as leader of the Socialist party."
+      ]
+    },
+    {
+      "summary": "Tributes pour in for Michael Caine, the legendary British actor, who died at 93.",
+      "significance": "Tributes from celebrities highlight the significant impact and legacy of Michael Caine, a legendary British actor, upon his death at 93.",
+      "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-tributes",
+      "points": [
+        "Caine died peacefully at home, surrounded by family.",
+        "His family confirmed the news to Deadline.",
+        "Notable figures like Sandra Bullock and Anthony Hopkins honored him."
+      ]
+    },
+    {
+      "summary": "US House advanced a Trump-backed energy permitting bill, moving closer to a final vote.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/baaja-house-democrats-jeffries",
+      "points": [
+        "Vote was 213-210 to open debate on the Bipartisan American Affordability and Jobs Act.",
+        "Republican-controlled House moved the bill a step closer to becoming law.",
+        "Final vote on the bill's passage could occur as soon as late Tuesday."
+      ]
+    },
+    {
+      "summary": "Trump stated he and Eisenkot were in agreement after their first direct talks, as Eisenkot neared a coalition deal to oust Netanyahu.",
+      "url": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks",
+      "points": [
+        "Trump described the talks with Eisenkot as \"very constructive.\"",
+        "Eisenkot is close to forming a coalition to replace Netanyahu as PM.",
+        "The conversation between Trump and Eisenkot was their first direct talks."
+      ]
+    },
+    {
+      "summary": "Take-Two Interactive, parent company of Rockstar Games, is conducting an aggressive copyright enforcement campaign against independent recompilation projects of GTA 6.",
+      "significance": "Take-Two's aggressive copyright enforcement against GTA 6 recompilation projects raises concerns over software preservation and interoperability rights.",
+      "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+      "points": [
+        "Take-Two issued DMCA notices leading to the takedown of over 3,007 repositories on GitHub.",
+        "The campaign targets projects like VIctory, despite these projects requiring users to supply their own files.",
+        "GitHub reinstated youtube-dl and announced a $1 million fund to protect developers against unwarranted claims."
+      ]
+    },
+    {
+      "summary": "ATProto launches a public beta for its new \"Spaces\" feature, allowing users to share data within specific groups.",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "points": [
+        "Spaces enable sharing data with specific groups, ranging from personal journals to large communities.",
+        "Over 1,300 Personal Data Store (PDS) hosts have enabled Spaces support within 24 hours of the release.",
+        "The feature supports interoperability across apps like Bluesky, Self Hosted Social, and others, enhancing the open social internet."
+      ]
+    },
+    {
+      "summary": "AT Protocol launches Spaces Public Beta, enabling private and selective data sharing within groups.",
+      "significance": "AT Protocol's Spaces Public Beta introduces private data sharing, expanding the capabilities of the open social internet beyond public mirroring.",
+      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "points": [
+        "Spaces allows data sharing with specific groups rather than the entire public internet.",
+        "Data remains on Personal Data Servers (PDS), with bsky.social being the most popular.",
+        "Feature targets developers to build applications leveraging private data sharing capabilities."
+      ]
+    },
     {
       "summary": "Emergency services respond to a suspicious package report at RAF Molesworth in Cambridgeshire.",
       "significance": "The report of a suspicious package at RAF Molesworth highlights ongoing security concerns at a base used by the US Air Force and NATO for critical operations.",
@@ -3668,81 +3744,6 @@
         "Canada's defense minister stated Canada is a \"sovereign nation\" not reporting to the US.",
         "Pentagon memo criticized Canada's defense as \"atrophied\" and not meeting spending pledges.",
         "Document was released on Tuesday and questioned Canada's credibility as a defense partner."
-      ]
-    },
-    {
-      "summary": "US ambassador criticizes Australian digital duty of care bill; Chalmers minimizes recession concerns.",
-      "url": "https://www.theguardian.com/australia-news/live/2026/nov/25/treasurer-jim-chalmers-myefo-inflation-figures-coalition-one-nation-ntwnfb",
-      "points": [
-        "Anika Wells argues AI investment and creative protections are not mutually exclusive.",
-        "Wells emphasizes the need for creatives to be paid properly for their work.",
-        "Current situation sees creatives lacking control and often not being paid for their work."
-      ]
-    },
-    {
-      "summary": "Democrat Victoria Broderick won Tennessee\u2019s fourth congressional district, defeating eight-term Republican incumbent Scott DesJarlais.",
-      "significance": "Broderick's win expands Democrats' House majority to its largest in three decades, flipping a seat long-held by Republicans.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/24/democrat-victoria-broderick-election-win-tennesee-midterms",
-      "points": [
-        "Broderick's win expands Democrats\u2019 House majority to 259 seats, their largest in three decades.",
-        "The district voted for Donald Trump by over 20 points in 2024.",
-        "Broderick, 34, previously ran for Congress in 2024 and highlighted her connection with constituents."
-      ]
-    },
-    {
-      "summary": "Schumer accuses Nvidia CEO Huang of violating US export control laws by shipping advanced chips to China.",
-      "url": "https://www.theguardian.com/technology/2026/nov/24/nvidia-jensen-huang-congress",
-      "points": [
-        "Schumer, Senate minority leader, compared the chip shipments to selling rocket engines to the Soviets.",
-        "Accusation targets Huang, recently reinstated as Nvidia CEO.",
-        "The dispute involves shipments of \"extremely advanced chips\" to China."
-      ]
-    },
-    {
-      "summary": "PrismML introduces Ternary Bonsai 2.5 27B, enhancing agentic coding and multi-turn tool use while maintaining a compact model size.",
-      "significance": "Ternary Bonsai 2.5 27B enhances agentic coding and multi-turn tool use, improving efficiency and accuracy in private knowledge work on local devices.",
-      "url": "https://prismml.com/news/bonsai-2-5-27b",
-      "points": [
-        "Ternary Bonsai 2.5 27B achieves 291 tokens/s generation speed on NVIDIA H100.",
-        "Model retains 5.9 GB footprint but improves task execution and reasoning.",
-        "Available under Apache 2.0 License for deployment on various devices including NVIDIA, Intel GPUs, and Apple devices."
-      ]
-    },
-    {
-      "summary": "The article discusses the transition from using CUDA and JAX to TorchTPU for solving combinatorial puzzles with Cayley graphs, highlighting performance improvements and challenges.",
-      "url": "https://andlukyane.com/blog/cayley-graphs-and-torchtpu",
-      "points": [
-        "The initial TorchTPU training was 1.65x slower than the A100 GPU implementation.",
-        "After optimizations, the TorchTPU beam search became faster per level than JAX on an eight-chip v6e machine.",
-        "The project involved a 3.4M-parameter neural network trained over 80 hours to solve puzzles."
-      ]
-    },
-    {
-      "summary": "Sacked London Pride boss Christopher Joell-Deshields received a suspended prison sentence for harvesting confidential documents.",
-      "significance": "The suspended prison sentence for the sacked London Pride boss highlights the serious consequences of his misconduct and contempt of court, affecting the organization's integrity and operations.",
-      "url": "https://www.bbc.co.uk/news/articles/cwr5gvmme9q7o?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Joell-Deshields downloaded over 50 private documents to disrupt an investigation and set up a rival company.",
-        "He was sentenced to six months and four months imprisonment, both suspended for 18 months.",
-        "The court heard Joell-Deshields was accused of bullying and misusing sponsor vouchers to buy luxury items."
-      ]
-    },
-    {
-      "summary": "The collapse of the 'Antalya pact' at Cop31 in Turkey missed opportunities for addressing climate issues.",
-      "url": "https://www.theguardian.com/environment/2026/nov/24/missed-opportunities-cop31-oceans-fossil-fuels",
-      "points": [
-        "'Antalya pact' was meant to be the key document at Cop31.",
-        "Countries became entrenched, leading to the pact's failure.",
-        "The pact's death signifies missed chances for unifying climate efforts."
-      ]
-    },
-    {
-      "summary": "Tech CEO Jensen Huang reinstated at Nvidia after a Trump-led campaign despite allegations of misconduct.",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/24/jensen-huang-nvidia-return",
-      "points": [
-        "Huang accused of mistreating employees and having affairs, including with a suspected Chinese spy.",
-        "Trump, JD Vance, and other Trump administration members pressured for Huang's reinstatement.",
-        "Nvidia board reinstated Huang as CEO following the pressure campaign."
       ]
     }
   ]
