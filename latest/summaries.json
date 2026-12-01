@@ -1,6 +1,62 @@
 {
-  "generated": "2026-12-01T01:40:46.425357Z",
+  "generated": "2026-12-01T03:41:21.115800Z",
   "summaries": [
+    {
+      "summary": "Canada warns public websites may temporarily go offline due to detected AI-enabled cyber attacks.",
+      "significance": "The story highlights the growing threat of AI-enabled cyber attacks on public services, potentially disrupting government websites and services in Canada.",
+      "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+      "points": [
+        "Canadian government detected unauthorized AI activity in digital networks over several weeks.",
+        "Public websites and services may go offline as a precautionary measure.",
+        "Shutdowns will allow for security patches to be installed."
+      ]
+    },
+    {
+      "summary": "El Niño-induced drought is causing severe water shortages and agricultural damage in Pacific islands like Fiji, Tonga, and Solomon Islands.",
+      "url": "https://www.theguardian.com/world/2026/dec/01/el-nino-drought-grips-pacific-fiji-tonga-solomon-islands-extreme-weather",
+      "points": [
+        "Fijian farmer Lavenia Kaumaitotoya lost her 7.2-hectare horticultural business to a fire.",
+        "The drought is driven by the strongest El Niño in recent memory.",
+        "Hospitals in affected areas are also experiencing water shortages."
+      ]
+    },
+    {
+      "summary": "Sara Brenner, former RFK Jr adviser and FDA's principal deputy commissioner, named acting FDA commissioner.",
+      "significance": "The appointment of Sara Brenner as acting FDA commissioner follows the withdrawal of Heidi Overton's nomination and maintains continuity from Brenner's previous high-ranking position at the agency.",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/sara-brenner-fda-chair",
+      "points": [
+        "Brenner previously served as FDA\u2019s No. 2 position, principal deputy commissioner.",
+        "Robert F Kennedy Jr, health secretary, has ties to Brenner.",
+        "Trump withdrew Heidi Overton\u2019s nomination two weeks prior."
+      ]
+    },
+    {
+      "summary": "Driver Sean Higgins pleaded guilty to vehicular homicide for killing NHL player Johnny Gaudreau and his brother Matthew in a 2024 New Jersey crash.",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/driver-new-jersey-johnny-gaudreau-crash-guilty",
+      "points": [
+        "Higgins faces up to 20 years in prison.",
+        "Crash occurred near the Gaudreau brothers' childhood home in South Jersey.",
+        "Higgins admitted to being impaired by alcohol and driving recklessly."
+      ]
+    },
+    {
+      "summary": "Albanese distances federal Labor from Victorian Labor's defeat, calling it a referendum on the state government.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/01/albanese-distances-himself-from-labor-loss-and-says-victorian-defeat-a-referendum-on-state-government",
+      "points": [
+        "Albanese states Victorian government was \"not a positive\" for federal Labor in 2025 election.",
+        "Victorian Labor government was in power for 12 years before the recent defeat.",
+        "Prime minister made comments in first detailed response since Victorian election results."
+      ]
+    },
+    {
+      "summary": "Experts suggest a transplant surgery-like procedure could save the 500-year-old King Jarrah tree vandalized with a chainsaw.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/01/race-to-save-king-jarrah-south-tree-wa-transplanting-sapwood",
+      "points": [
+        "500-year-old King Jarrah tree damaged in Wellington national park.",
+        "Tree located about 150km south of Perth.",
+        "Swift intervention needed as experts believe damaged trees can survive."
+      ]
+    },
     {
       "summary": "Best Buy will resume selling 4K Ultra HD Blu-ray releases in stores.",
       "significance": "Best Buy's return to selling physical media addresses continued consumer demand for collectible 4K UHD releases, reversing a 2024 decision.",
@@ -3690,63 +3746,6 @@
         "Lamarre-Condon pleaded not guilty to the murders of Baird and Davies.",
         "The killings occurred in Baird\u2019s Paddington home on February 19, 2024.",
         "Lamarre-Condon used his police service weapon in the alleged murders."
-      ]
-    },
-    {
-      "summary": "Climate talks at Cop31 collapsed for the first time in 17 years due to disagreements over fossil fuels and support for vulnerable countries.",
-      "url": "https://www.theguardian.com/news/audio/2026/nov/23/cop31-collapses-why-did-climate-talks-fall-apart-the-latest",
-      "points": [
-        "Talks failed after a standoff on fossil fuels and support for climate-affected nations.",
-        "Cop31, co-chaired by Turkey and Australia, aimed to create a pact for urgent climate action.",
-        "There are calls for urgent reform of the Cop process following the collapse."
-      ]
-    },
-    {
-      "summary": "Robert Macfarlane argues trust in Cop summits for climate change is misplaced, finding more hope in smaller alliances.",
-      "url": "https://www.theguardian.com/environment/2026/nov/24/robert-macfarlane-trust-cop-climate-summit-deliver-change-misplaced",
-      "points": [
-        "Macfarlane sees \"much more hope\" in alliances like the Santa Marta process.",
-        "Criticism recorded before the 31st UN climate summit's failure to agree on action.",
-        "Macfarlane delivers comments as part of this year\u2019s Reith lectures."
-      ]
-    },
-    {
-      "summary": "A new repository for a GPU-accelerated, open-source UI framework for Rust has been launched.",
-      "url": "https://github.com/zed-industries/gpui",
-      "points": [
-        "Repository named gpui under zed-industries on GitHub",
-        "Framework combines immediate and retained UI modes",
-        "Developed for Rust programming language"
-      ]
-    },
-    {
-      "summary": "Sneakernet is a system for sending digital messages without the Internet by physically transporting them between local network users.",
-      "significance": "Sneakernet affects users seeking secure, offline communication methods, encouraging community interaction and face-to-face meetings.",
-      "url": "https://sneakernet.eu/",
-      "points": [
-        "Messages are passed on and delivered by Sneakernet users in local networks.",
-        "System supports high latency and out-of-order messages, ensuring authentication and encryption.",
-        "Applications can be built in any programming language on top of Sneakernet\u2019s messaging system."
-      ]
-    },
-    {
-      "summary": "Congressman Jimmy Gomez will resign after an ethics panel found substantial evidence of sexual misconduct against a House staffer.",
-      "significance": "The resignation of Jimmy Gomez follows an ethics panel's findings of sexual misconduct, impacting Congressional standards and behavior.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/23/jimmy-gomez-congress-investigation-sexual-misconduct",
-      "points": [
-        "House ethics report found Gomez made unwelcome sexual advances on two occasions.",
-        "Gomez, a California Democrat, lost his re-election bid and will step down.",
-        "The 19-page report detailed incidents including sexual contact and forceful behavior."
-      ]
-    },
-    {
-      "summary": "Stalwart 1.2.0 now fully supports Microsoft Exchange protocols, allowing it to serve as a direct replacement for Exchange.",
-      "significance": "Stalwart provides a viable alternative to Microsoft Exchange for organizations seeking data sovereignty and avoiding migration to Microsoft's cloud.",
-      "url": "https://stalw.art/blog/microsoft-exchange-replacement/",
-      "points": [
-        "Stalwart implements MAPI over HTTP, EWS, Exchange ActiveSync, and Autodiscover.",
-        "Microsoft's Exchange Server support ends in October 2026, pushing users towards Exchange Online.",
-        "Stalwart supports major clients like Outlook, Apple Mail, and mobile mail apps without client changes."
       ]
     }
   ]
