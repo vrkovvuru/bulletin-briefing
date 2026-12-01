@@ -1,6 +1,99 @@
 {
-  "generated": "2026-12-01T17:43:18.055533Z",
+  "generated": "2026-12-01T19:43:08.098011Z",
   "summaries": [
+    {
+      "summary": "Emergency services respond to a suspicious package report at RAF Molesworth in Cambridgeshire.",
+      "significance": "The report of a suspicious package at RAF Molesworth highlights ongoing security concerns at a base used by the US Air Force and NATO for critical operations.",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg78j8qdwo?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Ministry of Defence confirms emergency services are responding to the incident.",
+        "US Air Force states an investigation has been initiated regarding the suspicious package.",
+        "RAF Molesworth is used by the US Air Force and NATO for intelligence and communications."
+      ]
+    },
+    {
+      "summary": "The Supreme Court is reviewing challenges to assault weapons bans nearly 14 years after the Sandy Hook shooting.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/14-years-after-sandy-hook-could-us-assault-weapons-bans-be-overturned?traffic_source=rss",
+      "points": [
+        "Supreme Court hearing new challenges to existing assault weapons bans.",
+        "Sandy Hook shooting occurred nearly 14 years ago.",
+        "Ruling could significantly impact gun laws nationwide."
+      ]
+    },
+    {
+      "summary": "Michael Caine, the charismatic British actor known for his distinctive voice and style, has died at 93.",
+      "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-sensationally-charismatic-actor-unmistakable-movie-brand",
+      "points": [
+        "Caine was a key figure in British cinema, often compared to Jean Gabin and Humphrey Bogart.",
+        "He began his career in repertory theatre and was known for roles like Alfie and in Zulu.",
+        "In his final roles, including Christopher Nolan's \"Tenet,\" Caine played establishment types, highlighting his career arc."
+      ]
+    },
+    {
+      "summary": "Young disabled people could lose significant monthly benefits under proposed changes, risking poverty and job prospects.",
+      "significance": "Young disabled individuals may face increased poverty and reduced employment opportunities if disability benefits are removed.",
+      "url": "https://www.theguardian.com/world/2026/dec/01/young-disabled-people-lose-hundreds-benefits-overhaul",
+      "points": [
+        "Charities warn the Milburn proposals could plunge young disabled individuals into poverty.",
+        "The review suggests scrapping £3.6bn in disability benefits for under-25s.",
+        "Savings are proposed to be reinvested in a jobs and skills program for youth."
+      ]
+    },
+    {
+      "summary": "Southern California faces severe storms causing flash flooding, school and business closures.",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
+      "points": [
+        "Los Angeles Unified Schools temporarily relocating four schools due to flooding risks.",
+        "Universal Studios Hollywood, Los Angeles Zoo, LACMA, and Six Flags Magic Mountain closed Tuesday.",
+        "Storms bring at least one inch of rain per hour, warning of significant flooding."
+      ]
+    },
+    {
+      "summary": "Drag performers dressed as Dolly Parton protested a proposed Ohio bill banning drag shows.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/ohio-drag-ban-dolly-parton",
+      "points": [
+        "Protesters wore bleach-blond wigs and colorful dresses to rally against the legislation.",
+        "The bill, house bill 249, targets gender presentation and is being pushed before January.",
+        "Democratic governor Amy Acton will take office in January, along with a new legislature."
+      ]
+    },
+    {
+      "summary": "Protesters blockaded Hakeem Jeffries' office to oppose a bill they claim will worsen the climate crisis by easing environmental protections.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/hakeem-jeffries-baaja-climate-protest",
+      "points": [
+        "Protesters held signs reading \u201cStop Baaja\u201d and \u201cNo New Data Centers\u201d.",
+        "The targeted bill is the Bipartisan American Affordability and Jobs Act (Baaja).",
+        "Protesters aim to prevent easier approval of new data centers and oil and gas pipelines."
+      ]
+    },
+    {
+      "summary": "Claude and GPT models show significant cost differences due to their prompt cache expiration times, impacting coding bills differently over short breaks.",
+      "significance": "The story highlights the significant cost differences between Claude and GPT models due to varying prompt cache durations, affecting developers' expenses based on break lengths.",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "points": [
+        "Claude loses 23.1% of its bill to rebuilding prompt caches on breaks, while GPT loses 9.3%.",
+        "On breaks between 5 and 30 minutes, Claude loses 15.2% of the bill, compared to GPT's 0.8% loss.",
+        "A single 8-minute break can turn a $0.04 cache read into a $1.05 cache write on Claude Opus 5.5."
+      ]
+    },
+    {
+      "summary": "Ty 1.0, a fast Python type checker and language server, is now recommended for production use, showcasing significant performance improvements and adoption growth.",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "points": [
+        "Ty was 1.46x faster than Pyrefly and 3.56x faster than Zuban in benchmarks.",
+        "Ty\u2019s PyPI downloads grew 29x from October 2025 to October 2026.",
+        "In a November audit, 11.6% of the top 25,000 downloaded PyPI packages used ty."
+      ]
+    },
+    {
+      "summary": "Amazon introduces Ergo, a fast, cost-effective, open-weights model for software engineering and agentic workflows.",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "points": [
+        "Ergo ranks first among U.S. open-weights models on seven coding benchmarks.",
+        "Ergo outperforms previous proprietary models like GPT-5.5 and Opus 4.8 on real-world tasks.",
+        "On AI SWE, Ergo averages 14.3 minutes and $1.41 per task, 50% faster and 10% cheaper than Kimi K3.1 Pro."
+      ]
+    },
     {
       "summary": "Sir Michael Caine, a British cinema icon, died at 93, leaving behind a legacy of over 100 films and multiple Oscar nominations.",
       "url": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
@@ -3650,98 +3743,6 @@
         "Huang accused of mistreating employees and having affairs, including with a suspected Chinese spy.",
         "Trump, JD Vance, and other Trump administration members pressured for Huang's reinstatement.",
         "Nvidia board reinstated Huang as CEO following the pressure campaign."
-      ]
-    },
-    {
-      "summary": "Georgia Tech couple clarifies viral argument during football game, stating it was insignificant.",
-      "significance": "The story clarifies that a viral televised argument during a football game was insignificant, revealing it was a couple's casual discussion.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/24/georgia-tech-football-couple-arguing-espn",
-      "points": [
-        "Tallulah Wall and Braden Flournoy appeared on NBC\u2019s Today show three days after the incident.",
-        "The couple's discussion occurred during Georgia Tech's home loss to Wake Forest."
-      ]
-    },
-    {
-      "summary": "Democrats expand investigation into Trump Jr's investment firm, seeking records from four backed companies.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/24/donald-trump-jr-investigations-investments",
-      "points": [
-        "Jamie Raskin leads inquiry into possible insider dealing.",
-        "Four companies requested to provide two years of communications and financial documents.",
-        "Companies include GrabAGun, Hadrian Automation, Juul Labs, and Polymarket."
-      ]
-    },
-    {
-      "summary": "Cloudflare advances modern internet technologies but hides infrastructure shortcomings from users and website owners.",
-      "significance": "The story highlights Cloudflare's role in obscuring internet infrastructure shortcomings, affecting website security and transparency perceptions.",
-      "url": "https://charlie.fish/posts/2026/11/what-cloudflare-doesnt-tell-you/",
-      "points": [
-        "Cloudflare's connection to origin servers might be unencrypted and rely solely on IPv4.",
-        "Cloudflare prefers IPv4 over IPv6 for origin server requests despite promoting IPv6.",
-        "Website administrators lack clear warnings about security and protocol mismatches."
-      ]
-    },
-    {
-      "summary": "OpenAI claims to have proven VP ≠ VNP, a significant breakthrough in computational complexity theory.",
-      "url": "https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026",
-      "points": [
-        "Theorem 1.1 establishes a new arithmetic circuit size lower bound.",
-        "Corollary 1.2 applies this bound to the directed Hamiltonian cycle polynomial and the permanent.",
-        "The proof is available on GitHub under the repository math/preprints/VP-and-VNP-are-different-November-23-2026."
-      ]
-    },
-    {
-      "summary": "Owner of London's Stud House, Evgeny Lebedev, slashes property's price by £5m.",
-      "url": "https://www.theguardian.com/media/2026/nov/24/lord-lebedev-cuts-price-london-mansion-cost",
-      "points": [
-        "Evgeny Lebedev, son of a Russian billionaire and Standard owner, reduces mansion price.",
-        "Stud House, an eight-bedroom Grade II-listed property, initially priced at £25m.",
-        "New asking price for the Hampton Court estate mansion is now £19.85m."
-      ]
-    },
-    {
-      "summary": "Storms and flooding could disrupt Thanksgiving travel for tens of millions in the US.",
-      "significance": "Storms and flooding could disrupt travel plans for tens of millions of Americans preparing for Thanksgiving.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/24/thanksgiving-travel-storms-weather",
-      "points": [
-        "National Weather Service warns of heavy rain and strong winds.",
-        "Storm systems affect both the Pacific Northwest and the eastern US.",
-        "Disruption expected for millions traveling for Thanksgiving on Thursday."
-      ]
-    },
-    {
-      "summary": "A cyberattack campaign compromised Check Point servers in 22 organizations across multiple countries between October 17th and November 2nd, 2026.",
-      "significance": "A cyberattack campaign compromised Check Point servers in 22 global organizations across various sectors, indicating widespread security vulnerabilities in widely-used security management systems.",
-      "url": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign",
-      "points": [
-        "The campaign used 99 IP addresses and impacted organizations in sectors like financial services, energy, and government.",
-        "The threat actor employed multiple CVEs and automated systems for scanning, exploitation, and tool development.",
-        "The attack involved setting up an \"operational relay box\" to manage interactions with compromised Check Point devices."
-      ]
-    },
-    {
-      "summary": "Developer revives a feature from DragThing, creating Jetty Pro, a customizable Dock-like app for macOS.",
-      "url": "http://hypercritical.co/2026/11/23/jetty-pro",
-      "points": [
-        "Jetty Pro allows users to create floating palettes with files, folders, apps, and more.",
-        "Unlike the Dock, Jetty Pro shows folder label colors without setting a folder symbol."
-      ]
-    },
-    {
-      "summary": "Hex.pm experienced a security incident where unauthorized access led to potential data exposure and command execution on their servers.",
-      "url": "https://hex.pm/blog/security-incident-on-hexpm",
-      "points": [
-        "The incident occurred on November 23, 2026, and was resolved within 20 minutes.",
-        "The attacker sent 69 malicious requests, affecting six web servers.",
-        "Potential exposure of sensitive data including email addresses, password hashes, and 2FA secrets was possible, though no unauthorized package modifications were found."
-      ]
-    },
-    {
-      "summary": "A new USB-C board design allows simultaneous USB 3 and USB 2 connections on one port, enhancing recovery modes for Macs.",
-      "url": "https://www.frankchiarulli.com/blog/splitting-usb-c/",
-      "points": [
-        "The design uses a single USB-C port to connect both USB 2 and USB 3 controllers independently.",
-        "Initial USB 3 board designs were too costly, increasing PCB size to ~100 mm.",
-        "Final design supports 10 Gbps transfers, significantly reducing cost compared to the original plan."
       ]
     }
   ]
