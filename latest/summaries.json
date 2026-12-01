@@ -1,6 +1,54 @@
 {
-  "generated": "2026-12-01T21:42:18.834323Z",
+  "generated": "2026-12-01T23:41:42.600912Z",
   "summaries": [
+    {
+      "summary": "Attorneys for Tyrie Howse's family released a FaceTime audio of the aftermath, challenging police's account of the shooting.",
+      "significance": "The release of the audio call challenges police officials' account of Tyrie Howse's shooting, potentially influencing the investigation and public perception of the incident.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/georgia-teen-killed-police-audio",
+      "points": [
+        "Released audio captures officers' conversation right after shooting Tyrie Howse, a 16-year-old.",
+        "Police claim Howse was shot after he ran with a gun passed to him from a 17-year-old.",
+        "Incident occurred on 3 November at a Krispy Kreme donut shop parking lot."
+      ]
+    },
+    {
+      "summary": "A powerful storm in southern California led to flash floods, rescues, and one person missing.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
+      "points": [
+        "Over 9 inches of rain fell in Thousand Oaks, submerging cars.",
+        "A 72-year-old man is missing in Lake Sherwood after debris flow.",
+        "Firefighters shifted from search-and-rescue to recovery efforts."
+      ]
+    },
+    {
+      "summary": "Dezi Freeman hid in Wombeyan caves for months after murdering two police officers, aided by eight people from three states who face charges.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/02/group-facing-court-dezi-freeman-alleged-support-ntwnfb",
+      "points": [
+        "Eight people arrested in simultaneous raids across three states.",
+        "Freeman hid in Wombeyan caves, 250km south-west of Sydney.",
+        "Charges include perverting justice and supporting Freeman during seven months on the run."
+      ]
+    },
+    {
+      "summary": "Warren Buffett, the billionaire investor known as the \"Oracle of Omaha,\" died at age 96.",
+      "significance": "Warren Buffett's death marks the end of an era for a legendary investor whose strategies and philanthropy significantly influenced business and finance globally.",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "points": [
+        "Buffett amassed a personal fortune worth about $160 billion.",
+        "Berkshire Hathaway, the company he led, has a market capitalization of $1.2 trillion.",
+        "He pledged to give away 99% of his fortune to charity, donating over $60 billion."
+      ]
+    },
+    {
+      "summary": "Astral's Python type checker, ty 1.0, is now recommended for production use and is widely used at OpenAI.",
+      "significance": "ty 1.0, Astral's fast type checker for Python, is now recommended for production use and is default at OpenAI, significantly speeding up and reducing memory usage in Python code.",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "points": [
+        "ty 1.0 offers a median 24x speedup and 73% reduction in peak memory usage.",
+        "It is the default type checker at OpenAI, covering millions of lines of code.",
+        "Built-in support for Django is available with the django-types package."
+      ]
+    },
     {
       "summary": "Chuck Schumer was re-elected as Senate Democratic leader, defeating Chris Van Hollen.",
       "significance": "Schumer's re-election as Senate leader maintains Democratic leadership continuity despite calls for change post-midterms.",
@@ -3696,54 +3744,6 @@
         "PM advances NDA changes, allowing victims to speak freely starting January.",
         "Burnham labels recent rape trials as a \"watershed moment\" for UK.",
         "Promises consultation on staggered age of consent as part of broader crackdown."
-      ]
-    },
-    {
-      "summary": "Burnham initiates a Hillsborough-style inquiry into the Ministry of Defence's blood tests on nuclear bomb test veterans.",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/24/burnham-inquiry-nuclear-bomb-test-veterans",
-      "points": [
-        "Andy Burnham launches investigation into a \"criminal cover-up on an industrial scale\".",
-        "Ministry of Defence admitted to conducting biological exams on troops exposed to nuclear tests.",
-        "Former defence minister Tobias Ellwood admitted to misleading parliament in 2018 about medical records."
-      ]
-    },
-    {
-      "summary": "GPT-6 models can design new proteins and their sequences using general reasoning and coding, outperforming specialized biology models in many tasks.",
-      "significance": "GPT-6 models show potential in designing proteins without specialized biology models, potentially simplifying and expanding protein design capabilities.",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
-      "points": [
-        "GPT-6 models matched or outperformed specialized models on 14 protein design tasks.",
-        "In lab tests, proteins designed by GPT-6.2 showed binding evidence across five targets.",
-        "The models use math, physics, chemistry, and biological knowledge to design proteins."
-      ]
-    },
-    {
-      "summary": "Versine, a YC-backed startup, introduces an MCP (Money Control Platform) for sending and receiving money via AI interactions.",
-      "url": "https://news.ycombinator.com/item?id=50634426",
-      "points": [
-        "Versine allows sending money to up to 100 people at once and to non-Versine users who can cash out in 2 minutes.",
-        "Users have self-custodial USDC wallets on Base, ensuring funds can't be sent without their approval.",
-        "The team pivoted to stablecoin wallets due to regulatory constraints, avoiding MSB classification."
-      ]
-    },
-    {
-      "summary": "Three significant inflection points in LLMs and coding agents occurred over the past year, marked by advancements in Claude and GPT models.",
-      "significance": "The story highlights significant advancements in LLMs and coding agents over twelve months, marking improved reliability and capability in automated coding solutions.",
-      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-      "points": [
-        "Claude Opus 4.5, released November 24th, 2025, significantly improved coding capabilities, making it reliable for daily tasks.",
-        "Claude Fable 5, released in June 2026, showcased advanced problem-solving but was banned in July due to cybersecurity concerns.",
-        "Opus 5.5, released September 22nd, 2026, demonstrated a new ability to understand and enhance game fun, marking a shift in game development."
-      ]
-    },
-    {
-      "summary": "Canada defends its sovereignty after a Pentagon memo criticized its defense capabilities.",
-      "significance": "The story highlights tensions between Canada and the US over defence capabilities, asserting Canada's sovereignty in response to US criticism.",
-      "url": "https://www.theguardian.com/world/2026/nov/24/canada-sovereign-nation-us-relations-defence-pentagon-memo",
-      "points": [
-        "Canada's defense minister stated Canada is a \"sovereign nation\" not reporting to the US.",
-        "Pentagon memo criticized Canada's defense as \"atrophied\" and not meeting spending pledges.",
-        "Document was released on Tuesday and questioned Canada's credibility as a defense partner."
       ]
     }
   ]
