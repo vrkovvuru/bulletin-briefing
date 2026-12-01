@@ -1,6 +1,80 @@
 {
-  "generated": "2026-12-01T03:41:21.115800Z",
+  "generated": "2026-12-01T05:42:13.203527Z",
   "summaries": [
+    {
+      "summary": "Confidence coaches offer tips for navigating social events during party season with ease.",
+      "significance": "The story offers practical advice from experts to help socially anxious individuals navigate and enjoy festive social events with more confidence.",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/01/how-to-survive-party-season-17-expert-tips-for-socialising-with-confidence",
+      "points": [
+        "Tips cover overcoming nerves, starting conversations, and knowing when to leave.",
+        "Advice includes preparation methods for those feeling anxious about attending events.",
+        "Experts provide guidance on making an entrance and engaging in social dancing."
+      ]
+    },
+    {
+      "summary": "A new documentary, The Altruists, explores the rise and fall of Sam Bankman-Fried, the founder of FTX convicted of $8bn fraud.",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/01/the-boy-who-stole-billions-review-baffled-by-netflixs-crypto-drama-watch-this-series-instead",
+      "points": [
+        "Sam Bankman-Fried convicted of one of the largest financial frauds in US history, involving $8bn.",
+        "The documentary features interviews with Bankman-Fried from prison and his parents.",
+        "Caroline Ellison, Bankman-Fried's former CEO and girlfriend, declined to participate in the documentary."
+      ]
+    },
+    {
+      "summary": "Former Syrian major general Bassam al-Hassan arrested in Lebanon for alleged role in 2013 chemical attacks.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
+      "points": [
+        "Bassam al-Hassan wanted by France for involvement in chemical weapons attacks.",
+        "Al-Hassan was reportedly under US protection in Lebanon."
+      ]
+    },
+    {
+      "summary": "Media is dominated by videos of people sitting and talking, often with chunky black microphones.",
+      "url": "https://www.theguardian.com/news/2026/dec/01/the-rest-is-chat-how-we-became-obsessed-with-watching-people-talk",
+      "points": [
+        "Visual age marked by endless feeds of people chatting with microphones.",
+        "Settings vary from airport lounges to wine bars, all featuring chunky black mics.",
+        "Despite diverse backdrops, the focus remains on conversation and the presence of microphones."
+      ]
+    },
+    {
+      "summary": "Victorian Greens are projected to become the new opposition after securing more seats than Labor in the state election.",
+      "significance": "The Greens' rise to opposition in Victoria signals a significant shift in the state's political landscape, challenging traditional Labor dominance.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor",
+      "points": [
+        "Greens projected to win eight seats in Victoria\u2019s lower house.",
+        "Labor secured only four seats, conceding defeat to the Greens.",
+        "Greens won the historically Labor-held seat of Williamstown."
+      ]
+    },
+    {
+      "summary": "US military killed six people in a boat strike in the Caribbean, targeting suspected narco-traffickers.",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/us-military-caribbean-boat-strike",
+      "points": [
+        "The strike is part of Trump's administration efforts, totaling over 240 deaths.",
+        "US Southern Command labeled the operation as a \"lethal, kinetic strike.\"",
+        "The targeted vessel was operating along known drug trafficking routes."
+      ]
+    },
+    {
+      "summary": "Anthropic's research on lattice cryptography reveals potential vulnerabilities in structured lattices but strengthens unstructured lattice systems' security.",
+      "significance": "Anthropic's findings on lattice cryptography provide insights that could affect the post-quantum security of cryptographic standards, influencing ongoing transitions to more secure systems.",
+      "url": "https://cirg.org/statements/1/",
+      "points": [
+        "Anthropic's attack algorithm requires vastly more computation than previous attacks on NIST's structured-lattice standards.",
+        "The attack's asymptotic running time is significantly costly, far beyond practical quantum computation.",
+        "Researchers recommend adopting the highest security levels for current NIST standards and prioritizing the standardization of diverse cryptosystems."
+      ]
+    },
+    {
+      "summary": "Cloudflare's Clairic and Clairic-flash models are now open-weight, offering improved extraction capabilities from various document types.",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "points": [
+        "Clairic-flash, a 9-billion-parameter model, delivers strong performance in a compact size.",
+        "Clairic's new architecture boosts accuracy in text and image extraction, reducing errors from 207 to 0 on internal benchmarks.",
+        "Pricing for Clairic is $0.24 per M input tokens, while Clairic-flash remains at $0.10 per M input tokens, with a promotional discount until December 1, 2026."
+      ]
+    },
     {
       "summary": "Canada warns public websites may temporarily go offline due to detected AI-enabled cyber attacks.",
       "significance": "The story highlights the growing threat of AI-enabled cyber attacks on public services, potentially disrupting government websites and services in Canada.",
@@ -3670,82 +3744,6 @@
         "Determinant calculation can be done in polynomial time using arithmetic operations.",
         "Permanent calculation, unlike determinant, cannot be done in polynomial time and is NP-hard.",
         "VP != VNP implies no polynomial-size arithmetic circuits can compute permanents."
-      ]
-    },
-    {
-      "summary": "Datasette-charts 0.2a0 integrates with Datasette Agent, allowing users to generate charts via chat.",
-      "url": "https://simonwillison.net/2026/Nov/24/datasette-charts/",
-      "points": [
-        "Users can prompt Datasette Agent to create charts using \"#stats\".",
-        "A demo video is available on agent.datasette.io for testing the plugin.",
-        "The plugin supports switching between different datasets, like \"sqlite-utils\" and \"datasette\"."
-      ]
-    },
-    {
-      "summary": "Datasette Agent 0.7a1 introduces an iframe side panel for chat sessions and improves navigation with fragment hashes.",
-      "url": "https://simonwillison.net/2026/Nov/24/datasette-agent/",
-      "points": [
-        "Chat sessions can now open an iframe side panel for navigation.",
-        "Improvement focuses on navigation via fragment hashes for better plugin integration.",
-        "Release aims to fix bugs introduced by the datasette-charts 0.2a0 update."
-      ]
-    },
-    {
-      "summary": "TV host Craig Reucassel undergoes a five-day experiment for a documentary, consuming extra ultra-processed foods.",
-      "significance": "The story highlights the negative impacts of consuming ultra-processed foods through a personal experiment, contributing to public understanding of dietary health.",
-      "url": "https://www.theguardian.com/food/2026/nov/24/the-great-food-con-craig-reucassel-upfs-abc-tv",
-      "points": [
-        "Craig consumes an additional 1,500 calories daily from ultra-processed foods.",
-        "The experiment is part of ABC\u2019s three-part documentary series, The Great Food Con.",
-        "Despite being a chocoholic, Reucassel finds eating chocolate a chore during the experiment."
-      ]
-    },
-    {
-      "summary": "Chinese official sentenced to death for spying and leaking national secrets to an unnamed foreign country.",
-      "url": "https://www.theguardian.com/world/2026/nov/24/china-official-ma-death-sentence-spying-leaking-national-secrets",
-      "points": [
-        "Official surnamed Ma received over $150,000 for spying.",
-        "Ma was recruited by foreign intelligence while working abroad.",
-        "Information comes from Gold Wall Press, linked to China\u2019s state secrets protection."
-      ]
-    },
-    {
-      "summary": "King Charles and Elton John honored Australian music legend Molly Meldrum after his death at 83.",
-      "significance": "The tributes from King Charles and Elton John highlight the significant impact Molly Meldrum had on Australian music and culture.",
-      "url": "https://www.bbc.co.uk/news/articles/c3qj57rkd2k1o?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Meldrum died peacefully in Melbourne on Monday after a long illness.",
-        "He was the first non-recording artist inducted into the ARIA Hall of Fame in 2014.",
-        "Known for hosting Countdown and interviewing stars like King Charles and Elton John."
-      ]
-    },
-    {
-      "summary": "A potential dark matter signal detected in September has rekindled hope among physicists searching for WIMPs at Italy's Gran Sasso National Laboratory.",
-      "significance": "A potential dark matter signal detected in September may reinvigorate physicists' struggling efforts to find WIMPs, offering renewed hope to the field.",
-      "url": "https://www.smithsonianmag.com/science-nature/the-search-for-a-top-dark-matter-candidate-was-losing-hope-then-came-a-potential-signal-will-it-be-enough-to-energize-the-struggling-field-180989923/",
-      "points": [
-        "Scientists at Gran Sasso are working to confirm a potential dark matter detection from September.",
-        "The detection, if confirmed, could provide insights into the mass and interaction strength of dark matter particles.",
-        "The XENONnT experiment at Gran Sasso uses nearly 9.5 tons of xenon to detect WIMPs."
-      ]
-    },
-    {
-      "summary": "Ukraine confirmed using naval drones to strike two Russian ships off Libya, sinking one.",
-      "significance": "The story confirms Ukraine's use of naval drones to successfully target and damage Russian ships, showcasing new capabilities in maritime warfare.",
-      "url": "https://www.theguardian.com/world/2026/nov/23/ukraine-naval-drones-strike-russian-warship-libya",
-      "points": [
-        "Seven Ukrainian drones launched from a mothership targeted Russian vessels.",
-        "The operation sank the Russian corvette Merkury, one of Russia\u2019s newest ships.",
-        "Volodymyr Zelenskyy described the operation as \u201cexemplary\u201d."
-      ]
-    },
-    {
-      "summary": "Former police officer Beau Lamarre-Condon chose to testify rather than remain silent in the murder trial of Jesse Baird and Luke Davies.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/24/beau-lamarre-condon-trial-barrister-closing-statement-ntwnfb",
-      "points": [
-        "Lamarre-Condon pleaded not guilty to the murders of Baird and Davies.",
-        "The killings occurred in Baird\u2019s Paddington home on February 19, 2024.",
-        "Lamarre-Condon used his police service weapon in the alleged murders."
       ]
     }
   ]
