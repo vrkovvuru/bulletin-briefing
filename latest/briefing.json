@@ -2,6 +2,24 @@
   "date": "2026-12-01",
   "stories": [
     {
+      "title": "Senate Democrats pick Chuck Schumer to serve as majority leader",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "The New York Democrat beat back a challenge from Maryland Sen. Chris Van Hollen. The victory keeps Schumer in the top Democratic post in the Senate, a job he has held since 2017.",
+      "alsoReportedBy": ["The Guardian", "Al Jazeera"]
+    },
+    {
+      "title": "Sir Michael Caine: Extraordinary life of an icon of British cinema",
+      "url": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Oscar-winning elder statesman of British cinema who made more than 100 films.",
+      "alsoReportedBy": ["The Guardian"]
+    },
+    {
       "title": "Channel 4 board member resigns over Huw Edwards documentary",
       "url": "https://www.bbc.co.uk/news/articles/cwg7lv8dve7do?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -11,93 +29,111 @@
       "alsoReportedBy": ["The Guardian"]
     },
     {
-      "title": "Israeli settler attacks on churches in the West Bank: What we know",
-      "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settler-attacks-on-churches-in-the-occupied-west-bank-what-we-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "US ambassador condemns settler attacks on churches as terrorism, as Israeli pogroms continue unabated.",
-      "alsoReportedBy": ["BBC News"]
-    },
-    {
-      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-      "alsoReportedBy": ["Al Jazeera"]
-    },
-    {
-      "title": "Qatar says it’s trying to revive US-Iran talks",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/qatar-says-its-trying-to-revive-us-iran-talks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Qatar’s Ministry of Foreign Affairs has said that it is working to revive talks between the US and Iran.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+      "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
       "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
       "source": "NPR",
       "category": "top",
       "categoryLabel": "Top Stories",
       "summary": "The U.N. human rights office says it has turned up \"reasonable grounds to believe\" that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March.",
-      "alsoReportedBy": ["The Guardian"]
+      "alsoReportedBy": ["Al Jazeera"]
     },
     {
-      "title": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "title": "How Putin and Trump loom over Kim Jong Un's state visit to China",
+      "url": "https://www.bbc.co.uk/news/videos/cqzjr0d7944po?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
-      "alsoReportedBy": []
+      "summary": "BBC China correspondent Laura Bicker examines why Kim Jong Un's first state visit to China is so important for North Korea.",
+      "alsoReportedBy": ["The Guardian"]
     },
     {
-      "title": "Torture claims rock Ukraine as officer who staged ‘crucifixion’ returns",
-      "url": "https://www.aljazeera.com/news/2026/12/1/torture-claims-rock-ukraine-as-officer-who-staged-crucifixion-returns?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "The military officer, who is said to have abused several other servicemen, faces up to 10 years in jail.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
-      "url": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+      "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
       "source": "NPR",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Sen. Chuck Schumer has more public support than Sen. Chris Van Hollen ahead of today's secret ballot vote. And, SCOTUS weighs a case on states' rights regarding decisions on semi-automatic weapons.",
+      "summary": "The newly reinstated Nvidia CEO is set to testify to House and Senate committees this week, setting up a likely lengthy series of investigations into how the company's top AI chips ended up in China.",
+      "alsoReportedBy": ["Al Jazeera"]
+    },
+    {
+      "title": "Al Jazeera visits Tehran market as currency hits record low",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/al-jazeera-visits-tehran-market-as-currency-hits-record-low?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Iran&#039;s currency has hit a record low of 3 million against the US dollar.",
       "alsoReportedBy": []
     },
     {
-      "title": "Nvidia’s Jensen Huang says he did not believe Alice Huang to be Chinese spy as Capitol Hill hearings begin – US politics live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+      "title": "Chuck Schumer promised Democrats would remain “united” to fight for the Ame",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/chuck-schumer-promised-democrats-would-remain-united-to-fight-for-the-ame?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Chuck Schumer promised Democrats would remain “united” to fight as he won his bid for US Senate Majority Leader.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "British actor Michael Caine dies at age 93",
+      "url": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "The acting legend, with a distinct Cockney accent, was famous for his roles in Alfie and The Italian Job.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Did teargas attacks by French riot police cause multiple miscarriages? Until we’re sure, the tactic must stop | Devi Sridhar",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/01/evidence-teargas-women-health-protests-france",
       "source": "The Guardian",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Boss of chipmaker releases prepared remarks as he arrives for closed-door sessions with House committees today Jensen Huang questioned over affair with alleged Chinese spy Sign up for the Breaking News US email As Chuck Schumer and Chris Van Hollen vie for the top position in the Senate, ahead of Democrats taking the majority in the new year, here’s a reminder of how the process unfolds today. A secret, closed-door election: Unlike the public Speaker of the House vote, where lawmakers cast ballots on the chamber floor, the Senate leadership contest takes place behind closed doors. Senators vote by secret ballot, and individual votes are not disclosed. The winner only needs a caucus majority: The Democratic leadership race is decided solely by members of the party’s Senate caucus. With Democrats holding 56 seats, a candidate needs 29 votes to win. The vote is scheduled for Tuesday, though the exact time is unclear . Both incumbent senators and incoming Democratic members will participate, while retiring and outgoing senators will not vote, despite many having publicly weighed in on the race. Continue reading...",
+      "summary": "Female protesters have talked about abnormal periods and serious health problems. This can’t be dismissed as mere ‘stress’ This autumn, activists gathered the testimonies of more than 9,200 women and girls who reported exposure to teargas after nationwide protests in France in October. The findings were stark. Ninety-four per cent reported that they had experienced abnormal gynaecological symptoms after exposure: think missed periods or abnormally heavy periods, severe uterine cramps and even miscarriages. Of 47 pregnant respondents who had been exposed to teargas, 15 said that they had lost their pregnancies. The default explanation for such experiences is too often that “it’s just stress”, which does of course affect our health. But we shouldn’t rule out other causes of symptoms like these. Stress can be used as an excuse, instead of trying to understand other potential biological impacts such as, in this instance, the effect teargas could be having on women’s hormones and linked reproductive functioning. Prof Devi Sridhar is chair of global public health at the University of Edinburgh Do you have an opinion on the issues raised in this article? If you would like to submit a response of up to 300 words by email to be considered for publication in our letters section, please click here . Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "‘All the pieces came together’: how Uruguay came to lead Latin America’s electric car boom",
-      "url": "https://www.theguardian.com/global-development/2026/dec/01/uruguay-green-energy-ev-car-boom-industry-latin-america",
-      "source": "The Guardian",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Even with a struggling economy and no auto industry, seven in 10 new cars in the country are electric. Green energy policies, tax breaks and a global oil shock made the sums add up Every week, Juan Pablo Gagliardi, 41, has to search for a free public charger, often waiting in line near his flat in Montevideo. Despite having few charging stations near his home, he recently bought his first electric car, as he could buy a far more modern electric vehicle than a petrol or diesel car with the same money. Ana Giménez, 40, bought her EV in July, after 10 years of owning petrol cars. Rising fuel prices decided it: what she once spent at the pump matches her monthly loan instalment for the new car. She also relies on public chargers, but she expects to move to a house soon, when her savings will grow. For her mostly urban driving, she says her EV’s range is enough. Continue reading...",
-      "alsoReportedBy": []
+      "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+      "source": "NPR World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
+      "alsoReportedBy": ["Guardian World"]
     },
     {
-      "title": "British factories boosted by spending on AI and defence, survey shows - business live",
-      "url": "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
+      "title": "‘Ghastly eyesore’: São Paulo’s Christmas decorations spark public outcry",
+      "url": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "British manufacturing upturn gathers pace in November, while eurozone factories expand at fastest rate in 4 1/2 years and inflation in the bloc falls to 3.7% Nvidia’s Jensen Huang says he did not believe Alice Huang to be Chinese spy as Capitol Hill hearings begin – US politics live In the eurozone, manufacturing activity grew at its fastest rate in four-and-a-half years in November, driven by higher output and a surge in hiring. At the same time, worsening supply chain disruptions led to higher costs for businesses. Eurozone manufacturing is enjoying a strong run towards the end of the year. The PMI has hit a four-and-a-half year high in November as fuller order books drive production higher. The survey data are broadly consistent with manufacturing output growing at a quarterly pace of 0.5%, which will provide a material boost to GDP. With the reviving strength of the manufacturing sector helping offset some weakness in recent service sector data, the PMI data signal 0.3% euro area GDP growth for the fourth quarter so far. Supply chains have deteriorated again, limiting production at some firms and contributing to further upward pressure on prices as demand outstrips supply. While some relief on the price front came from sharply lower oil prices during the month, the build-up of supplier pricing power could be of concern to policymakers as it can generate stronger, more persistent, underlying inflation. Continue reading...",
+      "summary": "Mayor forced to order removal of unslightly festive displays in Brazil’s largest city as prosecutors investigate Public prosecutors in São Paulo have launched an investigation after residents woke up to find Latin America’s largest city had been decked out in Christmas decorations so unsightly the mayor was forced to order their removal. Last week there was a public outcry when São Paulo’s main boulevard, Paulista Avenue, and parts of its historic centre found themselves covered in crudely fashioned festive trimmings that brought little Christmas cheer. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Thames Water creditors put forward £10bn ‘final’ rescue offer",
+      "url": "https://www.theguardian.com/business/2026/dec/01/thames-water-creditors-final-rescue-offer",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Creditors pledge to write off £6.4bn, about 40% of their debt, as well as offering government ‘golden share’ Thames Water’s creditors have revealed their final £10bn rescue offer for the stricken utility after months of talks to try to avoid the government stepping in and taking it under public control. Britain’s largest water company by customers would receive an equity investment of £3.5bn and access to more than £6.5bn in new debt from its creditors, according to a statement released on Tuesday. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+      "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
       "alsoReportedBy": []
     },
     {
@@ -110,15 +146,6 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
-      "url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor.",
-      "alsoReportedBy": []
-    },
-    {
       "title": "Ukrainians adapt to Russian attacks on railway system",
       "url": "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system",
       "source": "NPR World",
@@ -128,58 +155,31 @@
       "alsoReportedBy": []
     },
     {
-      "title": "French mother sentenced to 16 years for role as IS propagandist",
-      "url": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss",
+      "title": "New Ghana banknote to be changed after complaints it featured wrong sister",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Émilie König admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris.",
+      "summary": "The nephew of Theodosia Okoh, who designed Ghana's national flag, says the image on the new note was actually of his mother.",
       "alsoReportedBy": []
     },
     {
-      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
-      "url": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Nandy ‘extremely sceptical’ there is public interest justification for Huw Edwards documentary – UK politics live",
+      "title": "Former Ofcom chief condemns ‘pile-on’ over Huw Edwards documentary by politicians who haven’t seen it – UK politics live",
       "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Channel 4 responds to culture secretary by saying there is public interest in ‘confronting [Edwards] with what he did’ Lisa Nandy , the culture secretary, did not get the chance to talk about it much in her interviews this morning, but she was on the morning broadcast round to publicise a government announcement about how the legislation to ban ticket touting is being accelerated through parliament. Rob Davies wrote about it here. And here is the news release with details of the announcement. People have paid vastly inflated prices for too long at the hands of ticket touts who are making massive profits. And we had agreed that we would introduce a bill, a draft bill in this session, to make sure that parliament had time to scrutinise it. We’ve heard loud and clear from MPs from all parties that we’ve had enough and we agree. So we are bringing forward that legislation. We will ban ticket touts from being able to resell tickets for anything above their face value, what people paid for them, and kill the market in vastly inflated prices that are stopping fans from doing things that they love at a time when life is pretty difficult for a lot of people. Continue reading...",
+      "summary": "Channel 4 earlier responded to culture secretary by saying there is public interest in ‘confronting [Edwards] with what he did’ Lisa Nandy , the culture secretary, did not get the chance to talk about it much in her interviews this morning, but she was on the morning broadcast round to publicise a government announcement about how the legislation to ban ticket touting is being accelerated through parliament. Rob Davies wrote about it here. And here is the news release with details of the announcement. People have paid vastly inflated prices for too long at the hands of ticket touts who are making massive profits. And we had agreed that we would introduce a bill, a draft bill in this session, to make sure that parliament had time to scrutinise it. We’ve heard loud and clear from MPs from all parties that we’ve had enough and we agree. So we are bringing forward that legislation. We will ban ticket touts from being able to resell tickets for anything above their face value, what people paid for them, and kill the market in vastly inflated prices that are stopping fans from doing things that they love at a time when life is pretty difficult for a lot of people. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "UPS Pokémon card theft alleged when shop offers $46,000 worth of packs back to owner",
-      "url": "https://www.theguardian.com/us-news/2026/dec/01/pokemon-card-theft-florida",
+      "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – Europe live",
+      "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "The victim and store owner ‘were smart enough to put two and two together’, Florida sheriff says A Florida postal worker’s alleged theft of more than $45,000 worth of highly collectible Pokémon cards was exposed when the pawn shop he sold them to inadvertently offered some to the dealer they were stolen from, a sheriff said. Matthew Mazur, a UPS employee in Stuart, swiped 52 decks of the cards that passed through a customer service center where he was the only one with access to them, the Martin county sheriff, John Budensiek, told a press conference. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Think you know primary school spelling and grammar? Try our quiz and find out",
-      "url": "https://www.theguardian.com/education/2026/dec/01/primary-school-spelling-grammar-quiz",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "To mark the government’s decision to scrap KS2 tests for 10- and 11-year-olds, we’ve put our own together for you News that the government is scrapping compulsory spelling and grammar tests for primary school leavers in England has prompted plenty of huffing and puffing about the good old days – “I didn’t get where I am today without knowing how to conjugate verbs and frontload adverbials, or whatever it was.” Anyway, here is a chance to test yourself with the kinds of question 10- and 11-year-olds have faced in recent years, with our primary school-level spelling and grammar test.* *Yes, yes yes, I do expect to get plenty of emails suggesting that my spelling and grammar are usually only worthy of being graded at primary-school level. If you are 100% certain you have spotted a mistake in the quiz, email martin.belam@theguardian.com . The questions are all based on real examples pupils have faced over the last few years. Continue reading...",
-      "alsoReportedBy": []
+      "summary": "Russia has launched a wave of deadly missile attacks on Ukrainian cities UK ambassador’s Kyiv residence damaged amid Russian strikes Rutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is “sacrificing” about 50,000 soldiers a month who are killed or seriously injured in the conflict. He said Ukraine is “holding the frontline” and even pushing back in some areas. The Nato secretary general, Mark Rutte , has begun his address to journalists ahead of a meeting with foreign ministers. He said Nato is constantly responding to the escalating Russian threat, which includes drone incidents and airspace violations. We have moved from air policing to air defence. Allies are exposing Russian malign activities, calling them out, catching and convicting Russian backed sabouters. And Nato allies are disrupting Russia’s abiltiy to fund its war machine with sanctions. Continue reading...",
+      "alsoReportedBy": ["Guardian World"]
     },
     {
       "title": "Advent of Code 2026",
@@ -191,18 +191,36 @@
       "alsoReportedBy": ["Lobsters"]
     },
     {
-      "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
-      "source": "Hacker News",
+      "title": "Inside Ramp's AI Transformation",
+      "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+      "source": "Pragmatic Engineer",
       "category": "engineering",
       "categoryLabel": "Engineering",
-      "summary": "",
+      "summary": "Overview of seven key decisions that turned a finance company &#8220;AI-native&#8221; within two years. Could it be a blueprint for success in the AI era? Deepdive",
       "alsoReportedBy": []
     },
     {
       "title": "“…and the proof is checked in Lean”",
       "url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
       "source": "Lobsters",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "The Big List of Slop",
+      "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
+      "source": "Lobsters",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+      "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
@@ -218,22 +236,13 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Roc version 0.1.0, eight years in the making",
-      "url": "https://rtfeldman.com/roc-0.1.0",
+      "title": "age and post-quantum cryptography",
+      "url": "https://age-encryption.org/pq-warning",
       "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Is RSA in Jeopardy?",
-      "url": "https://lobste.rs/s/jsq2jy/is_rsa_jeopardy",
-      "source": "Lobsters",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "I see some reports that at least 2 of the AI labs have figured out factoring large prime numbers. Has anyone else heard this? / Is it true? Given most of the Internet relies on RSA, now what?",
-      "alsoReportedBy": []
+      "alsoReportedBy": ["Lobsters"]
     },
     {
       "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
@@ -254,21 +263,21 @@
       "alsoReportedBy": []
     },
     {
-      "title": "The Pulse: Is Amazon’s writing culture collapsing because of AI?",
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture",
-      "source": "Pragmatic Engineer",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "Also: Anthropic goes public with the largest-ever IPO, Meta frantically reverses shutdown of popular AI coding harness Conductor, and more",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Goals don't work. Rely on your values",
-      "url": "https://adam.ci/train/goals-do-not-work/",
+      "title": "Anthropic suspended us in the most critical time of the year",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Quoting Josh Dunsterville",
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "categoryLabel": "AI & Agents",
+      "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor",
       "alsoReportedBy": []
     },
     {
@@ -281,21 +290,21 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Week Progress",
-      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "categoryLabel": "AI & Agents",
-      "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools",
-      "alsoReportedBy": []
-    },
-    {
       "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
       "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
       "source": "Import AI",
       "category": "ai",
       "categoryLabel": "AI & Agents",
       "summary": "What else reaches back in time besides AI?",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "categoryLabel": "AI & Agents",
+      "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools",
       "alsoReportedBy": []
     },
     {
@@ -326,15 +335,6 @@
       "alsoReportedBy": []
     },
     {
-      "title": "sqlite-utils 4.2.2",
-      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "categoryLabel": "AI & Agents",
-      "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
-      "alsoReportedBy": []
-    },
-    {
       "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
       "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
       "source": "Import AI",
@@ -353,12 +353,12 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
       "source": "Simon Willison",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster design with Gemini 4 Neon Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt: Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design It took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance. Make the kakapo a bit more realistic, especially the face (image search for references) Then: [IMAGE] The text here doesn't fit the pill, fix it And: [IMAGE 2], [IMAGE 3] Also these Here's the full transcript , exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view. The end result is pretty solid: AI Studio ran Google searches to find those numbers - I've checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are essential for the breeding season . Whether or not you like the poster, the key thing about it is that everything is editable . You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or Boxy SVG and edit it visually. It's not just SVG I have a well documented fondness for SVG generation, but it's not the only game in town. A model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities - generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent. One of the reasons vibe game development has exploded recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets - 3D models, textures, sprites, etc - entirely through writing code. Building them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code. In comparison to image models Most AI image generation tools use models that directly output bitmap graphics. Stable Diffusion, DALL-E, and Midjourney were early leaders in that space. The past ~15 months have seen the emergence of LLM-driven variants of this like Google's Nano Banana and OpenAI's ChatGPT Images. These have become competent at editing existing images and preserving details, which means you can iterate on a design over multiple conversation turns without it devolving into a mess. They still have their limitations. They can produce weird glitches which become apparent when you zoom in on the details. They output text shapes directly from the model, which means you don't get the same guaranteed consistency that you would have with a real font-based typography system. They are also inherently flat . You can describe changes you want in text, or draw annotations on an image to describe what you want, but you can't take control of an individual element or layer and directly manipulate it to get exactly what you want. Update : There has been innovation here that I was unaware of when I wrote this article. Ideogram 4.0 for example claims \"bounding-box layout control\" through structured JSON prompting. Images created through generated code solve all of those problems. If you are generating photorealistic images then dedicated image models still have their place. For most of what I care about - explanatory diagrams, editable poster designs, UI components, visualizations, assets for games - code-driven images feel to me like a better bet. I thought Anthropic was at a disadvantage After Nano Banana and ChatGPT Images I thought Anthropic had a serious product gap on their hands. OpenAI and Google both had excellent image generation models as part of their product suites. They even had generative video models - Google still does with Veo and now Omni , OpenAI sunset Sora . The business world still runs on PowerPoint, so if you're selling an enterprise contract having a great image generation model seemed to me like it would be an expected feature for many customers. These days Claude can quite happily churn out visually compelling presentations and website designs, and Claude Design provides a full design system platform. All built around code-driven images! This feels like another variant of the bitter lesson : I was convinced a specialist image model was necessary to serve customers with design problems. It turns out the text-output LLMs just kept getting more capable until they could handle visual design by writing code. Tags: design , svg , ai , openai , generative-ai , llms , anthropic , claude , gemini , text-to-image , coding-agents",
+      "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
       "alsoReportedBy": []
     }
   ]

@@ -1,6 +1,89 @@
 {
-  "generated": "2026-12-01T15:42:38.804355Z",
+  "generated": "2026-12-01T17:43:18.055533Z",
   "summaries": [
+    {
+      "summary": "Sir Michael Caine, a British cinema icon, died at 93, leaving behind a legacy of over 100 films and multiple Oscar nominations.",
+      "url": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Born on 14 March 1933 in Rotherhithe, south London, Caine had a career spanning nearly 70 years.",
+        "Shared record with Jack Nicholson for Oscar nominations in every decade from the 1960s to the 2000s.",
+        "Known for roles in films like \"Zulu,\" \"Alfie,\" and \"Hannah and Her Sisters,\" winning an Oscar for the latter in 1986."
+      ]
+    },
+    {
+      "summary": "on Tehran market impacts as Iran\u2019s currency hits a record low against the US dollar.",
+      "significance": "The story highlights the severe economic crisis in Iran, impacting citizens' ability to afford essentials due to record-low currency value.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/al-jazeera-visits-tehran-market-as-currency-hits-record-low?traffic_source=rss",
+      "points": [
+        "Iran\u2019s currency hit a record low of 3 million against the US dollar.",
+        "Soaring inflation, sanctions, and US naval blockade exacerbate economic crisis."
+      ]
+    },
+    {
+      "summary": "French female protesters report abnormal gynecological symptoms, including miscarriages, after teargas exposure.",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/01/evidence-teargas-women-health-protests-france",
+      "points": [
+        "94% of over 9,200 women reported abnormal gynecological symptoms post-teargas exposure.",
+        "15 out of 47 pregnant respondents exposed to teargas experienced miscarriages.",
+        "Activists argue against dismissing symptoms as merely stress-induced, suggesting potential biological impacts."
+      ]
+    },
+    {
+      "summary": "São Paulo's mayor ordered the removal of Christmas decorations after they sparked a public outcry and an investigation by prosecutors.",
+      "significance": "The story highlights public dissatisfaction with municipal decisions, leading to the removal of controversial decorations and a prosecutors' investigation in São Paulo.",
+      "url": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
+      "points": [
+        "Public prosecutors launched an investigation into the unsightly decorations.",
+        "Mayor ordered the removal of decorations that residents found unappealing.",
+        "The decorations were placed on Paulista Avenue and parts of the historic centre."
+      ]
+    },
+    {
+      "summary": "Thames Water creditors propose a final £10bn rescue package to prevent government takeover.",
+      "url": "https://www.theguardian.com/business/2026/dec/01/thames-water-creditors-final-rescue-offer",
+      "points": [
+        "Creditors offer to write off £6.4bn, which is about 40% of their debt.",
+        "The rescue includes a £3.5bn equity investment and over £6.5bn in new debt.",
+        "Proposal aims to avoid government taking Thames Water under public control."
+      ]
+    },
+    {
+      "summary": "UK PM states British ambassador\u2019s residence in Kyiv was damaged by Russian missile attacks.",
+      "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+      "points": [
+        "Russian attacks reportedly damage UK ambassador\u2019s residence in Kyiv.",
+        "Dutch PM claims Russia is losing about 50,000 soldiers monthly.",
+        "NATO shifts from air policing to air defense in response to Russian threats."
+      ]
+    },
+    {
+      "summary": "An article ranks common coding practices deemed as \"slop\" and suggests remedies.",
+      "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
+      "points": [
+        "🤖🤖⚪ MacGyver Class patterns are disguised well enough to pass as real code but can cause hard-to-catch bugs.",
+        "🚫💥 Excessive line-by-line testing is discouraged as it went out of fashion for good reasons.",
+        "🤖🤖⚪ Preparing work without encoding results in the type system is common slop, leading to potential edge case issues."
+      ]
+    },
+    {
+      "summary": "age updates to support post-quantum cryptography to protect against future quantum computer threats.",
+      "significance": "This story matters because it highlights the necessity of transitioning to post-quantum cryptography to protect files from future quantum computer threats.",
+      "url": "https://age-encryption.org/pq-warning",
+      "points": [
+        "age v1.3.0 and rage 0.13.0 now support new post-quantum key types.",
+        "Future versions of age and rage will block encrypting with legacy non-PQ keys.",
+        "age-plugin-yubikey 0.6.0 can generate hybrid post-quantum keys on all platforms."
+      ]
+    },
+    {
+      "summary": "Anthropic suspended access to its Claude model for a company during the busiest week of the year, impacting their operations.",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "points": [
+        "Suspension occurred a week after an initial warning about potential policy violations.",
+        "Company spends approximately $1,300 daily on model usage, with $1,000 on Claude Opus 5.5.",
+        "The suspension happened right before and during the critical period following Black Friday."
+      ]
+    },
     {
       "summary": "Nvidia CEO Jensen Huang arrives for Capitol Hill hearings regarding allegations of an affair with a supposed Chinese spy.",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
@@ -3659,90 +3742,6 @@
         "The design uses a single USB-C port to connect both USB 2 and USB 3 controllers independently.",
         "Initial USB 3 board designs were too costly, increasing PCB size to ~100 mm.",
         "Final design supports 10 Gbps transfers, significantly reducing cost compared to the original plan."
-      ]
-    },
-    {
-      "summary": "A developer found 17 unreported bugs in Clojure's core using Lean and differential testing.",
-      "url": "https://s.conao3.com/blog/2026/e4f733",
-      "points": [
-        "17 bugs discovered in Clojure's HAMT and vector-of through formal verification.",
-        "Bugs found in areas outside the trees, such as hash collision nodes and type hints.",
-        "Differential testing ran 3 million operations on collections without finding mismatches."
-      ]
-    },
-    {
-      "summary": "GPT 6.2 Astra identified the creator of an anonymous 1808 sketchbook held at Yale\u2019s Beinecke Library.",
-      "significance": "GPT 6.2 Astra's historical discovery demonstrates AI's capability to significantly aid and potentially transform historical research methods.",
-      "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-      "points": [
-        "GPT 6.2 Astra solved the mystery in just 22 minutes using publicly available sources.",
-        "The AI discovered a diary reference linking the sketchbook to the vicomte de Chabot.",
-        "Historians may face a confidence crisis as AI systems like GPT 6.2 Astra can perform tasks beyond human capabilities."
-      ]
-    },
-    {
-      "summary": "Trump reportedly gained up to $15m on Nvidia stock after the company reinstated CEO Jensen Huang.",
-      "significance": "The story highlights potential conflicts of interest and influence of US president Trump on corporate decisions, affecting Nvidia's stock and reputation.",
-      "url": "https://www.theguardian.com/technology/2026/nov/24/donald-trump-nvidia-stock-jensen-huang-stock-market",
-      "points": [
-        "Trump made up to $15m on Nvidia stock.",
-        "Jensen Huang, ousted for affairs, was reinstated as CEO.",
-        "Huang co-founded Nvidia in 1993."
-      ]
-    },
-    {
-      "summary": "Nvidia shares drop 5%, and Anthropic's stock falls below its IPO price amid political controversy over Jensen Huang's return as CEO.",
-      "significance": "The reinstatement of Jensen Huang as Nvidia CEO amid political controversy highlights the systemic importance of key tech executives in AI's development and US leadership.",
-      "url": "https://www.theguardian.com/business/live/2026/nov/24/jensen-huang-nvidia-stock-markets-ai-trade-us-political-backlash-donald-trump-latest-news-updates",
-      "points": [
-        "Republicans and Democrats criticize Trump's role in Huang's reinstatement at Nvidia.",
-        "Huang's return sparks debate on whether some tech CEOs are 'too big to fail' like during the GFC.",
-        "Anthropic's stock tumbles despite a broad market rally, raising concerns about AI sector stability."
-      ]
-    },
-    {
-      "summary": "BBC preschool shows, including Teletubbies and Numberblocks, will be available on a new CBeebies hub on Netflix.",
-      "url": "https://www.theguardian.com/media/2026/nov/24/bbc-preschool-shows-cbeebies-hub-netflix",
-      "points": [
-        "Trial will last six months.",
-        "Includes popular shows like Teletubbies and Numberblocks."
-      ]
-    },
-    {
-      "summary": "Chinese media celebrate Jensen Huang's return to Nvidia with caution against future \"witch-hunts\".",
-      "url": "https://www.theguardian.com/technology/2026/nov/24/china-media-jensen-huang-nvidia-ceo",
-      "points": [
-        "Global Times labels US media reports on Huang's affair as \"malicious\".",
-        "Trump reportedly made up to $15m from Nvidia stock after Huang's reinstatement.",
-        "Chinese media warn against future \"witch-hunts\" following Huang's return."
-      ]
-    },
-    {
-      "summary": "Meta launches AI assistant Muse in the UK for tasks like Christmas shopping, though privacy concerns arise.",
-      "url": "https://www.theguardian.com/technology/2026/nov/24/meta-launches-muse-uk-ai-agent-do-christmas-shopping",
-      "points": [
-        "Muse ranks first on Google and second on Apple\u2019s free app stores in the US.",
-        "UK regulators are monitoring the launch due to privacy and consumer protection concerns.",
-        "The AI assistant can perform tasks such as booking travel and buying presents."
-      ]
-    },
-    {
-      "summary": "The article advocates for Lua as a versatile language, particularly for data and configuration representation, highlighting its unique features and potential security concerns.",
-      "url": "https://citrons.xyz/journal/2025-07-23",
-      "points": [
-        "Lua's design emphasizes embedding and extending into existing programs, making it suitable for data representation.",
-        "Lua's multiline strings and parser capabilities allow efficient handling of large files and complex data structures.",
-        "Security concerns include potential for malicious code execution, mitigated by controlling the environment and limiting access to standard library functions."
-      ]
-    },
-    {
-      "summary": "Quad9 will disable its DNS services for French users on November 24, 2026, due to legal demands from beIn.",
-      "significance": "Quad9's withdrawal from France due to demands to block piracy-related domains highlights the conflict between legal enforcement of content restrictions and DNS providers' principles.",
-      "url": "https://quad9.net/news/blog/quad9-service-deactivation-in-france/",
-      "points": [
-        "Quad9 will stop services for French users at 09:00 CET on November 24, 2026.",
-        "The service withdrawal is due to court-ordered demands from beIn to block piracy-related domains.",
-        "Quad9 opposes using DNS for content blocking, citing ineffectiveness and legal compliance issues."
       ]
     }
   ]
