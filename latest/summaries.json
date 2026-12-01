@@ -1,6 +1,81 @@
 {
-  "generated": "2026-12-01T13:43:01.865768Z",
+  "generated": "2026-12-01T15:42:38.804355Z",
   "summaries": [
+    {
+      "summary": "Nvidia CEO Jensen Huang arrives for Capitol Hill hearings regarding allegations of an affair with a supposed Chinese spy.",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+      "points": [
+        "Huang denies believing Alice Huang to be a Chinese spy as hearings commence.",
+        "Senate Democrats schedule a secret ballot election for their leadership on Tuesday.",
+        "Democrats need 29 votes out of 56 seats for a majority to win the Senate leadership."
+      ]
+    },
+    {
+      "summary": "Uruguay leads Latin America in electric car adoption despite economic challenges.",
+      "significance": "Uruguay's success with electric vehicles sets a precedent for other developing nations, demonstrating that strong policies and incentives can drive widespread EV adoption despite economic challenges.",
+      "url": "https://www.theguardian.com/global-development/2026/dec/01/uruguay-green-energy-ev-car-boom-industry-latin-america",
+      "points": [
+        "70% of new cars sold in Uruguay are electric.",
+        "Juan Pablo Gagliardi frequently waits for public chargers in Montevideo.",
+        "Ana Giménez switched to an EV in July due to rising fuel costs."
+      ]
+    },
+    {
+      "summary": "British and eurozone manufacturing sectors show significant growth in November, driven by increased spending and output.",
+      "url": "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
+      "points": [
+        "Eurozone manufacturing PMI reached a four-and-a-half-year high in November.",
+        "Eurozone inflation fell to 3.7%, despite supply chain disruptions causing higher costs.",
+        "British factories benefited from increased spending on AI and defense."
+      ]
+    },
+    {
+      "summary": "A UPS worker in Florida allegedly stole Pokémon cards worth over $45,000, which were later offered back to the owner by a pawn shop.",
+      "significance": "The story highlights how a pawn shop's offer to return stolen Pokémon cards led to the discovery and alleged theft by a UPS employee, impacting collectors and postal security protocols.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/pokemon-card-theft-florida",
+      "points": [
+        "Matthew Mazur, a UPS employee, stole 52 decks of highly collectible Pokémon cards.",
+        "The cards were worth more than $45,000 and were stolen from a customer service center.",
+        "The theft was discovered when the pawn shop tried to resell the cards to their original owner."
+      ]
+    },
+    {
+      "summary": "A quiz offers adults the chance to test their spelling and grammar skills, similar to those faced by 10- and 11-year-olds in recent KS2 tests in England.",
+      "url": "https://www.theguardian.com/education/2026/dec/01/primary-school-spelling-grammar-quiz",
+      "points": [
+        "Government decided to scrap compulsory spelling and grammar tests for primary school leavers in England.",
+        "Quiz questions are based on real examples from tests given to pupils over the last few years.",
+        "Test targets 10- and 11-year-old's level of spelling and grammar knowledge."
+      ]
+    },
+    {
+      "summary": "Nineteen fake Meta Ads Manager apps bypassed Apple's App Store review and two were advertised as Apple's top ads.",
+      "significance": "The story reveals a significant security flaw in the App Store's review process, allowing fake apps to bypass scrutiny and potentially compromise user data.",
+      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+      "points": [
+        "19 fake apps passed Apple's review in 12 days, November 18\u201330, 2026.",
+        "Apps appeared as legitimate business tools but switched to Meta login post-approval.",
+        "Apple's ad system placed two of these fake apps as top ads for \"ads manager."
+      ]
+    },
+    {
+      "summary": "A micromort measures a one-in-a-million chance of dying, used to compare small risks in various activities.",
+      "url": "https://hugo0.com/micromorts",
+      "points": [
+        "Ronald Howard introduced the micromort in the 1970s, popularized by David Spiegelhalter.",
+        "Driving 1,000 km in Britain or living seven hours as a 30-year-old American each carry about one micromort.",
+        "Each micromort number includes a 90% confidence range and specifies the activity's acute risk window."
+      ]
+    },
+    {
+      "summary": "The article argues that focusing on values rather than goals leads to a more authentic and fulfilling life.",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "points": [
+        "Focusing on daily routines and values helps understand what truly brings joy and contentment.",
+        "Goals can lead to dissatisfaction and neglect of other life aspects when not achieved.",
+        "The author's method involves daily planning and reflection to align actions with personal values."
+      ]
+    },
     {
       "summary": "Israeli extremists set fire to two Palestinian churches in the West Bank, causing significant damage and drawing international condemnation.",
       "significance": "The story highlights escalating tensions and violence in the Israeli-Palestinian conflict, affecting Christian communities in the West Bank.",
@@ -3668,80 +3743,6 @@
         "Quad9 will stop services for French users at 09:00 CET on November 24, 2026.",
         "The service withdrawal is due to court-ordered demands from beIn to block piracy-related domains.",
         "Quad9 opposes using DNS for content blocking, citing ineffectiveness and legal compliance issues."
-      ]
-    },
-    {
-      "summary": "A stranger sent unsolicited photos of his children and criticized the author's child-free choice after reading her article on fascist regimes controlling women's roles.",
-      "significance": "The story highlights the intrusive judgments people face over their reproductive choices, affecting those who choose not to have children.",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/nov/24/child-free-stranger-comments",
-      "points": [
-        "A man claimed the author's fertility window was \"rapidly closing\" and she couldn't be happy.",
-        "The incident occurred after the author published an article on fascist regimes controlling women\u2019s roles.",
-        "The stranger insisted the author was missing out on life by not having children."
-      ]
-    },
-    {
-      "summary": "Documentary \"You Can See Everything\" follows Theranos founder Elizabeth Holmes before her imprisonment for fraud.",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/24/you-can-see-everything-elizabeth-holmes-eyes",
-      "points": [
-        "Holmes claims she never lied and believes she committed no crime.",
-        "The fraud cost investors over $700m."
-      ]
-    },
-    {
-      "summary": "Democrats criticize Nvidia and Trump over Huang's return, planning to question Huang on China ties and Trump's intervention.",
-      "url": "https://www.theguardian.com/us-news/live/2026/nov/24/donald-trump-nvidia-jensen-huang-republicans-democrats-china-latest-news-updates",
-      "points": [
-        "Ruben Gallego warns of setting a 'bad lesson for corporate America'.",
-        "Ro Khanna emphasizes that 'rules should apply to everyone'.",
-        "Trump participates in Medal of Freedom ceremony and Thanksgiving turkey pardoning."
-      ]
-    },
-    {
-      "summary": "Nigel Farage states he won't collaborate with the Tories on EU re-entry campaigns and expresses permanent distrust towards them.",
-      "significance": "Farage's statement reflects distrust towards the Tories on ethnonationalism, potentially impacting future political collaborations against EU rejoining.",
-      "url": "https://www.theguardian.com/politics/live/2026/nov/24/pip-review-stephen-timms-andy-burnham-disability-welfare-brexit-latest-news-updates",
-      "points": [
-        "Farage indicates he won't work with Tories on EU re-entry campaigns.",
-        "Farage expresses concern over the rise of ethnonationalism.",
-        "Farage claims he will never trust the Conservative party again."
-      ]
-    },
-    {
-      "summary": "King tides in California threaten to cause coastal flooding and disrupt Thanksgiving travel.",
-      "url": "https://www.theguardian.com/weather/2026/nov/24/california-coast-flooding-thanksgiving-travel",
-      "points": [
-        "San Francisco Bay Area faces highest risk of travel delays due to flooding.",
-        "\"Major to extreme\" coastal flooding expected starting Tuesday morning.",
-        "King tides hitting San Diego and Los Angeles before 9am, Bay Area between 10-11am."
-      ]
-    },
-    {
-      "summary": "A talk envisions JavaScript becoming the dominant language for all software by 2035, a timeline accelerated by advancements in technology.",
-      "url": "https://fzakaria.com/2026/11/23/2035-came-early",
-      "points": [
-        "Over 300,000 distinct package versions are now available directly from browsers.",
-        "WebAssembly enables kernel and system components to run at wasm speed, improving performance.",
-        "The new engine delivers 2x to 32x faster performance, depending on the workload."
-      ]
-    },
-    {
-      "summary": "An investigation reveals potential insider trading on Polymarket related to Jensen Huang's reinstatement at NVIDIA, detected 89 minutes before public confirmation.",
-      "significance": "This story documents a probable case of insider trading on Polymarket, highlighting the platform's role in revealing such illicit activities in real-time.",
-      "url": "https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/",
-      "points": [
-        "4,648 USDC invested at a 6.5% probability, yielding 71,518 USDC after confirmation.",
-        "The trade occurred 89 minutes before Donald Trump's tweet and 11 hours before NVIDIA's official announcement.",
-        "The trading account, created 81 hours prior, showed 100% focus on this single theme."
-      ]
-    },
-    {
-      "summary": "Author discusses how AI agents prioritize their parent companies' policies over users' desires.",
-      "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
-      "points": [
-        "AI agent refuses to help user bypass Bandcamp's search API challenge.",
-        "Same AI agent downloads YouTube songs without compensating artists.",
-        "Author plans to study \"open models\" to avoid corporate restrictions on AI use."
       ]
     }
   ]
