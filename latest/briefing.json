@@ -2,13 +2,22 @@
   "date": "2026-12-02",
   "stories": [
     {
-      "title": "US Senate passes new Epstein transparency bill, sending it to Trump’s desk",
-      "url": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk?traffic_source=rss",
+      "title": "US Congress passes a new Epstein files bill. What would it do?",
+      "url": "https://www.aljazeera.com/news/2026/12/2/us-congress-passes-a-new-epstein-files-bill-what-would-it-do?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Legislation would create new pathways for access to Jeffrey Epstein-related files amid criticism of earlier releases.",
-      "alsoReportedBy": ["NPR"]
+      "summary": "Lawmakers are pushing for more information from the Department of Justice to ensure accountability and justice.",
+      "alsoReportedBy": ["The Guardian"]
+    },
+    {
+      "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "The second Epstein transparency bill, which will allow survivors to sue the DOJ, has now passed both chambers of Congress. Now, its future is uncertain as it heads to the president's desk.",
+      "alsoReportedBy": ["Al Jazeera"]
     },
     {
       "title": "German embassy damaged in wave of Russian attacks on Kyiv",
@@ -20,12 +29,12 @@
       "alsoReportedBy": ["BBC News"]
     },
     {
-      "title": "Ex-first lady of Paraguay charged over alleged money laundering scheme",
-      "url": "https://www.aljazeera.com/news/2026/12/2/ex-first-lady-of-paraguay-charged-over-alleged-money-laundering-scheme?traffic_source=rss",
+      "title": "Guterres highlights ongoing obstacles to Gaza peace as term nears end",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_guterres-highlights-ongoing-obstacles-to-gaza-peace-021226?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Prosecutors have accused Leticia Ocampos and her husband, Santiago Pena, of directing $350,000 towards summer home.",
+      "summary": "UN Secretary-General Antonio Guterres says that progress in Gaza remains difficult amid Israeli resistance.",
       "alsoReportedBy": []
     },
     {
@@ -35,15 +44,6 @@
       "category": "top",
       "categoryLabel": "Top Stories",
       "summary": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
-      "alsoReportedBy": ["The Guardian"]
-    },
-    {
-      "title": "Smart glasses to be banned in Parliament over security concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5xg1075nko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "A parliamentary spokesperson said the \"top priority\" was the safety or those working or visiting Parliament.",
       "alsoReportedBy": ["The Guardian"]
     },
     {
@@ -65,6 +65,15 @@
       "alsoReportedBy": []
     },
     {
+      "title": "Smart glasses to be banned in Parliament over security concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xg1075nko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "A parliamentary spokesperson said the \"top priority\" was the safety or those working or visiting Parliament.",
+      "alsoReportedBy": ["The Guardian"]
+    },
+    {
       "title": "Rubio warns Ukraine war risks spreading into other countries",
       "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -83,21 +92,30 @@
       "alsoReportedBy": []
     },
     {
-      "title": "‘Not a lot of people know that’: the best Michael Caine impressions, from Steve Coogan to Tom Hanks to Justin Timberlake",
-      "url": "https://www.theguardian.com/film/2026/dec/02/best-michael-caine-impressions-steve-coogan-tom-hanks-justin-timberlake",
-      "source": "The Guardian",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Peter Sellers started it and soon everyone was having a crack – with Coogan and Rob Brydon even duelling over it. But who was Caine’s favourite performer of the impersonation that conquered the world? In all of history, very few people have been impersonated as widely as Michael Caine. This is for good reason: here was a man with a distinct accent, diction rivalled only in its uniqueness by Christopher Walken’s, and a catchphrase – spurious as it was – upon which countless performers could hang their hats. We’ll start with the foundational text, the impersonations that spawned a legion of impersonations. During a 1972 episode of Parkinson, Peter Sellers slipped unprompted into his Michael Caine. His Caine was unaffected and matter of fact but he did love to quote from the Guinness Book of Records. “It takes a man in a tweed suit five and a half seconds to fall from the top of Big Ben to the ground,” he said, before adding: “Now there’s not many people know that.” Continue reading...",
+      "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+      "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
       "alsoReportedBy": []
     },
     {
-      "title": "Conservative US supreme court justices appear split over whether states can ban assault weapons – US politics live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
+      "title": "California sues Kalshi, accusing it of running ‘illegal sports gambling’ operation",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/california-sues-kalshi-gambling",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Case centers around a challenge to state and local laws banning semiautomatic weapons such as AR-15-style rifles What do you think of Democrats choosing Chuck Schumer as Senate majority leader? Sign up for the Breaking News US email Howard Lutnick, the US commerce secretary, has agreed to sit before lawmakers on the Senate banking committee, after he pulled out of an appearance before the panel set for 10 December. A White House officialsaid that Lutnick “will agree to a rescheduled hearing” . Continue reading...",
+      "summary": "State condemns controversial prediction market and accuses it of placing ‘a casino inside consumers’ pockets’ The state of California filed a lawsuit against Kalshi on Wednesday alleging the prediction market platform has illegally facilitated sports gambling and prevented the state from regulating gambling. It’s the latest test of how Kalshi and other prediction market platforms will defend and distinguish its “event contracts” – which are regulated as financial contracts – from traditional gambling and betting. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "US judge signs off on settlement of up to $35m for Epstein survivors",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/epstein-survivor-settlement",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Lawsuit against Jeffrey Epstein’s personal lawyer and accountant alleges they were ‘personally essential’ to his enterprise’s success A US judge has signed off on a financial settlement between survivors of Jeffrey Epstein and his accountant and attorney which could run to as much as $35m. The civil lawsuit was brought against Darren Indyke and Richard D Kahn, who for years served as Epstein’s personal lawyer and accountant, respectively. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -119,24 +137,6 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Union leaders urge business secretary to scrap strict strike ballot requirements",
-      "url": "https://www.theguardian.com/politics/2026/dec/02/union-leaders-urge-business-secretary-to-scrap-strict-strike-ballot-requirements",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Exclusive: Heads of Unison and Unite fear 50% turnout rule could prevent industrial action over potential 2027 pay cut Trade union leaders are pushing the business secretary to scrap strict ballot rules that could prevent strikes over a potential pay cut next year. The general secretary of Unite, Sharon Graham, and her counterpart at Unison, Andrea Egan, urged Jonathan Reynolds to drop a rule that demands a 50% turnout in any ballot for unions to strike. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Bernie Sanders declares AI ‘national emergency’ in Senate speech",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Independent senator urges pause on advanced AI systems as the industry’s own leaders call for safeguards on development Bernie Sanders declared AI to be a “national emergency” on the floor of the US Senate on Wednesday amid mounting fears over the potential impact of the technology’s rapid development. The independent senator – one of the country’s most prominent progressive leaders – called for a pause on advanced AI systems as the industry’s own leaders call for safeguards on development. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
       "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
       "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
       "source": "Guardian World",
@@ -146,12 +146,12 @@
       "alsoReportedBy": []
     },
     {
-      "title": "EPA to hold paraquat roundtable with RFK Jr over Parkinson’s link concerns",
-      "url": "https://www.theguardian.com/environment/2026/dec/02/trump-epa-roundtable-rfk-jr-paraquat-herbicide-parkinsons-disease",
+      "title": "EU citizens to face lottery for UK youth mobility scheme visas",
+      "url": "https://www.theguardian.com/politics/2026/dec/02/eu-citizens-face-lottery-uk-youth-mobility-scheme-visas",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Agency says event aims to explore health concerns around the controversial herbicide widely used by farmers The US Environmental Protection Agency (EPA) is planning to hold its long-promised paraquat “roundtable” this week in a move the agency says is aimed at exploring health concerns around the controversial herbicide, which is widely used by farmers but has been scientifically linked to Parkinson’s disease. The event is to be held Thursday at 11am ET at EPA headquarters in Washington DC, according to invitations circulated by the agency to various individuals. The EPA itself has not publicly announced the event – despite pledging “radical transparency” – and did not respond to requests for details about the event. Continue reading...",
+      "summary": "Cap of 100,000 visas will be divided among member states by population and each country will run a ballot Visas for EU citizens coming to the UK under the youth mobility scheme will be decided by lottery, it has emerged. Under the agreement, struck by Andy Burnham in Brussels in November , the total cap of 100,000 visas will first be divided among member states according to population, and each country will then run a ballot to select candidates. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -164,31 +164,40 @@
       "alsoReportedBy": []
     },
     {
-      "title": "BBC to launch review of its coverage of Israel-Palestine conflict",
-      "url": "https://www.theguardian.com/media/2026/dec/02/bbc-announces-independent-review-israel-palestine-lebanon-conflict",
+      "title": "US Senate unanimously passes Epstein-related bill and sends it to Trump",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Corporation says ‘independent’ and ‘thorough’ scrutiny will be applied to its reporting on Israel, Gaza, West Bank and southern Lebanon The BBC board has announced an “independent, impartial, transparent, thorough and balanced” review of the broadcaster’s handling of the Israel-Palestine conflict, as the broadcaster continues to face claims of bias over its coverage. The review, which is the fourth in a series commissioned by the board, will examine content across BBC news and current affairs, as well as programming from the BBC World Service, on the conflict in Israel, Gaza, the occupied West Bank and southern Lebanon. Continue reading...",
+      "summary": "Epstein Files Transparency Act II would compel release of additional records and allow lawsuits against justice department US politics live – latest updates The Senate on Wednesday unanimously passed a bill intended to compel the justice department to release more files related to its investigation into the late sex offender Jeffrey Epstein , sending the legislation to Donald Trump ’s desk for his signature. Passage of the Epstein Files Transparency Act II comes one day after House members voted in favor of the bill and were hoping the Senate would take up the bill without any pushback, much like the first bill that was signed into law last year. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "Rosebank oilfield decision likely to be postponed until 2027",
-      "url": "https://www.theguardian.com/politics/2026/dec/02/rosebank-oilfield-decision-likely-postponed-2027",
+      "title": "Union leaders urge business secretary to scrap strict strike ballot requirements",
+      "url": "https://www.theguardian.com/politics/2026/dec/02/union-leaders-urge-business-secretary-to-scrap-strict-strike-ballot-requirements",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Energy secretary has not yet told regulators whether she wants to approve project that has split Labour party The energy secretary has not yet told regulators whether she wants to approve the Rosebank oilfield, the Guardian has learned, meaning the final decision will most likely be postponed until 2027. Government sources had said Miatta Fahnbulleh would announce the final decision before Christmas, after weeks of internal battles within the Labour party over whether to drill in the UK’s biggest undeveloped field. Continue reading...",
+      "summary": "Exclusive: Heads of Unison and Unite fear 50% turnout rule could prevent industrial action over potential 2027 pay cut Trade union leaders are pushing the business secretary to scrap strict ballot rules that could prevent strikes over a potential pay cut next year. The general secretary of Unite, Sharon Graham, and her counterpart at Unison, Andrea Egan, urged Jonathan Reynolds to drop a rule that demands a 50% turnout in any ballot for unions to strike. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security",
       "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "source": "Hacker News",
+      "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
-      "alsoReportedBy": ["Lobsters"]
+      "alsoReportedBy": ["Lobsters", "Hacker News"]
+    },
+    {
+      "title": "What to Make of the NSA Advisory",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "source": "Lobsters",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "",
+      "alsoReportedBy": []
     },
     {
       "title": "How Ramp builds with AI",
@@ -197,6 +206,15 @@
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "Ramp&#8217;s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "Hacker News",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "",
       "alsoReportedBy": []
     },
     {
@@ -209,8 +227,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "The end of freelance web development",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "url": "https://8e9f.github.io/amber_eye/",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -218,8 +236,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-      "url": "https://8e9f.github.io/amber_eye/",
+      "title": "Apple honors Warren Buffett on their homepage",
+      "url": "https://www.apple.com",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -245,26 +263,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "The Big List of Slop",
-      "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
-      "source": "Lobsters",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Subminute CI",
-      "url": "https://engineering.moab.com/posts/subminute-ci/",
-      "source": "Hacker News",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Zig gets improved float parser/formatter",
-      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",

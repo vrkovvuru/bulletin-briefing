@@ -1,6 +1,71 @@
 {
-  "generated": "2026-12-02T19:43:04.315446Z",
+  "generated": "2026-12-02T21:42:04.239367Z",
   "summaries": [
+    {
+      "summary": "California sues Kalshi for running an 'illegal sports gambling' operation, challenging its regulation as financial contracts.",
+      "significance": "The lawsuit challenges Kalshi's operations, potentially impacting the regulation and legality of prediction market platforms in facilitating sports gambling.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/california-sues-kalshi-gambling",
+      "points": [
+        "State alleges Kalshi's platform facilitates illegal sports gambling.",
+        "Lawsuit aims to prevent Kalshi from evading state gambling regulations.",
+        "Kalshi uses \"event contracts\" to distinguish itself from traditional gambling."
+      ]
+    },
+    {
+      "summary": "US judge approves up to $35m settlement for Jeffrey Epstein's survivors from his lawyer and accountant.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/epstein-survivor-settlement",
+      "points": [
+        "Settlement could total up to $35 million.",
+        "Lawsuit targets Darren Indyke, Epstein's lawyer, and Richard D Kahn, his accountant.",
+        "Judge's approval finalizes financial compensation for Epstein's survivors."
+      ]
+    },
+    {
+      "summary": "EU citizens seeking UK youth mobility scheme visas will face a lottery system.",
+      "url": "https://www.theguardian.com/politics/2026/dec/02/eu-citizens-face-lottery-uk-youth-mobility-scheme-visas",
+      "points": [
+        "100,000 visas cap divided by EU member states' population.",
+        "Andy Burnham struck the agreement in Brussels in November.",
+        "Each EU country will conduct its own ballot to select candidates."
+      ]
+    },
+    {
+      "summary": "US Senate unanimously passed a bill to compel the release of more Jeffrey Epstein investigation records and sent it to Trump.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii",
+      "points": [
+        "Bill allows lawsuits against the justice department over Epstein files.",
+        "House approved the bill the day before Senate's unanimous vote.",
+        "Legislation now awaits Donald Trump's signature for implementation."
+      ]
+    },
+    {
+      "summary": "NSA advises immediate transition to post-quantum cryptography due to vulnerabilities in current systems.",
+      "significance": "The NSA advisory urges immediate transition to post-quantum cryptography to protect against future quantum computing threats and recent cryptographic vulnerabilities.",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "points": [
+        "NSA recommends moving to ML-DSA and ML-KEM as soon as possible.",
+        "256-bit elliptic curves like P-256 and Curve25519 are considered broken or weaker than previously thought.",
+        "Organizations must prioritize transitioning to post-quantum cryptography to avoid exploitation by quantum computers."
+      ]
+    },
+    {
+      "summary": "A proposal suggests that Anthropic and OpenAI should release their internal AI models to the public for a period before using them for further development.",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "points": [
+        "Mr. Amodei proposes a waiting period of 60 to 90 days before an AI model can be used for developing a new one.",
+        "The amendment suggests models must be publicly deployed for at least 90 days before further use.",
+        "Concerns exist that advanced models might not be released due to risks of misuse and regulatory backlash."
+      ]
+    },
+    {
+      "summary": "WireGuard project addresses potential cryptographic security concerns due to AI advancements and plans for WireGuard v2.",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "points": [
+        "WireGuard offers a 256-bit pre-shared key option for enhanced security.",
+        "Project is exploring PQ key exchanges to counter AI-driven cryptographic threats.",
+        "Plans for WireGuard v2 are underway to incorporate new cryptographic primitives."
+      ]
+    },
     {
       "summary": "White House unveils tasteful Christmas decorations, while Trump Tower offers tacky, themed merchandise.",
       "url": "https://www.theguardian.com/us-news/2026/dec/02/at-trump-tower-theyre-making-christmas-cheap-again",
@@ -3682,72 +3747,6 @@
         "Aaronson likens complexity theory insights to van Leeuwenhoek's microscope and Galileo's telescope discoveries.",
         "The improvements in understanding mathematical truth are described as revealing a new continent of knowledge.",
         "The advancements are not just one-off solutions but a broader, previously unseen area of mathematical truth."
-      ]
-    },
-    {
-      "summary": "Colombian police rescued all hostages from a supermarket siege in Cartagena, killing one hostage-taker.",
-      "significance": "The rescue of all hostages and the end of the daylong siege in Cartagena signifies a successful operation by Colombian security forces, impacting local safety and tourism.",
-      "url": "https://www.theguardian.com/world/2026/nov/25/hostages-freed-colombia-security-forces-storm-cartagena-supermarket",
-      "points": [
-        "President Abelardo de la Espriella visited Cartagena to oversee the operation.",
-        "The siege lasted a day in the popular tourist city of Cartagena.",
-        "Police used special forces and stun grenades to end the standoff."
-      ]
-    },
-    {
-      "summary": "Palestinian journalist Mariam Dagga, killed in Gaza, posthumously wins Rory Peck prize for war coverage.",
-      "url": "https://www.theguardian.com/media/2026/nov/25/palestinian-journalist-killed-by-israel-in-gaza-wins-rory-peck-prize",
-      "points": [
-        "Mariam Dagga, 33, killed in Israeli strike in Gaza.",
-        "Award shared with AP colleagues Abdel Kareem Hana and Jehad Alshrafi.",
-        "Prize recognizes their coverage of human cost of war in Palestinian territory."
-      ]
-    },
-    {
-      "summary": "New York City\u2019s Macy\u2019s Thanksgiving Day parade postponed to Saturday due to forecasted high winds.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/25/macys-thanksgiving-day-parade-postponed-weather",
-      "points": [
-        "Parade originally scheduled for Thursday but moved to Saturday.",
-        "Forecast predicts winds of 12 to 25 mph and rain on Thursday.",
-        "Event features a march of large balloons through the city streets."
-      ]
-    },
-    {
-      "summary": "A shorter Lean 4 proof of the Riemann Hypothesis and Generalized Riemann Hypothesis for Dirichlet L-functions is available.",
-      "url": "https://github.com/lsernau/grh-lean",
-      "points": [
-        "Proof built on Mathlib, requires Lean v4.35.0 and Mathlib commit 56a00585.",
-        "Build time is one to two hours on 12 cores with 24 GB of memory.",
-        "Proof has only passed machine checks, not reviewed by mathematicians."
-      ]
-    },
-    {
-      "summary": "Little Free Bakeries, like the one in Austin run by Sarah Mason, offer pastries to foster community connections.",
-      "significance": "Little Free Bakeries foster community connections through shared pastries, as seen in Austin and Seattle initiatives.",
-      "url": "https://www.npr.org/2026/11/25/nx-s1-6005522/at-this-little-free-bakery-in-austin-neighbors-come-for-the-pastries-and-stay-for-community-connection",
-      "points": [
-        "Sarah Mason runs Little Free Bakery North Loop in Austin.",
-        "Lanne Rosebrook Stauffer founded the first Little Free Bakery in Seattle.",
-        "The Seattle bakery celebrated five years of weekly bakes."
-      ]
-    },
-    {
-      "summary": "A bushfire on Flinders Island, sparked by lightning, has grown to 13,000 hectares, threatening homes.",
-      "significance": "The growing bushfire on Flinders Island threatens homes and properties, following from initial lightning strikes.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/25/large-bushfire-threatens-homes-and-properties-on-remote-island-off-tasmania",
-      "points": [
-        "The fire, started by lightning, expanded to 13,000 hectares.",
-        "Smoke from the fire has been seen hundreds of kilometres south.",
-        "Tasmanian homes and properties in the southwest are at risk."
-      ]
-    },
-    {
-      "summary": "One Nation welcomes Senator Leah Blyth, marking the second defection from the Coalition to One Nation.",
-      "url": "https://www.theguardian.com/australia-news/live/2026/nov/26/labor-anthony-albanese-pauline-hanson-one-nation-angus-taylor-coalition-ntwnfb",
-      "points": [
-        "Pauline Hanson stated they are \"delighted\" to have Senator Blyth join One Nation.",
-        "Senator Blyth is the first One Nation Senator from South Australia.",
-        "The defection highlights disunity within the Liberal party under Angus Taylor's leadership."
       ]
     }
   ]
