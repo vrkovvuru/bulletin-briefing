@@ -1,6 +1,117 @@
 {
-  "generated": "2026-12-02T05:41:31.599856Z",
+  "generated": "2026-12-02T13:43:09.215032Z",
   "summaries": [
+    {
+      "summary": "Darts legend Bobby George is auctioning his amputated toe preserved in vodka for charity.",
+      "significance": "Darts legend Bobby George's auction of his amputated toe preserved in vodka raises funds for Macmillan Cancer Support.",
+      "url": "https://www.theguardian.com/sport/2026/dec/02/darts-legend-bobby-george-auctions-amputated-toe-preserved-in-vodka-for-charity",
+      "points": [
+        "George had his toe removed in 1999 due to a painful genetic deformity.",
+        "The 80-year-old darts player is selling the toe to support Macmillan Cancer Support.",
+        "The toe has been preserved in vodka and kept behind his home bar."
+      ]
+    },
+    {
+      "summary": "Lav Diaz's film explores Ferdinand Magellan's brutal and visionary expeditions through Gael García Bernal's portrayal.",
+      "url": "https://www.theguardian.com/film/2026/dec/02/magellan-review-gael-garcia-bernal-is-the-brutal-explorer-in-brilliant-and-austerely-beautiful-chronicle-of-cruelty",
+      "points": [
+        "Gael García Bernal stars as Ferdinand Magellan, the explorer who discovered the Strait of Magellan.",
+        "The film uses fixed camera positions to create a series of theatrical and disturbingly beautiful tableaux.",
+        "Diaz's work highlights the cruelty and visionary idealism behind Magellan's world-changing voyages."
+      ]
+    },
+    {
+      "summary": "Lawmaker accuses Nvidia CEO Jensen Huang of wilful blindness over chips diverted to China.",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
+      "points": [
+        "House members claim Huang failed to answer key questions about chip diversion.",
+        "Epstein Files Transparency Act II advanced in House, aims to release more Epstein records.",
+        "Bill co-sponsors, Rep. Thomas Massie and Rep. Ro Khanna, to hold press conference at US Capitol."
+      ]
+    },
+    {
+      "summary": "Rubio supports Poland's stance on shooting down Russian missiles over Ukraine, highlighting the growing risk of the conflict spreading.",
+      "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
+      "points": [
+        "Rubio acknowledges any country under attack has the right to defend itself.",
+        "Poland wants to shoot down Russian missiles flying towards NATO airspace over Ukraine.",
+        "The risk of the Ukraine war spreading to other countries has grown alarmingly."
+      ]
+    },
+    {
+      "summary": "Electricity disconnections in Australia have surged by 65%, costing the country over $200m annually due to rising power bills and cost-of-living pressures.",
+      "significance": "The surge in electricity disconnections highlights the significant financial strain on Australian households due to rising living costs, costing the country over $200m annually.",
+      "url": "https://www.theguardian.com/environment/2026/dec/03/electricity-disconnections-surge-australia-cost-of-living",
+      "points": [
+        "Governments, financial counsellors, and charities spent $114m supporting affected households.",
+        "Households incurred approximately $80m in costs due to disconnections.",
+        "Energy companies bore the lowest share of costs at $13m despite controlling disconnection decisions."
+      ]
+    },
+    {
+      "summary": "UK announces sanctions against Russia\u2019s Rassvet satellite system, aiming to disrupt military communications and drone operations.",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
+      "points": [
+        "UK becomes first NATO country to sanction Russia\u2019s Rassvet satellite system.",
+        "Sanctions target five companies developing Rassvet, aimed at enhancing Russian military communications.",
+        "Rassvet could improve Russia\u2019s drone operations by making them harder to jam and enhancing real-time intelligence sharing."
+      ]
+    },
+    {
+      "summary": "The UK's universal credit online platform is operational again after a six-day AI-enabled hack, but other services remain offline.",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack",
+      "points": [
+        "Universal credit platform restored six days post-hack.",
+        "AI-enabled cyber-attack affected millions of vulnerable users.",
+        "Pensions and personal independence payments services still offline."
+      ]
+    },
+    {
+      "summary": "Google DeepMind's CellGemma model accelerates cancer therapy discovery by predicting cell reactions to medicines virtually.",
+      "significance": "CellGemma accelerates cancer therapy discovery by enabling virtual testing of treatment strategies, making large-scale biological research more accessible and efficient.",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "points": [
+        "CellGemma uses 20,000 dedicated tokens for human genes, preserving gene identity and compressing data.",
+        "The model represents cells as \"cell sentences\" and pairs them with biological context for drug prediction.",
+        "CellGemma outperformed benchmarks, beating the population average in all 32 evaluations."
+      ]
+    },
+    {
+      "summary": "Redacting sensitive data from WebP images can lead to data leakage due to compression artifacts.",
+      "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "points": [
+        "WebP compression spreads redacted information across the image, unlike JPEG's 8x8 pixel block containment.",
+        "Example shows deterministic changes in pixel artifacts around redacted areas in WebP images.",
+        "Advised to avoid using lossy WebP for images that require redaction to prevent data leakage."
+      ]
+    },
+    {
+      "summary": "TinyGo 0.45.0 release includes over 560 commits, new hardware support, and significant improvements in the compiler and runtime.",
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "points": [
+        "TinyGo now requires Go 1.26 or newer.",
+        "Reflect package enhanced with new functions for building types at runtime.",
+        "Initial support for ESP32-P4 added, along with improvements for existing hardware."
+      ]
+    },
+    {
+      "summary": "Tecolot is a new native macOS terminal with advanced features like CoreText, Metal rendering, and customizable profiles.",
+      "url": "https://tecolot.com/",
+      "points": [
+        "Supports CoreText layout and optional Metal drawing for advanced rendering.",
+        "Offers native macOS tabs, split panes, and rich terminal compatibility including Unicode and TrueColor.",
+        "Profiles allow customization of shells, fonts, themes, and window behavior, with support for importing iTerm2 color schemes."
+      ]
+    },
+    {
+      "summary": "David Ellison, son of Larry Ellison, took control of Warner Bros for $111 billion and is merging it into Paramount, altering Hollywood's landscape.",
+      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "points": [
+        "David Ellison acquired Warner Bros for $111 billion.",
+        "Ellison is merging Warner Bros into Paramount, a company he also owns.",
+        "Ellison's speech emphasizes business jargon over creative vision, raising concerns about the future of artistic integrity in Hollywood."
+      ]
+    },
     {
       "summary": "Martin Freeman discusses his involvement in the London season of Only Murders in the Building.",
       "significance": "The story highlights Martin Freeman's comedic role in Only Murders in London, showcasing his ability to turn height-related jokes into comedic gold.",
@@ -3634,117 +3745,6 @@
         "Mortgage allows borrowing up to six times the buyer's income.",
         "Brokers warn of risks if house prices fall, leading to negative equity.",
         "Launched on Wednesday, the deal requires only a 1% deposit."
-      ]
-    },
-    {
-      "summary": "Higher costs for food, travel, and household goods are leading Americans to alter their Thanksgiving plans.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/25/thanksgiving-food-costs-prices",
-      "points": [
-        "Many are choosing smaller gatherings due to increased expenses.",
-        "Some are swapping expensive ingredients for cheaper alternatives.",
-        "Higher prices for air travel and gasoline are prompting reconsideration of travel plans."
-      ]
-    },
-    {
-      "summary": "A Florida biologist snorkels in a Home Depot retention pond and discovers a diverse ecosystem, capturing it on video.",
-      "url": "https://www.vox.com/down-to-earth/511999/home-depot-retention-pond-snorkel-joseph-ricketts",
-      "points": [
-        "Joseph Ricketts, a crocodile and alligator research biologist, filmed the underwater life.",
-        "The video garnered over 2 million views, showcasing unexpected biodiversity.",
-        "Ricketts found non-native species like tadpole shrimp, highlighting urban ecology."
-      ]
-    },
-    {
-      "summary": "Google released a series of research papers covering advancements in integer factorization, discrete logs, and other complex mathematical and computational theories.",
-      "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
-      "points": [
-        "Papers detail an exact polynomial-time algorithm for 1/5-approximate Nash equilibria in bimatrix games.",
-        "Research includes unconditional deterministic subexponential integer factoring techniques.",
-        "One paper breaks the square-root barrier for the log-rank conjecture."
-      ]
-    },
-    {
-      "summary": "Two men were charged with attempting to steal cufflinks and a clock from the Prince and Princess of Wales' holiday home.",
-      "significance": "Two men charged with attempting to steal from a royal property highlight security vulnerabilities at estates used by the royal family.",
-      "url": "https://www.bbc.co.uk/news/articles/cx5y1987dyp6o?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Mirgen Doku, 34, and Arilen Ndoci, 32, charged with trespassing and intent to steal.",
-        "Incident occurred at Anmer Hall, on the Sandringham estate in Norfolk, on Monday.",
-        "Police used dogs, drones, and a helicopter to search the area and make arrests."
-      ]
-    },
-    {
-      "summary": "GTA VI features classical music curated by pianist Yuja Wang, leading to intense gameplay experiences.",
-      "url": "https://www.theguardian.com/music/2026/nov/25/grand-theft-auto-vi-yuja-wang-piano-mahler-sibelius-liszt",
-      "points": [
-        "Yuja Wang curates Symphony FM with 16 classical pieces in GTA VI.",
-        "Music includes works by Tchaikovsky, Sibelius, and Mahler.",
-        "Classical soundtrack influences gameplay, causing wild driving experiences."
-      ]
-    },
-    {
-      "summary": "Prime Minister discusses legislation for recent deals, study shows Reform UK supporters have the most misconceptions about migration.",
-      "url": "https://www.theguardian.com/politics/live/2026/nov/25/andy-burnham-kemi-badenoch-pmqs-energy-bills-tiktok-welfare-benefits-timms-reform-brexit-devolution-latest-news-updates",
-      "points": [
-        "Study by King\u2019s College University and YouGov reveals 57% of Reform UK supporters incorrectly believe net migration rose significantly.",
-        "Eight in ten Reform UK supporters wrongly think asylum seekers are prioritized for social housing.",
-        "Prime Minister mentions bringing forward legislation for three deals announced last week."
-      ]
-    },
-    {
-      "summary": "Windows' Loudness Equalization feature has been reverse-engineered and implemented in PipeWire, a Linux audio server.",
-      "significance": "This story matters because it brings Windows' Loudness Equalization feature to PipeWire, improving audio consistency across applications for Linux users.",
-      "url": "https://github.com/xoxorwr/pw-loudness-eq",
-      "points": [
-        "The implementation includes a PipeWire module and a DSP plugin for volume normalization.",
-        "Users can control the feature globally or per application through an optional GTK3 window.",
-        "The system uses a look-ahead limiter to prevent clipping, with a delay of 64 frames at 44.1/48 kHz."
-      ]
-    },
-    {
-      "summary": "Project update for a search engine with recent focus on bug fixes and technical improvements, considering a migration to C++.",
-      "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
-      "points": [
-        "SerpApi sponsored the project with $10k.",
-        "Project is experimenting with migrating index code from Java to C++ to potentially improve performance.",
-        "Search engine has seen increasing donations and API-key sales since summer."
-      ]
-    },
-    {
-      "summary": "Developer Armin Ronacher argues against Rust's mutex poisoning feature, citing issues with its implementation and handling.",
-      "url": "https://lucumr.pocoo.org/2026/11/25/poisoning/",
-      "points": [
-        "Armin Ronacher claims poisoned locks are mishandled in the wild, leading to worse behavior.",
-        "Poisoning can cause a process to fail indefinitely, as seen in Rust's history.",
-        "Standard I/O and libraries like Tokio ignore poisoning, suggesting it's not widely handled correctly."
-      ]
-    },
-    {
-      "summary": "A guide on using Bluetooth to connect old Java phones like the Sony Ericsson S500i to the internet.",
-      "url": "https://antcating.github.io/2026/11/23/getting-old-java-phones-online-again.html",
-      "points": [
-        "Uses a Raspberry Pi to create a Bluetooth NAP to share internet.",
-        "Requires setting up Bluetooth PAN on Linux with BlueZ and NetworkManager.",
-        "Opera Mini 4.5 can access modern HTTPS websites through Opera\u2019s proxy servers."
-      ]
-    },
-    {
-      "summary": "Actor Rory Culkin discusses his anxiety, fatherhood, and the unusual naming of his daughter Havoc Moon.",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/nov/25/rory-culkin-interview-anxiety-fatherhood-famous-brothers",
-      "points": [
-        "Culkin named his daughter Havoc Moon after seeing graffiti that said 'Havoc'.",
-        "He enjoys being in Hollywood more than his famous brothers.",
-        "Culkin imagines his daughter will be a \"sweet, quiet girl\" who plays a harp."
-      ]
-    },
-    {
-      "summary": "Pulitzer-winning composer Caroline Shaw discusses her diverse collaborations and in-demand status in the music industry.",
-      "significance": "Caroline Shaw's versatility and acclaim across classical and pop music highlight her significant impact and desirability as a collaborator.",
-      "url": "https://www.theguardian.com/music/2026/nov/25/working-with-kanye-west-talk-about-intractable-egos-caroline-shaw-the-pulitzer-winning-composer-everyone-wants-to-work-with",
-      "points": [
-        "Shaw won the youngest Pulitzer prize for music for her work \"Partita for 8 Voices\" thirteen years ago.",
-        "She has worked with classical artists like Anne Sofie von Otter and pop stars such as Phoebe Bridges.",
-        "Currently performing at the Jahrhunderthalle, an arts venue in Bochum, Germany, formerly an industrial site."
       ]
     }
   ]
