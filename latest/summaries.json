@@ -1,6 +1,61 @@
 {
-  "generated": "2026-12-02T01:43:03.276397Z",
+  "generated": "2026-12-02T03:41:51.763171Z",
   "summaries": [
+    {
+      "summary": "Lanlan Yang admits to drunk driving that led to a crash in Sydney, injuring Kyle Sandilands' driver.",
+      "significance": "Yang's guilty plea for dangerous driving changes legal proceedings, leading to the withdrawal of remaining charges in the high-profile Sydney crash.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/02/lanlan-yang-high-profile-sydney-chinese-heiress-pleads-guilty-dangerous-driving-rolls-royce-crash-ntwnfb",
+      "points": [
+        "Yang crashed her $1.5m Rolls Royce into a Mercedes at 3:30am on July 26, 2025.",
+        "The crash occurred in Sydney\u2019s eastern suburbs, injuring George Plassaras.",
+        "Police withdrew remaining charges after Yang pleaded guilty to dangerous driving causing serious injury."
+      ]
+    },
+    {
+      "summary": "Australia faces its first summer heatwave with all mainland states expecting temperatures over 40C.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/02/heatwave-australia-temperatures-40c-100f-warning",
+      "points": [
+        "Temperatures in New South Wales and adjacent inland areas forecast to spike into the 40s.",
+        "Heatwave expected to peak on Thursday and Friday.",
+        "Paramedics advise people to stay indoors to avoid extreme heat."
+      ]
+    },
+    {
+      "summary": "Israeli airstrike devastates Nasser hospital in southern Gaza during a ceasefire.",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/02/the-hospital-bombed-in-a-ceasefire-podcast",
+      "points": [
+        "Surgeon Goher Rahbour, volunteering from UK, was awake at hospital during attack on 12 November.",
+        "General director Ahmed al-Fara also discusses the devastating impact of the airstrike."
+      ]
+    },
+    {
+      "summary": "Warren Buffett, the billionaire investor, shared his business wisdom through annual letters to Berkshire Hathaway shareholders.",
+      "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-business-letters-advice",
+      "points": [
+        "Buffett transformed Berkshire from a $25m textile business to a $1.2tn conglomerate.",
+        "He advises against large purchases without demonstrated consistent earning power.",
+        "Buffett prefers simple businesses and management in place, avoiding complex technologies."
+      ]
+    },
+    {
+      "summary": "Author criticizes the overhyped reporting of obscure AI-discovered vulnerabilities, arguing it causes unnecessary alarm and fatigue among cybersecurity defenders.",
+      "significance": "The story highlights the need for restraint in reporting impractical vulnerabilities to prevent desensitization and fatigue among defenders, ensuring rapid response for truly critical bugs.",
+      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+      "points": [
+        "Author identifies log4shell, react2shell, and wp2shell as truly internet-breaking bugs due to their ease of exploitation and mass impact.",
+        "java4shell, discovered in September 22nd, is an example of a vulnerability that did not warrant mass panic due to its limited impact.",
+        "The author calls for responsible vulnerability marketing, emphasizing the need to prioritize bugs based on their mass exploitation risk and ease of exploitation."
+      ]
+    },
+    {
+      "summary": "Heretic is a tool maintained by a community for modifying language models without training, focusing on censorship removal and behavior steering.",
+      "url": "https://github.com/Vinay-Umrethe/heretic",
+      "points": [
+        "Heretic benchmarks system hardware to determine optimal batch size.",
+        "Models modified by Heretic can be benchmarked using standard metrics like MMLU and GSM8K.",
+        "Users can upload processed models to Hugging Face with optional reproducibility information."
+      ]
+    },
     {
       "summary": "Renowned British actor Michael Caine, known for films like \"Alfie\" and \"The Dark Knight,\" has died at 93.",
       "significance": "The death of Michael Caine, a British cultural icon and acclaimed actor, affects fans and impacts the film industry he significantly contributed to.",
@@ -3690,62 +3745,6 @@
         "Taiwan\u2019s Taiex plunged as much as 7.9 percent in morning trading.",
         "Japan\u2019s Tokyo Electron and Advantest dropped 13.5 percent and 14.5 percent, respectively.",
         "South Korea\u2019s Samsung Electronics and SK Hynix fell 9.1 percent and 9.9 percent, respectively."
-      ]
-    },
-    {
-      "summary": "Pakistani astronaut Muhammad Zeeshan Ali launches into space on a Chinese rocket to the Tiangong space station.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/pakistani-astronaut-launches-into-space-aboard-chinese-rocket?traffic_source=rss",
-      "points": [
-        "Muhammad Zeeshan Ali will conduct scientific projects in biotechnology and materials science.",
-        "Ali's mission is under an agreement between China and Pakistan.",
-        "The astronaut is heading to the Tiangong space station aboard a Chinese rocket."
-      ]
-    },
-    {
-      "summary": "Salvadorian immigrant Kilmar Ábrego García, central to a deportation dispute, voluntarily left the US for Spain.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/24/kilmar-abrego-garcia-leaves-us",
-      "points": [
-        "García was deported to El Salvador in March 2025 by the Trump administration.",
-        "He returned to the US after a supreme court ruling overturned his deportation.",
-        "García was previously held in Cecot, a well-known anti-terrorism mega-prison."
-      ]
-    },
-    {
-      "summary": "Documents leaked to The Guardian reveal Russia's true scale of losses in Ukraine war.",
-      "significance": "The leak of documents revealing nearly 500,000 Russian losses in Ukraine since 2022 exposes the true scale of military casualties previously hidden by Russia.",
-      "url": "https://www.theguardian.com/news/audio/2026/nov/25/the-russian-armys-secret-death-toll-podcast",
-      "points": [
-        "Hackers accessed 11m death certificates from Russia\u2019s main statistics database.",
-        "Nearly 500,000 Russian losses in Ukraine since 2022 were uncovered.",
-        "1,000 Russian soldiers took their own lives, equivalent to a whole regiment."
-      ]
-    },
-    {
-      "summary": "Al Gore, former VP and former journalist, is buying the Carthage Courier, a local newspaper in Tennessee.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/24/al-gore-newspaper-tennessee",
-      "points": [
-        "Al Gore will acquire the Carthage Courier, operated by the Lake family for 50 years.",
-        "The Carthage Courier serves Smith county, home to about 20,000 residents.",
-        "The newspaper is located approximately 55 miles east of Nashville."
-      ]
-    },
-    {
-      "summary": "Rescue crews search for six people after a small plane crashed off the Mississippi coast.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/24/mississippi-plane-crash",
-      "points": [
-        "US Coast Guard found the cabin, three life jackets, and a life raft.",
-        "The incident occurred on Tuesday afternoon.",
-        "The plane's cabin was seen floating on the water."
-      ]
-    },
-    {
-      "summary": "PenGPT is a generative transformer model that can write and sketch based on text inputs, demonstrating the ability to mimic handwriting and create drawings.",
-      "significance": "PenGPT demonstrates a transformer model's capability to generate handwriting and sketches from text, showcasing advancements in generative AI for fine motor tasks.",
-      "url": "https://greydanus.github.io/2026/11/12/pengpt/",
-      "points": [
-        "The model consists of two versions: a 6M-parameter model for handwriting and a 54M-parameter model for drawing.",
-        "It was trained on 495,590 words by 1,255 writers and 477,670 sketches from ten public datasets.",
-        "The handwriting model can mimic new handwriting styles after seeing only a few words from an unseen writer."
       ]
     }
   ]
