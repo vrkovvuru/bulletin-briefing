@@ -1,6 +1,91 @@
 {
-  "generated": "2026-12-01T23:41:42.600912Z",
+  "generated": "2026-12-02T01:43:03.276397Z",
   "summaries": [
+    {
+      "summary": "Renowned British actor Michael Caine, known for films like \"Alfie\" and \"The Dark Knight,\" has died at 93.",
+      "significance": "The death of Michael Caine, a British cultural icon and acclaimed actor, affects fans and impacts the film industry he significantly contributed to.",
+      "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-alfie-get-carter-british-cinema-dies",
+      "points": [
+        "Caine died peacefully at home, surrounded by family.",
+        "His career spanned over 60 years, featuring in classics like \"Alfie\" and \"The Italian Job.\"",
+        "He was 93 years old at the time of his death."
+      ]
+    },
+    {
+      "summary": "Australian economic growth slowed to 0.3% in the September quarter due to higher interest rates and oil prices.",
+      "significance": "The story highlights Australians reducing spending due to higher interest rates and oil prices, leading to weaker-than-expected economic growth.",
+      "url": "https://www.theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending",
+      "points": [
+        "Real GDP growth of 0.3% in Q3 was weaker than economists' expectations.",
+        "Annual growth rate decreased from 2% in June to 1.9%.",
+        "Higher costs of importing equipment for datacentres impacted economic boost."
+      ]
+    },
+    {
+      "summary": "Major League Baseball faces a lockout as owners and players fail to reach an agreement on a salary cap.",
+      "url": "https://www.theguardian.com/sport/2026/dec/01/major-league-baseball-lockout",
+      "points": [
+        "Owners will lock out players at 11.59pm EST Tuesday, marking the 10th work stoppage in MLB history.",
+        "Negotiations ended 8.5 hours before the current collective bargaining agreement expired.",
+        "The lockout threatens the scheduled opening day on 24 March and possibly the entire 2027 season."
+      ]
+    },
+    {
+      "summary": "Report reveals 'homelessness tycoons' profiting from renting properties to councils for homeless accommodation.",
+      "url": "https://www.theguardian.com/society/2026/dec/02/homelessness-tycoons-making-millions-housing-crisis-england-report",
+      "points": [
+        "£768m spent by councils in 2025-26 on temporary accommodation through intermediary companies.",
+        "237 intermediary companies involved in the \"rent-to-rent\" market for housing the homeless.",
+        "Research highlights transformation of public funds into private wealth through this market."
+      ]
+    },
+    {
+      "summary": "Gamers helped researchers identify bacteria linked to inflammatory bowel disease through a mini-game in Borderlands 3.",
+      "significance": "The story identifies new bacterial links to inflammatory bowel disease through citizen science, highlighting the potential of video games in biomedical research.",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "points": [
+        "Researchers identified Alistipes and Pseudoruminococcus bacteria as linked to inflammatory bowel disease.",
+        "Over 20,000 Borderlands 3 players contributed to the study by playing a science-based minigame.",
+        "The study highlights the potential of video games as a tool for citizen science in biomedical research."
+      ]
+    },
+    {
+      "summary": "Biologist Michael Levin proposes the \"Platonic space hypothesis\" to explain emergent behavior in biological and artificial systems.",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "points": [
+        "Levin suggests behaviors and forms emerge from a nonphysical \"Platonic space.\"",
+        "His hypothesis has garnered both enthusiasm and skepticism from the scientific community.",
+        "Levin's experiments include creating \"anthrobots\" and altering the anatomy of planaria and salamanders."
+      ]
+    },
+    {
+      "summary": "Amazon released Ergo 1.1T-A55B, a new open-weights model leading in US benchmarks, surpassing Thinky.",
+      "significance": "Amazon's new model, Ergo 1.1T-A55B, challenges existing AI leaders in reasoning and efficiency, potentially shifting the landscape of open-weight models in the US.",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "points": [
+        "Ergo 1.1T-A55B uses 55B parameters per token and supports up to 1M tokens of context.",
+        "The model ranks just behind GPT-6.1 Terra in medium reasoning on the overall index.",
+        "AWS offers Ergo at $1 per million input tokens and $3 per million output tokens, with over 400 output tokens per second on Trainium3."
+      ]
+    },
+    {
+      "summary": "Datasette, an open-source project, introduces a new feature for importing large CSV files in its advent calendar series.",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "points": [
+        "Datasette 1.0a46 allows importing CSV or TSV files of any size via a browser upload tool.",
+        "The feature was demonstrated by importing 26,000 rows of iNaturalist observation data.",
+        "New UI features include faceting for data analysis and column selection/reordering."
+      ]
+    },
+    {
+      "summary": "Datasette 1.0a46 introduces large CSV imports and updates row pages to list incoming foreign key rows.",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "points": [
+        "New feature allows large CSV imports, showcased in an advent calendar video series.",
+        "Row pages now display incoming many-to-one foreign key rows, similar to the many-to-many feature.",
+        "Example of updated row page format on the legislators database page for Alexandria Ocasio-Cortez."
+      ]
+    },
     {
       "summary": "Attorneys for Tyrie Howse's family released a FaceTime audio of the aftermath, challenging police's account of the shooting.",
       "significance": "The release of the audio call challenges police officials' account of Tyrie Howse's shooting, potentially influencing the investigation and public perception of the incident.",
@@ -3661,89 +3746,6 @@
         "The model consists of two versions: a 6M-parameter model for handwriting and a 54M-parameter model for drawing.",
         "It was trained on 495,590 words by 1,255 writers and 477,670 sketches from ten public datasets.",
         "The handwriting model can mimic new handwriting styles after seeing only a few words from an unseen writer."
-      ]
-    },
-    {
-      "summary": "Armed men are holding about 20 people hostage in a supermarket in Cartagena, Colombia, after a failed robbery.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/gunmen-hold-dozens-hostage-in-colombia-supermarket?traffic_source=rss",
-      "points": [
-        "The gunmen are demanding nearly $2 million for the release of hostages.",
-        "The incident occurred in Cartagena, Colombia.",
-        "The hostage situation began after the gunmen failed in their robbery attempt."
-      ]
-    },
-    {
-      "summary": "Middle-aged women in England are least likely to quit smoking successfully, per a study.",
-      "significance": "The study highlights a specific demographic struggle in smoking cessation efforts, impacting public health strategies in England.",
-      "url": "https://www.theguardian.com/society/2026/nov/25/middle-aged-women-quit-smoking-england-study",
-      "points": [
-        "Only 18% of women aged 45 to 60 succeeded in quitting among nearly 8,000 participants.",
-        "About 6.75 million people smoke in England, with 14% being women aged 45-60.",
-        "Smoking remains the leading cause of preventable death and illness in the UK."
-      ]
-    },
-    {
-      "summary": "Trump held a pardon ceremony amid criticism of his second term actions.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/24/donald-trump-turkey-pardon",
-      "points": [
-        "Trump pardoned individuals involved in the January 6 Capitol riot.",
-        "Masked ICE agents were deployed, raising concerns.",
-        "Trump's focus on the White House East Wing renovation faced criticism."
-      ]
-    },
-    {
-      "summary": "Australia's inflation rate rose to 4.9%, intensifying the cost-of-living crisis.",
-      "url": "https://www.theguardian.com/business/2026/nov/25/inflation-rate-australia-october-figures",
-      "points": [
-        "Inflation jumped from 4.3% in September to 4.9%, nearly double the Reserve Bank's 2.5% target.",
-        "Fuel costs surged by 6.3% last month, contributing to the inflation increase.",
-        "Electricity prices increased by 25% compared to the previous year, further pressuring households."
-      ]
-    },
-    {
-      "summary": "A romhack of the original Pokemon game implements urban legends, including finding Mew under a truck.",
-      "url": "https://wheybags.com/blog/pokemon_childhood_version.html",
-      "points": [
-        "Requires players to trade for a Pokemon knowing CUT or battle a trainer to access Mew.",
-        "Creator provides a patching tool for users to modify their own legally obtained ROM.",
-        "Creator attempted the Mew under the truck legend as a child but was disappointed when it failed."
-      ]
-    },
-    {
-      "summary": "Huawei was found guilty of stealing trade secrets and bank fraud but acquitted of racketeering in a US trial.",
-      "significance": "The verdict affects Huawei's legal standing, confirming some misconduct but rejecting the most severe allegations of operating as a criminal enterprise.",
-      "url": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Huawei was convicted on 10 out of 12 counts including conspiracy to violate US sanctions.",
-        "The company was acquitted of the racketeering charge, which required finding Huawei acted like a criminal enterprise.",
-        "Sentencing is scheduled for September 2027, with plans for appeal expected."
-      ]
-    },
-    {
-      "summary": "Fort Hood shooting survivors denied request to witness Nidal Hasan's execution by firing squad.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/24/fort-hood-shooting-survivors-execution",
-      "points": [
-        "Military officials stated three survivors injured in 2009 attack are not direct victims.",
-        "Nidal Hasan shot 13 people dead and wounded over 30 at Texas army post.",
-        "Hasan was found guilty of murder and attempted murder for the 2009 attack."
-      ]
-    },
-    {
-      "summary": "Jury deliberates on verdict for former police officer accused of murdering two individuals with his service weapon.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/25/beau-lamarre-condon-trial-jury-considers-verdict-ntwnfb",
-      "points": [
-        "Former police officer Beau Lamarre-Condon faces charges for killings on February 19, 2024.",
-        "Trial lasted 10 weeks before 12 jurors began deliberation.",
-        "Accused of fatally shooting Jesse Baird and Luke Davies in Paddington."
-      ]
-    },
-    {
-      "summary": "Burnham signals potential broader ban on NDAs, marking a significant shift post-recent rape trials.",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/24/burnham-non-disclosure-agreements-staggered-age-consent",
-      "points": [
-        "PM advances NDA changes, allowing victims to speak freely starting January.",
-        "Burnham labels recent rape trials as a \"watershed moment\" for UK.",
-        "Promises consultation on staggered age of consent as part of broader crackdown."
       ]
     }
   ]
