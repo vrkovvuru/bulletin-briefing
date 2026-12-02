@@ -1,6 +1,72 @@
 {
-  "generated": "2026-12-02T13:43:09.215032Z",
+  "generated": "2026-12-02T15:42:29.729255Z",
   "summaries": [
+    {
+      "summary": "Netanyahu calls for protests against Eisenkot\u2019s coalition, which could include Arab-led parties.",
+      "significance": "Netanyahu's call for protests against Eisenkot's coalition highlights deep political divisions in Israel, potentially altering the country's political landscape and government formation.",
+      "url": "https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition?traffic_source=rss",
+      "points": [
+        "Netanyahu urges supporters to rally against a potential government backed by 19 seats from Arab-led parties.",
+        "Eisenkot accuses Netanyahu\u2019s Likud party of thwarting unity government negotiations.",
+        "Demonstrators protest outside the Knesset, opposing the inclusion of Arab-led parties in the coalition."
+      ]
+    },
+    {
+      "summary": "Despite a 1926 promise to abolish slavery, 50 million people worldwide still live in various forms of slavery.",
+      "url": "https://www.theguardian.com/global-development/2026/dec/02/50m-people-still-living-in-slavery-convention-100-years",
+      "points": [
+        "50 million people, or one in every 160 globally, suffer from modern slavery.",
+        "Practices include forced labour, debt bondage, forced marriage, and cyber-scam coercion.",
+        "In Cambodia and Myanmar, cyber-scam compounds trap hundreds of thousands under threat of violence."
+      ]
+    },
+    {
+      "summary": "An infant in Wisconsin died from congenital measles, the state\u2019s fourth measles-related death this year.",
+      "significance": "The story highlights the resurgence of measles in Wisconsin, leading to the first reported congenital measles fatality in decades, affecting infant health significantly.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/measles-death-wisconsin-baby",
+      "points": [
+        "Wisconsin is experiencing its largest measles outbreak in over 35 years.",
+        "This is the state\u2019s first reported congenital measles fatality in decades.",
+        "The deceased infant was a resident of Grant county."
+      ]
+    },
+    {
+      "summary": "A second person in Oregon tests positive for H5N1 bird flu, part of a growing outbreak in the region.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/bird-flu-h5n1-oregon-washington",
+      "points": [
+        "Second case involves a dairy worker exposed to sick cows.",
+        "It is the fifth case in Oregon and Washington's current outbreak.",
+        "Despite funding cuts, Oregon officials prioritize prevention, visiting farms directly."
+      ]
+    },
+    {
+      "summary": "GameMaker adopts Godot's AI policy to maintain human oversight in development while allowing AI for repetitive tasks.",
+      "significance": "GameMaker adopts Godot's AI policy to maintain human oversight in development, ensuring consistency and quality in game creation.",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "points": [
+        "GameMaker will not remove editors or replace them with chatbots.",
+        "Contributions over 15 lines of code will be individually assessed for stability and maintainability.",
+        "Developers must personally review and understand their AI-generated contributions."
+      ]
+    },
+    {
+      "summary": "Continuwuity v26.11.0 release introduces significant updates including new features, bug fixes, and performance improvements for the Matrix chat server.",
+      "url": "https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0",
+      "points": [
+        "Unauthenticated media fully removed, enhancing security.",
+        "Added support for QR code login, improving user experience.",
+        "Enhanced database performance and added support for custom DNS servers."
+      ]
+    },
+    {
+      "summary": "A computer science graduate outlines personal objections to Large Language Models (LLMs), focusing on ethical, environmental, and social impacts.",
+      "url": "https://eugenrochko.com/robots",
+      "points": [
+        "LLMs are trained on stolen creative works, leading to less open sharing and more paywalls.",
+        "LLMs consume excessive energy, contributing to climate change, and produce unreliable results.",
+        "LLMs shift economic and political power to a few billionaires, causing skill atrophy among users."
+      ]
+    },
     {
       "summary": "Darts legend Bobby George is auctioning his amputated toe preserved in vodka for charity.",
       "significance": "Darts legend Bobby George's auction of his amputated toe preserved in vodka raises funds for Macmillan Cancer Support.",
@@ -3679,72 +3745,6 @@
         "Record-breaking high tides hit California's west coast for a second day.",
         "Local officials prepared for potential flooding disrupting Thanksgiving travel.",
         "Intense winter rainstorms could amplify coastal flooding in worst-case scenarios."
-      ]
-    },
-    {
-      "summary": "Raheem Sterling, former England and Manchester City player, receives a suspended jail term for reckless driving and nitrous oxide possession.",
-      "url": "https://www.theguardian.com/news/audio/2026/nov/25/does-the-rise-and-fall-of-raheem-sterling-show-football-is-broken-the-latest",
-      "points": [
-        "Sterling given 12-month jail term, suspended for 18 months.",
-        "He was awarded an MBE in 2021 for his football achievements.",
-        "Case raises questions on protections for young professional players."
-      ]
-    },
-    {
-      "summary": "GitHub experienced degraded performance across multiple products, including Git Operations, Webhooks, API Requests, Issues, Pull Requests, Actions, Packages, and Pages.",
-      "significance": "This incident highlights ongoing reliability issues across multiple GitHub services, affecting developers and teams dependent on these tools.",
-      "url": "https://www.githubstatus.com/incidents/qn8mfv6q5hlx",
-      "points": [
-        "Degradation has been mitigated for most services, with ongoing monitoring.",
-        "Issues, Pull Requests, and Pages continue to experience degraded performance.",
-        "High database load is the suspected cause, with mitigation efforts underway."
-      ]
-    },
-    {
-      "summary": "Rust's next trait solver, aimed at improving performance and correctness, will be included in Rust 1.102.0.",
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-      "points": [
-        "The new trait solver aims to reduce soundness bugs in Rust's type system.",
-        "Work on the new solver began on July 24, 2015, shortly after Rust 1.0 was released.",
-        "The solver's performance was a major issue before its stabilization."
-      ]
-    },
-    {
-      "summary": "World experiences six consecutive days above 2C preindustrial temperature levels for the first time.",
-      "significance": "The streak indicates accelerating global heating, feeding scientific concerns over fossil fuel emissions' impacts.",
-      "url": "https://www.theguardian.com/environment/2026/nov/25/world-six-consecutive-days-2c-above-preindustrial-levels-first-time",
-      "points": [
-        "Daily global surface temperature reached 2.24C above baseline on Monday.",
-        "Streak is forecast to continue, marking a record hot period.",
-        "Scientists warn it indicates potential acceleration of global heating."
-      ]
-    },
-    {
-      "summary": "New York bans AI toys for five years to protect children from inappropriate interactions.",
-      "significance": "The ban affects parents and children in New York, aiming to protect them from potential risks associated with AI toys.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys",
-      "points": [
-        "Governor Kathy Hochul signed the legislation on Wednesday.",
-        "Ban covers toys like talking dolls and robots that converse online.",
-        "Hochul also imposed a one-year moratorium on AI datacenter construction."
-      ]
-    },
-    {
-      "summary": "China sent the first foreign astronaut, Muhammad Zeeshan Ali from Pakistan, to its Tiangong space station, marking a step in globalizing its space operations.",
-      "url": "https://www.theguardian.com/science/2026/nov/25/china-sends-first-pakistani-astronaut-into-space",
-      "points": [
-        "Muhammad Zeeshan Ali became the first Pakistani in orbit.",
-        "The event symbolizes China's effort to globalize its space activities.",
-        "This move comes as the US-led ISS nears the end of its operational life."
-      ]
-    },
-    {
-      "summary": "Nationwide launched a 1% deposit mortgage for first-time buyers, allowing borrowing up to six times income, raising concerns over negative equity.",
-      "url": "https://www.theguardian.com/money/2026/nov/25/nationwide-unveils-1-deposit-mortgage-deal-first-time-buyers-in-uk",
-      "points": [
-        "Mortgage allows borrowing up to six times the buyer's income.",
-        "Brokers warn of risks if house prices fall, leading to negative equity.",
-        "Launched on Wednesday, the deal requires only a 1% deposit."
       ]
     }
   ]
