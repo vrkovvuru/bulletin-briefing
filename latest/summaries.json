@@ -1,6 +1,53 @@
 {
-  "generated": "2026-12-02T21:42:04.239367Z",
+  "generated": "2026-12-02T23:41:36.123936Z",
   "summaries": [
+    {
+      "summary": "Parents of Nolan Wells and lawmakers demand federal investigation into his death, after a Mississippi grand jury declined to charge anyone.",
+      "significance": "The story matters as it highlights the persistent call for a federal investigation into Nolan Wells' death, supported by lawmakers and parents, following a grand jury's decision not to bring charges.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/nolan-wells-death-mississippi",
+      "points": [
+        "Nolan Wells was found dead in July on Horn Island, Mississippi.",
+        "Mississippi grand jury declined to charge anyone in September.",
+        "Elmore Wonsley, Nolan's father, held a press conference in Washington DC."
+      ]
+    },
+    {
+      "summary": "Flock Safety, a surveillance tech firm, lays off 350 employees amid public backlash over privacy concerns.",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/flock-job-cuts-surveillance-backlash",
+      "points": [
+        "Flock Safety lays off 350 employees, representing 28% of its workforce.",
+        "The company faced a year of intense public backlash over privacy infringement.",
+        "Flock had 1,500 employees before announcing voluntary buyouts in September."
+      ]
+    },
+    {
+      "summary": "Pennsylvania reports 1,771 measles cases, including nine deaths and 370 hospitalizations, in the worst US outbreak in decades.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/pennsylvania-measles-outbreak",
+      "points": [
+        "1,771 measles cases reported in Pennsylvania as of the latest update.",
+        "Nine measles-related deaths and 370 hospitalizations documented.",
+        "Outbreak spans 46 of Pennsylvania\u2019s 67 counties."
+      ]
+    },
+    {
+      "summary": "Independent testing found no toxic lead dust after the US army detonated 5 tons of lead azide in Iowa.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/iowa-lead-detonation-toxicity-testing",
+      "points": [
+        "University of Iowa researchers detected no increase in lead levels in air, water, or surfaces.",
+        "The detonation took place in south-eastern Iowa, involving 5 tons (4.54 metric tons) of lead azide.",
+        "Initial fears of a toxic plume spreading were not realized according to the first set of findings."
+      ]
+    },
+    {
+      "summary": "Implementation of 128-bit atomics in Cranelift for AArch64 backend to compile Rust standard library.",
+      "significance": "Implementing 128-bit atomics in Cranelift enables compilation of the Rust standard library on AArch64, enhancing compatibility and functionality.",
+      "url": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
+      "points": [
+        "Task involves implementing load, store, compare-and-swap, and read-modify-write operations.",
+        "ARMv9.3 LSE128 adds limited support for 128-bit atomics, but Cranelift uses less optimal fallbacks.",
+        "Sequential consistency is required for all atomic operations, influenced by WebAssembly's memory model."
+      ]
+    },
     {
       "summary": "California sues Kalshi for running an 'illegal sports gambling' operation, challenging its regulation as financial contracts.",
       "significance": "The lawsuit challenges Kalshi's operations, potentially impacting the regulation and legality of prediction market platforms in facilitating sports gambling.",
@@ -3702,51 +3749,6 @@
         "$14.47bn \"asset recycling\" plan announced by opposition leader Jess Wilson.",
         "Includes privatization of two sewage treatment plants in Melbourne.",
         "Sale of \"air rights\" between Richmond train station and Melbourne Cricket Ground."
-      ]
-    },
-    {
-      "summary": "An exploration of Gemini, a minimalist internet technology for text-only document sharing, emerging post-Covid.",
-      "url": "https://jmmv.dev/2026/11/entering-the-geminispace.html",
-      "points": [
-        "Gemini emerged barely a month after the Covid-19 lockdown.",
-        "Gemini is a text-only internet technology, contrasting with the web's evolution into an app platform.",
-        "The native format, Gemtext, is a simplified version of Markdown, supporting limited markup."
-      ]
-    },
-    {
-      "summary": "ISIL is blamed for suicide attacks in Syria that killed two security forces members and injured five others.",
-      "significance": "ISIL's alleged involvement in multiple suicide attacks highlights ongoing violence in Syria.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/26/isil-blamed-for-multiple-suicide-attacks-in-syria?traffic_source=rss",
-      "points": [
-        "Two security forces members killed in Hasakah.",
-        "Five others injured in the attack.",
-        "Authorities accuse ISIL of sending four attackers."
-      ]
-    },
-    {
-      "summary": "UN tribunal questions evidence for sacking Palestinian staff based on Israeli allegations, impacting Gaza aid.",
-      "url": "https://www.theguardian.com/world/2026/nov/25/un-sacked-palestinian-staff-on-back-of-unproven-israel-allegations",
-      "points": [
-        "UN Relief and Works Agency sacked staff over alleged involvement in October 2023 Hamas attacks.",
-        "Decision damaged humanitarian operations in Gaza, according to the judgment."
-      ]
-    },
-    {
-      "summary": "Hacker News users discuss various issues with the site's pagination, text post visibility, and AI-generated content.",
-      "url": "https://news.ycombinator.com/item?id=50649864",
-      "points": [
-        "Pagination issue causes duplicate posts when hiding entries on pages beyond the first.",
-        "Text posts (\"Ask HN\") visibility decreased due to a decline in submissions without URLs.",
-        "Show HNs are often flagged and marked as dead due to AI-generated text detection."
-      ]
-    },
-    {
-      "summary": "Scott Aaronson compares recent advancements in complexity theory to early microscope and telescope discoveries.",
-      "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
-      "points": [
-        "Aaronson likens complexity theory insights to van Leeuwenhoek's microscope and Galileo's telescope discoveries.",
-        "The improvements in understanding mathematical truth are described as revealing a new continent of knowledge.",
-        "The advancements are not just one-off solutions but a broader, previously unseen area of mathematical truth."
       ]
     }
   ]
