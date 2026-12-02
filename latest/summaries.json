@@ -1,6 +1,99 @@
 {
-  "generated": "2026-12-02T17:42:00.259815Z",
+  "generated": "2026-12-02T19:43:04.315446Z",
   "summaries": [
+    {
+      "summary": "White House unveils tasteful Christmas decorations, while Trump Tower offers tacky, themed merchandise.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/at-trump-tower-theyre-making-christmas-cheap-again",
+      "points": [
+        "White House decorations include 18ft tree topped with a golden eagle.",
+        "143 volunteers helped design the White House's patriotic-themed decor.",
+        "Trump Tower sells a rubber chicken hybrid toy featuring the president."
+      ]
+    },
+    {
+      "summary": "Michael Caine's distinct accent and catchphrases have inspired numerous impersonations by celebrities.",
+      "significance": "The article highlights the widespread influence and memorability of Michael Caine's unique accent and style, as evidenced by numerous impersonations by famous actors.",
+      "url": "https://www.theguardian.com/film/2026/dec/02/best-michael-caine-impressions-steve-coogan-tom-hanks-justin-timberlake",
+      "points": [
+        "Peter Sellers began impersonating Caine in a 1972 Parkinson episode.",
+        "Steve Coogan and Rob Brydon have competed in performing Caine impersonations.",
+        "Caine's impersonators often highlight his unique accent and catchphrases."
+      ]
+    },
+    {
+      "summary": "Union leaders urge the business secretary to remove strict strike ballot requirements that could hinder potential industrial action over a 2027 pay cut.",
+      "significance": "Strict strike ballot requirements could prevent union industrial action over potential pay cuts, affecting workers' ability to protest.",
+      "url": "https://www.theguardian.com/politics/2026/dec/02/union-leaders-urge-business-secretary-to-scrap-strict-strike-ballot-requirements",
+      "points": [
+        "Sharon Graham and Andrea Egan fear a 50% turnout rule could prevent strikes.",
+        "The push is in response to a potential pay cut for workers in 2027.",
+        "Union leaders are targeting business secretary Jonathan Reynolds for this change."
+      ]
+    },
+    {
+      "summary": "Bernie Sanders declared AI a \"national emergency\" in a Senate speech, calling for a pause on advanced AI systems.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
+      "points": [
+        "Sanders, a prominent progressive leader, made the declaration on Wednesday.",
+        "The call for a pause comes as industry leaders also advocate for AI safeguards.",
+        "The senator views the rapid development of AI technology with concern."
+      ]
+    },
+    {
+      "summary": "EPA plans a roundtable on paraquat, a Parkinson\u2019s-linked herbicide, without public announcement.",
+      "url": "https://www.theguardian.com/environment/2026/dec/02/trump-epa-roundtable-rfk-jr-paraquat-herbicide-parkinsons-disease",
+      "points": [
+        "Roundtable scheduled for Thursday at 11am ET at EPA headquarters in Washington DC.",
+        "Paraquat, linked to Parkinson\u2019s disease, is widely used by farmers.",
+        "EPA has not publicly announced the event despite promising \"radical transparency."
+      ]
+    },
+    {
+      "summary": "Decision on the Rosebank oilfield approval will likely be postponed until 2027.",
+      "url": "https://www.theguardian.com/politics/2026/dec/02/rosebank-oilfield-decision-likely-postponed-2027",
+      "points": [
+        "Energy secretary Miatta Fahnbulleh has not yet informed regulators of her decision.",
+        "The delay contradicts government sources who previously stated a decision before Christmas.",
+        "The project has caused significant division within the Labour party."
+      ]
+    },
+    {
+      "summary": "A freelance web developer is shutting down their business due to the impact of cheap LLM tokens on the industry.",
+      "significance": "The story highlights the transformative impact of LLMs on freelance web development, rendering traditional services unsustainable and necessitating career pivots.",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "points": [
+        "Freelance web development has become unsustainable due to the low cost of LLM tokens.",
+        "The developer now manages coding agents, which involves extensive code review to ensure accuracy.",
+        "Using LLMs, the developer has created a Japanese-French dictionary for macOS in a fraction of the usual time."
+      ]
+    },
+    {
+      "summary": "Amber Eye, a neural network engine for Slay the Spire, won 90 out of 100 games, showcasing advanced gameplay.",
+      "url": "https://8e9f.github.io/amber_eye/",
+      "points": [
+        "Amber Eye was trained on a desktop for a month, playing 13.8 million games.",
+        "It won 90 out of 100 games, including a streak of 19 wins.",
+        "The engine employs unique strategies, such as using Unceasing Top and looping with Reckless Charges."
+      ]
+    },
+    {
+      "summary": "Company Moab achieved subminute CI time for their ERP system despite a large codebase and increased test count.",
+      "url": "https://engineering.moab.com/posts/subminute-ci/",
+      "points": [
+        "Moab's CI time is under 1 minute, despite millions of lines of code and more tests.",
+        "Initial CI run on GitHub Actions timed out after 3 hours.",
+        "CI improvements include parallelism, caching, hardware optimization, and test elimination."
+      ]
+    },
+    {
+      "summary": "Zig programming language updates its float parser/formatter with a new implementation called fp, offering improved performance and compatibility.",
+      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "points": [
+        "New fp implementation is ~2x faster than ryu for formatting and 10-20% faster than eisel-lemire.",
+        "Supports arbitrary float types, including faster parsing for floats larger than f64.",
+        "Uses two backing engines: 64-bit for floats ≤ 64-bits and 128-bit for larger floats."
+      ]
+    },
     {
       "summary": "Russian drone attacks hit Kyiv, damaging the German embassy and causing multiple casualties.",
       "significance": "Russian attacks near German embassy in Kyiv escalate threat to Western diplomats in Ukraine.",
@@ -3655,99 +3748,6 @@
         "Pauline Hanson stated they are \"delighted\" to have Senator Blyth join One Nation.",
         "Senator Blyth is the first One Nation Senator from South Australia.",
         "The defection highlights disunity within the Liberal party under Angus Taylor's leadership."
-      ]
-    },
-    {
-      "summary": "Liberal senator Leah Blyth defects to One Nation, becoming the party\u2019s first upper-house member for South Australia.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/26/liberal-senator-leah-blyth-defection-to-one-nation-ntwnfb",
-      "points": [
-        "Blyth criticizes the Coalition for inability to oppose the Albanese government.",
-        "She labels One Nation as having 'bold ideas' to improve the country.",
-        "Blyth was previously a member of Angus Taylor\u2019s frontbench."
-      ]
-    },
-    {
-      "summary": "A man and his dog narrowly escaped being swept away by high tides in Oregon as authorities warn against beach visits.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/25/oregon-man-dog-escape-waves-king-tides",
-      "points": [
-        "Record-breaking king tides hit the US west coast this week.",
-        "Officials urged residents to avoid beaches due to dangerous conditions.",
-        "Viral footage from Cannon Beach, Oregon, shows the close call on Tuesday morning."
-      ]
-    },
-    {
-      "summary": "Ábrego García, symbol of Trump's deportation efforts, lands in Spain after voluntarily leaving the US.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/25/kilmar-abrego-garcia-spain",
-      "points": [
-        "Ábrego García previously deported to El Salvador due to an 'administrative error'.",
-        "He arrived in Madrid on Wednesday.",
-        "His case became a symbol of Trump's immigration crackdown."
-      ]
-    },
-    {
-      "summary": "Ubuntu is criticized for slow responses to severe security flaws, notably failing to patch recent critical vulnerabilities promptly.",
-      "significance": "Ubuntu's slow security response times affect user safety, as shown by the delayed fixes for critical vulnerabilities like NoisyTCP.",
-      "url": "https://www.openwall.com/lists/oss-security/2026/11/25/9",
-      "points": [
-        "Ubuntu took nine days to respond to NoisyTCP (CVE-2026-99288), leaving it unpatched.",
-        "Another remote TCP corruption (CVE-2026-98432) took multiple weeks for Ubuntu to fix.",
-        "Ubuntu uses an old kernel version (7.0.0-44) with backported patches, unlike Debian's recent longterm kernel."
-      ]
-    },
-    {
-      "summary": "Vanity Fair publishes a controversial 4,500-word piece about Taylor Swift, labelled as commentary but framed as deeply sourced reporting.",
-      "significance": "The article questions the substantive impact and new revelations of Vanity Fair\u2019s detailed exposé on Taylor Swift, suggesting it may not offer significant insights beyond known narratives.",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/25/vanity-fair-takedown-taylor-swift-expose-hot-air",
-      "points": [
-        "May Jeong, a Princeton journalism professor, wrote the piece titled \"The Mastermind.\"",
-        "The article, based on interviews with 100 sources, took a year to report.",
-        "Despite its length and sources, the piece's revelations were anticipated by those \"extremely online."
-      ]
-    },
-    {
-      "summary": "A TikTok video highlights Gen Z's struggle with antisocial behavior during Friendsgiving, showing a nearly deserted gathering.",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/nov/25/friendsgiving-gen-z",
-      "points": [
-        "Jackson Strike posted a video of a nearly empty Friendsgiving with a 6lb ham in the oven.",
-        "Over 1.5 million people liked the video, expressing disappointment in antisocial behavior.",
-        "Comments suggest frustration, with one user stating, \"Time to get new friends."
-      ]
-    },
-    {
-      "summary": "England's Greg Fisilau to make debut start in All Blacks rematch with five other changes.",
-      "url": "https://www.theguardian.com/sport/2026/nov/25/greg-fisilau-to-make-england-debut-start-in-blockbuster-all-blacks-rematch-rugby-union",
-      "points": [
-        "Greg Fisilau, 23, earns first start in England's jersey against New Zealand.",
-        "Steve Borthwick makes five changes to the team for the All Blacks game.",
-        "Freddie Steward, Tommy Freeman, Ellis Genge, and Luke Cowan-Dickie also start."
-      ]
-    },
-    {
-      "summary": "UK food inflation could reach 5% next year, according to the Bank of England.",
-      "significance": "The story matters as it indicates a significant expected rise in UK food inflation, affecting consumer budgets and economic planning.",
-      "url": "https://www.theguardian.com/business/2026/nov/25/uk-food-inflation-sharp-rise-next-year-mounting-cost-pressures-bank-of-england",
-      "points": [
-        "Deputy governor Clare Lombardelli stated food inflation is lower than expected.",
-        "Experts consider energy price cap increases and El Niño's potential impact.",
-        "Current food price inflation is below initial expectations and industry forecasts."
-      ]
-    },
-    {
-      "summary": "Minister Louise Haigh discussed energy costs, highlighting the potential for annual energy bills to exceed £2,000 in 2027.",
-      "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/nov/25/energy-bills-gas-prices-electricity-costs",
-      "points": [
-        "Ofgem may set the price cap at over £2,000 per quarter in 2027.",
-        "The recent £443 hike in the price cap was primarily due to gas prices.",
-        "Energy bills are predicted to be £2,166 on average for the first quarter of next year."
-      ]
-    },
-    {
-      "summary": "Treasury expresses concerns over spending levels in Alan Milburn\u2019s review on youth unemployment.",
-      "url": "https://www.theguardian.com/society/2026/nov/25/treasury-spending-concerns-proposed-support-youth-unemployment-milburn-review",
-      "points": [
-        "Chancellor John Healey wants the system to break even sooner.",
-        "Pressure exists to reduce the welfare bill more quickly.",
-        "Treasury unhappy with required spending under the proposals."
       ]
     }
   ]
