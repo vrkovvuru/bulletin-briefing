@@ -1,6 +1,65 @@
 {
-  "generated": "2026-12-02T15:42:29.729255Z",
+  "generated": "2026-12-02T17:42:00.259815Z",
   "summaries": [
+    {
+      "summary": "Russian drone attacks hit Kyiv, damaging the German embassy and causing multiple casualties.",
+      "significance": "Russian attacks near German embassy in Kyiv escalate threat to Western diplomats in Ukraine.",
+      "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+      "points": [
+        "Russian drones damaged the German embassy in Kyiv, following Moscow's call for western diplomats to leave.",
+        "At least eight people were killed and 34 injured in the wave of Russian attacks across Kyiv and its region.",
+        "Six people were killed in a separate strike on a bus station in Kharkiv."
+      ]
+    },
+    {
+      "summary": "Multi-buy deals from Coles and Woolworths often result in higher costs for shoppers compared to buying items individually on special.",
+      "significance": "The story reveals that multi-buy deals from Coles and Woolworths may not save shoppers money, potentially exploiting consumers by raising prices before offering discounts.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/how-coles-woolworths-multi-buy-special-deals-prices-can-leave-shoppers-worse-off",
+      "points": [
+        "Analysis shows supermarkets raise prices before multi-buy promotions, making items more expensive per unit.",
+        "Australian shoppers may spend more with multi-buy offers than buying groceries at earlier special prices.",
+        "Expert claims multi-buy deals give an 'illusion of saving' while potentially exploiting consumers."
+      ]
+    },
+    {
+      "summary": "Kemi Badenoch's purity test for Tory MPs faces opposition from party elders on issues like Brexit and climate change.",
+      "url": "https://www.theguardian.com/politics/2026/dec/02/kemi-badenoch-pmqs-tory-purity-test-andy-burnham",
+      "points": [
+        "Ken Clarke, Michael Heseltine, and John Major unlikely to support Badenoch's demands.",
+        "Proposal to extend the covenant to Tory peers met with potential non-compliance.",
+        "Horsham Tory association rejected former hard-right MP Simon Clarke despite his alignment with Badenoch's views."
+      ]
+    },
+    {
+      "summary": "Judges in England and Wales will legally have to warn juries about rape myths in sexual offence trials.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/02/rape-myths-new-bill-uk-judges-warn-juries",
+      "points": [
+        "Victims\u2019 commissioner for England and Wales supports the new plans.",
+        "The change follows the Russell Brand trial where jurors were misled by rape myths.",
+        "Jurors were told Brand's complainants \u201chad not resisted,\u201d highlighting the need for myth-busting."
+      ]
+    },
+    {
+      "summary": "The article discusses preparations for potential AI-driven disruptions and suggests practical steps for safeguarding digital identities.",
+      "significance": "The story matters as it highlights preventative measures for potential AI-driven disruptions, focusing on securing digital identities and using privacy-centric services.",
+      "url": "https://anil.recoil.org/notes/ai-prepping",
+      "points": [
+        "Advised to open a second bank account in the UK for potential cyber shutdowns.",
+        "Emphasizes securing primary digital identity, particularly email, to prevent control loss.",
+        "Recommends using privacy-centric email providers for better control and security."
+      ]
+    },
+    {
+      "summary": "The article explores the evolution and peculiarities of various computer keyboards throughout history.",
+      "url": "https://www.datagubbe.se/keycurcab/",
+      "points": [
+        "LSI ADM-3A keyboard featured H, J, K, L keys with arrows for cursor movement in vi text editor.",
+        "DEC LK201 helped popularize the inverted T arrow keys configuration.",
+        "IBM Model M keyboard, with RGB modifier keys and a trackball, resembles modern keyboard layouts.",
+        "Sinclair ZX80 had a cheap membrane keyboard with BASIC keyword shorthands for GOSUB, etc.",
+        "COMPIS, a Swedish school computer, had an odd keyboard with a brown and beige aesthetic."
+      ]
+    },
     {
       "summary": "Netanyahu calls for protests against Eisenkot\u2019s coalition, which could include Arab-led parties.",
       "significance": "Netanyahu's call for protests against Eisenkot's coalition highlights deep political divisions in Israel, potentially altering the country's political landscape and government formation.",
@@ -3689,62 +3748,6 @@
         "Chancellor John Healey wants the system to break even sooner.",
         "Pressure exists to reduce the welfare bill more quickly.",
         "Treasury unhappy with required spending under the proposals."
-      ]
-    },
-    {
-      "summary": "Kilmar Ábrego García arrives in Spain after leaving the US, while separate news covers tariffs and a controlled detonation in Iowa.",
-      "url": "https://www.theguardian.com/us-news/live/2026/nov/25/donald-trump-jensen-huang-nvidia-pardon-senate-hearing-iowa-abdul-el-sayed-latest-news-updates",
-      "points": [
-        "US trade representative Jamieson Greer says new tariffs won't affect the global economy immediately.",
-        "Controlled detonation scheduled at Iowa Army Ammunition Plant at 9am, residents within 20 miles advised to shelter in place.",
-        "ICE removed Kilmar Ábrego García's ankle monitor before his departure from the US to Spain."
-      ]
-    },
-    {
-      "summary": "1Password disclosed a security incident where an attacker accessed an employee's GitHub account and pushed malicious code to backend services.",
-      "significance": "This story matters as it highlights a significant security breach affecting 1Password users, leading to the exposure of non-secret customer data and source code, prompting enhanced security measures.",
-      "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
-      "points": [
-        "Attack occurred on November 19, 2026, affecting customer account identifiers, creation times, and last sign-in times.",
-        "Tokens in emailed links for invitations and account recovery were compromised, but 1Password lengthened codes from six digits to ten alphanumeric digits.",
-        "1Password rotated or revoked all internal credentials exposed and tightened GitHub, CI/CD, and endpoint controls."
-      ]
-    },
-    {
-      "summary": "Quantum computers won't instantly solve hard problems, and recent AI breakthroughs have proven significant algorithmic complexity lower bounds.",
-      "url": "https://scottaaronson.blog/?p=10379",
-      "points": [
-        "OpenAI and Anthropic claim to prove a lower bound matching the upper bound from October 6.",
-        "The AI was able to prove ω>2, a long-standing mystery in algorithms since the late 1960s.",
-        "AI has improved resolution into mathematical truth, akin to van Leeuwenhoek's microscope or Galileo's telescope."
-      ]
-    },
-    {
-      "summary": "An Instagram account called Life100 has gone viral, featuring the wisdom of two elderly women and addressing rude dinner table questions.",
-      "url": "https://www.theguardian.com/wellness/2026/nov/25/life100-viral-instagram-series-susan-thau-sondra-goldstein",
-      "points": [
-        "Life100 explores important life lessons and has gained significant online popularity.",
-        "The account highlights uncomfortable scenarios where grandmothers ask invasive questions.",
-        "Examples of rude questions include inquiries about the granddaughter's relationship status and plans for children."
-      ]
-    },
-    {
-      "summary": "Trump indicated he might pardon Nvidia CEO Jensen Huang if needed, after pressuring to reinstall him despite security concerns.",
-      "significance": "Trump's willingness to pardon Huang underscores the political influence on corporate leadership, particularly in tech with national security implications.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/25/trump-open-to-pardoning-jensen-huang-nvidia",
-      "points": [
-        "Trump stated pardoning Huang is an option but他认为不需要。",
-        "特朗普在周二接受《纽约邮报》采访时发表了上述言论。",
-        "特朗普向Nvidia董事会施压，重新任命黄仁勋为CEO，尽管有议员对国家安全表示担忧。"
-      ]
-    },
-    {
-      "summary": "California faces major flooding due to record-breaking tides, though most areas may avoid severe coastal flooding.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/25/california-flooding-high-tides",
-      "points": [
-        "Record-breaking high tides hit California's west coast for a second day.",
-        "Local officials prepared for potential flooding disrupting Thanksgiving travel.",
-        "Intense winter rainstorms could amplify coastal flooding in worst-case scenarios."
       ]
     }
   ]
