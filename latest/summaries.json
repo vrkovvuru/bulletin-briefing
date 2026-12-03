@@ -1,6 +1,81 @@
 {
-  "generated": "2026-12-03T17:42:46.346523Z",
+  "generated": "2026-12-03T19:42:21.193697Z",
   "summaries": [
+    {
+      "summary": "Hotels and homes are adopting systems that recover up to 60% of a shower's waste heat to reduce heating bills.",
+      "url": "https://www.theguardian.com/environment/2026/dec/03/how-shower-heat-recovery-belfast-switzerland",
+      "points": [
+        "Showersave's system uses a two-layer pipe to recover heat that would otherwise be lost.",
+        "The technology can be installed in various settings, including Belfast\u2019s Europa hotel.",
+        "Users can recoup up to 60% of the heat from shower water, lowering energy costs."
+      ]
+    },
+    {
+      "summary": "Former players believe Mauricio Pochettino can succeed at Manchester United if the squad adopts his methods.",
+      "significance": "Former players suggest Pochettino can succeed at Manchester United if the squad adopts his methods, despite current struggles.",
+      "url": "https://www.theguardian.com/football/2026/dec/03/mauricio-pochettino-personality-former-players-manchester-united",
+      "points": [
+        "Pochettino's teams previously transformed with his strict approach and emphasis on hard work.",
+        "Manchester United has suffered three consecutive Premier League defeats, conceding 10 goals.",
+        "United faces Coventry, who have a seven-point advantage in the relegation battle."
+      ]
+    },
+    {
+      "summary": "Energy sector chaos includes a top official's resignation and concerns over Britain's power system reliability.",
+      "significance": "The resignation highlights ongoing chaos and lack of transparency in Britain\u2019s energy sector, affecting ministers' credibility and public trust.",
+      "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/03/blackout-fears-bad-price-signals-and-a-resignation-too-much-chaos-in-energy-land",
+      "points": [
+        "Fintan Slye, earning £770,000 annually, resigned from his position at the National Energy System Operator.",
+        "Eversheds identified \"cultural and governance\" issues at the National Energy System Operator in October.",
+        "Concerns arise over the transparency of Britain\u2019s power system reliability and investment levels."
+      ]
+    },
+    {
+      "summary": "Nvidia CEO Jensen Huang faced accusations of compromising US national security during a Senate hearing.",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+      "points": [
+        "Lawmakers claim Huang lied and endangered US national security.",
+        "Huang resigned over extramarital affairs but was reinstated last week.",
+        "The scandal involves an alleged Chinese spy and two company employees."
+      ]
+    },
+    {
+      "summary": "Scotland plans to freeze higher tax thresholds and implement other tax increases to address a spending gap.",
+      "url": "https://www.theguardian.com/politics/2026/dec/03/scotland-budget-freeze-higher-tax-thresholds-private-jets-spending-gap",
+      "points": [
+        "Jenny Gilruth's budget aims to raise £1.4bn through taxes and job cuts.",
+        "Income tax thresholds for middle and higher earners will be frozen, raising £1.3bn.",
+        "Property investors face an additional 6% tax on their income."
+      ]
+    },
+    {
+      "summary": "Buckinghamshire New University lost its license to sponsor international students, affecting hundreds of students.",
+      "url": "https://www.theguardian.com/education/2026/dec/03/home-office-buckinghamshire-new-university-licence-international-students",
+      "points": [
+        "Home Office revoked the university\u2019s license on Thursday.",
+        "Affected students include nurses training for NHS work.",
+        "University claims the decision is \u2018unjustified\u2019."
+      ]
+    },
+    {
+      "summary": "OpenEuroLLM consortium releases Prelude 9B, an open-source language model trained on European supercomputer Leonardo.",
+      "significance": "Prelude 9B introduces a significant European open-source language model, offering extensive multilingual capabilities and resources for further research and development.",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "points": [
+        "Trained on 1,024 GPUs with approximately 10 trillion tokens across 35 languages.",
+        "Model includes pre-anneal and post-anneal checkpoints, training data, and code under Apache 2.0 license.",
+        "Not instruction-tuned, aligned, or safety-filtered, with a knowledge cutoff of end-2025."
+      ]
+    },
+    {
+      "summary": "Rex, a powerful terminal multiplexer, is now available to everyone without an invite or waitlist.",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "points": [
+        "Public testing began on 5 October, with invitations sent to nearly 140,000 early users.",
+        "Rex supports seamless connections to any server and feels native on macOS, with smooth animations and deep integrations.",
+        "The service is free, with no telemetry or tracking, allowing users to self-host and keep their work private."
+      ]
+    },
     {
       "summary": "Lawmakers from both parties criticize Nvidia CEO Jensen Huang over allegations of an affair with a Chinese spy and potential chip smuggling.",
       "significance": "Lawmakers from both parties criticize Nvidia CEO over security risks and compliance with US export controls regarding China.",
@@ -3678,80 +3753,6 @@
         "Satellite named Sputnik-S could be launched in 60 days.",
         "Western intelligence agencies assess the satellite's potential threat.",
         "Launch could disrupt global communications significantly."
-      ]
-    },
-    {
-      "summary": "Southern and central Australia face elevated bushfire risk this summer due to dry conditions and high fuel loads.",
-      "significance": "The story highlights increased bushfire and heatwave risks in southern and central Australia, affecting millions and requiring heightened preparedness.",
-      "url": "https://www.theguardian.com/environment/2026/nov/27/southern-and-central-australia-face-summer-of-heightened-bushfire-risk-and-heatwaves",
-      "points": [
-        "Most of Victoria, eastern Tasmania, and large parts of South Australia, Western Australia, New South Wales, and the Northern Territory are at risk.",
-        "High fuel loads, low soil moisture, and forecast hot and dry conditions are driving the risk.",
-        "The seasonal outlook was released by the Australian and New Zealand Council for Fire and Emergency Services (AFAC) on Friday."
-      ]
-    },
-    {
-      "summary": "Coalition supports Labor to pass a 20% gas reservation scheme for major Australian exporters.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/26/coalition-to-team-up-with-labor-to-pass-20-gas-reservation-scheme-for-australias-largest-exporters",
-      "points": [
-        "Scheme requires largest exporters to reserve up to 20% of gas for domestic use.",
-        "Coalition voted with Labor in Senate, overcoming Greens' push for 25% export tax.",
-        "Legislation passed in a late sitting on Thursday night."
-      ]
-    },
-    {
-      "summary": "Sydney's fire ant outbreak, partly due to ignored biosecurity advice, highlights flaws in Australia's quarantine system.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/27/sydney-fire-ants-outbreak-biosecurity-experts-ignored",
-      "points": [
-        "Farmers\u2019 Federation president criticizes biosecurity, noting failure to control illicit cigarettes.",
-        "Years-old biosecurity recommendations by watchdog were ignored by federal governments.",
-        "Experts warn quarantine system is slow, underfunded, and overly focused on agriculture."
-      ]
-    },
-    {
-      "summary": "Nottingham man jailed for 12 years for sexually assaulting his drugged partner.",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/26/nottingham-man-jailed-for-12-years-for-drugging-and-sexually-assaulting-partner",
-      "points": [
-        "Jailed for 12 years for multiple sexual assaults.",
-        "Victim was drugged with sleeping tablets provided by the attacker.",
-        "Attacker, in his 30s, admitted guilt at a June hearing."
-      ]
-    },
-    {
-      "summary": "UK net migration falls to its lowest level since 1997, excluding pandemic years, sparking debate on Labour's policies.",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/26/how-much-sharp-fall-uk-immigration-labour-policies",
-      "points": [
-        "Net migration to UK reaches lowest since 1997, excluding pandemic years.",
-        "Labour claims credit for reducing numbers, but external factors also played a role.",
-        "David Cameron's 2010 comment on 200,000 annual net immigration being \"too much\" is referenced."
-      ]
-    },
-    {
-      "summary": "A fuel tanker crash on Cairo's ring road sparked a massive fire, killing at least 31 and injuring 21.",
-      "url": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
-      "points": [
-        "At least 31 people were killed in the incident.",
-        "The fire injured at least 21 people.",
-        "Over two dozen cars and motorcycles were charred in the blaze."
-      ]
-    },
-    {
-      "summary": "FIFA confirms a cyber-attack exposed a limited set of personal and business data.",
-      "url": "https://www.theguardian.com/football/2026/nov/26/fifa-cyberattack-hack-personal-information",
-      "points": [
-        "FIFA condemns the unlawful acquisition and publication of personal data.",
-        "The attack is seen as a serious violation of privacy with significant consequences.",
-        "Heightened concern over digital vulnerabilities of leading organizations is noted."
-      ]
-    },
-    {
-      "summary": "A Chrome extension called YouTube Ad Punisher automatically reloads YouTube pages to skip ads.",
-      "significance": "The story matters as it introduces a tool that automates ad avoidance on YouTube, potentially impacting the platform's ad revenue model by encouraging page reloads over ad watching.",
-      "url": "https://github.com/antonpictures/youtube-punisher",
-      "points": [
-        "The extension reloads the page up to 3 times to avoid ads, preserving the playback position.",
-        "After 3 reloads, it switches to a helper tab for 4 seconds before returning to the video.",
-        "The extension logs ad details including advertiser, duration, and timestamp for user review."
       ]
     }
   ]
