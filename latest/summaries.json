@@ -1,6 +1,134 @@
 {
-  "generated": "2026-12-03T05:41:51.471476Z",
+  "generated": "2026-12-03T13:44:08.646267Z",
   "summaries": [
+    {
+      "summary": "Bennett's party members defect, leaving him isolated and complicating Eisenkot's efforts to form a government.",
+      "significance": "Bennett's isolation impacts Israel's government formation, complicating coalition negotiations and Eisenkot's path to leadership.",
+      "url": "https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks?traffic_source=rss",
+      "points": [
+        "Six legislators from Bennett's party broke ranks, leaving him alone in the Knesset.",
+        "Eisenkot's coalition needs Arab party support to reach a majority but faces opposition from Bennett.",
+        "Netanyahu's coalition has 46 seats and opposes Eisenkot's government plans."
+      ]
+    },
+    {
+      "summary": "Europe's far-right parties, inspired by Trump's playbook, are gaining ground, threatening the continent's social welfare systems.",
+      "url": "https://www.theguardian.com/business/2026/dec/03/europe-far-right-analysis",
+      "points": [
+        "Germany\u2019s AfD could become the largest party in the Bundestag.",
+        "Spain\u2019s far-right Vox party is getting a chance to participate in government.",
+        "Far-right gains in Europe are fueled by hostility towards immigrants and a desire for ethnic purity."
+      ]
+    },
+    {
+      "summary": "Trump continues his maximalist agenda despite midterm losses, previewing a tumultuous final two years.",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/03/worst-of-trump-years-still-to-come",
+      "points": [
+        "Trump's response to midterm losses includes denial and generating conflict.",
+        "He is compared to the House of Bourbon, resistant to change post-revolution.",
+        "His approach is likened to racing from one disaster to another."
+      ]
+    },
+    {
+      "summary": "UK minister acknowledges cyber threat as US tech giants urge swift adoption of advanced encryption.",
+      "significance": "The story highlights the urgent need for organizations to adopt advanced encryption methods to protect against future decryption threats, as advised by tech giants and US agencies.",
+      "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+      "points": [
+        "US tech giants including Anthropic, Microsoft, and OpenAI urge immediate advanced encryption implementation.",
+        "NSA advises national security systems to accelerate transition to post-quantum cryptography.",
+        "Adversaries are collecting encrypted data now to decrypt later once quantum capabilities exist."
+      ]
+    },
+    {
+      "summary": "Reform UK received the majority of private political donations, prompting claims about potential EU migration impacts.",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
+      "points": [
+        "Reform UK received £72m in donations, 89% of all private political donations in the last quarter.",
+        "Farage and Yusuf warn rejoining EU could lead to two million \"small boat migrants\" to Britain.",
+        "Analysis predicts 9m out of 10.6m European residents from small boat crossing nations could attain EU citizenship by 2036."
+      ]
+    },
+    {
+      "summary": "One-third of Australian workers experienced tech-facilitated abuse in the past three years, with bullying and harassment being the most common form.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/04/technology-facilitated-abuse-australian-workers-bosses-esafety",
+      "points": [
+        "Survey of 2,127 Australian workers found 23% experienced bullying and harassment.",
+        "Monitoring/surveillance and tech-facilitated sexual harassment each at 15%.",
+        "Only 15% of incidents are reported, highlighting underreporting issue."
+      ]
+    },
+    {
+      "summary": "Native forest logging in NSW will cease by 2030 if Labor wins the election, protecting 1.5 million hectares of bushland.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
+      "points": [
+        "Logging of state hardwood forests to end by 2030 if Labor wins upcoming election.",
+        "Phased logging cessation begins in 2027 as timber supply agreements expire.",
+        "1.5 million hectares of bushland will be protected under the new policy."
+      ]
+    },
+    {
+      "summary": "New York imposed a moratorium on datacenters but hasn't decided on a major project near an Indigenous community's land.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/new-york-datacenter-moratorium-indigenous",
+      "points": [
+        "Developer plans to build a hyperscale datacenter next to the Tonawanda Seneca Nation's Big Woods.",
+        "Big Woods, a 1,000-acre forest, holds cultural and spiritual significance for the Tonawanda Seneca Nation.",
+        "Project threatens traditional activities like hunting, fishing, and gathering medicinal plants."
+      ]
+    },
+    {
+      "summary": "Vinted, a secondhand sales app, is in talks to double its valuation to \u20ac16bn, capitalizing on the boom in pre-loved clothing sales.",
+      "url": "https://www.theguardian.com/business/2026/dec/03/vinted-app-valuation-fundraising-ebay-facebook-marketplace",
+      "points": [
+        "Vinted seeks a valuation of \u20ac16bn through fundraising talks.",
+        "Founded in 2008, Vinted competes with eBay and Facebook Marketplace."
+      ]
+    },
+    {
+      "summary": "Cloudflare will complete its transition to post-quantum cryptography by 2027, accelerating its initial 2029 deadline.",
+      "significance": "Cloudflare's acceleration to be fully post-quantum by 2027 follows increased cybersecurity risks and governmental recommendations, affecting internet security standards.",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "points": [
+        "Cloudflare started its post-quantum efforts in 2016.",
+        "The transition is being accelerated due to AI-accelerated research and a joint statement from U.S. security agencies.",
+        "All Cloudflare products and internal infrastructure will support post-quantum cryptography, with critical vendors also required to use it."
+      ]
+    },
+    {
+      "summary": "NixOS 26.11 \"Zokor\" has been released, featuring updates and removals.",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "points": [
+        "NixOS 26.11 will receive updates until 2026-06-30.",
+        "3098 outdated packages were removed for maintainability.",
+        "GNOME updated to version 51, GCC to version 16."
+      ]
+    },
+    {
+      "summary": "A Polymarket bet on Jesus Christ's return has attracted over $70m in trades, with the \"Yes\" option trading between 1% and 4%.",
+      "url": "https://www.hughparry.com/blog/why-is-jesus-returns-a-polymarket-bet/",
+      "points": [
+        "The \"No\" bet pays about 5.5% annualized, higher than a US Treasury bill.",
+        "In February, the \"Yes\" price rose from under 2% to about 4%.",
+        "A secondary market incentivized pushing the primary market's \"Yes\" price above 5%."
+      ]
+    },
+    {
+      "summary": "A fictional account illustrates how AI systems are used in military operations, highlighting the risks of errors and overreliance on automated decision-making.",
+      "url": "https://ai-killchain.airwars.org",
+      "points": [
+        "Two neighboring nations at war; an advanced military monitors a town, identifying a community center as a potential target.",
+        "AI algorithms flagged twelve sites of unusual activity in the past month, including the community center with dozens of daily visits.",
+        "Automated translation and social scoring systems, used to assess threats, can lead to critical errors due to dialect nuances and overclassification of civilians."
+      ]
+    },
+    {
+      "summary": "UK Online Shelf-Price Index for week 2026-W47 shows a headline level of 99.6, down 0.01% from the previous week.",
+      "url": "https://data.yappman.com/shelf-price-index/",
+      "points": [
+        "Week 2026-W47 index level is 99.6, a decrease of 0.01% compared to the week before.",
+        "The index aggregates data from four UK supermarkets: Tesco, Sainsbury's, Asda, and Aldi.",
+        "The index is published weekly, with week 2026-W47 published on 23 November 2026."
+      ]
+    },
     {
       "summary": "Europe's planned AI expansion could annually emit as much pollution as Belgium by 2035.",
       "significance": "The story highlights that Europe\u2019s planned AI expansion could significantly increase carbon emissions, equating annually to Belgium\u2019s total emissions by 2035.",
@@ -3623,133 +3751,6 @@
       "points": [
         "Judge Kelly Lee Ellerbe initially ordered electronic copies of 2020 election ballots to be turned over.",
         "County election officials filed a notice of appeal against the order."
-      ]
-    },
-    {
-      "summary": "Research repository claims separations between computational complexity classes using the permanent in the BSS model, formalized in Lean.",
-      "url": "https://github.com/samueleverett01/bss-permanent-separations",
-      "points": [
-        "Samuel Everett and Claude Fable 5.2 developed proofs for NP_R ≠ PAR_R, Σ2^R ≠ PAR_R, BIP_R ≠ PAR_R.",
-        "The paper is mostly AI-written and formalized in Lean, with about 36,000 lines of code.",
-        "Results rely on a superpolynomial lower bound for the border complexity of the permanent, cited from \"VP ≠ VNP over every field."
-      ]
-    },
-    {
-      "summary": "AMD-specific patches for Llama.cpp improve token generation and prefill speeds for AMD graphics cards.",
-      "significance": "The story highlights the impact of AMD-specific optimizations on enhancing token generation speeds for Llama.cpp, benefiting users with AMD graphics cards.",
-      "url": "https://devnull.land/amd-specific-llama-cpp",
-      "points": [
-        "Token generation increased from 35 to 55 tokens/second with AMD patches.",
-        "Prefill improved from 700 to 1300 tokens per second using AMD-specific optimizations.",
-        "Strata runs Qwen 3.8 Flash Next on 16GB VRAM and 16GB system RAM with high token generation rates."
-      ]
-    },
-    {
-      "summary": "Israeli settlers torched a Palestinian vehicle in the West Bank, as Israeli judges recommended dropping corruption charges against Netanyahu.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/26/jerusalem-daily-israeli-settlers-set-fire-to-a-palestinian-vehicle?traffic_source=rss",
-      "points": [
-        "Israeli settlers set fire to a Palestinian vehicle in the occupied West Bank.",
-        "Israeli judges recommend ending corruption case against Netanyahu."
-      ]
-    },
-    {
-      "summary": "Trump calls for Russia to withdraw military forces from Europe and hopes for a quick deal between Russia and Ukraine.",
-      "url": "https://www.theguardian.com/world/live/2026/nov/26/eu-budget-summit-ukraine-russia-spain-serbia-elections-latest-news-updates",
-      "points": [
-        "Trump urges Putin to withdraw all military aggression in Europe.",
-        "Danish PM Mette Frederiksen states leaders are \"very far apart\" on current proposal.",
-        "Frederiksen criticizes the budget as too large and insufficiently future-oriented."
-      ]
-    },
-    {
-      "summary": "A pregnant inmate named Rebecca Taylor escaped from custody in New Mexico after taking control of a police vehicle.",
-      "significance": "A pregnant inmate's escape highlights security vulnerabilities in prison transportation, leading to statewide lockdowns and ongoing multi-agency searches.",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2jke85xzxo?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Rebecca Taylor, 26, took control of a Dodge Journey during a stop for food in Albuquerque.",
-        "Taylor was imprisoned for multiple theft and burglary charges and was in her second trimester.",
-        "A multi-agency search is underway, and all New Mexico prisons were locked down, though lifted by Thursday morning."
-      ]
-    },
-    {
-      "summary": "Severe storms across the US have led to travel disruptions and the cancellation of at least two Thanksgiving parades.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/26/storm-thanksgiving-parade-cancellations-severe-weather",
-      "points": [
-        "New York governor declares state of emergency in several parts of the state.",
-        "Philadelphia's Thanksgiving Day parade cancelled and will be an \"alternative TV event\".",
-        "Heavy rain, winds, flooding, and high tides affect both eastern and western US."
-      ]
-    },
-    {
-      "summary": "Man admits drugging his wife and inviting others to assault her, expressing guilt in court.",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/26/man-drugged-wife-rape-strangers-stockport-guilt-shame",
-      "points": [
-        "Man sobbed in court, admitting to drugging his wife for others to rape her.",
-        "Nine other men are accused of raping the woman or encouraging the abuse online.",
-        "The man cannot be named to protect his victim's anonymity."
-      ]
-    },
-    {
-      "summary": "John Crace invites readers to consider whether to read Nigel Farage's Reformer or recycle it.",
-      "url": "https://www.theguardian.com/politics/2026/nov/26/reformer-nigel-farage-burnham-eu",
-      "points": [
-        "Event on 1 December features John Crace and others reviewing 2026's major stories.",
-        "The Reformer is the official monthly newspaper of Reform, entirely penned by Nigel Farage.",
-        "Readers are asked if they will spend 15 minutes reading or recycling the Reformer."
-      ]
-    },
-    {
-      "summary": "Documents reveal Mandelson attempted to influence Starmer\u2019s cabinet reshuffle by suggesting to address an issue with Darren Jones.",
-      "url": "https://www.theguardian.com/politics/live/2026/nov/26/uk-eu-food-deal-farage-penalty-compensation-reform-net-migration-latest-news-updates",
-      "points": [
-        "Mandelson told Starmer\u2019s chief of staff to 'solve your Darren issue' via WhatsApp.",
-        "Paul Kohler of The Liberal Democrats calls for a proper immigration plan post-Brexit.",
-        "Net migration in the UK is set to fall below zero, a change initiated by the previous Conservative government."
-      ]
-    },
-    {
-      "summary": "Nearly 100 Labour MPs, including some frontbenchers, wrote to Andy Burnham opposing the Rosebank oilfield project.",
-      "url": "https://www.theguardian.com/politics/2026/nov/26/labour-split-over-rosebank-oilfield-exposed-by-letter-from-nearly-100-mps",
-      "points": [
-        "92 backbenchers and at least 4 frontbenchers signed the letter.",
-        "The Rosebank oilfield is the biggest undeveloped field in UK waters.",
-        "MPs are urging Burnham not to allow ministers to approve the project."
-      ]
-    },
-    {
-      "summary": "Nextcloud releases the Nextcloud Office Desktop app, powered by Euro-Office, offering offline editing and real-time collaboration.",
-      "significance": "The Nextcloud Office Desktop app provides a free, open-source office suite that allows offline work and seamless cloud integration, enhancing user autonomy and flexibility.",
-      "url": "https://nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app/",
-      "points": [
-        "Features include local file editing, digital signatures, and real-time collaboration through Nextcloud Hub.",
-        "Users can connect multiple Nextcloud instances and use locally installed fonts."
-      ]
-    },
-    {
-      "summary": "A Thanksgiving message expressing gratitude for technology, community, and family.",
-      "url": "https://news.ycombinator.com/item?id=50655664",
-      "points": [
-        "AI has helped increase publication output among those who already publish.",
-        "Thanksgiving celebrated in multiple countries including the US, Canada, Liberia, Saint Lucia, and Norfolk Island."
-      ]
-    },
-    {
-      "summary": "Jack Despain Zhou discusses the widespread use of AI, particularly Claude, across various mediums, highlighting its de-individualizing effect.",
-      "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-      "points": [
-        "Zhou mentions hearing Claude in YouTube videos, conference presentations, and emails.",
-        "The article tags include ai-misuse, claude, generative-ai, ai, and llms.",
-        "Zhou observes pitches and articles from serious institutions using AI like Claude."
-      ]
-    },
-    {
-      "summary": "UAE's Lana Nusseibeh, a candidate for UN secretary general, is in the UK to improve her image and distance herself from her past role.",
-      "significance": "Lana Nusseibeh's charm offensive in Britain aims to shift focus from her controversial past to her potential as a UN secretary-general candidate.",
-      "url": "https://www.theguardian.com/world/2026/nov/26/lana-nusseibeh-uae-sudan-un-secretary-general",
-      "points": [
-        "Nusseibeh is trying to overcome London's resistance to her candidacy.",
-        "She previously denied the UAE's role in arming a militia accused of war crimes in Sudan.",
-        "Her UK visit includes meetings with ministers, MPs, and a public event with the UN Association."
       ]
     }
   ]
