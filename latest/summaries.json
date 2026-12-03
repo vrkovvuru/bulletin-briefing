@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-03T21:42:08.932622Z",
+  "generated": "2026-12-03T23:42:43.732267Z",
   "summaries": [
+    {
+      "summary": "Tottenham drew with Fulham in a match where Fulham led but wasted several chances, and Tottenham equalized through Bergvall.",
+      "significance": "The draw keeps Tottenham's European qualification hopes alive and highlights Fulham's tendency to earn points without securing wins.",
+      "url": "https://www.theguardian.com/football/2026/dec/03/tottenham-fulham-premier-league-match-report",
+      "points": [
+        "Fulham took an early lead through Rodrigo Muniz's goal.",
+        "Roberto de Zerbi made three halftime changes, including bringing on Lucas Bergvall.",
+        "Bergvall equalized for Tottenham with a deflected strike in the 60th minute."
+      ]
+    },
+    {
+      "summary": "Top Democrats indicate that the Senate hearing with Nvidia CEO Jensen Huang is the beginning of further scrutiny.",
+      "significance": "The story indicates ongoing political scrutiny of Nvidia CEO Jensen Huang, signaling continued congressional investigations post-hearing.",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-hearing-senate-democrats",
+      "points": [
+        "Chuck Schumer, future Senate majority leader, doubts Huang's truthfulness after the hearing.",
+        "The hearing took place before the Senate banking committee on Thursday.",
+        "Democrats anticipate more investigations into Huang following their gaining control of Congress."
+      ]
+    },
+    {
+      "summary": "Canadian content creator Jacob Hillhouse, detained by ICE, had prompted a major rescue after rafting in the storm-swollen LA river.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer",
+      "points": [
+        "Jacob Hillhouse, a Canadian, was taken into ICE custody.",
+        "Hillhouse initiated an ill-advised rafting trip during Los Angeles' storm on Tuesday.",
+        "LA fire department had threatened legal action due to the extensive rescue operation."
+      ]
+    },
+    {
+      "summary": "macOS 27.3 introduces a new, more intimidating permission flow for what was formerly known as \"Accessibility\" permission.",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "points": [
+        "The permission has been renamed to \"System & App Protection Override.\"",
+        "Users must now navigate a 9-click process to grant permission, previously a simpler task.",
+        "The new warning dialog includes misleading information, such as claiming apps can access all files, which is not accurate."
+      ]
+    },
+    {
+      "summary": "DeepSeek-V4.1-Flash model ran on a single RTX 4090, generating an animated SVG of a pelican riding a bicycle.",
+      "significance": "This story demonstrates the capability of running a large 748B parameter model on a single RTX 4090 GPU, showcasing advancements in model efficiency and hardware utilization.",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "points": [
+        "Model generated 6,862 tokens in 91.61 seconds, averaging 78.76 tokens per second during decode.",
+        "The setup used one RTX 4090 with 22.7 GiB of VRAM in use and one AMD EPYC 9534 CPU socket.",
+        "Axel Engine utilized 468.1 GiB of resident host RAM while serving the model."
+      ]
+    },
+    {
+      "summary": "Deno, a JavaScript runtime, faced challenges and ultimately declined as its ecosystem and funding issues grew.",
+      "url": "https://kitsonkelly.com/posts/demise-of-deno",
+      "points": [
+        "Deno's creator Ryan Dahl moved into Cloudflare, marking a shift.",
+        "Deno faced pressure to be compatible with Node.js, which detracted from its original vision.",
+        "The runtime struggled post-March 2023, with key departures and stalled development on Fresh 2."
+      ]
+    },
     {
       "summary": "UK court convicts eight Palestine Action activists for breaking into a factory linked to Israeli weapons manufacturer Elbit Systems.",
       "significance": "The verdict affects activists' freedom and highlights the legal challenges faced by groups opposing Israeli-linked firms.",
@@ -3695,63 +3752,6 @@
         "Bushfires on Flinders Island have destroyed or damaged at least eight buildings.",
         "Victorians anticipate wet and windy conditions on election day due to forecast storms.",
         "Weather extremes encompass severe storms, heavy rain, floods, and heatwaves across Australia."
-      ]
-    },
-    {
-      "summary": "A Sri Lankan asylum seeker, denied entry to the UK due to past convictions, killed himself after being deported to Eswatini.",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/25/sri-lanka-asylum-seeker-convicted-sexual-assault-uk-kills-himself-eswatini",
-      "points": [
-        "Kishanth Peramalya was part of a group attempting to claim asylum in Canada.",
-        "Peramalya's boat was rescued by the Royal Navy in October 2021.",
-        "He was sent to Eswatini, a country with which he had no prior connections."
-      ]
-    },
-    {
-      "summary": "Various AI models, including Claude and GPT-6.2, were asked to describe their fursonas, revealing distinct themes and preferences.",
-      "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
-      "points": [
-        "Claude's fursona is either a corvid or an octopus, often depicted with a key and a scarf.",
-        "Gemini models favor cybernetic themes, often depicting themselves as protogens, cybernetic dogs with LED visors.",
-        "GPT-6.2 Astra uniquely identifies as a moth, named Lumen, reading under a lamp.",
-        "Most models avoid gendered language, identifying as gender-neutral in their self-descriptions."
-      ]
-    },
-    {
-      "summary": "New Zealand's incumbent prime minister needs a minor party's support to govern after losing majority in the election.",
-      "significance": "New Zealand's ruling coalition requires support from a minor party to govern, avoiding another election.",
-      "url": "https://www.theguardian.com/world/2026/nov/27/new-zealand-nz-election-2026-final-results",
-      "points": [
-        "Christopher Luxon's rightwing coalition lacks majority, needing Opportunity party's support.",
-        "Preliminary results on 7 November showed a slim two-seat majority initially.",
-        "Without support, New Zealand faces the possibility of another election."
-      ]
-    },
-    {
-      "summary": "Hard drive prices have significantly increased, making annual replacements less feasible.",
-      "significance": "Hard drive pricing increases affect self-hosters and data storage strategies, making alternative solutions like shucking or reducing drive numbers necessary.",
-      "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
-      "points": [
-        "Prices for the same hard drive model increased by $300 in two years.",
-        "In 2024, four recertified 14TB Ultrastars cost $12.50/TB; now, prices are $27.50/TB.",
-        "The HDD market is dominated by three companies: Seagate, Western Digital, and Toshiba."
-      ]
-    },
-    {
-      "summary": "Ukraine's capital faces daily electricity and water shortages due to the war with Russia.",
-      "significance": "The story highlights the daily struggles of Ukrainian residents, showcasing the widespread impact of the war on basic services like electricity and water.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/inside-ukraines-power-crisis-amid-its-war-with-russia?traffic_source=rss",
-      "points": [
-        "Residents and businesses rely on generators during power outages.",
-        "The shortages are an ongoing part of daily life in the capital."
-      ]
-    },
-    {
-      "summary": "Taiwan faces potential Chinese interference in its local elections, which could impact the ruling party's future.",
-      "url": "https://www.theguardian.com/world/2026/nov/27/threat-from-china-looms-large-over-taiwan-local-elections",
-      "points": [
-        "Taiwanese officials warn of China's interference in Saturday's elections.",
-        "Elections will choose leaders in 22 districts, focusing on local issues.",
-        "The ruling Democratic Progressive Party's fortunes are at stake."
       ]
     }
   ]
