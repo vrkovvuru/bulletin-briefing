@@ -1,6 +1,72 @@
 {
-  "generated": "2026-12-03T19:42:21.193697Z",
+  "generated": "2026-12-03T21:42:08.932622Z",
   "summaries": [
+    {
+      "summary": "UK court convicts eight Palestine Action activists for breaking into a factory linked to Israeli weapons manufacturer Elbit Systems.",
+      "significance": "The verdict affects activists' freedom and highlights the legal challenges faced by groups opposing Israeli-linked firms.",
+      "url": "https://www.aljazeera.com/news/2026/12/3/uk-court-finds-eight-activists-guilty-over-break-in-at-israel-linked-firm?traffic_source=rss",
+      "points": [
+        "Eight activists, aged 23 to 53, found guilty of offences including burglary and criminal damage.",
+        "Break-in at Instro Precision occurred on June 17, 2024, causing $1.3bn in damage.",
+        "Palestine Action was designated a \"terrorist\" organisation by the UK government in June 2023."
+      ]
+    },
+    {
+      "summary": "Canada\u2019s human rights museum head resigns due to controversy over a Palestinian displacement exhibit.",
+      "significance": "The resignation highlights the sensitive nature of Palestinian-Israeli conflict representations in cultural institutions, affecting museum curation and community relations.",
+      "url": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
+      "points": [
+        "Isha Khan, former human rights lawyer, announced her resignation after six years as CEO.",
+        "The controversy stems from an exhibition exploring the historical displacement of Palestinians.",
+        "Jewish Canadian groups heavily criticized the Nakba exhibition, leading to Khan's departure."
+      ]
+    },
+    {
+      "summary": "Survey reveals one in three Americans have forgone needed medical care due to costs.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/americans-skipping-medical-care-costs",
+      "points": [
+        "About 87 million Americans skipped medical care in the last three months due to affordability.",
+        "130 million Americans are cutting back on food and other essentials to afford healthcare.",
+        "The findings come from a new West Health-Gallup poll."
+      ]
+    },
+    {
+      "summary": "Trump signed the Baaja bill into law, speeding up energy and infrastructure project permitting despite environmental concerns.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law",
+      "points": [
+        "The bill passed with 46 Democrats joining 202 Republicans and one independent.",
+        "It was approved by the Senate with a vote of 62-33.",
+        "Critics argue the law undermines environmental protections and tribal sovereignty."
+      ]
+    },
+    {
+      "summary": "Detained immigrants are on mass hunger strike at six ICE facilities across the US to protest poor treatment and conditions.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/detained-immigrants-mass-hunger-strike-ice-facilities",
+      "points": [
+        "Over 200 people are participating in hunger strikes across facilities in New Jersey, Louisiana, Texas, and Virginia.",
+        "The Delaney Hall facility in Newark, New Jersey, saw at least 80 participants in a hunger strike on Thursday.",
+        "ICE denied the existence of active hunger strikes in multiple facilities despite reports from advocates and family members."
+      ]
+    },
+    {
+      "summary": "Tailscale v1.106 implements a hybrid handshake for post-quantum cryptography to protect user traffic.",
+      "significance": "Tailscale v1.106 implements post-quantum key exchange, protecting users' traffic against future cryptographic attacks as advised by the NSA.",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "points": [
+        "NSA advised on Dec. 2, 2026, to transition to post-quantum cryptography due to recent discoveries.",
+        "Tailscale's v1.106 uses a hybrid handshake combining WireGuard and ML-KEM-768 for enhanced security.",
+        "Devices running v1.106 or later automatically use the hybrid handshake for better protection against future attacks."
+      ]
+    },
+    {
+      "summary": "A user considers Mitos as a potential successor to the editor Helix, which has been inactive for a year and a half.",
+      "url": "https://ergaster.org/thoughts/mitos-helix-successor/",
+      "points": [
+        "Helix hasn't had a release in about a year and a half despite merged improvements.",
+        "Mitos aims to build on Helix\u2019s foundation with faster development and new features.",
+        "Mitos offers less stability but more experimentation in its early stages."
+      ]
+    },
     {
       "summary": "Hotels and homes are adopting systems that recover up to 60% of a shower's waste heat to reduce heating bills.",
       "url": "https://www.theguardian.com/environment/2026/dec/03/how-shower-heat-recovery-belfast-switzerland",
@@ -3686,73 +3752,6 @@
         "Taiwanese officials warn of China's interference in Saturday's elections.",
         "Elections will choose leaders in 22 districts, focusing on local issues.",
         "The ruling Democratic Progressive Party's fortunes are at stake."
-      ]
-    },
-    {
-      "summary": "ATSB investigates flight crews' \"mental models\" after a Qantas flight aborted landing at Sydney airport due to another aircraft crossing the runway.",
-      "significance": "Investigation into flight crews\u2019 \u201cmental models\u201d follows series of landing incidents at Sydney airport, affecting air safety protocols.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/27/qantas-plane-aborted-landing-sydney-airport-mental-model-investigation",
-      "points": [
-        "ATSB investigating \"mental models\" of flight crews following the incident.",
-        "Qantas flight 426 from Melbourne aborted landing just before 10:15am on Wednesday.",
-        "Boeing 737 was told to expect a late landing due to aircraft crossing the runway."
-      ]
-    },
-    {
-      "summary": "Sam Wood, accused of assaulting his wife, will spend Christmas in jail after being denied bail for a third time.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/27/sam-wood-denied-bail-alleged-assault-queensland-ntwnfb",
-      "points": [
-        "Wood, 46, has been in custody for eight weeks.",
-        "Alleged assault occurred during a family holiday in Noosa, Queensland, in October.",
-        "This is the third time bail has been denied for the former Bachelor star."
-      ]
-    },
-    {
-      "summary": "A Swiss tourist was killed and British and American tourists injured by elephants in Cameroon.",
-      "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
-      "points": [
-        "Alain Throo, a London-based insurance executive, died after being gored during the encounter.",
-        "The incident occurred on November 19 near the village of Bakingili in Mount Cameroon national park.",
-        "A group of six tourists, including four British, one Swiss, and one American, were hiking when they encountered about 15 elephants."
-      ]
-    },
-    {
-      "summary": "A French nonprofit, Deuxfleurs, is leading efforts to decentralize email hosting through open-source projects, countering the trend of consolidation by major providers like Google and Microsoft.",
-      "significance": "The story highlights a shift back to self-hosted email solutions, offering greater autonomy and security against corporate control and state pressure.",
-      "url": "http://www.linux-magazine.com/Online/Features/Taking-Email-Back",
-      "points": [
-        "Deuxfleurs plans to switch to Aerogramme email software by January 2027.",
-        "Email hosting for the million busiest domains on the web has halved from 44.6% to 22.4% using small or self-hosted servers between 2016 and July 2026.",
-        "The Dutch government is moving to run mail and calendar on its own servers from 2027, using European open-source tools."
-      ]
-    },
-    {
-      "summary": "AI has reignited enthusiasm for self-hosting by making it easier to manage and experiment with infrastructure.",
-      "significance": "AI simplifies and accelerates self-hosting infrastructure modifications and experiments, making it more accessible and enjoyable for enthusiasts.",
-      "url": "https://janlukas.blog/posts/ai-self-hosting",
-      "points": [
-        "AI coding agents have reduced the effort needed to adjust configurations and automate processes.",
-        "The author has started using NixOS more extensively with AI assistance, overcoming previous setup hurdles.",
-        "AI has facilitated automating build, update, and deployment processes, reducing tedious work."
-      ]
-    },
-    {
-      "summary": "Elon Musk pledges to give two SpaceX shares to every child in the US, worth about $18bn in total.",
-      "significance": "The story matters as it broadens public participation in SpaceX, giving children a direct economic stake in the company and creating a narrative around broader participation in the AI and space economy.",
-      "url": "https://www.aljazeera.com/economy/2026/11/26/musk-pledges-two-spacex-shares-for-every-us-child?traffic_source=rss",
-      "points": [
-        "The giveaway is valued at approximately $18bn, with SpaceX shares closing at $127.44.",
-        "Musk will transfer SpaceX shares next month and his personal share in June 2024.",
-        "The Federal Communications Commission approved SpaceX\u2019s proposal for a satellite constellation."
-      ]
-    },
-    {
-      "summary": "Russia is reportedly preparing to launch a nuclear-armed satellite within 60 days, posing a threat to global communications.",
-      "url": "https://www.theguardian.com/world/2026/nov/26/what-would-be-the-fallout-from-a-nuclear-armed-satellite-detonated-into-space",
-      "points": [
-        "Satellite named Sputnik-S could be launched in 60 days.",
-        "Western intelligence agencies assess the satellite's potential threat.",
-        "Launch could disrupt global communications significantly."
       ]
     }
   ]
