@@ -1,6 +1,61 @@
 {
-  "generated": "2026-12-02T23:41:36.123936Z",
+  "generated": "2026-12-03T01:41:19.702723Z",
   "summaries": [
+    {
+      "summary": "Australians advised to minimize outdoor activities as severe heatwave hits all mainland states with temperatures forecast to exceed 40C.",
+      "significance": "The story matters as it highlights the immediate health risks and necessary precautions due to extreme heat affecting millions across multiple Australian states.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/australia-extreme-weather-warning-summer-heatwave-wa-sa-nt-qld-nsw",
+      "points": [
+        "Millions urged to stay hydrated and monitor vulnerable individuals.",
+        "Heatwave affects northern and inland Western Australia, northern South Australia, Northern Territory, western Queensland, and eastern New South Wales.",
+        "Bureau of Meteorology predicts maximum temperatures in the 40s across affected regions."
+      ]
+    },
+    {
+      "summary": "Victorian MP Ryan Batchelor, seen as a future Labor leader, blames policy errors for the party's severe election loss in an email to supporters.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/ryan-batchelor-email-to-supporters-victorian-labor-election-defeat",
+      "points": [
+        "Batchelor describes the election result as Labor\u2019s \u201cdarkest hour\u201d in an email.",
+        "Labor secured only two lower house seats and six upper house seats with 80% of votes counted.",
+        "The Greens have surpassed Labor to become the main opposition party in Victoria."
+      ]
+    },
+    {
+      "summary": "ICE training deemed ineffective after rapid hiring and significant training cuts.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/ice-watchdog-training-hiring",
+      "points": [
+        "ICE officers received up to 45% less in-person basic training.",
+        "DHS hired 12,000 ICE officers to meet Trump's expansion targets.",
+        "Report released amid growing ICE scrutiny over recent citizen deaths."
+      ]
+    },
+    {
+      "summary": "David Hore received the Victoria Cross for helping a soldier under enemy fire in Afghanistan in 2010.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/david-hore-awarded-victoria-cross-afghanistan-soldier",
+      "points": [
+        "Only six people have received the Victoria Cross since its creation in 1991.",
+        "Hore's act of bravery occurred during an enemy ambush in Afghanistan.",
+        "The award ceremony took place at the Australian War Memorial in Canberra."
+      ]
+    },
+    {
+      "summary": "Refugee Council warns Shabana Mahmood\u2019s asylum overhaul will cause chaos, misery, and cost nearly £1bn over ten years.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/03/shabana-mahmood-uk-asylum-chaos-misery-refugee-charity",
+      "points": [
+        "The new system will require successful applicants to undergo status checks every 30 months.",
+        "Estimated 1.4m additional reviews will be created over the next decade.",
+        "Cost to taxpayers is projected to be £992m over ten years."
+      ]
+    },
+    {
+      "summary": "Datasette 1.0a47 introduces features for reordering table columns and customizing related row labels.",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "points": [
+        "Users can now mix relationship columns with regular table content.",
+        "Column order is saved in localStorage and reflected in the URL.",
+        "Custom label templates, like {first_name} {last_name}, can be set through the UI."
+      ]
+    },
     {
       "summary": "Parents of Nolan Wells and lawmakers demand federal investigation into his death, after a Mississippi grand jury declined to charge anyone.",
       "significance": "The story matters as it highlights the persistent call for a federal investigation into Nolan Wells' death, supported by lawmakers and parents, following a grand jury's decision not to bring charges.",
@@ -3693,62 +3748,6 @@
         "Robert Laycock, a surgeon at Aintree University Hospital, treated a patient with improperly performed blepharoplasty in early 2024.",
         "The patient\u2019s surgery involved an unusual incision beneath the eyebrow, not the eyelid crease, typical in UK procedures.",
         "Laycock estimates treating three to four patients annually with complications from botched private cosmetic surgeries."
-      ]
-    },
-    {
-      "summary": "Performance artist Ron Athey, known for extreme acts involving self-harm and body modification, discusses his controversial work.",
-      "url": "https://www.theguardian.com/artanddesign/2026/nov/26/ron-athey-extreme-performance-artist-scrotum-stapler",
-      "points": [
-        "Ron Athey's performance Self-Obliteration involves tearing off a wig attached with blunt needles, causing bleeding.",
-        "In Solar Anus, Athey uses hooks to stretch his facial skin, creating an Egyptian death mask appearance.",
-        "Athey's St Sebastian performance includes being suspended and pierced with arrows and needles by assistants."
-      ]
-    },
-    {
-      "summary": "Trump's proposed tariffs on 14 trading partners, including Brazil and China, face strong opposition.",
-      "significance": "The story highlights global backlash against US tariffs, affecting trade relations with Brazil, China, and other major partners.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
-      "points": [
-        "Brazil declares it will not yield to US tariff threats.",
-        "China denounces US levies as \"political manipulation\".",
-        "Proposed tariffs target countries like China and the EU."
-      ]
-    },
-    {
-      "summary": "Datasette-charts 0.3a0 release adds chart annotations feature.",
-      "url": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
-      "points": [
-        "New feature allows annotations like lines, shaded areas, and labels on charts.",
-        "Datasette Lite enables users to adjust annotations via a chart builder UI.",
-        "Datasette Agent can automatically create annotated charts."
-      ]
-    },
-    {
-      "summary": "FIFA uses social media influencers to promote the Under-17 World Cup in Qatar.",
-      "significance": "FIFA's use of influencers for the U17 World Cup aims to engage fans through digital platforms, marking a strategic shift in sports promotion.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/26/fifa-turns-to-influencers-to-promote-u17-world-cup?traffic_source=rss",
-      "points": [
-        "Campaign aims to engage fans via digital platforms and online personalities.",
-        "Event is taking place in Qatar."
-      ]
-    },
-    {
-      "summary": "Spain's upcoming election may end longtime PM Pedro Sánchez's rule, potentially replacing him with a conservative coalition.",
-      "significance": "The election could mark the end of Pedro Sánchez's influential leadership, impacting Spain's stance on immigration and its position on the European political spectrum.",
-      "url": "https://www.theguardian.com/news/audio/2026/nov/26/spains-election-the-end-of-a-leftwing-icon-podcast",
-      "points": [
-        "Pedro Sánchez has led Spain for eight years as an icon of the European left.",
-        "Conservative coalition includes far-right parties aiming to replace Sánchez.",
-        "Sánchez championed immigration and supported Palestinians in Gaza."
-      ]
-    },
-    {
-      "summary": "Victorian Coalition plans to privatize sewage plants and sell state assets to fund election promises.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/26/liberal-nationals-victoria-election-policy-costings-revealed-sewage-land-energy",
-      "points": [
-        "$14.47bn \"asset recycling\" plan announced by opposition leader Jess Wilson.",
-        "Includes privatization of two sewage treatment plants in Melbourne.",
-        "Sale of \"air rights\" between Richmond train station and Melbourne Cricket Ground."
       ]
     }
   ]

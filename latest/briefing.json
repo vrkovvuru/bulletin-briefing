@@ -2,24 +2,6 @@
   "date": "2026-12-02",
   "stories": [
     {
-      "title": "Bernie Sanders calls AI a national emergency, urges bold action",
-      "url": "https://www.aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "The US senator pushes for AI guardrails amid warnings of risks to humanity, employment and critical infrastructure.",
-      "alsoReportedBy": ["The Guardian"]
-    },
-    {
-      "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
-      "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "The second Epstein transparency bill, which will allow survivors to sue the DOJ, has now passed both chambers of Congress. Now, its future is uncertain as it heads to the president's desk.",
-      "alsoReportedBy": ["Al Jazeera"]
-    },
-    {
       "title": "German embassy and Ukrainian opera house damaged in Russian attacks on Kyiv",
       "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
       "source": "The Guardian",
@@ -29,12 +11,57 @@
       "alsoReportedBy": ["BBC News"]
     },
     {
-      "title": "Newcastle beat Manchester United 2-1 as Premier League relegation woes grow",
-      "url": "https://www.aljazeera.com/sports/2026/12/2/newcastle-beat-manchester-united-2-1-as-premier-league-relegation-woe-grows?traffic_source=rss",
+      "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+      "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Harvey Barnes double seals win as Mauricio Pochettino makes worst start by United manager in 105 years.",
+      "summary": "Poland urges missile interceptions over Ukraine, as Italy warns against escalation beyond NATO&#039;s southern flank.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Paraguay’s former first lady charged with money laundering",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/paraguays-former-first-lady-charged-with-money-laundering?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Paraguay’s former first lady faces money laundering charges over alleged cash payments to furnish her summer home.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "The Supreme Court heard arguments Tuesday in a case about whether states can ban AR-15-style weapons.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Morocco’s Hakimi named African Player of the Year",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moroccos-hakimi-named-african-player-of-the-year?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Paris St-Germain defender Achraf Hakimi has been named African Player of the Year for a second consecutive year.",
+      "alsoReportedBy": ["Al Jazeera"]
+    },
+    {
+      "title": "Duke and Duchess of Sussex denied extra police protection",
+      "url": "https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "A government spokesperson said it could not comment on individual security cases, but arrangements were \"rigorous and proportionate\".",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
       "alsoReportedBy": []
     },
     {
@@ -47,24 +74,6 @@
       "alsoReportedBy": []
     },
     {
-      "title": "US Congress passes a new Epstein files bill. What would it do?",
-      "url": "https://www.aljazeera.com/news/2026/12/2/us-congress-passes-a-new-epstein-files-bill-what-would-it-do?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Lawmakers are pushing for more information from the Department of Justice to ensure accountability and justice.",
-      "alsoReportedBy": ["The Guardian"]
-    },
-    {
-      "title": "Duke and Duchess of Sussex denied extra police protection",
-      "url": "https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "A government spokesperson said it could not comment on individual security cases, but arrangements were \"rigorous and proportionate\".",
-      "alsoReportedBy": []
-    },
-    {
       "title": "Prince Harry's bid for publicly funded security in UK rejected",
       "url": "https://www.bbc.co.uk/news/videos/cm1j6947p35lo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -74,22 +83,13 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Decision on Rosebank oil field likely to be pushed into next year",
-      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "At Trump Tower, they’re making Christmas tacky again",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/at-trump-tower-theyre-making-christmas-cheap-again",
+      "title": "US Senate unanimously passes Epstein-related bill and sends it to Trump",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii",
       "source": "The Guardian",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "In the White House, you’ll find relatively tasteful Christmas decorations. At Trump Tower, you can purchase a rubber hybrid of a chicken and the president This was originally published in This Week in Trumpland. Sign up to receive it in your inbox every Wednesday. The White House Christmas decorations were unveiled this week. Erected by 143 volunteers under the guidance of a top creative designer, the decor in the state dining room involved carefully chosen citrus topiaries and magnolia leaves. In the blue room, an oval-shaped room designed for official receptions, hundreds of golden stars pay tribute to America’s fallen military members, while an 18ft Christmas tree is “topped with a golden eagle and decorated with patriotic ornaments”. The east room features (and yes, I am reading from a White House press release ) “striking displays of green presents adorned with white silk ribbons, towering Christmas trees, glowing candles, and cascading icicles”. Continue reading...",
-      "alsoReportedBy": []
+      "summary": "Epstein Files Transparency Act II would compel release of additional records and allow lawsuits against justice department US politics live – latest updates The Senate on Wednesday unanimously passed a bill intended to compel the justice department to release more files related to its investigation into the late sex offender Jeffrey Epstein , sending the legislation to Donald Trump ’s desk for his signature. Passage of the Epstein Files Transparency Act II comes one day after House members voted in favor of the bill and were hoping the Senate would take up the bill without any pushback, much like the first bill that was signed into law last year. Continue reading...",
+      "alsoReportedBy": ["Al Jazeera"]
     },
     {
       "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
@@ -98,15 +98,6 @@
       "category": "world",
       "categoryLabel": "World",
       "summary": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "‘Accountability is coming’: lawmakers and parents of Nolan Wells renew push for investigation into teen’s death",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/nolan-wells-death-mississippi",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "After Mississippi grand jury declined to bring charges, family and Congress members double down on fight “My son was found on property that belongs to the United States, and that makes his death the business of the United States,” said Elmore Wonsley, the father of Nolan Wells, during a press conference in Washington DC on Wednesday. The teen was found dead in July on Horn Island, a barrier island off the coast of Mississippi; in September, a Mississippi grand jury declined to charge anyone in connection with his death. Wells’s parents have called for a federal investigation into the teen’s disappearance and death. On Wednesday, they were joined by leaders of the congressional Black caucus and congressional Asian Pacific American caucus, along with other lawmakers. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -119,6 +110,42 @@
       "alsoReportedBy": []
     },
     {
+      "title": "Australians urged to limit time outside as all mainland states swelter through first summer heatwave",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/australia-extreme-weather-warning-summer-heatwave-wa-sa-nt-qld-nsw",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Temperatures in the 40s forecast for parts of Western Australia, South Australia, Northern Territory, Queensland and New South Wales Millions of Australians have been urged to limit time outside, stay hydrated and monitor vulnerable community members this week as much of the country swelters through summer’s first heatwave, with parts of all mainland states forecast to hit maximum temperatures above 40C. Large parts of the country, stretching across northern and inland Western Australia, northern South Australia, the Northern Territory, western Queensland and eastern New South Wales, should brace for maximum temperatures in the 40s, according to the Bureau of Meteorology. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Victorian upper house MP touted as potential Labor leader sends missive to supporters on party’s ‘darkest hour’",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/ryan-batchelor-email-to-supporters-victorian-labor-election-defeat",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Ryan Batchelor blames ‘policy mistakes, delivery failures’ for Labor’s crushing defeat in email Get our daily political email , free app or daily news podcast Ryan Batchelor, a Victorian Labor upper house MP touted as a potential party leader in a major break with tradition, has blamed policy mistakes and a failure to deliver for workers for its devastating election defeat. In an email to supporters on Thursday, Batchelor apologised for Saturday’s election result, which he described as the party’s “darkest hour”. With 80% of the vote counted, Labor has secured just two seats in the lower house – losing its status as the state’s main opposition party to the Greens – and six seats in the upper house. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Watchdog finds ICE training ‘ineffective’ after sharp cuts for hiring spree",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/ice-watchdog-training-hiring",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Inspector general for homeland security says officers got up to 45% less in-person basic training before deploying The Department of Homeland Security moved too quickly to hire and train deportation officers after Donald Trump returned to the White House last year, jettisoning longtime training safeguards to achieve expansion targets, according to an internal watchdog report released Wednesday. The findings by the department’s office of inspector general were a withering rebuke of a key component of the president’s pledges of mass deportation: the hiring of 12,000 US Immigration and Customs Enforcement officers. The report, which focused on deportation officers, came as ICE faces growing scrutiny for the deaths of two US citizens in Minneapolis early this year and an increasingly aggressive presence in American cities, from wrestling people to the ground on an airport jet bridge to firing pepper spray at a man at a supermarket. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "David Hore awarded Victoria Cross for entering ‘intense enemy fire’ in Afghanistan to reach wounded soldier",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/david-hore-awarded-victoria-cross-afghanistan-soldier",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Just six people have received the Victoria Cross for Australia since the award was created in 1991 Get our breaking news email , free app or daily news podcast David Hore has been named the latest recipient of the Victoria Cross, Australia’s highest military honour, for “the most conspicuous acts of gallantry in action in Afghanistan” in 2010, when he helped a fellow soldier during an enemy ambush. In a ceremony at the Australian War Memorial in Canberra, the governor general, Sam Mostyn, said King Charles had approved the Victoria Cross. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
       "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
       "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -128,57 +155,30 @@
       "alsoReportedBy": []
     },
     {
+      "title": "NHS could offer Wegovy to patients in England with serious fatty liver disease",
+      "url": "https://www.theguardian.com/science/2026/dec/03/nhs-wegovy-england-fatty-liver-disease-mash",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "GLP-1 approved for metabolic dysfunction-associated steatohepatitis (MASH) and could be used to treat 60,000 patients a year More than 60,000 patients a year in England with serious fatty liver disease could be treated with Wegovy on the NHS, officials announced. Wegovy is a prescription GLP-1 used as a weight-loss drug in pill or injection form. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Shabana Mahmood’s asylum overhaul will embed ‘chaos and misery’, warns refugee charity",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/03/shabana-mahmood-uk-asylum-chaos-misery-refugee-charity",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Refugee Council says new system will leave applicants facing repeated status checks and cost taxpayer nearly £1bn over next decade Shabana Mahmood’s latest asylum plans will embed “chaos and misery” into the system and could cost the taxpayer nearly £1bn over 10 years, the UK’s largest refugee charity has said. The Refugee Council said while waiting to become eligible for settlement, successful applicants would face repeated status checks every 30 months, creating an estimated 1.4m additional reviews over the next decade at a cost of £992m. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
       "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
       "url": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
       "summary": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Ministers announce CCTV camera trial in nurseries in England",
-      "url": "https://www.theguardian.com/education/2026/dec/02/ministers-announce-cctv-camera-trial-surveillance-nurseries-england",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Exclusive: Pilot surveillance scheme comes as early years sector has been under scrutiny over child safety Ministers have announced a trial of CCTV cameras in nurseries in England after a series of high-profile abuse scandals. The pilot will see video surveillance in up to 90 early years settings after an expert review found compelling evidence they made nurseries safer. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Flock lays off hundreds after nationwide backlash to AI-powered surveillance cameras",
-      "url": "https://www.theguardian.com/technology/2026/dec/02/flock-job-cuts-surveillance-backlash",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Company claims the public pushback has not hurt it, despite the outrage over privacy infringement coming from advocacy groups and bipartisan officials A year’s worth of intense public backlash against Flock Safety, a major US maker of surveillance cameras and automated license plate readers, has taken a significant toll on its business. Flock is laying off 350 people after a year that chief executive Garrett Langley described as the surveillance firm’s “most challenging” to date. The layoffs account for 28% of the company’s total staff, according to a company-wide email the firm published. The company also announced voluntary buyouts in September. At that time, it had 1,500 employees. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Number of Pennsylvania measles cases continues to climb amid worst US outbreak in decades",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/pennsylvania-measles-outbreak",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "State now reports 1,771 measles cases including nine measles-related deaths and 370 hospitalizations Pennsylvania ’s health department reported 1,771 measles cases ⁠in the state on Wednesday, an increase of 64 since the ⁠last update two days prior, as ⁠the state finds itself the most severely affected by the nation’s worst measles outbreak in decades. According to the department’s 2 December update , Pennsylvania’s cumulative 2026 measles totals also included 370 measles-related hospitalizations, as well as nine measles-associated deaths so far this year. The cases span 46 of the state’s 67 counties and the vast majority occurred in individuals who were not fully vaccinated. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Lead azide detonation in Iowa left no toxic dust, independent testing team says",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/iowa-lead-detonation-toxicity-testing",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "University of Iowa researchers found no elevated levels of lead in expected path of toxic plume after army detonation The detonation of 5 tons (4.54 metric tons) of dangerous lead azide did not spread a toxic plume of lead dust across south-eastern Iowa as many had feared, according to the first set of findings released by a team outside the federal government. University of Iowa researchers found that lead levels in air and water and on surfaces did not increase after the US army blew up its stockpile of lead azide, which is used to make explosives. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
-      "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Decision to abandon practice in new production of Verdi’s opera reignites debate in Italy Milan’s prestigious La Scala will break with tradition by abandoning blackface in Otello when the Giuseppe Verdi opera opens the season next week. It is the first time La Scala has dispensed with blackface in the title role of the opera since it debuted at the theatre in 1887. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -263,12 +263,30 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Implementing 128-bit atomics in Cranelift",
-      "url": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
+      "title": "The Big List of Slop",
+      "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
       "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "categoryLabel": "AI & Agents",
+      "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: visualization , datasette , datasette-charts",
+      "alsoReportedBy": ["Simon Willison"]
+    },
+    {
+      "title": "datasette 1.0a47",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "categoryLabel": "AI & Agents",
+      "summary": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end. On desktop, table columns can be dragged relative to each other, rather than having to use a separate ordering modal. This new column ordering is reflected in the URL, but is also be saved to localStorage so that when you return to a table it remembers your preferences. Related rows are displayed using a label. Datasette defaults to using a name or column table, but this release introduces the ability to configure a template like {first_name} {last_name} which brings in label data from more than one column. The label template can also now be set through the UI, allowing Datasette users to customize how different tables are presented as related rows. Here's a short video showing how the new column sorting interface works: Tags: datasette",
       "alsoReportedBy": []
     },
     {
@@ -281,24 +299,6 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
-      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "categoryLabel": "AI & Agents",
-      "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches. In the video I import 26,000 rows of iNaturalist observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table. Tags: csv , youtube , datasette , inaturalist",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "datasette 1.0a46",
-      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "categoryLabel": "AI & Agents",
-      "summary": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez : Tags: datasette",
-      "alsoReportedBy": []
-    },
-    {
       "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
       "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
       "source": "Latent Space",
@@ -308,21 +308,21 @@
       "alsoReportedBy": []
     },
     {
-      "title": "ty 1.0",
-      "url": "https://simonwillison.net/2026/Dec/1/ty/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "categoryLabel": "AI & Agents",
-      "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django , python , openai , astral , ty",
-      "alsoReportedBy": []
-    },
-    {
       "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
       "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
       "source": "Import AI",
       "category": "ai",
       "categoryLabel": "AI & Agents",
       "summary": "What else reaches back in time besides AI?",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "datasette 1.0a46",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "categoryLabel": "AI & Agents",
+      "summary": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez : Tags: datasette",
       "alsoReportedBy": []
     },
     {
@@ -353,12 +353,12 @@
       "alsoReportedBy": []
     },
     {
-      "title": "AT Protocol: The Spaces Public Beta is Now Live",
-      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "title": "ty 1.0",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
       "source": "Simon Willison",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public internet. A space can be as personal as a journal or as large as a community of thousands or even millions of people. Your data continues to live on your own PDS - Personal Data Server - of which the free Bluesky-hosted bsky.social is by far the most popular. Under the new model you can now host private data within that PDS that is attached to a \"space\" - effectively a group that other users can become members of, which gives them permission to read that data from your PDS. This is more of a platform to build things on than an end-user feature, but it's going to be very interesting to see what people build with it. Tags: bluesky",
+      "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django , python , openai , astral , ty",
       "alsoReportedBy": []
     }
   ]
