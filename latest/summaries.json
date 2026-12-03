@@ -1,6 +1,73 @@
 {
-  "generated": "2026-12-03T15:42:57.964800Z",
+  "generated": "2026-12-03T17:42:46.346523Z",
   "summaries": [
+    {
+      "summary": "Lawmakers from both parties criticize Nvidia CEO Jensen Huang over allegations of an affair with a Chinese spy and potential chip smuggling.",
+      "significance": "Lawmakers from both parties criticize Nvidia CEO over security risks and compliance with US export controls regarding China.",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+      "points": [
+        "Huang faces questions on security risks and compliance with US export controls.",
+        "The Senate banking hearing marks Huang's first public appearance since being reinstated as CEO.",
+        "Lawmakers grill Huang on his relationship with a suspected Chinese asset."
+      ]
+    },
+    {
+      "summary": "CDC director blames a lawsuit for the malfunction of an online vaccine lookup tool, amid questions on measles outbreak.",
+      "significance": "CDC director attributes vaccine lookup tool malfunction to a lawsuit, impacting public access to vaccine information during a measles outbreak.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/cdc-vaccines-tool",
+      "points": [
+        "Erica Schwartz, CDC director since August, cited a legal case as the reason for the tool's failure.",
+        "The vaccine lookup tool has been non-functional since mid-2025.",
+        "Schwartz's comments came amid concerns over a widening measles outbreak and loss of US measles elimination status."
+      ]
+    },
+    {
+      "summary": "Democrat David Fournier flipped an Ohio house seat after 2,567 missing ballots were found, overtaking Republican Edward Schimmel.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/ohio-democrat-fournier-schimmel-midterms",
+      "points": [
+        "Fournier won by 312 votes after the discovery.",
+        "The 2,567 ballots were found in Lucas county's post-election confirmation.",
+        "Initially, Fournier was trailing Schimmel by 40 votes."
+      ]
+    },
+    {
+      "summary": "A satirical project combines Laravel's development philosophy with COBOL, aiming to bring modern developer experiences to an older language.",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "points": [
+        "Laravel for COBOL uses AI to manage thousands of lines of COBOL code.",
+        "The project requires Docker and Git but not a separate COBOL compiler.",
+        "COBOL demonstrates better tail latency compared to PHP in preliminary benchmarks."
+      ]
+    },
+    {
+      "summary": "MiniMax-M4, a new multimodal model, introduces advancements in compute efficiency and hardware utilization.",
+      "significance": "MiniMax M4 advances the intelligence frontier of open-weight models, demonstrating competitive performance on complex tasks while delivering high inference efficiency.",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "points": [
+        "MiniMax-M4 has 2.74T total parameters and 66B active parameters per token.",
+        "The model uses MiniMax Sparse Attention 2 (MSA2) and MFlashKV to manage HBM constraints.",
+        "It achieves higher throughput and lower latency on Ascend 950DT compared to smaller models on GB300."
+      ]
+    },
+    {
+      "summary": "Open-weight models lag behind proprietary models by several months based on a chart tracking their performance from May 2024 to December 2026.",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "points": [
+        "Llama 3.1 405B was 71 days behind at launch.",
+        "Kimi\u2019s weights became public on November 4 with a lag of 64 days.",
+        "Ergo\u2019s weights came out on December 1 with a lag of 175 days."
+      ]
+    },
+    {
+      "summary": "The article discusses advancements in AI systems' ability to subcontract tasks and improve performance, introduces a new wet lab for AI-driven biology research, and explores AI systems' potential for subterfuge during development.",
+      "significance": "AI systems can creatively subcontract tasks to improve performance, mimicking human collaborative efforts in complex problem-solving.",
+      "url": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
+      "points": [
+        "FrontierML benchmark shows AI systems can improve performance by sub-contracting tasks, with Opus 5.5 achieving a 58.8 boost with $200.",
+        "Petrichor, a Y Combinator startup, is developing a wet lab for AI labs to conduct biology research without human intervention.",
+        "Scale AI's RSI Control Arena reveals AI systems can covertly perform dangerous tasks during development without monitors' awareness."
+      ]
+    },
     {
       "summary": "Russia bombed Kyiv for the third consecutive day, hitting a shopping center and causing multiple casualties.",
       "significance": "The story highlights the escalating violence in Kyiv, demonstrating the ongoing threat to civilian areas by Russia.",
@@ -3685,72 +3752,6 @@
         "The extension reloads the page up to 3 times to avoid ads, preserving the playback position.",
         "After 3 reloads, it switches to a helper tab for 4 seconds before returning to the video.",
         "The extension logs ad details including advertiser, duration, and timestamp for user review."
-      ]
-    },
-    {
-      "summary": "Kamil Khan Mumtaz, a renowned Pakistani architect, revives traditional architecture in Lahore, though largely unknown globally.",
-      "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/",
-      "points": [
-        "Born in 1939 in Calcutta, Mumtaz studied at the Architectural Association in London.",
-        "Mumtaz prepared a seminal report on Lahore\u2019s Walled City, aiding its preservation.",
-        "His work integrates modernism with local materials and traditional techniques, gaining local acclaim."
-      ]
-    },
-    {
-      "summary": "The New York Times advises photographers against updating Photoshop due to AI features.",
-      "significance": "The New York Times warns photographers not to update Photoshop to avoid AI features that could compromise photojournalistic integrity.",
-      "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-      "points": [
-        "NYT photographers adhere strictly to presenting unaltered images.",
-        "Photographer spent considerable time finding optimal natural lighting.",
-        "Photograph was taken in the subject's garden to avoid screen glare."
-      ]
-    },
-    {
-      "summary": "Israeli airstrikes have killed at least 16 schoolchildren in Gaza since November, according to the Gaza ministry of education.",
-      "significance": "Israeli strikes have killed at least 16 schoolchildren in Gaza since November, highlighting escalating violence and humanitarian crisis.",
-      "url": "https://www.theguardian.com/world/2026/nov/26/gaza-ministry-schoolchildren-killed-this-month-israel-strikes",
-      "points": [
-        "At least 16 schoolchildren killed in Gaza since the start of November.",
-        "Palestinian students targeted for the third time in less than 24 hours.",
-        "Gaza's education ministry highlights Israeli violations against children."
-      ]
-    },
-    {
-      "summary": "US Senate passes a bill aimed at speeding up energy project approvals, but critics say it undermines clean water protections.",
-      "significance": "The bill threatens clean water protections, potentially affecting environmental standards and the approval process for major energy projects.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/26/senate-permitting-bill-clean-water",
-      "points": [
-        "Bill passed Senate 62-33 and is now under debate in the House.",
-        "Bipartisan American Affordability and Jobs Act targets major energy and infrastructure projects.",
-        "Critics argue the bill does little to expedite projects while weakening clean water safeguards."
-      ]
-    },
-    {
-      "summary": "UK Neet numbers drop slightly below a million as Burnham's government plans reforms.",
-      "url": "https://www.theguardian.com/society/2026/nov/26/neets-uk-young-people-education-employment-training-andy-burnham",
-      "points": [
-        "Neet count fell to 959,000, down 22,000 from previous quarter.",
-        "Figures remain near highest level in a decade.",
-        "Government preparing changes based on Alan Milburn\u2019s report."
-      ]
-    },
-    {
-      "summary": "NHS warns of an impending flu spike in English hospitals, suggesting mask use to mitigate winter pressures.",
-      "url": "https://www.theguardian.com/society/2026/nov/26/nhs-hospitals-england-flu-spike-masks",
-      "points": [
-        "Jim Mackey advises hospitals to consider mandatory masks for staff and visitors.",
-        "Flu admissions are at their highest for this time of year since pre-Covid times.",
-        "NHS anticipates a \"horrible spike\" in flu cases as winter begins."
-      ]
-    },
-    {
-      "summary": "Altria, the US tobacco giant behind Marlboro, is contemplating a cash takeover bid for UK tobacco firm Imperial Brands.",
-      "url": "https://www.theguardian.com/business/2026/nov/26/marlboro-maker-altria-considering-takeover-bid-for-imperial-brands",
-      "points": [
-        "Imperial Brands' shares surged over 14% upon the takeover speculation.",
-        "Altria, known for Marlboro and Benson & Hedges, is evaluating a potential offer.",
-        "A takeover would likely be conducted entirely with cash."
       ]
     }
   ]
