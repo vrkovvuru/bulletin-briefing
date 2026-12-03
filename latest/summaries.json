@@ -1,6 +1,45 @@
 {
-  "generated": "2026-12-03T01:41:19.702723Z",
+  "generated": "2026-12-03T03:41:24.671634Z",
   "summaries": [
+    {
+      "summary": "Dashcam footage shows a missile hitting central Kyiv during a Russian attack.",
+      "significance": "The footage provides direct visual evidence of the ongoing conflict's impact on Kyiv, highlighting the war's continued intensity.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
+      "points": [
+        "Dashcam footage captured the missile strike in the capital.",
+        "Ukrainian authorities reported strikes occurring across Kyiv.",
+        "The attack is part of the ongoing Russia-Ukraine conflict."
+      ]
+    },
+    {
+      "summary": "At least 17 people were killed in Papua, Indonesia, during violence linked to independence anniversary protests.",
+      "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+      "points": [
+        "Six people, including a police officer, died in fires set by unidentified attackers in Jayapura.",
+        "Violence involved burning homes, shops, and vehicles across several cities in Papua.",
+        "The unrest is connected to the anniversary of Papua\u2019s 1961 declaration of independence."
+      ]
+    },
+    {
+      "summary": "Ghanaian artist Ibrahim Mahama retains top spot on ArtReview's annual art power list for the second consecutive year.",
+      "significance": "Ibrahim Mahama's consecutive top ranking marks a historic first for an artist in ArtReview's 25-year power list history.",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
+      "points": [
+        "Mahama is the first artist to top the list two years in a row in its 25-year history.",
+        "He is the first African person to lead the influential art world ranking.",
+        "His work frequently incorporates found materials like textile remnants."
+      ]
+    },
+    {
+      "summary": "Nvidia and SpaceX are collaborating to launch space-based datacenters, starting with the Kyber Galaxy system.",
+      "significance": "This partnership could alleviate terrestrial datacenter constraints by leveraging space's resources, impacting AI infrastructure expansion and efficiency.",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "points": [
+        "Nvidia's Kyber Galaxy, a smaller version of its Vera Rubin rack system, will launch into orbit next year with SpaceX.",
+        "The system will use 72 Rubin GPUs and 32 Vera CPUs, interconnected via NVLink and NVSwitch technology.",
+        "The partnership aims to address growing demand for datacenter space and resources, with space-based solutions offering unlimited solar power and scalability."
+      ]
+    },
     {
       "summary": "Australians advised to minimize outdoor activities as severe heatwave hits all mainland states with temperatures forecast to exceed 40C.",
       "significance": "The story matters as it highlights the immediate health risks and necessary precautions due to extreme heat affecting millions across multiple Australian states.",
@@ -3710,44 +3749,6 @@
         "Designed in partnership with Intel Brand Team and VMLY&R, with feedback from low-vision developers.",
         "Available in four weights with matching italics, supporting over 200 languages using Latin script.",
         "Features include programming ligatures, stylistic sets for symbols and numerals, and manual optimization for screen display."
-      ]
-    },
-    {
-      "summary": "A detailed explanation of WinHelp file structure and its decompression methods, including LZ77 and Hall compression.",
-      "url": "https://quin.fyi/posts/how-winhelp-files-work.html",
-      "points": [
-        "WinHelp files are archives with a B+ tree directory listing internal files.",
-        "Text inside blocks is compressed using LZ77, with back-references encoded in flag bytes.",
-        "WinHelp 3.0 has distinct features, such as 2 KB topic blocks and links pointing to topic numbers."
-      ]
-    },
-    {
-      "summary": "sqlite3_rsync, an SQLite tool, enables remote copying of databases without needing local duplicate storage.",
-      "significance": "sqlite3_rsync enables efficient remote copying and synchronization of SQLite databases without requiring local duplicate storage, benefiting users with limited disk space.",
-      "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-      "points": [
-        "Added as experimental in SQLite 3.47.0 in October 2024, enhanced in 3.50.0 in May 2025",
-        "Copies database snapshots over SSH without requiring local duplicate disk space",
-        "Uses cryptographic hashes to synchronize differences, minimizing network bandwidth use"
-      ]
-    },
-    {
-      "summary": "An individual's experience with making a will led to unexpected conversations about finances and support with family and friends.",
-      "significance": "The story highlights the complex decisions and emotional considerations involved in inheritance and financial planning, influenced by personal relationships and past experiences.",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/nov/26/money-will-sister-friends-finances",
-      "points": [
-        "The author's father had a heart attack when the author was six, leading to a household constantly aware of the threat of death.",
-        "The mother named one of the friend's parents as next of kin to ensure care for the children, highlighting the lack of family support in Britain.",
-        "The experience of making a will unexpectedly led to discussions about financial security and support needs with friends and family."
-      ]
-    },
-    {
-      "summary": "A British cosmetic surgeon, Luyen Vu, performs discount eye surgeries, gaining a following despite the risks of unregulated procedures.",
-      "url": "https://www.theguardian.com/news/2026/nov/26/the-bleph-lady-britains-backstreet-plastic-surgeon",
-      "points": [
-        "Robert Laycock, a surgeon at Aintree University Hospital, treated a patient with improperly performed blepharoplasty in early 2024.",
-        "The patient\u2019s surgery involved an unusual incision beneath the eyebrow, not the eyelid crease, typical in UK procedures.",
-        "Laycock estimates treating three to four patients annually with complications from botched private cosmetic surgeries."
       ]
     }
   ]
