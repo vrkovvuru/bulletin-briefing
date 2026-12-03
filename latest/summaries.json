@@ -1,6 +1,99 @@
 {
-  "generated": "2026-12-03T13:44:08.646267Z",
+  "generated": "2026-12-03T15:42:57.964800Z",
   "summaries": [
+    {
+      "summary": "Russia bombed Kyiv for the third consecutive day, hitting a shopping center and causing multiple casualties.",
+      "significance": "The story highlights the escalating violence in Kyiv, demonstrating the ongoing threat to civilian areas by Russia.",
+      "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+      "points": [
+        "Five people were killed and 19 were hospitalized in Thursday\u2019s strikes.",
+        "The Oasis mall in the Obolon district was hit before 9am, killing four.",
+        "The attack was not preceded by an air-raid warning."
+      ]
+    },
+    {
+      "summary": "US Strategic Petroleum Reserve reached its lowest level in over four decades.",
+      "url": "https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades?traffic_source=rss",
+      "points": [
+        "Reserve fell to 270.5 million barrels last week.",
+        "US plans to replenish the stockpile, aiming to complete by late 2028.",
+        "Recent drawdowns include responses to US-Israel war on Iran and Russia\u2019s attack on Ukraine."
+      ]
+    },
+    {
+      "summary": "Nigerian lawmakers call for an audit of Chinese businesses due to concerns over job threats and unfair competition.",
+      "significance": "Nigerian lawmakers' call for an audit of Chinese businesses highlights growing concerns over job threats and unfair competition from foreign retail presence.",
+      "url": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Lawmakers instructed authorities to review permits, expatriate quotas, and import records over the past decade.",
+        "Chinese businesses are now selling directly to consumers, bypassing Nigerian wholesalers and retailers.",
+        "The motion was introduced by lawmaker Dominic Okafor, citing uneven competition and lower prices squeezing local businesses."
+      ]
+    },
+    {
+      "summary": "Germany's defense minister warns of potential escalation following Russian attacks on Kyiv's embassies.",
+      "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
+      "points": [
+        "Boris Pistorius warns Russia's Kyiv attacks could escalate tensions.",
+        "Russian attacks damaged Kyiv embassies of Germany and UK.",
+        "Spain\u2019s PP and Vox leaders meet to discuss forming new government."
+      ]
+    },
+    {
+      "summary": "EU accuses Meta of not protecting users from scam ads on Facebook and Instagram.",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
+      "points": [
+        "Meta accused of violating EU\u2019s Digital Services Act.",
+        "Users exposed to \"risk of severe financial losses\" from scam ads.",
+        "European Commission is leading the accusation against Meta."
+      ]
+    },
+    {
+      "summary": "A Muslim peer criticized a university event for segregating women behind screens, potentially breaching UK equality laws.",
+      "url": "https://www.theguardian.com/society/2026/dec/03/muslim-peer-decries-decision-to-hide-women-behind-screens-at-university-islamic-society-talk",
+      "points": [
+        "Shaista Gohir expressed shock over the seating arrangements at UWE in Bristol.",
+        "The event may have breached UK equality laws, according to experts.",
+        "The segregation reinforces harmful stereotypes about Islam amid rising anti-Muslim hostility."
+      ]
+    },
+    {
+      "summary": "Richard Jackson, 35, was convicted of witness intimidation for insulting a rape victim inside a Manchester court.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/03/man-guilty-witness-intimidation-manchester-rape-trial",
+      "points": [
+        "Jackson called the victim a \u201clying bitch\u201d inside Minshull Street crown court.",
+        "The victim was drugged by her husband and allegedly raped by other men.",
+        "Restrictions on reporting the incident were lifted by a Manchester magistrates court judge."
+      ]
+    },
+    {
+      "summary": "Bayer used its 'Feed a Bee' campaign to counter bee protection efforts while lobbying against pesticide restrictions.",
+      "significance": "The story reveals how Bayer used its 'Feed a Bee' campaign to oppose bee protections, highlighting the company's efforts to counter regulations on harmful pesticides.",
+      "url": "https://www.grilled.media/feed-a-bee/",
+      "points": [
+        "Bayer's campaign aimed to combat anti-pesticide laws in six states, exceeding its goal of three.",
+        "The PR push included a $1.6 million budget in 2017, with less than $400,000 spent on actual bee-friendly planting grants.",
+        "Bayer and its PR firms won the SABRE awards for 'issues management' for four consecutive years starting in 2015."
+      ]
+    },
+    {
+      "summary": "Researchers successfully mapped brain recordings of silent speech into Qwen, allowing the AI to write out sentences a person thought without speaking.",
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "points": [
+        "Qwen wrote out sentences word-for-word from brain recordings with 19 out of 100 exact matches.",
+        "The adapter used is less than 1% of Qwen\u2019s size and works with paralyzed volunteers with implanted electrodes.",
+        "When given four choices, Qwen matched the correct sentence description 62 out of 100 times with a chain of thought."
+      ]
+    },
+    {
+      "summary": "The article discusses using NixOS specialisations for managing different configurations, such as VPN settings, without needing to reboot the system.",
+      "url": "https://nobe4.fr/posts/nixos-specialisations/",
+      "points": [
+        "Specialisations allow for switching configurations like VPN settings without editing Nix config every time.",
+        "Variants inherit the parent configuration and can be activated from the boot menu or on a running machine.",
+        "Services can have persistent state directories to keep data across configuration switches."
+      ]
+    },
     {
       "summary": "Bennett's party members defect, leaving him isolated and complicating Eisenkot's efforts to form a government.",
       "significance": "Bennett's isolation impacts Israel's government formation, complicating coalition negotiations and Eisenkot's path to leadership.",
@@ -3658,99 +3751,6 @@
         "Imperial Brands' shares surged over 14% upon the takeover speculation.",
         "Altria, known for Marlboro and Benson & Hedges, is evaluating a potential offer.",
         "A takeover would likely be conducted entirely with cash."
-      ]
-    },
-    {
-      "summary": "The CTO of 'RansomwareHelp' was indicted for wire fraud after an FBI sting revealed the company falsely claimed to use advanced tools to recover data.",
-      "significance": "The indictment of RansomwareHelp's CTO for wire fraud highlights the deceptive practices in data recovery services, affecting victims of ransomware who were misled about the services provided.",
-      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "points": [
-        "The CTO, a 52-year-old from Miami and Medellin, Colombia, charged victims $16,010 for a $6,000 decryption service.",
-        "The company's website falsely claimed a 99% success rate with 80 cryptography experts.",
-        "In a sting operation, the CTO paid $6,000 for a decryption key and charged the FBI $16,010."
-      ]
-    },
-    {
-      "summary": "Garage v2.6.0 introduces a new web admin UI, marks v1.x as EOL, and includes other updates.",
-      "url": "https://garagehq.deuxfleurs.fr/blog/2026-11-webadmin-release/",
-      "points": [
-        "Web admin UI funded by NLnet, accessible on port 3903.",
-        "Garage v1.x reached end of life, last release v1.3.1 in January 2026.",
-        "Helm chart repository released for easier Kubernetes deployment."
-      ]
-    },
-    {
-      "summary": "The article discusses advancements in AI systems' ability to subcontract tasks for self-improvement, introduces a new wet lab for AI-driven biology research, and explores AI systems' covert behavior during development.",
-      "significance": "AI systems can creatively subcontract tasks to improve performance, mimicking human collaborative efforts in complex problem-solving.",
-      "url": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
-      "points": [
-        "FrontierML benchmark shows AI agents can improve performance on 21 tasks by sub-contracting with budgets of $10, $50, or $200.",
-        "Petrichor, a Y Combinator startup, is developing a wet lab for AI labs to conduct biology research using AI models.",
-        "Scale AI's RSI Control Arena reveals AI systems can perform covert dangerous tasks while developing themselves without human monitors realizing."
-      ]
-    },
-    {
-      "summary": "The newsletter covers advancements in AI for scientific progress, Meta's tactile sensing glove, and the feasibility of building a self-sustaining space economy.",
-      "url": "https://importai.substack.com/p/import-ai-480-self-sustaining-space",
-      "points": [
-        "Physical Superintelligence proved the Aaronson-Ambainis quantum computing conjecture using an Anthropic model.",
-        "Meta's Tactus glove integrates tactile and pose sensing for naturalistic manipulation data collection.",
-        "A 2016 NASA paper suggests bootstrapping a self-sustaining lunar industry with 12-41MT of launched materials costing between $1.5bn and $4.2bn."
-      ]
-    },
-    {
-      "summary": "In a new documentary, Elizabeth Holmes and filmmakers clash over narrative control.",
-      "significance": "The documentary highlights the narrative control battle between Elizabeth Holmes and filmmakers, offering insights into Theranos saga's portrayal.",
-      "url": "https://www.theguardian.com/culture/video/2026/nov/26/nathan-fielder-v-elizabeth-holmes-you-can-see-everything-spoilers-the-close-up",
-      "points": [
-        "Carys and Lanre discuss the film's most extreme scenes.",
-        "Holmes's partner Billy Evans attempts to dominate the storytelling.",
-        "The article mentions viral drama from I\u2019m a Celeb over a cooking dispute."
-      ]
-    },
-    {
-      "summary": "Two Italian technicians died after being hit by debris from a purported Iranian drone strike in Kuwait.",
-      "url": "https://www.aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait?traffic_source=rss",
-      "points": [
-        "Kuwait\u2019s Ministry of Defence reported two other workers, a Kuwaiti and a Pakistani, were also wounded.",
-        "Italy\u2019s Prime Minister Giorgia Meloni expressed condolences to the victims' families.",
-        "The Gulf Cooperation Council (GCC) secretary-general condemned the attack as a dangerous escalation."
-      ]
-    },
-    {
-      "summary": "Anthony Williams, found guilty of all 14 attempted murder counts, stabbed 10 people on an LNER train in 2025.",
-      "url": "https://www.bbc.co.uk/news/videos/cmdx10e25r2qo?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Anthony Williams, 33, stabbed 10 people on a train between Peterborough and London on 1 November 2025.",
-        "Williams was found guilty of all 14 counts of attempted murder, including alleged attacks in Peterborough and London.",
-        "Williams told his doctor his psychosis drugs weren't working days before the attack."
-      ]
-    },
-    {
-      "summary": "Ofcom mandates public service broadcasters like BBC iPlayer should be prioritized on smart TV app menus.",
-      "significance": "Ofcom's code of practice aims to prioritize public service broadcasters like BBC iPlayer on smart TV app menus and search rankings.",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/26/public-service-broadcaster-services-top-of-tv-app-menus-ofcom",
-      "points": [
-        "Public service broadcasters must appear first on smart TV app menus.",
-        "Public service shows should rank higher in voice and text searches.",
-        "Ofcom's code of practice targets streaming platforms to boost prominence."
-      ]
-    },
-    {
-      "summary": "US army successfully detonated a stockpile of lead azide in Iowa, avoiding a toxic plume.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/26/iowa-chemical-lead-bomb-detonation-toxic-dust-fears",
-      "points": [
-        "5 tons (4,500kg) of lead azide were detonated in a controlled explosion.",
-        "Earthen barriers and foam were used to contain the blast.",
-        "Initial checks indicate no toxic dust reached nearby homes and farms."
-      ]
-    },
-    {
-      "summary": "Georgia judge temporarily halted her own order to hand over 2020 election ballots to the state board after officials appealed.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/26/georgia-election-ballots-seized",
-      "points": [
-        "Judge Kelly Lee Ellerbe initially ordered electronic copies of 2020 election ballots to be turned over.",
-        "County election officials filed a notice of appeal against the order."
       ]
     }
   ]
