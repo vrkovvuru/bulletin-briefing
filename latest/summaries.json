@@ -1,6 +1,72 @@
 {
-  "generated": "2026-12-03T03:41:24.671634Z",
+  "generated": "2026-12-03T05:41:51.471476Z",
   "summaries": [
+    {
+      "summary": "Europe's planned AI expansion could annually emit as much pollution as Belgium by 2035.",
+      "significance": "The story highlights that Europe\u2019s planned AI expansion could significantly increase carbon emissions, equating annually to Belgium\u2019s total emissions by 2035.",
+      "url": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution",
+      "points": [
+        "Datacentres' carbon pollution could rise eightfold.",
+        "Nearly 800 new datacentre facilities are planned.",
+        "Annual pollution could increase by 116m tonnes by 2035."
+      ]
+    },
+    {
+      "summary": "Labour proposes changes to England's education system, including redefining modern literature and altering GCSE courses.",
+      "url": "https://www.theguardian.com/politics/2026/dec/03/tiktok-ai-labour-education-reforms-england",
+      "points": [
+        "Lucy Powell calls the curriculum changes \"unmissable\".",
+        "Kemi Badenoch describes the proposals as \"evil\".",
+        "Proposals involve ending compulsory spelling tests and condensing GCSE courses."
+      ]
+    },
+    {
+      "summary": "New Victorian Premier Jess Wilson announces her cabinet, rewarding loyal MPs and former Liberal leaders after a historic victory.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/jess-wilson-rewards-loyal-mps-and-former-liberal-leaders-as-she-reveals-new-cabinet-ntwnfb",
+      "points": [
+        "Jess Wilson appointed former opposition leader John Pesutto as lower house speaker.",
+        "Coalition won 71 seats in the lower house with 80% of the vote counted.",
+        "Three former Liberal leaders were elevated in the new cabinet."
+      ]
+    },
+    {
+      "summary": "Woman accused of aiding Dezi Freeman denies bail, claims allegiance to an \"Empress\" and mentions Trump in court.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/donna-markwell-accused-of-helping-dezi-freeman-answers-to-empress-refused-bail-ntwnfb",
+      "points": [
+        "Donna Markwell, 56, allegedly coached Freeman to keep a child from child protection services.",
+        "Markwell appeared in Melbourne magistrates court on Thursday to apply for bail.",
+        "She refused bail and made unusual claims about answering to an \"Empress\"."
+      ]
+    },
+    {
+      "summary": "Northern Territory coroner considers public inquest into the death of five-year-old Kumanjayi Little Baby.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/coroner-may-hold-public-inquest-into-death-of-kumanjayi-little-baby-ntwnfb",
+      "points": [
+        "Kumanjayi's body found 5km south of Alice Springs on April 30.",
+        "Jefferson Lewis, 47, charged with her murder, plea not entered.",
+        "Death already prompted review of NT\u2019s child protection system."
+      ]
+    },
+    {
+      "summary": "New research explores using eBPF for safer and more efficient agent-driven code execution in complex tasks.",
+      "significance": "The story matters because it introduces eBPF as a solution for creating safe, extensible, and self-improving agent harnesses, enhancing both safety and performance in complex task execution.",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "points": [
+        "eBPF offers a safer, extensible model for agent harnesses, verified by SMT (Z3) to ensure policy compliance.",
+        "Early tests show improved performance and safety, with Opus solving tasks 1.19× faster and within budget.",
+        "Traditional harnesses use fixed heuristics, leading to suboptimal decisions for specific workloads."
+      ]
+    },
+    {
+      "summary": "Tech leaders urge urgent transition to post-quantum cryptography standards.",
+      "significance": "The story matters because it signals urgency from major tech companies in transitioning to post-quantum cryptography standards for encrypted systems.",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "points": [
+        "Matthew Prince, Cloudflare CEO, emphasizes urgency of encrypted systems upgrade.",
+        "Joint statement issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle.",
+        "Transition is described as a big deal, though full details are not yet disclosed."
+      ]
+    },
     {
       "summary": "Dashcam footage shows a missile hitting central Kyiv during a Russian attack.",
       "significance": "The footage provides direct visual evidence of the ongoing conflict's impact on Kyiv, highlighting the war's continued intensity.",
@@ -3684,71 +3750,6 @@
         "Nusseibeh is trying to overcome London's resistance to her candidacy.",
         "She previously denied the UAE's role in arming a militia accused of war crimes in Sudan.",
         "Her UK visit includes meetings with ministers, MPs, and a public event with the UN Association."
-      ]
-    },
-    {
-      "summary": "Eyewitnesses detail chaos following a deadly fire in Egypt that killed at least 31 and injured 21.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/26/eyewitnesses-describe-scenes-of-egypts-deadly-vehicle-fire?traffic_source=rss",
-      "points": [
-        "At least 31 people were killed in the fire.",
-        "21 others were injured in the incident.",
-        "Crowds gathered around charred vehicles, firefighters, and ambulances."
-      ]
-    },
-    {
-      "summary": "Julie Delpy, known for her roles in Three Colours: White and the Before trilogy, discusses her prolific work as a screenwriter and director.",
-      "url": "https://www.theguardian.com/film/2026/nov/26/julie-delpy-acting-anger-predatory-directors",
-      "points": [
-        "Delpy is currently writing six screenplays, ranging from dark comedies to thrillers.",
-        "Her producer had to limit her to six screenplays; she wanted to work on five horror scripts as well.",
-        "Delpy works up to 18 hours at her desk, saying she doesn't sleep well and writes until she \"runs out of steam."
-      ]
-    },
-    {
-      "summary": "A diesel tanker sank near Ibiza, killing one crew member and leaving environmental concerns.",
-      "significance": "The sinking of the diesel tanker near Ibiza, killing one and risking environmental damage, highlights ongoing maritime safety and ecological concerns.",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklryvj24do?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "The Med Emre, carrying up to 7,000 tonnes of diesel, sank 25 nautical miles from Ibiza.",
-        "Seven crew members were hospitalized; one later died, and six suffered minor injuries.",
-        "Spain's pollution control vessel is assessing possible environmental damage near Ibiza."
-      ]
-    },
-    {
-      "summary": "Mandelson, UK ambassador to US, sought to arrange a covert meeting between Trump's adviser and his former lobbying firm while holding shares.",
-      "url": "https://www.theguardian.com/politics/2026/nov/26/peter-mandelson-trump-adviser-meeting-lobbying-firm",
-      "points": [
-        "Mandelson planned the \"under the radar\" meeting in April 2025.",
-        "The meeting aimed to discuss alternatives to the World Trade Organisation.",
-        "Mandelson still held shares in Global Counsel, his former lobbying firm."
-      ]
-    },
-    {
-      "summary": "Train blockades delayed firefighters, leading to the death of an elderly woman in a house fire.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/26/freight-trains-blocking-streets-disrupting-life",
-      "points": [
-        "Firefighters faced a 7-minute delay due to a Norfolk Southern train blocking streets.",
-        "89-year-old Marian Haefner died in the house fire before rescuers could arrive.",
-        "The normal response time from the Lockland fire station should have been 45 seconds."
-      ]
-    },
-    {
-      "summary": "UK's Ministry of Defence signed a £8.7bn deal with Babcock for submarine maintenance.",
-      "url": "https://www.theguardian.com/politics/2026/nov/26/ministry-of-defence-deal-babcock-maintain-submarines",
-      "points": [
-        "£8.7bn contract for five years to maintain UK's submarine fleet.",
-        "Aims to speed up submarine deployment from docks to sea.",
-        "Comes amid scrutiny of the effectiveness of the UK's nuclear deterrent."
-      ]
-    },
-    {
-      "summary": "Intel introduces Intel One Mono, a free, open-source monospaced font designed for developers, focusing on legibility and reducing eyestrain.",
-      "significance": "Intel One Mono font improves legibility and reduces eyestrain for developers, especially those with low vision, by offering a free, open-source, and highly customizable monospaced font.",
-      "url": "https://github.com/intel/intel-one-mono",
-      "points": [
-        "Designed in partnership with Intel Brand Team and VMLY&R, with feedback from low-vision developers.",
-        "Available in four weights with matching italics, supporting over 200 languages using Latin script.",
-        "Features include programming ligatures, stylistic sets for symbols and numerals, and manual optimization for screen display."
       ]
     }
   ]
