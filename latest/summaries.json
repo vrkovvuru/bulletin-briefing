@@ -1,6 +1,108 @@
 {
-  "generated": "2026-12-04T15:41:58.926660Z",
+  "generated": "2026-12-04T17:43:00.853621Z",
   "summaries": [
+    {
+      "summary": "Tech CEOs, including those from major companies like Amazon and Microsoft, urge for tougher AI security standards amid NSA warnings about AI's threat to online encryption.",
+      "significance": "The article highlights the lack of oversight on AI, despite its growing risks, underscoring the need for clearer regulations to protect society.",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai",
+      "points": [
+        "Tech CEOs from 8 companies, including Amazon, Apple, and Microsoft, called for new, tougher AI security standards.",
+        "The US NSA warned that AI advances could threaten encryption systems that protect online activities.",
+        "King Charles convened a Buckingham Palace summit on AI, highlighting leaders' perceived powerlessness over the tech."
+      ]
+    },
+    {
+      "summary": "Beirut protests by Hezbollah supporters enter fourth day over weapons case referral to court.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/beirut-protests-intensify-as-hezbollah-weapons-case-referred-to-court?traffic_source=rss",
+      "points": [
+        "Hezbollah vowed to keep weapons despite case referral.",
+        "Security forces used tear gas to disperse protesters.",
+        "Protests have lasted four consecutive days."
+      ]
+    },
+    {
+      "summary": "Kenya's Ol Pejeta conservancy CEO Justin Heath arrested over alleged possession of illegal wildlife trophies and firearms.",
+      "significance": "The arrest of a wildlife reserve head over alleged possession of illegal wildlife trophies sparks debate over conservation practices in Kenya.",
+      "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+      "points": [
+        "Justin Heath detained following discovery of unregistered guns, elephant tusks, and lion skin.",
+        "Arrest follows audit of Ol Pejeta after 17 black rhinos died at the conservation site this year.",
+        "Heath has not been formally charged and has not commented on the allegations."
+      ]
+    },
+    {
+      "summary": "Government rushes to add AI policies to Burnham\u2019s 10-year plan amid warnings of a global AI safety tipping point.",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
+      "points": [
+        "King Charles called for 'real, responsible urgency' at a palace event with tech leaders.",
+        "Prime minister warned the world is at a 'tipping point' on AI safety.",
+        "Officials are making last-minute changes to boost UK's domestic AI capability."
+      ]
+    },
+    {
+      "summary": "Louise Haigh, now the first secretary of state, outlines plans to reshape the British state and tackle major issues.",
+      "url": "https://www.theguardian.com/politics/2026/dec/04/louise-haigh-outlines-plans-to-reshape-british-state-interview",
+      "points": [
+        "Haigh calls for closer ties with the EU despite internal debates.",
+        "Haigh went from a political outcast to the most powerful woman in Britain in 12 months.",
+        "She is working under Andy Burnham as his right-hand person."
+      ]
+    },
+    {
+      "summary": "US VP JD Vance helped Nvidia board ease concerns over CEO Jensen Huang being a security risk.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/vance-jensen-huang-nvidia-senate",
+      "points": [
+        "Vance contacted Huang to address board's national security fears.",
+        "Huang's extramarital affair with a woman suspected of being a Chinese spy sparked concerns.",
+        "Key details emerged during a Senate hearing, leading to scrutiny over Vance's role."
+      ]
+    },
+    {
+      "summary": "Letters up for auction suggest Jackie Kennedy's iconic pink suit from 1963 was actually a real Chanel piece, not an American copy as previously thought.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/jackie-kennedy-pink-suit-chanel-letters-auction",
+      "points": [
+        "Collection of letters to be auctioned at Sotheby\u2019s this month.",
+        "Suit worn on the day of JFK\u2019s assassination in 1963.",
+        "Official narrative claimed the suit was an American copy, not Paris couture."
+      ]
+    },
+    {
+      "summary": "Met police agreed to pay legal observers for false imprisonment and assault claims from 2021 \"kill the bill\" demonstrations.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/04/metropolitan-police-met-agree-settle-legal-observers",
+      "points": [
+        "Four legal observers, including Zehrah Hasan and Griff Ferris, were arrested in central London.",
+        "The settlement amounts to tens of thousands of pounds.",
+        "The arrests occurred during demonstrations opposing restrictions on protest rights."
+      ]
+    },
+    {
+      "summary": "The NSA announced a cryptographic discovery impacting some systems, possibly rediscovering an attack known since 2015, affecting elliptic curve cryptography.",
+      "significance": "The story highlights potential long-known NSA cryptographic vulnerabilities now exposed by AI, affecting widespread encryption use in major platforms.",
+      "url": "https://an.dywa.ng/ecc.html",
+      "points": [
+        "NSA's discovery impacts cryptographic systems, particularly elliptic curve cryptography (ECC) known since 2015.",
+        "The weakness in 256-bit curves can no longer be kept secret due to AI's ability to reproduce it.",
+        "NSA recommends enabling post-quantum cryptography (PQC) settings where available, or using strongest classical options."
+      ]
+    },
+    {
+      "summary": "CleanYourTV is a tool to remove ads and bloatware from Android TV and Google TV, replacing the interface with a clean launcher.",
+      "url": "https://cleanyour.tv",
+      "points": [
+        "Works on Android TV/Google TV sets including Xiaomi, TCL, Hisense, Sony, OnePlus, Realme, Nvidia Shield.",
+        "Requires enabling USB debugging in Developer options on the TV.",
+        "Connects to the TV over ADB on port 5555, with alternatives for wireless debugging if needed."
+      ]
+    },
+    {
+      "summary": "An individual revisits a project to pen plot Bitcoin's elliptic curve, secp256k1, amid recent cryptographic concerns.",
+      "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+      "points": [
+        "Satoshi Nakamoto chose secp256k1 in 2007, a curve with no unexplained constants.",
+        "The project uses Claude Opus 4.6 to generate code for pen plotting elliptic curves.",
+        "The creator aims to visualize complex math concepts in a style inspired by comics and manga."
+      ]
+    },
     {
       "summary": "The Guardian's 2026 charity appeal highlights global climate crises and seeks donations.",
       "significance": "The story highlights global impacts of climate crisis, urging support for affected regions through The Guardian\u2019s charity appeal.",
@@ -3649,111 +3751,6 @@
         "DCA reduces the number of parameters needed by up to 30-40%.",
         "On LM1B and C4 datasets, DCA achieved lower perplexity than standard transformers.",
         "DCA can achieve the same performance in up to five times fewer training steps."
-      ]
-    },
-    {
-      "summary": "Datasette-charts 0.4a0 release improves plugin ergonomics and introduces a new website with tutorials and demos.",
-      "significance": "The release of datasette-charts 0.4a0 improves plugin development ergonomics for chart types, aiding developers in creating visualizations more efficiently.",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-      "points": [
-        "Release addresses friction points in plugin hook design for better chart plugin creation.",
-        "New website at charts.datasette.io includes tutorials and a gallery with interactive demos.",
-        "Plugin hook allows other plugins to define new chart types, enhancing visualization capabilities."
-      ]
-    },
-    {
-      "summary": "Bernie Sanders argues that extreme wealth concentration is the major problem of our time, threatening democracies globally.",
-      "significance": "The article highlights that extreme wealth concentration threatens democracies, according to a global summit.",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time",
-      "points": [
-        "Summit Against International Oligarchy held in Paris with four Nobel prize winners.",
-        "Proclamation states billionaires are a threat to democracies worldwide.",
-        "Sanders, longest-serving independent in Congress, represents Vermont."
-      ]
-    },
-    {
-      "summary": "Amelia Dimoldenberg's final Chicken Shop Date episode, featuring Esther Perel, screens in cinemas before its YouTube release.",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/nov/27/chicken-shop-dates-final-episode",
-      "points": [
-        "Episode marks the end of a 12-year run for the YouTube show.",
-        "Final episode features relationship guru Esther Perel as the guest.",
-        "Unusual for a YouTube show, the finale screens in cinemas first."
-      ]
-    },
-    {
-      "summary": "England's Labour proposes mandatory daily reading time for pleasure in primary schools.",
-      "significance": "The proposed reforms aim to enhance literacy and foster a love for reading among students by mandating daily reading time in primary schools.",
-      "url": "https://www.theguardian.com/education/2026/nov/27/schools-in-england-must-set-aside-time-for-pupils-to-read-for-pleasure",
-      "points": [
-        "Lucy Powell expected to announce reforms to parliament on Monday.",
-        "Proposed measures part of broader national curriculum reforms.",
-        "Primary schools must allocate daily time for children to read for pleasure."
-      ]
-    },
-    {
-      "summary": "Princess of Wales documentary captures Catherine's Three Peaks challenge post-chemotherapy.",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/27/catherine-princess-of-wales-heal-documentary-cancer",
-      "points": [
-        "Documentary titled \"Heal\" follows Catherine's journey post-cancer treatment.",
-        "Catherine treks Ben Nevis, Scafell Pike, and Yr Wyddfa within 24 hours.",
-        "Weather during the challenge included rain, hill fog, and June sunshine."
-      ]
-    },
-    {
-      "summary": "9/UX introduces a Macintosh-inspired desktop for the 9front operating system, featuring a global menu bar and spatial desktop.",
-      "url": "https://progrium.github.io/9ux/",
-      "points": [
-        "9/UX runs on a 386 emulator inside the browser, requiring recent Chrome or Edge.",
-        "It includes a global menu bar, spatial folder windows, and integrates with existing rio programs.",
-        "The system uses 9P to expose UI state and commands as files, ensuring compatibility with legacy applications."
-      ]
-    },
-    {
-      "summary": "Venezuela will repeal a law that bans opposition figures from holding office.",
-      "significance": "Venezuela's repeal of the law banning opposition figures from office opens political participation and could pave the way for more inclusive elections.",
-      "url": "https://www.aljazeera.com/news/2026/11/27/venezuela-to-repeal-law-that-bans-opposition-figures-from-office?traffic_source=rss",
-      "points": [
-        "National Assembly Chief Jorge Rodriguez announced the repeal of the 2024 law.",
-        "The law targeted those who promoted or supported sanctions against Venezuela.",
-        "Opposition leader Maria Corina Machado launched neighborhood assemblies to gather proposals for future governance."
-      ]
-    },
-    {
-      "summary": "A petition signed by nearly 290,000 Canadians calls for US ambassador Pete Hoekstra to be declared 'persona non grata'.",
-      "url": "https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition",
-      "points": [
-        "Petition presented to the House of Commons on Thursday.",
-        "Elizabeth May, a Canadian Green party member, opened the petition in July 2026.",
-        "Petition cites Hoekstra\u2019s \"US diplomatic interference\" in Canadian domestic affairs."
-      ]
-    },
-    {
-      "summary": "Amanda Thorpe, widow of former England cricketer Graham Thorpe, initiates legal action against an NHS trust following her husband's suicide.",
-      "significance": "The legal action follows an inquest that identified failings in Thorpe's mental health care, potentially setting a precedent for accountability in NHS mental health services.",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/27/graham-thorpe-widow-legal-action-against-nhs-trust-after-inquest",
-      "points": [
-        "Graham Thorpe, 55, died in August 2024 in Surrey.",
-        "Legal proceedings target Surrey and Borders Partnership NHS foundation trust.",
-        "Inquest found \"failings\" in Thorpe's mental health care."
-      ]
-    },
-    {
-      "summary": "ICANN has started publishing objections to Automattic's application for the.php TLD on their site, citing issues like domain squatting and security risks.",
-      "significance": "Objections to.php TLD application highlight risks of domain squatting and potential harm to open-source ecosystems.",
-      "url": "https://pub.roddie.digital/3n3aavxi6hc2g",
-      "points": [
-        "Larry Garfield, a PHP developer, accuses Automattic of \"Inappropriate Squatting\" over the.php TLD.",
-        "Jamie VanRaalte, a WordPress contributor, argues that Automattic's application is part of a pattern of claiming open-source projects.",
-        "Ryan Maietta, a web developer, highlights the risk of confusion and security issues due to.php already being a common file extension."
-      ]
-    },
-    {
-      "summary": "GPT-6.2 Astra, an AI model, autonomously solved a historical mystery by identifying the creator of an anonymous 1808 sketchbook.",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "points": [
-        "GPT-6.2 Astra identified the creator of an anonymous 1808 sketchbook held at Yale University\u2019s Beinecke Library in just 22 minutes.",
-        "The AI model used publicly available sources and discovered a previously unknown paper archive to support its hypothesis.",
-        "GPT-6.2 Astra\u2019s capabilities extend to tasks like verifying and correcting an 8,002-row CSV transcription of a historical ledger."
       ]
     }
   ]
