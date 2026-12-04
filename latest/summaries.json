@@ -1,6 +1,53 @@
 {
-  "generated": "2026-12-04T01:42:15.770779Z",
+  "generated": "2026-12-04T03:41:58.639029Z",
   "summaries": [
+    {
+      "summary": "Venezuelan opposition leader Edmundo Gonzalez returns home after two years in exile.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
+      "points": [
+        "Edmundo Gonzalez, 77, returned to Caracas after two years.",
+        "Gonzalez arrived at Simon Bolivar airport draped in the national flag.",
+        "Supporters sang the national anthem upon his arrival."
+      ]
+    },
+    {
+      "summary": "Australia faces a severe heatwave with temperatures exceeding 40C, causing various disruptions.",
+      "significance": "The heatwave causes widespread disruption in Australia, including train delays and public health advisories.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
+      "points": [
+        "Jervis Bay broke its December heat record.",
+        "Temperatures reached 41C in Sydney and 42C in Birdsville.",
+        "Heatwave warning issued for all mainland states except Victoria."
+      ]
+    },
+    {
+      "summary": "The Gambia uses a unique voting system involving marbles dropped into drums, dating back to its colonial era.",
+      "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
+      "points": [
+        "System dates from 1960, first election with universal suffrage.",
+        "Used in nine presidential elections since 1965.",
+        "Addresses low literacy rates of about 5-10%."
+      ]
+    },
+    {
+      "summary": "A former big tech employee quit to build an AI-powered engineering calculator, finding that AI excels at repetitive tasks but struggles with core logic decisions.",
+      "significance": "The story highlights the real-world capabilities and limitations of AI in software development, challenging both pessimistic and overly optimistic views.",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "points": [
+        "The developer spent 5 months writing over 300,000 lines of code to create DrawSolve.",
+        "AI agents excel at repetitive tasks but often overlook basic questions in core logic.",
+        "The project revealed that AI makes hard decisions the only part left, requiring rigid constraints and documentation systems."
+      ]
+    },
+    {
+      "summary": "Qwen4-35B-A3B, a new AI model, offers efficient long-sequence inference with a 1,000,000-token context window and is designed for cost-effective, long-term task delivery.",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "points": [
+        "Number of Parameters: 35B with 3B activated, plus 20B n-gram embedding and 2B MTP.",
+        "Architecture: Hybrid of linear and sparse attention, enabling faster inference and reduced cache footprint.",
+        "Performance: Stronger in coding and creative tasks like frontend development and 3D modeling."
+      ]
+    },
     {
       "summary": "Community in Bondi creates thousands of clay pots to commemorate victims of the 2025 terrorist attack.",
       "significance": "The story matters as it shows a community's collective effort in healing and纪念Bondi海滩恐怖袭击的受害者，通过手工制作陶罐来带来光明和慰藉。",
@@ -3707,53 +3754,6 @@
         "The renovation took a decade to complete.",
         "The space now hosts various forms of art including performance, dance, music, and film.",
         "Originally a \"cathedral of cars\" built in 1934, it now serves as a cultural hub."
-      ]
-    },
-    {
-      "summary": "Former Meta employee Sarah Wynn-Williams discusses living under a gag order in her Orwell lecture excerpt.",
-      "url": "https://www.theguardian.com/books/2026/nov/27/careless-people-author-sarah-wynn-williams-the-silence-is-mine-it-doesnt-have-to-be-yours",
-      "points": [
-        "Wynn-Williams authored a bestselling exposé on Meta.",
-        "She is forbidden from publicly discussing her Meta experiences.",
-        "The lecture touches on corporate lawfare and NDAs' backlash."
-      ]
-    },
-    {
-      "summary": "A \"cyber incident\" has knocked almost all UK pensions and benefits systems offline.",
-      "significance": "The story matters because it affects millions reliant on UK pensions and benefits, disrupting access to critical services despite assurances of continued payments.",
-      "url": "https://www.theguardian.com/politics/2026/nov/27/dwp-cyber-incident-pensions-benefits-systems-offline",
-      "points": [
-        "Almost all pensions and benefits systems were unavailable on Friday morning.",
-        "Individuals could not check state pensions, apply for disability benefits, or claim universal credit.",
-        "DWP officials state that welfare payments will continue unaffected."
-      ]
-    },
-    {
-      "summary": "Meta whistleblower Sarah Wynn-Williams urges Andy Burnham to strengthen bans on NDAs to protect tech insiders concerned about AI.",
-      "url": "https://www.theguardian.com/technology/2026/nov/27/meta-whistleblower-sarah-wynn-williams-calls-on-burnham-to-go-further-with-ban-on-non-disclosure-agreements",
-      "points": [
-        "Sarah Wynn-Williams, former Meta director, criticizes NDAs for silencing tech concerns.",
-        "Whistleblower's memoir allegations remain restricted by Meta's NDAs.",
-        "Wynn-Williams likens the current system to George Orwell\u2019s 1984 for silencing dissent."
-      ]
-    },
-    {
-      "summary": "Trump claims pre-midterms economic figures were \"fake\" and demands an investigation after GDP revisions.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/27/first-thing-trump-claims-revised-economic-data-shows-pre-midterms-figures-were-fake",
-      "points": [
-        "Trump alleged economic figures were \"fake\" on his Truth Social platform.",
-        "Revisions showed GDP was 4.3%, not 3.4%, as reported before midterms.",
-        "Trump called for an immediate investigation into the economic data revisions."
-      ]
-    },
-    {
-      "summary": "Tiny Hat, a new Linux distro, focuses on retro game development with minimal system requirements.",
-      "significance": "Tiny Hat offers a low-resource Linux distro for retro game development, potentially inspiring beginners with minimal hardware.",
-      "url": "https://roboticoverlords.org/tinyhat",
-      "points": [
-        "Tiny Hat uses only around 100MB of RAM post-boot.",
-        "It can be booted from a memory stick of 1GB or larger.",
-        "The distro includes a modern stack with dwl/Wayland, SDL3, and GTK4."
       ]
     }
   ]
