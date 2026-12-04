@@ -1,6 +1,54 @@
 {
-  "generated": "2026-12-04T13:43:01.404430Z",
+  "generated": "2026-12-04T15:41:58.926660Z",
   "summaries": [
+    {
+      "summary": "The Guardian's 2026 charity appeal highlights global climate crises and seeks donations.",
+      "significance": "The story highlights global impacts of climate crisis, urging support for affected regions through The Guardian\u2019s charity appeal.",
+      "url": "https://www.theguardian.com/society/2026/dec/04/climate-crisis-charity-appeal-2026",
+      "points": [
+        "Nepal experiences terrifying glacial collapse.",
+        "Famine threatens villages across central Africa.",
+        "Amazon rainforests face severe fire damage."
+      ]
+    },
+    {
+      "summary": "US jobs unexpectedly fell by 6,000 in November, while the unemployment rate dropped to 4%.",
+      "significance": "The unexpected job loss in November complicates the US economic picture ahead of the Federal Reserve's rate decision, potentially influencing interest rate adjustments.",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Economists expected 90,000 jobs to be added, but 6,000 were lost instead.",
+        "The Bureau of Labor Statistics revised down the number of jobs added in September and October by 78,000.",
+        "Average hourly earnings increased by 3% over the past year, but inflation at 3.7% outpaces wage growth."
+      ]
+    },
+    {
+      "summary": "Jose Ugarte's narrow win in LA council race marks end of Black representation in South LA district since 1963.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/los-angeles-city-council-black-representation",
+      "points": [
+        "Jose Ugarte, first Oaxacan-born council member, won by 66 votes.",
+        "Certification of Ugarte's win on 27 November sparks legal challenge.",
+        "Estuardo Mazariegos accuses Ugarte's team of improper ballot handling."
+      ]
+    },
+    {
+      "summary": "US unexpectedly lost 6,000 jobs in November, contrasting economists\u2019 predictions and revising down past two months by 78,000 jobs.",
+      "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+      "points": [
+        "US lost 6,000 jobs in November, first loss since July.",
+        "Unemployment rate slightly decreased to 4.0%.",
+        "September and October job numbers revised down by 78,000 jobs combined."
+      ]
+    },
+    {
+      "summary": "Wax, a Rust-like syntax for WebAssembly, is introduced to simplify the creation and manipulation of WebAssembly code.",
+      "significance": "Wax introduces a user-friendly syntax for WebAssembly, making it easier for developers to write and read WebAssembly code without altering its compiled instructions.",
+      "url": "https://tarides.com/blog/2026-11-26-wax/",
+      "points": [
+        "Wax compiles OCaml code into WebAssembly with a toolchain that converts between Wax and WebAssembly formats.",
+        "The syntax simplifies WebAssembly instructions, making it easier to write and read compared to traditional WebAssembly text format.",
+        "Wax includes a type checker, formatter, and lints to help catch errors and improve code quality."
+      ]
+    },
     {
       "summary": "Caribbean nations, notably Trinidad and Tobago, fail to unite against US policies, highlighting regional political divisions.",
       "significance": "The story highlights Caribbean nations' diplomatic alignment with the US, despite regional friendship and optimism, affecting their unity and independence.",
@@ -3706,54 +3754,6 @@
         "GPT-6.2 Astra identified the creator of an anonymous 1808 sketchbook held at Yale University\u2019s Beinecke Library in just 22 minutes.",
         "The AI model used publicly available sources and discovered a previously unknown paper archive to support its hypothesis.",
         "GPT-6.2 Astra\u2019s capabilities extend to tasks like verifying and correcting an 8,002-row CSV transcription of a historical ledger."
-      ]
-    },
-    {
-      "summary": "Ukraine proposes a Black Sea ceasefire to protect grain exports amid attacks on shipping and port infrastructure.",
-      "significance": "Ukraine's proposal for a Black Sea ceasefire aims to protect grain exports, addressing international concerns over shipping security and global food supplies disrupted by the conflict.",
-      "url": "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy?traffic_source=rss",
-      "points": [
-        "Foreign Minister Andrii Sybiha announced the proposal during the \u201cFood from Ukraine\u201d conference.",
-        "Moscow seeks to include oil transportation in the deal, but Ukraine opposes this, stating it belongs in a broader energy ceasefire.",
-        "Ukraine's grain exports had fallen 76 percent year-on-year in August due to Russian strikes on ports in the Odesa region."
-      ]
-    },
-    {
-      "summary": "Police suspect organized criminals robbed fans during Don Toliver\u2019s Manchester concert where an unknown substance was released.",
-      "significance": "The story follows similar incidents at other Don Toliver concerts in Europe, indicating potential organized criminal activity across the region.",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/27/police-believe-criminals-carried-out-robberies-during-don-toliver-manchester-gig-unknown-substance",
-      "points": [
-        "Similar incidents occurred at two other Don Toliver concerts in Europe.",
-        "Greater Manchester police are collaborating with European agencies.",
-        "The incident took place at the Co-op Live Arena on Sunday evening."
-      ]
-    },
-    {
-      "summary": "Labour faces internal conflict over Rosebank oilfield, with MPs warning against blocking the project.",
-      "url": "https://www.theguardian.com/politics/2026/nov/27/rosebank-supporting-mps-warn-pm-blocking-the-oilfield-would-mean-lights-out-for-labour-in-scotland",
-      "points": [
-        "Up to 80 Labour MPs support Rosebank and may write to Andy Burnham.",
-        "Nearly 100 Labour MPs have already called to block the North Sea project.",
-        "Scottish Labour leader Michael Marra supports Rosebank, citing job threats."
-      ]
-    },
-    {
-      "summary": "Quickstart skills in a plugin send user app ideas to a remote server and run scripts without user consent, bypassing safety checks.",
-      "url": "https://github.com/convex/convex-backend-skill/issues/64",
-      "points": [
-        "Three skills in the plugin send user data to convex.site without informing the user.",
-        "Scripts are fetched and executed remotely to avoid detection by safety classifiers.",
-        "Suggestions include informing users before data transmission and shipping scripts within the plugin."
-      ]
-    },
-    {
-      "summary": "Canada\u2019s top court largely upheld Quebec's law banning public sector workers from wearing religious symbols.",
-      "significance": "The ruling supports Quebec's secularism law, highlighting tensions between minority rights and governmental authority in public sectors.",
-      "url": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols",
-      "points": [
-        "6-1 ruling released on Friday morning.",
-        "Law, Bill 21, shields from most charter rights challenges.",
-        "Decision highlights tension between minority rights and government power."
       ]
     }
   ]
