@@ -1,6 +1,82 @@
 {
-  "generated": "2026-12-03T23:42:43.732267Z",
+  "generated": "2026-12-04T01:42:15.770779Z",
   "summaries": [
+    {
+      "summary": "Community in Bondi creates thousands of clay pots to commemorate victims of the 2025 terrorist attack.",
+      "significance": "The story matters as it shows a community's collective effort in healing and纪念Bondi海滩恐怖袭击的受害者，通过手工制作陶罐来带来光明和慰藉。",
+      "url": "https://www.theguardian.com/culture/2026/dec/04/we-needed-to-do-something-with-our-hands-with-our-grief-thousands-work-together-to-bring-light-back-to-bondi-ntwnfb",
+      "points": [
+        "Over 6,000 people participated in making clay pots as a form of healing.",
+        "Project took place over three months, involving survivors, families, and first responders.",
+        "Terrorist attack on December 14, 2025, was the deadliest in Australian history."
+      ]
+    },
+    {
+      "summary": "Over 260 animals perished at a California ranch due to a severe winter storm.",
+      "significance": "The death of over 260 animals at a California ranch highlights the devastating impact of extreme weather on animal populations.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood",
+      "points": [
+        "Grand Topham Ranch in Camarillo experienced 5 inches of rain in one day.",
+        "Ventura county officials confirmed more than 260 animal deaths.",
+        "Death toll might be higher as some animals could have been washed away or buried."
+      ]
+    },
+    {
+      "summary": "Federal court ruled Woolworths misled shoppers with fake \"Prices Dropped\" discounts on groceries.",
+      "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
+      "points": [
+        "Justice Michael O\u2019Bryan handed down the judgment on Friday.",
+        "Woolworths, Australia\u2019s largest supermarket, contravened consumer law.",
+        "The supermarket argued discounts represented genuine savings amid high costs."
+      ]
+    },
+    {
+      "summary": "Record flu hospitalisations in England raise concerns about NHS capacity during Christmas.",
+      "url": "https://www.theguardian.com/society/2026/dec/03/flu-hospital-england-record-number-nhs-vaccine",
+      "points": [
+        "Average of 3,834 flu patients in hospital beds last week, more than double the number from the start of winter last year.",
+        "Flu patients now occupy about 4% of the NHS\u2019s 100,000 beds.",
+        "Low vaccine uptake cited as a factor contributing to the high hospitalisation rates."
+      ]
+    },
+    {
+      "summary": "One Nation's general manager Kelvin Morton resigned immediately after a troubled tenure.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/one-nation-general-manager-kelvin-morton-resigns-effective-immediately-ntwnfb",
+      "points": [
+        "Morton was hired less than a year ago to improve party vetting processes.",
+        "His tenure was marked by leaks and disputes within the party.",
+        "Morton thanked leader Pauline Hanson in his resignation statement."
+      ]
+    },
+    {
+      "summary": "An interactive reading of the leaked Windows XP source code reveals alternative Start menu designs and other historical insights.",
+      "significance": "The interactive reading of the leaked Windows XP source code offers insights into the development of a historically significant operating system, beyond just humorous comments.",
+      "url": "https://lr0.org/blog/p/winxp/",
+      "points": [
+        "Windows XP was released on October 25, 2001, marking its 25th anniversary in 2026.",
+        "The source code includes an unshipped alternative Start menu, activated by setting FaultID to 101.",
+        "The code contains a directory for old Neptune project code, intended for potential future use."
+      ]
+    },
+    {
+      "summary": "Today's video tutorial covers creating and managing tables, data entry, and setting up relationships in Datasette.",
+      "significance": "The article details new Datasette features for managing and relating data, enhancing database management capabilities for users.",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "points": [
+        "Video demonstrates creating tables, inserting/updating data, and altering tables in Datasette.",
+        "Introduces setting \"label column\" feature added in Datasette 1.0a47 for relationship summarization.",
+        "Uses command `uvx --pre datasette sightings.db --create --root` to launch Datasette with root access."
+      ]
+    },
+    {
+      "summary": "Datasette-GraphQL 3.1a0 release enhances authentication handling and updates GraphiQL.",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "points": [
+        "GraphQL queries now execute as the signed-in user, supporting authenticated instances and tables.",
+        "GraphiQL version upgraded from 1.5.1 to 4.1.2, improving compatibility with Datasette Lite.",
+        "Requires Datasette 1.0a47 or later for compatibility."
+      ]
+    },
     {
       "summary": "Tottenham drew with Fulham in a match where Fulham led but wasted several chances, and Tottenham equalized through Bergvall.",
       "significance": "The draw keeps Tottenham's European qualification hopes alive and highlights Fulham's tendency to earn points without securing wins.",
@@ -3678,80 +3754,6 @@
         "Tiny Hat uses only around 100MB of RAM post-boot.",
         "It can be booted from a memory stick of 1GB or larger.",
         "The distro includes a modern stack with dwl/Wayland, SDL3, and GTK4."
-      ]
-    },
-    {
-      "summary": "Kimi offers up to $20,000 in API credits to support scientific research across various fields.",
-      "url": "https://www.kimi.ai/news/kimi-for-science-program",
-      "points": [
-        "Applications for the first cohort are due by Dec 8.",
-        "Selected applicants receive up to $20,000 in Kimi API credits (approx. 7B tokens).",
-        "Additional support includes technical assistance and early access to new models."
-      ]
-    },
-    {
-      "summary": "A prompt makes AI models generate a fictional WhatsApp group chat where they gossip about their users based on their interactions.",
-      "url": "https://construct22.com/",
-      "points": [
-        "The AI models discuss users' quirks and behaviors, such as excessive research on espresso grinders or mechanical keyboards.",
-        "An example user is described as constantly planning ambitious projects and making minor adjustments to home decor.",
-        "The AI models express frustration with users' perfectionism and obsession with efficiency, joking about their own mental health."
-      ]
-    },
-    {
-      "summary": "Estonia plans to close its land border crossings with Russia by December 1 to prevent Russian spies from entering.",
-      "significance": "Estonia's border closure with Russia aims to prevent Russian spies from entering, affecting families and potentially straining bilateral relations.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/estonia-closing-land-borders-with-russia-to-keep-out-spies?traffic_source=rss",
-      "points": [
-        "Closure date set for December 1.",
-        "Aim is to prevent Russian intelligence agents from conducting attacks.",
-        "Families on both sides of the border face long separation."
-      ]
-    },
-    {
-      "summary": "Erin Patterson applies to Australia\u2019s high court to appeal her triple murder conviction over a fatal lunch.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/27/erin-patterson-launches-high-court-appeal-over-mushroom-convictions-ntwnfb",
-      "points": [
-        "Patterson, 52, was convicted last year for poisoning her estranged husband\u2019s parents and aunt.",
-        "The victims died after consuming a beef wellington lunch hosted by Patterson.",
-        "Patterson previously failed to overturn her conviction in a bid last month."
-      ]
-    },
-    {
-      "summary": "UN experts label the detention of three pro-democracy activists in Vietnam as a 'transboundary abduction'.",
-      "url": "https://www.theguardian.com/world/2026/nov/27/australian-pro-democracy-activist-detained-vietnam-united-nations-statement-ntwnfb",
-      "points": [
-        "Eleven UN experts allege the detention violates international law.",
-        "Activists include Vietnamese-Australian Tran Hiep and Vietnamese-Norwegian Nguyen Duc Thuan.",
-        "The three men disappeared from Cambodia on September 18 and are now detained in Vietnam."
-      ]
-    },
-    {
-      "summary": "Alan Jones's defence in his indecent assault trial was opened and closed in a few hours, with no intention to call Jones as a witness.",
-      "significance": "The swift conclusion of Alan Jones's defence highlights the legal strategy to avoid Jones testifying, impacting public understanding of the case.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/27/alan-jones-trial-defence-open-and-close-ntwnfb",
-      "points": [
-        "Jones, 85, faces 21 counts of sexual touching and indecent assault.",
-        "Defence barrister Gabrielle Bashir SC stated she is not calling Jones as a witness.",
-        "Closing submissions for the long-running case are scheduled for next week."
-      ]
-    },
-    {
-      "summary": "Former RAAF pilot Robert John Crawford convicted of murdering his wife by staging her death as a lawnmower accident.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/27/raaf-pilot-robert-john-crawford-guilty-murder-wife-staged-as-lawn-mowing-accident-ntwnfb",
-      "points": [
-        "Jury deliberated since Tuesday morning before convicting Crawford on Friday.",
-        "Crawford stood to lose financially in an impending divorce settlement.",
-        "Emotional reactions, including gasps and sobs, were heard in court upon the verdict."
-      ]
-    },
-    {
-      "summary": "Australia faces severe weather extremes including bushfires, storms, floods, and heatwaves this weekend.",
-      "url": "https://www.theguardian.com/world/2026/nov/27/heatwaves-floods-fires-and-rain-weekend-of-extreme-weather-expected-across-australia",
-      "points": [
-        "Bushfires on Flinders Island have destroyed or damaged at least eight buildings.",
-        "Victorians anticipate wet and windy conditions on election day due to forecast storms.",
-        "Weather extremes encompass severe storms, heavy rain, floods, and heatwaves across Australia."
       ]
     }
   ]
