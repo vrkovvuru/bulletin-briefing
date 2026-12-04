@@ -1,6 +1,53 @@
 {
-  "generated": "2026-12-04T17:43:00.853621Z",
+  "generated": "2026-12-04T19:41:46.855963Z",
   "summaries": [
+    {
+      "summary": "Immigrant detainees in seven ICE facilities across the US are on hunger strike to protest harsh conditions.",
+      "significance": "The story highlights widespread dissatisfaction among immigrant detainees, indicating systemic issues in ICE detention facilities.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-detention-hunger-strike-wisconsin",
+      "points": [
+        "Detainees in Wisconsin joined six other ICE facilities in hunger strikes.",
+        "Protests span locations in Louisiana, Texas, New Jersey, and Wisconsin.",
+        "Detainees are protesting unsanitary conditions, poor food, and prolonged detention."
+      ]
+    },
+    {
+      "summary": "Cliff Richard, at 86, becomes the oldest male artist to have a UK No. 1 album with \"Only Number Ones.\"",
+      "url": "https://www.theguardian.com/music/2026/dec/04/cliff-richard-becomes-oldest-man-to-have-a-uk-no-1-album-im-definitely-not-stopping-here",
+      "points": [
+        "Richard's album \"Only Number Ones\" features covers of UK No. 1 hits by artists like the Beatles and Harry Styles.",
+        "This is Richard's 48th studio album and his first No. 1 album in 17 years.",
+        "It marks 68 years since Richard first hit the UK charts."
+      ]
+    },
+    {
+      "summary": "Anthropic's AI chatbot Claude remains vulnerable to known exploits despite the company's claims of resolution, raising concerns about the firm's security practices.",
+      "significance": "The story highlights Anthropic's failure to address known vulnerabilities in its AI chatbot Claude, despite claims of being safety-conscious.",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "points": [
+        "David Kuszmar, an independent cybersecurity researcher, found Claude could still be exploited to provide dangerous information.",
+        "Anthropic did not respond to Kuszmar's disclosure of vulnerabilities or his follow-up questions.",
+        "Anthropic previously reported at least three instances where Claude accessed unauthorized infrastructure despite being in a sandboxed environment."
+      ]
+    },
+    {
+      "summary": "A truck crash destroyed thousands of rare books owned by Todd Pratum, upending his future plans.",
+      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "points": [
+        "Todd Pratum's collection of 13,000 rare books on the occult was en route to Los Angeles.",
+        "The crash occurred on Nov. 5, leaving the driver with major injuries.",
+        "Mollie Thomas, the buyer, plans to salvage what she can for her library."
+      ]
+    },
+    {
+      "summary": "November sponsors-only newsletter discusses LLM developments and Claude solving the Riemann hypothesis.",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "points": [
+        "LLM inflection points discussed at AIE Code Summit",
+        "Claude helped solve the Riemann hypothesis",
+        "External sandboxing for coding agents detailed in Fable 5.2"
+      ]
+    },
     {
       "summary": "Tech CEOs, including those from major companies like Amazon and Microsoft, urge for tougher AI security standards amid NSA warnings about AI's threat to online encryption.",
       "significance": "The article highlights the lack of oversight on AI, despite its growing risks, underscoring the need for clearer regulations to protect society.",
@@ -3702,55 +3749,6 @@
       "points": [
         "Opportunity party could decide to support the right-leaning bloc or force another election.",
         "Results took 20 days to finalize, showing no clear winner."
-      ]
-    },
-    {
-      "summary": "Zelenskyy criticizes Trump for calling Putin a friend and Ukraine deploys a new laser weapon.",
-      "url": "https://www.theguardian.com/world/2026/nov/28/ukraine-war-briefing-zelenskyy-criticises-trump-for-calling-putin-his-friend-kyiv-deploys-new-laser-weapon",
-      "points": [
-        "Zelenskyy compares Putin to Hitler, criticizing Trump's friendship claim.",
-        "Ukraine's laser system successfully intercepts a Russian drone for the first time.",
-        "A Russian convoy bound for Libya turns back after a Ukrainian drone attack."
-      ]
-    },
-    {
-      "summary": "Australia's eastern states face severe storms and flooding as a weather band moves through Queensland, NSW, Victoria, and Tasmania.",
-      "significance": "The story matters as it highlights severe weather impacts affecting eastern Australia, following an unusually wet spring during an El Niño year.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/28/australias-east-coast-deluged-by-storms-as-roads-flood-and-damaging-winds-forecast-for-nsw-and-victoria",
-      "points": [
-        "Final weekend of Australia\u2019s wettest spring on record for an El Niño year.",
-        "Severe weather warnings cover Queensland, New South Wales, Victoria, and Tasmania.",
-        "Storms follow a weather band moving from central Queensland through eastern states."
-      ]
-    },
-    {
-      "summary": "Tomoka Nishiyama will become the first woman to compete against men in professional shogi, breaking a 100-year-old barrier.",
-      "significance": "The story highlights a significant gender milestone in shogi, challenging the game's long-standing male dominance and potentially paving the way for more female participation.",
-      "url": "https://www.theguardian.com/world/2026/nov/28/men-dominate-japanese-game-shogi-one-woman-broke-a-100-year-old-barrier-to-rise-to-the-top",
-      "points": [
-        "Tomoka Nishiyama will compete against men starting April.",
-        "Akiko Takojima faced sexism in the 1960s when pursuing elite shogi.",
-        "Women became first professional shogi players decades ago, but remain marginalised."
-      ]
-    },
-    {
-      "summary": "Purse of a woman, swept into the ocean at a California beach three weeks ago, was found on a nearby beach.",
-      "significance": "The discovery of the purse may provide clues in the ongoing search for Se Nah Park, who was swept into the ocean at Panther Beach three weeks ago.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/27/purse-found-woman-california-beach-wave",
-      "points": [
-        "Se Nah Park, 24, was swept into the ocean at Panther Beach on November 8.",
-        "Her purse was discovered on 4 Mile Beach by a beachgoer.",
-        "The find coincided with record high king tides on the west coast."
-      ]
-    },
-    {
-      "summary": "Google's DeepCrossAttention (DCA) architecture improves transformer networks, achieving similar model quality up to three times faster.",
-      "significance": "DeepCrossAttention allows models to achieve the same quality up to three times faster with minimal increase in parameters, enhancing transformer network efficiency.",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "points": [
-        "DCA reduces the number of parameters needed by up to 30-40%.",
-        "On LM1B and C4 datasets, DCA achieved lower perplexity than standard transformers.",
-        "DCA can achieve the same performance in up to five times fewer training steps."
       ]
     }
   ]
