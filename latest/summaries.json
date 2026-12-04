@@ -1,6 +1,45 @@
 {
-  "generated": "2026-12-04T19:41:46.855963Z",
+  "generated": "2026-12-04T21:41:10.937726Z",
   "summaries": [
+    {
+      "summary": "Manchester United's potential relegation is discussed as a positive for football and the world.",
+      "significance": "The story suggests that Manchester United's potential relegation could positively impact football and the world by promoting necessary change within the club.",
+      "url": "https://www.theguardian.com/football/2026/dec/04/manchester-united-premier-league-relegation-glazers-pochettino",
+      "points": [
+        "Article suggests Manchester United can be relegated due to poor performance.",
+        "Entropy is cited as a reason for the club's potential downfall.",
+        "The club's former irresistible appeal is contrasted with its current struggles."
+      ]
+    },
+    {
+      "summary": "North Carolina man and his sons accused of torturing and killing dozens of black bears over four years.",
+      "significance": "The case highlights severe wildlife cruelty and illegal activities involving black bears, potentially leading to stricter enforcement and penalties for wildlife protection.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/bear-torture-arrests-north-carolina",
+      "points": [
+        "Accused of using marshmallows and chocolate syrup as bait to catch bears.",
+        "Recorded their actions on cellphones and communicated via text messages.",
+        "Used trail cameras to monitor law enforcement and prevent discovery."
+      ]
+    },
+    {
+      "summary": "Montana college student Dawson Hoaglin was severely mauled by a grizzly bear in a surprise encounter.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/bear-attack-montana",
+      "points": [
+        "Dawson Hoaglin, 19, came within 7 yards of a hidden grizzly bear.",
+        "The attack occurred on November 28 while Hoaglin was hunting.",
+        "Authorities described the encounter as a rare \"surprise\" attack."
+      ]
+    },
+    {
+      "summary": "Guidance on transitioning from Ed25519 to more secure SSH key types for GitHub interactions due to post-quantum cryptography concerns.",
+      "significance": "The story matters because it guides users to update their GitHub SSH keys to more secure options ahead of quantum computing threats.",
+      "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+      "points": [
+        "Use RSA-3072 or P-384 keys as recommended by NSA advisory.",
+        "Update SSH configuration to avoid Ed25519 keys or RSA keys less than 3072 bits.",
+        "As of 2026-09-22, hybrid PQC schemes are the best option available."
+      ]
+    },
     {
       "summary": "Immigrant detainees in seven ICE facilities across the US are on hunger strike to protest harsh conditions.",
       "significance": "The story highlights widespread dissatisfaction among immigrant detainees, indicating systemic issues in ICE detention facilities.",
@@ -3712,43 +3751,6 @@
         "Scott Aaronson mentions \"well-attested rumours\" of AI breakthroughs in encryption math.",
         "Revelations could impact security for banks and government agencies within months.",
         "The math problems are decades-old and fundamental to how the world encodes secret information."
-      ]
-    },
-    {
-      "summary": "The creator of Balatro reflects on the game's development over nearly three years, documenting key milestones and decisions.",
-      "significance": "The story documents the development journey of Balatro, providing a chronological account to preserve accurate memories of the game's creation.",
-      "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
-      "points": [
-        "The project began with 3 weeks of vacation time in December, pivoting from an earlier game idea.",
-        "The game incorporated a unique CHIP X MULT scoring system inspired by videos of a game from Northernlion.",
-        "Development was paused in early March, but resumed later with thoughts of a potential Steam release."
-      ]
-    },
-    {
-      "summary": "The coding data market is booming, with startups making around $100 million annually in data contracts for AI labs.",
-      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
-      "points": [
-        "Multiple startups in the coding data market are generating approximately $100 million per year.",
-        "Engineers design tasks, select initial data, and build verifiers to grade results in data contracts.",
-        "Labs sometimes pay extra for exclusive data that competitors cannot access."
-      ]
-    },
-    {
-      "summary": "Tanzanian opposition activist Twaha Salim Mwaipaya was allegedly abducted in Kenya, raising concerns over cross-border repression.",
-      "significance": "The abduction of Tanzanian opposition activist in Kenya highlights cross-border political repression and threatens the safety of government critics seeking refuge.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/hunted-beyond-borders-allegations-of-tanzanian-repression-in-kenya?traffic_source=rss",
-      "points": [
-        "Twaha Salim Mwaipaya was forcibly removed from a taxi in Kamulu, Kenya on October 25, 2026.",
-        "Amnesty International and other human rights groups called for an investigation into the enforced disappearance.",
-        "Kenya\u2019s police denied involvement and said investigations were ongoing as of November 23, 2026."
-      ]
-    },
-    {
-      "summary": "New Zealand's election results in a hung parliament, with the new centrist party, Opportunity, holding significant sway.",
-      "url": "https://www.theguardian.com/world/2026/nov/28/could-new-zealand-head-back-to-the-polls-the-new-centrist-party-on-the-block-holds-the-power",
-      "points": [
-        "Opportunity party could decide to support the right-leaning bloc or force another election.",
-        "Results took 20 days to finalize, showing no clear winner."
       ]
     }
   ]
