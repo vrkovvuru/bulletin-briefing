@@ -1,6 +1,108 @@
 {
-  "generated": "2026-12-04T05:41:17.079529Z",
+  "generated": "2026-12-04T13:43:01.404430Z",
   "summaries": [
+    {
+      "summary": "Caribbean nations, notably Trinidad and Tobago, fail to unite against US policies, highlighting regional political divisions.",
+      "significance": "The story highlights Caribbean nations' diplomatic alignment with the US, despite regional friendship and optimism, affecting their unity and independence.",
+      "url": "https://www.theguardian.com/global-development/2026/dec/04/caribbean-trinidad-and-tobago-us-cuba-embargo",
+      "points": [
+        "Trinidad and Tobago supported the US embargo on Cuba in a UN vote.",
+        "Other Caribbean countries abstained from voting on the US embargo.",
+        "Caribbean people are known for their friendliness and generosity, contrasting with political actions."
+      ]
+    },
+    {
+      "summary": "Nvidia CEO Jensen Huang faced intense questioning in a Congressional hearing about a scandal involving espionage and personal affairs.",
+      "significance": "The scandal and congressional scrutiny could lead to further action against Nvidia and its CEO, affecting the company's operations and reputation.",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+      "points": [
+        "Senators grilled Huang for over three hours about chip smuggling to China.",
+        "Huang involved in an affair with an alleged Chinese spy named Alice Huang.",
+        "Lawmakers indicated the inquiry into Nvidia and Huang is just beginning."
+      ]
+    },
+    {
+      "summary": "Nvidia's CEO faced Senate scrutiny over chip affairs and smuggling, with Democrats hinting at Trump-era oversight lapses.",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+      "points": [
+        "Nvidia CEO warned of \"further investigation\" needed by Senate.",
+        "Democrats imply Trump administration overlooked certain issues.",
+        "Trump scheduled to attend TSMC plant groundbreaking in Arizona."
+      ]
+    },
+    {
+      "summary": "States are taking the lead in AI regulation as Trump administration opposes federal oversight.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
+      "points": [
+        "Trump administration vetoed the firing of Nvidia CEO despite security concerns.",
+        "No federal legislation passed by Congress to mitigate AI risks.",
+        "AI safety researchers warn of existential threats from unrestricted AI development."
+      ]
+    },
+    {
+      "summary": "Top US retailers are backing away from commitments to reduce plastic and toxic chemical use, according to a new analysis.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/retailers-abandon-commitments-plastic-toxic-chemical-use",
+      "points": [
+        "44% of leading US retailers had plans to cut plastic and toxic chemical use in 2024.",
+        "By 2026, only 10% of retailers maintained such commitments.",
+        "The analysis was conducted by the non-profit Toxic Free Future."
+      ]
+    },
+    {
+      "summary": "Republicans criticize a program educating judges on climate science, linking fossil fuels to climate disasters.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/republicans-attack-climate-science-us-courts-fossil-fuels",
+      "points": [
+        "Republicans held a hearing to scrutinize a DC-based non-profit's climate education project for judges.",
+        "The program, by the Environmental Law Institute, offers curriculum to educate judges on climate science.",
+        "Republicans view the initiative as an attempt by left-wing environmentalists to influence federal judges."
+      ]
+    },
+    {
+      "summary": "Detention of two Nigerian journalists under a cyberstalking law for reporting on corruption sparks outrage before elections.",
+      "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+      "points": [
+        "Daniel Ojukwu and Fisayo Soyombo remanded in custody.",
+        "Charges related to cyberstalking and defamation; both pleaded not guilty.",
+        "Detention occurs ahead of crucial elections in January."
+      ]
+    },
+    {
+      "summary": "A security flaw involving small private keys in eMudhra's certificate authority was nearly discovered earlier through a tool called badkeys.",
+      "significance": "The story highlights a significant security flaw in eMudhra's certificate authority, where private keys were unexpectedly small, making them vulnerable to compromise.",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "points": [
+        "eMudhra's ECDSA private keys were unusually small, with one being simply \"4\".",
+        "In November 2025, Theo Buehler proposed checking for small private key values in badkeys.",
+        "The RSA vulnerability found in CompleteFTP involved keys with a large public exponent of 65537."
+      ]
+    },
+    {
+      "summary": "An OS is being developed in Rust using the Actor Model to eliminate concurrency bugs by avoiding shared state and using message passing.",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "points": [
+        "Actor Model, introduced by Carl Hewitt, Peter Bishop, and Richard Steiger, allows for powerful threadless concurrency.",
+        "Each actor operates independently with its own mailbox, facilitating message passing without shared data.",
+        "The OS enforces no blocking, single message handling at a time, and bounded execution time for handlers."
+      ]
+    },
+    {
+      "summary": "Chrome plans to stop trusting ECDSA P-256 CA keys by March 15, 2027, to enhance security.",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "points": [
+        "Websites using ECDSA P-256 CA keys must obtain new certificates by March 15, 2027.",
+        "Chrome will show a full-page warning for sites using outdated TLS certificates post-deadline.",
+        "Chrome encourages migration to post-quantum cryptography (PQC) for enhanced security."
+      ]
+    },
+    {
+      "summary": "The article discusses how historically, intellectual careers allowed people to avoid embarrassment but now, with AI, such careers may not be as safe, forcing a reevaluation of risk versus dignity.",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "points": [
+        "The post argues that intellectual careers traditionally allowed individuals to avoid public embarrassment and financial risks.",
+        "AI is changing the job market, potentially making desk-bound intellectual jobs less secure.",
+        "The article suggests that the ability to handle rejection and risk, often avoided by intellectuals, is becoming more valuable."
+      ]
+    },
     {
       "summary": "Venezuelan opposition leader Edmundo González returns from exile in Spain to avoid arrest.",
       "significance": "The return of González signals a potential shift in Venezuela's political landscape, following years of opposition leaders facing repression under Maduro's rule.",
@@ -3652,109 +3754,6 @@
         "6-1 ruling released on Friday morning.",
         "Law, Bill 21, shields from most charter rights challenges.",
         "Decision highlights tension between minority rights and government power."
-      ]
-    },
-    {
-      "summary": "A 20-year-old man from Newcastle was jailed for blackmailing young girls globally into self-harm and creating indecent images.",
-      "significance": "The story highlights the need for parental vigilance in monitoring children\u2019s online activities to prevent exploitation.",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/27/man-jailed-in-newcastle-for-blackmailing-vulnerable-girls-online",
-      "points": [
-        "Beau-jack Mensforth admitted to 17 offences including blackmail and distributing indecent photos.",
-        "Victims were coerced into harming themselves and their pets.",
-        "A senior police officer called for parents to monitor children\u2019s devices regularly."
-      ]
-    },
-    {
-      "summary": "Eastern US storms disrupted Thanksgiving travel with flooding, downed power lines, and trees, but recovery is underway.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/27/heavy-rain-wind-flooding-us-thanksgiving",
-      "points": [
-        "Nearly a million customers lost power at the storm's peak.",
-        "Storms caused disruptions from New York to Virginia.",
-        "Coastal flooding was widespread, reported by Poweroutage.us."
-      ]
-    },
-    {
-      "summary": "Parents urged to vaccinate children against flu as hospital cases surge, with pharmacies administering jabs for the first time.",
-      "url": "https://www.theguardian.com/society/2026/nov/27/parents-urged-to-vaccinate-children-for-flu-as-hospital-cases-surge-in-england",
-      "points": [
-        "Over 6,000 pharmacies now offering flu vaccination appointments for children.",
-        "NHS aims to vaccinate thousands of children who missed school-administered jabs.",
-        "Bookings for vaccinations opened on Monday through the NHS app or website."
-      ]
-    },
-    {
-      "summary": "Credit card skimming scripts using WebRTC were discovered on several popular shopping sites before Black Friday, leading to swift removal actions.",
-      "significance": "This story highlights a new credit card skimming threat using WebRTC on popular shopping sites, affecting consumer data security during peak shopping periods.",
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-      "points": [
-        "Scripts affected Lascana, Samsonite, American Tourister, Revolve, and FWRD, removed by November 25th.",
-        "The skimmer targeted mobile devices and could capture card details, user names, addresses, and contact information.",
-        "WebRTC technology was exploited to load the skimmer and exfiltrate stolen data, bypassing security monitoring."
-      ]
-    },
-    {
-      "summary": "Computer programs designed to check mathematical proofs have reported soundness bugs that could allow false statements to pass.",
-      "url": "https://cr.yp.to/proofs/falseccp.html",
-      "points": [
-        "Soundness bugs have been identified in proof-checking programs, potentially allowing false proofs to slip through.",
-        "HOL Light's proof-checking kernel is noted for its simplicity, consisting of only 400 lines of code.",
-        "User-interface vulnerabilities can also mislead users about what has been proven, though they are not included in the list of soundness bugs."
-      ]
-    },
-    {
-      "summary": "A music festival attendee recounts her experience of being struck by lightning while setting up a gazebo in heavy weather.",
-      "significance": "The story highlights the personal experiences and physical effects of lightning strikes, affecting tens of thousands yearly, and emphasizes safety awareness.",
-      "url": "https://www.theguardian.com/science/2026/nov/28/what-happens-when-someone-is-hit-by-lightning",
-      "points": [
-        "Caitlin Thomas and her partner were setting up tents and a gazebo 270km north of Melbourne.",
-        "Lightning struck as heavy rain and strong winds hit the area suddenly.",
-        "Thomas describes a 'zap' sensation when the strike occurred."
-      ]
-    },
-    {
-      "summary": "A new Pride and Prejudice adaptation starring Emma Corrin and Jack Lowden is coming to Netflix.",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/nov/27/tighten-your-corsets-pass-the-smelling-salts-its-the-greatest-period-dramas-ever-made",
-      "points": [
-        "Dolly Alderton is the writer behind the new Netflix version of Pride and Prejudice.",
-        "Emma Corrin plays Elizabeth Bennet in the new adaptation.",
-        "Jack Lowden stars as Mr Darcy, described as the \u201cfirst ginger Mr Darcy.\u201d"
-      ]
-    },
-    {
-      "summary": "Centrica's CEO seeks urgent talks with the UK government to secure the future of a major gas storage facility and save jobs.",
-      "significance": "Centrica's urgent talks with the government aim to secure the future of the Rough gas storage facility and protect jobs amid government's refusal of short-term support.",
-      "url": "https://www.theguardian.com/business/2026/nov/27/british-gas-owner-seeks-urgent-government-talks-gas-storage-faciity-future",
-      "points": [
-        "Chris O\u2019Shea, Centrica CEO, communicated to 400 workers at the Rough facility.",
-        "Government previously rejected Centrica's request for short-term support.",
-        "Talks aimed at securing the Rough gas storage facility's future and preserving jobs."
-      ]
-    },
-    {
-      "summary": "Play about a 12-year-old ecojustice influencer and alien wins Shakespeare\u2019s Globe climate playwriting prize.",
-      "url": "https://www.theguardian.com/stage/2026/nov/27/play-12-year-old-ecojustice-influencer-wins-shakespeares-globe-prize",
-      "points": [
-        "Timothy X Atack wrote \"Tiny Alarms\" after workshops with children.",
-        "The play's protagonist, Tiny, is both a schoolgirl influencer and an alien.",
-        "It is the first winner of Shakespeare\u2019s Globe\u2019s new climate playwriting prize."
-      ]
-    },
-    {
-      "summary": "NIH releases three studies linking glyphosate to cancer, contradicting EPA's recent non-carcinogenic conclusion.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/27/glyphosate-cancer-studies-trump-epa",
-      "points": [
-        "NIH findings challenge EPA's stance, pressuring a court-ordered re-evaluation.",
-        "Studies could lead to modest regulatory increase for glyphosate.",
-        "Research highlights potential influence of chemical companies on US agency decisions."
-      ]
-    },
-    {
-      "summary": "Rare Vallarta mud turtles were seized from a traveler's baggage at Amsterdam's Schiphol airport.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "26 endangered Vallarta mud turtles found wrapped in duct tape inside a suitcase.",
-        "Turtles, believed to be stolen from Mexico, were en route to Hong Kong.",
-        "In 2025, Turtle Island estimated no more than 300 Vallarta mud turtles exist in the wild."
       ]
     }
   ]

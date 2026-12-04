@@ -1,112 +1,103 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "stories": [
     {
-      "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
-      "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+      "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in Sarov.",
+      "alsoReportedBy": [
+        "The Guardian"
+      ]
+    },
+    {
+      "title": "Man charged with 110 online child abuse offences",
+      "url": "https://www.bbc.co.uk/news/articles/cvze7jkgr5l2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Police say the charges were brought after a four-year international investigation into child abuse.",
+      "alsoReportedBy": [
+        "The Guardian"
+      ]
+    },
+    {
+      "title": "Russia lost 68,000 soldiers in November to gain 20sq km of Ukraine",
+      "url": "https://www.aljazeera.com/news/2026/12/4/russia-lost-68000-soldiers-in-november-to-gain-20sq-km-of-ukraine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Ukraine has become more effective at intercepting infiltrations, but Starshield restrictions hamper its air defence.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Edmundo Gonz\u00e1lez, Venezuela's election winner, returns from exile in Spain",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
       "source": "NPR",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.",
-      "alsoReportedBy": ["BBC News", "The Guardian"]
+      "summary": "Gonz\u00e1lez, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
+      "alsoReportedBy": [
+        "The Guardian"
+      ]
     },
     {
-      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+      "title": "Tech giants sound alarm over encryption tech: What you need to know",
+      "url": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Tech companies warn organisations to adopt &#039;post-quantum cryptography&#039; to protect against cyber threats.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
       "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
-      "alsoReportedBy": ["The Guardian"]
+      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
+      "alsoReportedBy": [
+        "The Guardian",
+        "Al Jazeera"
+      ]
     },
     {
-      "title": "Russell Brand lodges appeal after rape and sexual assault convictions",
-      "url": "https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "The disgraced comedian was convicted in November and is currently serving his sentence at HMP Littlehey.",
-      "alsoReportedBy": ["The Guardian"]
-    },
-    {
-      "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
-      "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "The maritime incidents have been confirmed in and around the Strait of Hormuz, disrupting oil flow.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Canada’s controversial bill to fast-track projects clears House of Commons",
-      "url": "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "The vote came hours after Carney unveiled a climate plan and conceded Canada would miss its 2030 emissions target.",
-      "alsoReportedBy": ["The Guardian"]
-    },
-    {
-      "title": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Venezuelan opposition leader Edmundo Gonzalez received a hero’s welcome after two years in exile.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-      "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+      "title": "Beyond a joke: when Caribbean neighbours lack the \u2018testicular fortitude\u2019 to stand up to the US | Kenneth Mohammed",
+      "url": "https://www.theguardian.com/global-development/2026/dec/04/caribbean-trinidad-and-tobago-us-cuba-embargo",
       "source": "The Guardian",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the retired ambassador widely recognised as the winner of Venezuela’s last presidential election, has returned from exile more than two years after he left the country to avoid arrest during a brutal government repression campaign. González arrived at an airport outside the Venezuelan capital of Caracas on Thursday on a flight from Spain, where he went into exile in September 2024. He was greeted by one of his daughters and opposition powerhouse María Corina Machado along with a throng of exuberant supporters. Continue reading...",
-      "alsoReportedBy": ["BBC News"]
-    },
-    {
-      "title": "Bitcoin hits two-year low over AI encryption fears",
-      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+      "summary": "The region should be banding together, yet Trinidad and Tobago supported the US\u2019s inhumane embargo on Cuba in a UN vote, while other countries abstained Caribbean people are among the friendliest, most generous in the world, especially Trinidadians and Tobagonians. Most of us love a \u201clime\u201d, an impromptu party, and we not only boast of inventing carnival, we live for it. You can turn up for a 10-minute visit and, three hours later, find yourself still at the table with somebody piling more food on your plate. We are eternal optimists and we can find a joke in anything. I love that about us. Our politicians owe much of their continued existence in office to our ability to laugh at everything, our indifference and our culturally ingrained tolerance. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "‘We needed to do something with our hands, with our grief’: thousands work together to bring light back to Bondi",
-      "url": "https://www.theguardian.com/culture/2026/dec/04/we-needed-to-do-something-with-our-hands-with-our-grief-thousands-work-together-to-bring-light-back-to-bondi-ntwnfb",
-      "source": "The Guardian",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "One year on from the Bondi massacre, rows of handmade clay pots will glow at Archer Park in a project that offered solace to a devastated community Get our weekend culture and lifestyle email On 14 December 2025, the day of the deadliest terrorist attack in Australian history , the world’s collective understanding of Bondi beach lost some of its light. For the past three months, more than 6,000 people – survivors, next of kin, first responders and the broader community – have sat together, working their grief into clay, in an attempt to bring it back. Sign up for our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
-      "url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
+      "title": "How confidence hurts you (in sports betting)",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
       "source": "NPR",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "The court denied a request from a Maine parent for his son to be exempted from state-mandated vaccines.",
+      "summary": "Sports gamblers already think they're making more money on average than they are. But a study shows this type of bet is particularly costly.",
       "alsoReportedBy": []
     },
     {
-      "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
-      "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
-      "source": "NPR World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Secretary of State Marco Rubio warns Russia's war on Ukraine could spill beyond its borders as escalating drone attacks raise fears of a wider NATO conflict.",
-      "alsoReportedBy": ["BBC World"]
+      "title": "Huge crowd answers Shia scholar Sadr\u2019s call to pray for reform in Baghdad",
+      "url": "https://www.aljazeera.com/news/2026/12/4/huge-crowd-answers-leader-sadrs-call-to-pray-for-reform-in-baghdad?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Influential religious leader offers support to PM al-Zaidi as his anticorruption push sows tension.",
+      "alsoReportedBy": []
     },
     {
-      "title": "The UK’s divided working class: the legacy of transatlantic slavery? – podcast",
-      "url": "https://www.theguardian.com/news/audio/2026/dec/04/uk-divided-working-class-legacy-transatlantic-slavery-podcast",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Cotton Capital: The Long Shadow is a six-part podcast series that explores whether we can trace some of today’s major crises back to transatlantic enslavement. Courtney Yusuf travels around the Atlantic to answer that question. In episode one, he examines racialised division in the British working class Guardian reporter Courtney Yusuf asks whether racialised division in the UK’s working class is the legacy of transatlantic enslavement. He speaks to Izzy , a former police community support officer and trade union rep, about what a rise in support for the immigration-centred political parties Reform UK and Restore feels like in Greater Manchester and the trade union movement. Continue reading...",
+      "title": "Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes",
+      "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
       "alsoReportedBy": []
     },
     {
@@ -116,7 +107,81 @@
       "category": "world",
       "categoryLabel": "World",
       "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-      "alsoReportedBy": ["BBC World"]
+      "alsoReportedBy": [
+        "BBC World"
+      ]
+    },
+    {
+      "title": "What\u2019s next for Nvidia and its beleaguered CEO Jensen Huang?",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "The scandal has brought about rare bipartisan unity and fury \u2013 this may only be the beginning of congressional action The six biggest moments from Jensen Huang\u2019s grilling in Congress A committee of US senators grilled Nvidia CEO Jensen Huang for more than three hours on Thursday. He sits at the center of an international espionage scandal involving a romantic affair with an alleged Chinese spy and accusations that the company was party to a chip-smuggling operation in China. By the end of the hearing, the senators indicated this inquiry was just the beginning. It was clear the lawmakers\u2019 scrutiny of Nvidia\u2019s chip diversion to China and Huang\u2019s embarrassing affairs with the alleged spy Alice Huang, along with at least two company employees, would continue to be problems for the Silicon Valley titan. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Nvidia\u2019s Huang warned \u2018further investigation is warranted\u2019 at Senate grilling \u2013 US politics live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issues Sign up for the Breaking News US email Donald Trump will begin his day in Washington in closed-door meetings. He\u2019ll then head to Phoenix, Arizona to attend a groundbreaking ceremony for the Taiwan Semiconductor Manufacturing Company\u2019s fifth plant . That will take place at 2pm ET, before the president heads to Simi Valley, California to deliver remarks at the Ronald Reagan Presidential Library at 7pm ET. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Young Africans increasingly keen to study and work in China, report shows",
+      "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Economic and educational opportunities remain key drivers of migration in several African countries.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "As Trump fails to regulate AI, states are jumping in to lead the fight",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Americans are calling for oversight as AI-empowered safety threats, hacking incidents and scamming accelerate. But legislation isn\u2019t on the federal agenda Even as some AI safety researchers call unrestricted artificial intelligence development an existential threat to humanity, the posture of the Trump administration has been to fight regulation. In the name of AI development, Donald Trump scuttled the firing of Jensen Huang, Nvidia\u2019s CEO, despite open questions about whether he had given an alleged Chinese spy access to restricted technology. Congress has not passed a single piece of legislation to mitigate the risks of AI development by American firms. And even if it did, given Trump\u2019s views, that legislation would be vetoed. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Top US retailers abandon commitments to reduce plastic and toxic chemical use",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/retailers-abandon-commitments-plastic-toxic-chemical-use",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Analysis finds percent of firms with plans to cut plastic and toxic chemical use dropped from 44% in 2024 to 10% in 2026 After years of progress, many top US retailers are abandoning commitments to reduce plastic and toxic chemical use, a new analysis by the Toxic Free Future non-profit has found . In 2024, 44% of leading retailers it reviewed had public plans to cut their use of products with plastic and toxic substances, but, two years later, that figure has plummeted to 10%. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Republicans attack climate program teaching judges about ties to fossil fuels",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/republicans-attack-climate-science-us-courts-fossil-fuels",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Critics say congressional hearing designed to negate accountability for oil and gas companies Republicans this week stepped up attacks on the use in US courts of climate attribution science, a powerful, well-established field that is being used to connect fossil fuel emission sources to climate disasters. On Tuesday, Republicans on the House judiciary committee held a hearing to examine a program created by the Environmental Law Institute (ELI), a DC-based non-profit, and its Climate Judiciary Project. The project hosts events and provides a peer-reviewed curriculum to educate judges on climate science, which Republicans described as \u201cefforts by left-wing environmentalists to sway federal judges who may hear climate-change cases\u201d. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+      "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a controversial cyberstalking law of two Nigerian journalists who reported on alleged government corruption has sparked outrage in the run-up to crucial elections in January. Daniel Ojukwu, a reporter with the Foundation for Investigative Journalism (FIJ), and his editor-in-chief, Fisayo Soyombo, were this week remanded in custody over charges related to cyberstalking and defamation. Both men pleaded not guilty. Continue reading...",
+      "alsoReportedBy": []
     },
     {
       "title": "Carney abandons 2030 climate target as his major projects bill advances",
@@ -128,72 +193,27 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-      "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "New York City to ban fast e-bikes after fatal crashes",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Minns denies pledge to end logging a bid to head off Greens at election after Victorian success",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "NSW government move welcomed as ‘momentous win for trees, koalas, and people’ despite accusations decision motivated by Greens threat Get our breaking news email , free app or daily news podcast Chris Minns has said his government’s commitment to end native forest logging by 2030 is a “pragmatic” decision amid spiralling subsidies, after accusations Labor is trying to salvage progressive votes following the Greens’ success at the Victorian election. The Minns government said on Friday that the logging of state hardwood forests would be progressively phased out from 2027 as existing timber supply agreements expire. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Matthew Toner attended events with union boss John Setka while a senior adviser in then Victorian premier’s office between August 2021 and March 2024 Get our breaking news email , free app or daily news podcast A former union adviser to ex-Victorian premier Daniel Andrews has faced questions over his dealings with senior CFMEU organisers. Matthew Toner faced questioning by the royal commission into alleged corruption in Victoria’s construction sector on Friday. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
-      "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email , free app or daily news podcast Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on common grocery items, the federal court has ruled in a significant rebuke of the tactics used by the supermarket sector. Justice Michael O’Bryan handed down his judgment on Friday, delivering a major blow to Australia’s largest supermarket chain, which had argued that the discounts represented genuine savings during a period of high costs. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
-      "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency In the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles being dropped into metal drums. The voting system, unique to the small west African country, dates back to 1960 when the then British colony held its first election with universal suffrage. It is also used for parliamentary elections. It was instituted to solve two practical problems: low literacy rates of about 5-10%, and logistical difficulties stemming from the division of the country into two – a coastal colony centred on Bathurst (now Banjul) that extended about 10 miles inland, and the protectorate, a hinterland stretching 180 to 250 miles along both sides of the Gambia River into rural provinces. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Rex is now available to everyone",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "source": "Lobsters",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
       "alsoReportedBy": []
     },
     {
-      "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
-      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
       "source": "Hacker News",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
@@ -209,8 +229,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -227,8 +247,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "NixOS 26.11 released",
-      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "title": "An interactive reading of the leaked Windows XP source code",
+      "url": "https://lr0.org/blog/p/winxp/",
       "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -254,17 +274,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "An interactive reading of the leaked Windows XP source code",
-      "url": "https://lr0.org/blog/p/winxp/",
-      "source": "Lobsters",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "How far behind are open-weight models?",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "title": "Avoiding embarrassment is getting expensive",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -272,12 +283,12 @@
       "alsoReportedBy": []
     },
     {
-      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B \u2014 Bots are Hot!",
       "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
       "source": "Latent Space",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
+      "summary": "December 3, 2026 \u2014 More than $6B for the company behind Devin and one of its inference providers.",
       "alsoReportedBy": []
     },
     {
@@ -287,15 +298,17 @@
       "category": "ai",
       "categoryLabel": "AI & Agents",
       "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table is included in a relationship Datasette knows which columns to use to summarize it. In this video I used this uvx command to launch Datasette without needing to first install it: uvx --pre datasette sightings.db --create --root The --pre gets me the latest Datasette alpha, --create causes it to create that sightings.db database if it does not yet exist, and the --root option gives me a URL in my terminal I can use to sign in as root, ensuring I have the permissions needed to create and alter tables and insert data. Tags: youtube , datasette",
-      "alsoReportedBy": ["Simon Willison"]
+      "alsoReportedBy": [
+        "Simon Willison"
+      ]
     },
     {
-      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "title": "Deep Dive on Grok Bot 1.0 \u2014 Lauren Tan & Matt Palmer, SpaceXSI",
       "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
       "source": "Latent Space",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+      "summary": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team\u2019s knowledge bases and s...",
       "alsoReportedBy": []
     },
     {
@@ -305,7 +318,9 @@
       "category": "ai",
       "categoryLabel": "AI & Agents",
       "summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url , including in Datasette Lite . #106 Now requires Datasette 1.0a47 or later. Getting GraphiQL working with Datasette Lite was worthwhile because it means I can now link to live demos of different queries without needing to run a dedicated server. The README has links to those in a bunch of places now, for example this one . I had to bump to GraphiQL 4.1.2 but no later because GraphiQL versions 5 and 6 switch CodeMirror out for Monaco, and Monaco still doesn't have a good story for running on a mobile phone. Tags: datasette , graphql",
-      "alsoReportedBy": ["Simon Willison"]
+      "alsoReportedBy": [
+        "Simon Willison"
+      ]
     },
     {
       "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
@@ -313,7 +328,7 @@
       "source": "Latent Space",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+      "summary": "December 2, 2026 \u2014 Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
       "alsoReportedBy": []
     },
     {
@@ -322,7 +337,7 @@
       "source": "Simon Willison",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , microsoft , security , google , ai-security-research , amazon , cloudflare",
+      "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it\u2019s a big deal. No, we can\u2019t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. \u2014 Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , microsoft , security , google , ai-security-research , amazon , cloudflare",
       "alsoReportedBy": []
     },
     {
@@ -353,7 +368,7 @@
       "alsoReportedBy": []
     },
     {
-      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "title": "\ud83d\udd2c Why LLMs May Get the Scientific Method Before They Get Biology \u2014 Sri Kosuri, Octant",
       "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
       "source": "Latent Space",
       "category": "ai",
@@ -361,5 +376,7 @@
       "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
       "alsoReportedBy": []
     }
-  ]
+  ],
+  "durationSeconds": 213.5,
+  "voice": "af_heart"
 }
