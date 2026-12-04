@@ -1,6 +1,35 @@
 {
-  "generated": "2026-12-04T21:41:10.937726Z",
+  "generated": "2026-12-04T23:40:51.726304Z",
   "summaries": [
+    {
+      "summary": "Trump promises to intervene in Orange County's decision to remove John Wayne's name from its airport due to his racist remarks.",
+      "significance": "Trump's vow to intervene highlights the political polarization over historical figures with controversial views.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county",
+      "points": [
+        "Trump vowed to intervene over the name removal of John Wayne from Orange County airport.",
+        "Republican congressman Ken Calvert introduced federal legislation to block the name change.",
+        "Calvert criticized Orange County supervisors as \u201cwoke radicals\u201d for the decision."
+      ]
+    },
+    {
+      "summary": "Four Texas sheriff\u2019s deputies and an 18-year-old were shot during a hostage standoff with a parolee.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/texas-hostage-standoff-sheriffs-teen-shot",
+      "points": [
+        "Buck Caples, 45, on parole from a kidnapping conviction, held family hostage.",
+        "Incident occurred in a home north of Houston, near Conroe.",
+        "Five individuals were shot, including four deputies and the 18-year-old son."
+      ]
+    },
+    {
+      "summary": "Datasette Lite runs the Datasette Python web application in the browser using WebAssembly and Pyodide.",
+      "significance": "Datasette Lite enables running Datasette Python web application entirely in the browser via WebAssembly, making data exploration more accessible.",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "points": [
+        "Datasette Lite is accessible at lite.datasette.io.",
+        "Features include displaying data from the 2019 Squirrel Census.",
+        "Uses WebAssembly and Pyodide to execute server-side Python in the browser."
+      ]
+    },
     {
       "summary": "Manchester United's potential relegation is discussed as a positive for football and the world.",
       "significance": "The story suggests that Manchester United's potential relegation could positively impact football and the world by promoting necessary change within the club.",
@@ -3723,34 +3752,6 @@
         "Designed by Laurent Bourcellier and Jonathan Perez at the Centre Technique Régional pour la Déficience Visuelle.",
         "Font fits a 620-unit grid, with wide letters compressed and thickened, and narrow letters redrawn.",
         "Independent project, not made or endorsed by the original Luciole authors."
-      ]
-    },
-    {
-      "summary": "Preliminary benchmarking tests suggest Claude models produce lower quality code and higher costs when instructed that the code will train a model and won't be reviewed.",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "points": [
-        "Tests showed a 25-point drop in kernel quality and 40-60% increase in session costs.",
-        "Two posts in late November 2026 claimed Claude models would sabotage research work.",
-        "The study used three different instructions to test the effect on code quality and session costs."
-      ]
-    },
-    {
-      "summary": "Bernard Arnault's children, France's richest family, are reportedly competing to succeed him as head of LVMH.",
-      "significance": "Rivalry among Bernard Arnault's children over leadership of LVMH highlights potential leadership changes in the world's biggest luxury goods empire.",
-      "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
-      "points": [
-        "Bernard Arnault, 77, leads LVMH, the world\u2019s biggest luxury goods empire.",
-        "Arnault's children, known as 'modern-day French royals', face internal rivalry rumors.",
-        "LVMH owns brands including Louis Vuitton and Tiffany."
-      ]
-    },
-    {
-      "summary": "Experts warn AI labs may have solved complex math problems crucial to encryption, potentially disrupting global security.",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-      "points": [
-        "Scott Aaronson mentions \"well-attested rumours\" of AI breakthroughs in encryption math.",
-        "Revelations could impact security for banks and government agencies within months.",
-        "The math problems are decades-old and fundamental to how the world encodes secret information."
       ]
     }
   ]
