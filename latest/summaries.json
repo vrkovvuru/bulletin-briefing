@@ -1,6 +1,45 @@
 {
-  "generated": "2026-12-04T03:41:58.639029Z",
+  "generated": "2026-12-04T05:41:17.079529Z",
   "summaries": [
+    {
+      "summary": "Venezuelan opposition leader Edmundo González returns from exile in Spain to avoid arrest.",
+      "significance": "The return of González signals a potential shift in Venezuela's political landscape, following years of opposition leaders facing repression under Maduro's rule.",
+      "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+      "points": [
+        "González, recognized winner of last presidential election, fled Venezuela in September 2024.",
+        "Returned to Caracas on Thursday after more than two years in exile.",
+        "Greeted by daughter, María Corina Machado, and supporters at airport."
+      ]
+    },
+    {
+      "summary": "Podcast series explores if today\u2019s working class racial divisions in the UK stem from the legacy of transatlantic slavery.",
+      "significance": "The podcast explores if racial divides in the UK's working class stem from the legacy of transatlantic slavery, affecting current social and political dynamics.",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/04/uk-divided-working-class-legacy-transatlantic-slavery-podcast",
+      "points": [
+        "Courtney Yusuf investigates across the Atlantic in six-part series",
+        "Episode one focuses on Greater Manchester\u2019s working class and union perspectives",
+        "Discusses rise in support for immigration-focused parties like Reform UK and Restore"
+      ]
+    },
+    {
+      "summary": "Former Daniel Andrews adviser Matthew Toner questioned over lunches with CFMEU boss John Setka.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
+      "points": [
+        "Toner attended events with Setka while working in Andrews' office from August 2021 to March 2024.",
+        "Inquiry is part of the royal commission investigating corruption in Victoria\u2019s construction sector.",
+        "Toner's interactions with union officials occurred during his tenure as a senior adviser."
+      ]
+    },
+    {
+      "summary": "Memtest86+ v9.10 introduces NUMA support for multi-socket servers and enhances ECC support on AMD CPUs.",
+      "significance": "Memtest86 v9.10's NUMA support enhancement improves memory testing efficiency on multi-socket servers, up to 2x faster.",
+      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "points": [
+        "NUMA support boosts performance up to 2x on multi-socket servers.",
+        "SMT Threads are disabled by default in the new version.",
+        "Extended Validation (EV) Authenticode signature added to Windows Installer Executable."
+      ]
+    },
     {
       "summary": "Venezuelan opposition leader Edmundo Gonzalez returns home after two years in exile.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
@@ -3716,44 +3755,6 @@
         "26 endangered Vallarta mud turtles found wrapped in duct tape inside a suitcase.",
         "Turtles, believed to be stolen from Mexico, were en route to Hong Kong.",
         "In 2025, Turtle Island estimated no more than 300 Vallarta mud turtles exist in the wild."
-      ]
-    },
-    {
-      "summary": "Spanish election leaders debate housing crisis ahead of Sunday's vote, with Feijóo likely to replace Sánchez.",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5gr4g8gn5o?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Alberto Núñez Feijóo promises to build a million new homes.",
-        "Vox, projected to win third place, advocates prioritizing Spaniards for social housing.",
-        "Valencia has seen a 78% increase in rent prices between 2020 and 2025."
-      ]
-    },
-    {
-      "summary": "Experts criticize Jess Wilson's plan to lease Melbourne's sewage treatment plants, arguing it risks water resources and wetlands.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-melbourne-sewage-plants-privatisation-risks-water-and-wetlands",
-      "points": [
-        "Plan involves a 90-year lease of Eastern and Western treatment plants.",
-        "Experts label the proposal as a \"smoke and mirrors\" approach to debt reduction.",
-        "Treatment plants process the majority of Melbourne\u2019s sewage, managed by Melbourne Water."
-      ]
-    },
-    {
-      "summary": "Hera spacecraft captured images of the impact site on asteroid Dimorphos, revealing a large crater and unexpected debris.",
-      "significance": "The story provides the first visual confirmation of the impact and effects of the DART asteroid deflection experiment, offering critical insights into asteroid deflection techniques.",
-      "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
-      "points": [
-        "DART mission shortened Dimorphos' orbit around Didymos by 33 minutes in September 2022.",
-        "Hera discovered a crater nearly as large as Dimorphos itself, about 500 feet across.",
-        "Hundreds of boulders of varying sizes were found surrounding the asteroids, surprising scientists."
-      ]
-    },
-    {
-      "summary": "A former Citroën garage in Brussels has been transformed into a contemporary art space after a \u20ac230m renovation.",
-      "significance": "The story matters because it illustrates the transformation of urban spaces from automotive to cultural hubs, setting a precedent for repurposing large-scale buildings.",
-      "url": "https://www.theguardian.com/artanddesign/2026/nov/27/a-true-city-within-a-city-how-will-brussels-fill-its-colossal-new-culture-palace-kanal",
-      "points": [
-        "The renovation took a decade to complete.",
-        "The space now hosts various forms of art including performance, dance, music, and film.",
-        "Originally a \"cathedral of cars\" built in 1934, it now serves as a cultural hub."
       ]
     }
   ]
