@@ -2,6 +2,15 @@
   "date": "2026-12-04",
   "stories": [
     {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "alsoReportedBy": ["The Guardian", "Al Jazeera"]
+    },
+    {
       "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
       "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
       "source": "NPR",
@@ -11,7 +20,16 @@
       "alsoReportedBy": ["BBC News", "The Guardian"]
     },
     {
-      "title": "Huang said 'I do not recall' and 'I don't know' more than 200 times in closed-door testimony",
+      "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+      "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "United Nations Ambassador Mike Waltz who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House press secretary.",
+      "alsoReportedBy": ["The Guardian"]
+    },
+    {
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
       "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "top",
@@ -29,49 +47,40 @@
       "alsoReportedBy": ["The Guardian", "Al Jazeera"]
     },
     {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "title": "Trump mocks California county, renames forest after John Wayne",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "US President Donald Trump signed executive orders to rename California landmarks after John Wayne.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Fire breaks out in Chinese traffic tunnel, kills 26",
+      "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Truck caught fire at about midnight in Fujian province and spread to other vehicles in tunnel, according to state media.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Man in hospital after being shot by ICE officer in Texas",
+      "url": "https://www.aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Incident in San Antonio is latest in string of shootings across US as agents carry out Trump&#039;s mass deportation drive.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Mayor Luke Campbell quits Reform UK",
+      "url": "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Trump said the pilot \"is in great shape\" but that \"nobody knows exactly what happened to the plane\".",
-      "alsoReportedBy": ["Al Jazeera"]
-    },
-    {
-      "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
-      "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Operation to release ‌hostages by Pakistani security forces is ongoing, Balochistan province&#039;s chief minister says.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Pilot films anti-government leaflet drop stunt over Cuban capital",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Cuba has condemned an airspace violation after a plane dropped leaflets calling for political freedoms over Havana.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "ICC hears testimony linking ex-Philippines president to death squads",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "A former UN investigator has told the ICC he didn’t believe Rodrigo Duterte’s denials about a death squad.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "alsoReportedBy": []
+      "summary": "Luke Campbell claims national politics had created obstacles to doing the job he was elected to do.",
+      "alsoReportedBy": ["The Guardian"]
     },
     {
       "title": "Donald Trump posthumously pardons jazz great Billie Holiday",
@@ -83,39 +92,30 @@
       "alsoReportedBy": ["BBC News"]
     },
     {
-      "title": "Federal court allows Kennedy Center's main building to close for renovations",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "The judge wrote that the center's main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would be detrimental to the public interest.\"",
+      "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+      "source": "NPR World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and \"did nothing about it.\"",
       "alsoReportedBy": []
     },
     {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
       "alsoReportedBy": []
     },
     {
-      "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
-      "url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Health experts say children should never be tracking calories and smart devices can lead to obsessive behaviour Get our breaking news email , free app or daily news podcast Lauren’s six-year-old daughter had one gift at the top of her Christmas list this year: a smartwatch, ideally one emblazoned with her favourite toy: Barbie. So Lauren googled “Barbie smart watch for kids” and found an Amazon listing of a seemingly perfect gift, enshrouded in pink silicone and multicoloured stars. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
       "alsoReportedBy": []
     },
     {
@@ -128,6 +128,24 @@
       "alsoReportedBy": []
     },
     {
+      "title": "At least two Australians among miners taken hostage in Pakistan",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals At least two Australians are among 30 hostages reportedly taken by separatist militants in an attack on a mining camp in Pakistan’s south-west. Militants attacked a camp at Barrick Mining’s Reko Diq copper-gold project in Pakistan’s Balochistan province and took several ⁠people hostage, including foreign nationals, ⁠the province’s chief ​minister, Sarfraz Bugti, said on Saturday. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "US president says he invited as many as 15 world leaders from ‘very important countries’ Get our daily political email , free app or daily news podcast Anthony Albanese will visit Mar-a-Lago this month for the first time after Donald Trump relocated the upcoming G20 summit dinner to his Palm Beach resort. On Friday morning local time, the US president told reporters world leaders would converge at his Palm Beach home for the 14 December occasion, instead of the Trump National Doral golf club near Miami where the global gathering is taking place, 110km away. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
       "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
       "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
       "source": "Guardian World",
@@ -137,48 +155,30 @@
       "alsoReportedBy": []
     },
     {
-      "title": "ICE detainees in Wisconsin and Texas on hunger strike over harsh conditions",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-detention-hunger-strike-wisconsin",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Detainees at eight US locations are now protesting against unsanitary conditions, poor food and prolonged detention Immigrants detained in two separate facilities announced a hunger strike recently, raising the number of Immigration and Customs Enforcement ( ICE ) detention centers that experienced such extreme protests to eight in just one week. Immigrants detained in a Wisconsin facility have been on hunger strike for several days – while women detained inside a Texas facility announced a hunger strike on Thursday. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Trump signs order to rename national forest for John Wayne after airport dispute",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "President calls actor ‘amazing man’ days after airport in southern California voted to drop name over racist remarks Donald Trump signed an executive order renaming a national forest and a mountain peak in California after John Wayne after Orange county stripped the actor’s name from its airport because of the actor’s history of racist remarks. Trump signed the order while speaking at the Ronald Reagan presidential library in southern California with Wayne’s family joining him on stage. He said the order changes the name of San Bernardino national forest to John Wayne national forest, and renames Santiago Peak, the highest point in Orange county, after the western star. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Second US judge blocks Trump's plan to build giant arch",
-      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
       "alsoReportedBy": []
     },
     {
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
+      "title": "Trump strongly defends war with Iran even after midterms drubbing",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
+      "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "summary": "President doubles down on decision to go to war despite voter anger that cost Republicans and spurred blue wave Donald Trump vigorously defend the war with Iran during remarks at the Reagan National Defense Forum on Friday, even as his party’s midterm drubbing shone a light into voters’ deep frustration over the conflict. “While other presidents have ignored dangerous threats, I have confronted them,” Trump said while speaking at the Ronald Reagan presidential library in Simi Valley, California. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
-      "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
-      "source": "NPR World",
+      "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
+      "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
+      "summary": "Health experts say children should never be tracking calories and smart devices can lead to obsessive behaviour Get our breaking news email , free app or daily news podcast Lauren’s six-year-old daughter had one gift at the top of her Christmas list this year: a smartwatch, ideally one emblazoned with her favourite toy: Barbie. So Lauren googled “Barbie smart watch for kids” and found an Amazon listing of a seemingly perfect gift, enshrouded in pink silicone and multicoloured stars. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -206,7 +206,7 @@
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
-      "alsoReportedBy": ["Hacker News"]
+      "alsoReportedBy": []
     },
     {
       "title": "An OS with no threads - The Actor Model",
@@ -218,8 +218,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Package Conflict Management and Build System Documentation",
-      "url": "https://ziglang.org/devlog/2026/#2026-12-04",
+      "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+      "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
       "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -263,8 +263,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",

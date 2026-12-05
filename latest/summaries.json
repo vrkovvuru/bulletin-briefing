@@ -1,6 +1,53 @@
 {
-  "generated": "2026-12-05T03:42:01.253482Z",
+  "generated": "2026-12-05T05:41:58.633478Z",
   "summaries": [
+    {
+      "summary": "Separatist militants attacked a mining camp in Pakistan, taking at least 30 hostages, including at least two Australians.",
+      "significance": "The attack highlights ongoing security risks for foreign workers in Pakistan\u2019s Balochistan province.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+      "points": [
+        "At least two Australians among 30 hostages in the attack.",
+        "Attack occurred at Barrick Mining\u2019s Reko Diq copper-gold project.",
+        "Incident took place in Pakistan\u2019s Balochistan province."
+      ]
+    },
+    {
+      "summary": "Albanese to visit Mar-a-Lago for the first time as Trump relocates G20 dinner there.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
+      "points": [
+        "Trump invited up to 15 leaders from important countries to Mar-a-Lago.",
+        "G20 summit dinner moved from Miami to Trump\u2019s Palm Beach resort.",
+        "Event scheduled for December 14, 2023, at Mar-a-Lago."
+      ]
+    },
+    {
+      "summary": "Trump defends Iran war decision despite Republican losses in midterms.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
+      "points": [
+        "Trump stated he confronted threats unlike other presidents at Reagan library.",
+        "Republicans suffered losses in midterms, highlighting voter frustration over war.",
+        "Event took place at the Reagan National Defense Forum in Simi Valley, California."
+      ]
+    },
+    {
+      "summary": "The article discusses optimizing ASCII validation using SIMD techniques in Dart, achieving speeds from 2.5 to 114 GB/s.",
+      "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+      "points": [
+        "ASCII validation is optimized from a scalar loop to a vectorized one using SIMD.",
+        "The fastest method uses SIMD within a register, achieving up to 114 GB/s.",
+        "The optimization process includes steps like branchless scalar and SWAR (SIMD Within A Register) techniques."
+      ]
+    },
+    {
+      "summary": "A benchmark called MMM-Bench tests AI models by having them start businesses with $1,000 each, but none made a profit.",
+      "significance": "MMM-Bench highlights the current limitations and varied strategies of AI models in real-world business applications, showing none made a profit despite different approaches to risk and execution.",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "points": [
+        "Claude Fable 5.2 led in sales with 11 sales and $698 in revenue.",
+        "GPT-6.2 Astra lost the least by doing nothing, making no sales.",
+        "Businesses were launched in five sectors, including Software and Services, on November 30."
+      ]
+    },
     {
       "summary": "Donald Trump posthumously pardoned Billie Holiday for her 1947 drug charges along with dozens of others.",
       "significance": "The pardon addresses historical injustices, affecting Holiday's legacy and how her contributions to music and civil rights are perceived.",
@@ -3707,53 +3754,6 @@
         "Clashes happened during ongoing protests demanding the prime minister's resignation.",
         "Protests have been continuing for months.",
         "Violence erupted in Tirana, the capital city of Albania."
-      ]
-    },
-    {
-      "summary": "Taiwan\u2019s ruling Democratic Progressive Party (DPP) secured a significant victory in local elections, winning nine out of 22 mayoral and county magistrate races.",
-      "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
-      "points": [
-        "DPP won at least nine of 22 mayoral and county magistrate races.",
-        "This is nearly double the number of constituencies controlled previously.",
-        "The outcome is expected to anger Beijing."
-      ]
-    },
-    {
-      "summary": "Macy\u2019s Thanksgiving Day parade was held two days late in New York City due to severe storms.",
-      "significance": "The rescheduled parade marks the first postponement in Macy\u2019s Thanksgiving Day parade's 100-year history, affecting performers' schedules and reflecting the east coast's recovery from severe storms.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
-      "points": [
-        "Parade postponed for the first time in its 100-year history.",
-        "Severe storms caused power outages and travel disruptions.",
-        "Bands adjusted schedules, hotel stays, and travel for the rescheduled event."
-      ]
-    },
-    {
-      "summary": "High-security prisoner escapes from officer by using soap to slip out of cuffs during hospital visit.",
-      "url": "https://www.theguardian.com/society/2026/nov/28/high-security-prisoner-used-soap-to-escape-despite-being-handcuffed-and-chained-to-officer",
-      "points": [
-        "Prisoner was detained at HMP Manchester, a high-security jail.",
-        "The 36-year-old inmate was handcuffed and chained to an officer.",
-        "Escape lasted 13 hours before the prisoner was recaptured."
-      ]
-    },
-    {
-      "summary": "Audible has removed the direct download option for purchased audiobooks on its US website.",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "points": [
-        "Removal announced on August 11, 2026, affecting US users only.",
-        "Users can now only stream audiobooks via Cloud Player or use AudibleSync for Windows.",
-        "International markets, like Canada, still offer the download option."
-      ]
-    },
-    {
-      "summary": "Alexandria Ocasio-Cortez's egg freezing announcement highlights the growing trend among women, despite varied outcomes and high costs.",
-      "significance": "The story highlights the increasing popularity and varied outcomes of egg freezing among women, influenced by high-profile endorsements.",
-      "url": "https://www.theguardian.com/society/2026/nov/28/more-women-freezing-eggs-ivf-what-happens-next",
-      "points": [
-        "Alexandria Ocasio-Cortez publicly documented her egg freezing process.",
-        "Costs range from £3,850-£4,850 in the UK, $10,000-$20,000 in the US, and $7,000-$12,000 in Australia.",
-        "The process involves hormone injections, surgery, and can require multiple rounds to achieve desired results."
       ]
     }
   ]
