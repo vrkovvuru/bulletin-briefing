@@ -1,6 +1,26 @@
 {
-  "generated": "2026-12-05T19:41:55.350242Z",
+  "generated": "2026-12-05T21:40:59.065285Z",
   "summaries": [
+    {
+      "summary": "An Australian hostage was among eight killed in a militant attack on a Canadian mining project in Pakistan.",
+      "significance": "The attack highlights ongoing militant threats to foreign workers in Pakistan, affecting international mining operations and diplomatic relations.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+      "points": [
+        "Three foreign nationals, including one Australian, were confirmed dead.",
+        "The attack occurred at Barrick Mining\u2019s Reko Diq copper-gold project.",
+        "Two South Africans and five Pakistani nationals were also killed."
+      ]
+    },
+    {
+      "summary": "Anthropic is criticized for not aligning its actions with its stated ideals regarding the risks of AI development.",
+      "significance": "The story highlights inconsistencies between Anthropic's stated ideals regarding AI safety and their actual actions, potentially affecting public trust in AI development.",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "points": [
+        "Anthropic leaders downplay the risk of AI destroying humanity, despite previously acknowledging the danger.",
+        "The article contrasts this with a hypothetical, more transparent response from Anthropic's leadership.",
+        "Suggestions include publicly stating conditions for halting AI R&D and creating a transparent communications team."
+      ]
+    },
     {
       "summary": "Anthropic and OpenAI are accelerating AI safeguards to protect internet cryptography.",
       "significance": "The story matters because it indicates leading AI companies are rapidly implementing safeguards in response to discovered vulnerabilities that could compromise internet security.",
@@ -3731,24 +3751,6 @@
         "Deutsche Bank predicts 0.16% GDP boost by 2040.",
         "Government claims deal could be worth £17bn annually.",
         "Deal aims to cut costs and create opportunities for young people."
-      ]
-    },
-    {
-      "summary": "Menopause hormone therapy prescriptions have surged 141%, leading to shortages, especially of estrogen patches.",
-      "url": "https://www.theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages",
-      "points": [
-        "Prescriptions for menopause hormone treatments increased by 141%.",
-        "Shortages are particularly affecting supplies of estrogen patches.",
-        "Surge attributed to social media influence and FDA warning changes."
-      ]
-    },
-    {
-      "summary": "UK education secretary warns of increased cyber-attack risks following a major DWP system hack.",
-      "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
-      "points": [
-        "Lucy Powell cautions cyber-attacks on UK government departments may increase.",
-        "Millions unable to access Department for Work and Pensions online services.",
-        "Powell declines to speculate on Russia's involvement in the cyber-attack."
       ]
     }
   ]
