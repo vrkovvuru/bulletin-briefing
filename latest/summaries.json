@@ -1,6 +1,44 @@
 {
-  "generated": "2026-12-05T01:41:13.931871Z",
+  "generated": "2026-12-05T03:42:01.253482Z",
   "summaries": [
+    {
+      "summary": "Donald Trump posthumously pardoned Billie Holiday for her 1947 drug charges along with dozens of others.",
+      "significance": "The pardon addresses historical injustices, affecting Holiday's legacy and how her contributions to music and civil rights are perceived.",
+      "url": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+      "points": [
+        "Trump pardoned Holiday for drug charges she pleaded guilty to in 1947.",
+        "Holiday is known for her protest anthem \"Strange Fruit\" from 1939.",
+        "The pardon was part of a batch given to dozens of individuals this week."
+      ]
+    },
+    {
+      "summary": "Health experts warn that children's smartwatches with calorie counters may lead to eating disorders.",
+      "significance": "Health experts warn children's smartwatches with calorie counters may lead to obsessive behavior and eating disorders.",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
+      "points": [
+        "Experts advise children should not track calories.",
+        "Lauren's six-year-old daughter wanted a Barbie-themed smartwatch for Christmas.",
+        "The smartwatch was found on Amazon, described as pink with multicoloured stars."
+      ]
+    },
+    {
+      "summary": "Zig project updates its build system and operator precedence rules to improve package conflict management and reduce ambiguity in code.",
+      "url": "https://ziglang.org/devlog/2026/#2026-12-04",
+      "points": [
+        "Zig Build System introduces new tools to manage package conflicts and streamline dependency tree maintenance.",
+        "New operator precedence rules require parentheses in certain cases to disambiguate expressions, affecting 353 lines in the Zig codebase.",
+        "Naked packages, lacking a build manifest, now have an option to include a filter to prevent hash changes due to unwanted files."
+      ]
+    },
+    {
+      "summary": "Anthropic publishes its pretraining-loss curve for Claude 1 and three unreleased models, joining OpenAI and MAI in transparency efforts.",
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "points": [
+        "Jared Kaplan published Anthropic\u2019s pretraining-loss curve for Claude 1 and three internal models.",
+        "Anthropic used its own codebase, differing from MAI which used OpenAI\u2019s test set with permission.",
+        "Sonnet 3.5, 3.6, and 3.7 showed nearly identical pretraining loss, indicating base model stability with post-training improvements."
+      ]
+    },
     {
       "summary": "A US F-16 fighter jet crashed near the Strait of Hormuz, with the pilot rescued by a drone boat.",
       "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
@@ -3716,42 +3754,6 @@
         "Alexandria Ocasio-Cortez publicly documented her egg freezing process.",
         "Costs range from £3,850-£4,850 in the UK, $10,000-$20,000 in the US, and $7,000-$12,000 in Australia.",
         "The process involves hormone injections, surgery, and can require multiple rounds to achieve desired results."
-      ]
-    },
-    {
-      "summary": "Bob Woodward's memoir 'Secrets' explores his life and fears, including his view of Trump as a danger to the U.S. and the world.",
-      "url": "https://www.theguardian.com/media/ng-interactive/2026/nov/28/bob-woodward-memoir-secrets",
-      "points": [
-        "Woodward fears Trump's potential to start a war with Iran.",
-        "Woodward has written four books on Trump, with the first titled 'Fear'.",
-        "Woodward believes the U.S. should only launch wars in response to attacks."
-      ]
-    },
-    {
-      "summary": "Victorian Coalition wins majority government as Labor suffers a historic defeat in the state election.",
-      "significance": "The story highlights Victorian Labor's historic defeat and the Coalition's rise, led by Jess Wilson, following years of internal party strife and leadership changes.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb",
-      "points": [
-        "Victorian Labor faces possible relegation to crossbench after 12 years in government.",
-        "Jess Wilson became Liberal leader in November 2025, succeeding Brad Battin.",
-        "John Pesutto lost Liberal leadership in 2024 due to a defamation case and a million-dollar loan dispute."
-      ]
-    },
-    {
-      "summary": "Black barrister Joseph Ashong experienced racist backlash after a right-wing MP used a group photo to claim discrimination against white Britons.",
-      "url": "https://www.theguardian.com/law/2026/nov/28/black-barrister-tells-of-racist-abuse-after-rupert-lowe-viral-tweet",
-      "points": [
-        "Rupert Lowe, a hard-right MP, cited the photo as evidence of discrimination.",
-        "The group photo went viral on the day of their \"call to the bar\" ceremony in London."
-      ]
-    },
-    {
-      "summary": "Democrats plan investigations into how Trump's policies enriched his billionaire allies.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny",
-      "points": [
-        "Investigations target Trump-allied billionaires in tech and crypto industries.",
-        "Trump's policies provided tax breaks, federal contracts, and lax oversight to allies.",
-        "Democrats gained Congress control in midterms, enabling planned 2027 investigations."
       ]
     }
   ]
