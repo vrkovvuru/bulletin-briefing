@@ -1,6 +1,136 @@
 {
-  "generated": "2026-12-05T05:41:58.633478Z",
+  "generated": "2026-12-05T13:44:01.479433Z",
   "summaries": [
+    {
+      "summary": "Iran's influenza outbreak, exacerbated by US sanctions, has led to school closures and vaccine shortages, potentially making the winter more deadly.",
+      "significance": "The US siege restricts Iran's access to vaccines and medicine, potentially worsening the influenza outbreak's deadliness this winter.",
+      "url": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss",
+      "points": [
+        "At least 10 people have died from influenza B, which has closed schools in 27 of Iran\u2019s 32 provinces.",
+        "Influenza cases rose by 30 percent in the last week of November compared to the previous week.",
+        "The Ministry of Health distributed only 700,000 vaccine doses, with half allocated to hospitals and half to pharmacies, far short of the country's needs."
+      ]
+    },
+    {
+      "summary": "An 11-year-old Turkish girl died while attempting to cross the English Channel.",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "The girl was traveling with her mother and younger sibling.",
+        "303 people crossed the Channel in four small boats on the day of the incident.",
+        "Between January and November 2026, 23,983 people crossed the Channel by small boat, a 39% decrease from the previous year."
+      ]
+    },
+    {
+      "summary": "Setsuko Thurlow, a Hiroshima survivor, continues to advocate for a nuclear-free world 81 years after the bombing.",
+      "url": "https://www.theguardian.com/world/2026/dec/05/hiroshima-atomic-bomb-survivor-setsuko-thurlow-still-dreams-of-a-nuclear-free-world",
+      "points": [
+        "Setsuko Thurlow was 13 when the atomic bomb hit Hiroshima on 6 August 1945.",
+        "Thurlow recalls her sister's painful death, transformed into \"charred, blackened and swollen chunks of flesh.\"",
+        "Despite world leaders' support for disarmament, nuclear-free world remains a distant hope."
+      ]
+    },
+    {
+      "summary": "Journalist Huw Edwards discusses his complicity in child exploitation through viewing abusive images.",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/05/men-huw-edwards-sexual-images-children-exploitation-trade-abuse",
+      "points": [
+        "Huw Edwards acknowledges viewing images makes him complicit in exploitation.",
+        "Margaret Simons raises questions about the backgrounds of exploited children.",
+        "Simons is an honorary fellow at the Centre for Advancing Journalism."
+      ]
+    },
+    {
+      "summary": "Dorset council warns ministers of potential oil spill from a seized Russian tanker anchored off the Jurassic Coast.",
+      "significance": "Dorset council warns ministers of potential oil spill from seized Russian tanker, threatening England\u2019s only Unesco natural world heritage site.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
+      "points": [
+        "Nick Ireland, Dorset council leader, expressed concern over the tanker.",
+        "The tanker has been anchored for six months near England\u2019s only Unesco natural world heritage site.",
+        "Winter storms or a retaliatory strike by Moscow pose risks of oil spill."
+      ]
+    },
+    {
+      "summary": "Small US retailers are struggling with increased costs due to Trump's tariffs, impacting the holiday season.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+      "points": [
+        "Tariffs imposed by Trump administration have forced retailers to increase prices for shoppers.",
+        "Lynn Potyen, owner of The GameBoard in Sheboygan, Wisconsin, describes the past 18 months as \"a huge struggle\".",
+        "Tariffs have been in effect since April 2025, affecting retailers reliant on imported goods."
+      ]
+    },
+    {
+      "summary": "A Welsh TV drama highlights a near 1,000-day strike by 86 sacked workers, one of the UK's longest industrial disputes.",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/05/welsh-tv-drama-y-streic-fawr-great-strike",
+      "points": [
+        "86 workers picketed a car parts factory near Caernarfon for almost 1,000 days.",
+        "The strike, which occurred a quarter of a century ago, is featured in a new three-part S4C drama.",
+        "Makers of the drama worked with surviving workers to ensure accuracy."
+      ]
+    },
+    {
+      "summary": "Chinese electric vehicle makers, including Geely, are expected to bring intense price competition to the UK market.",
+      "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+      "points": [
+        "Michael Yang, Geely Auto UK managing director, predicts more price competition.",
+        "UK is seen as attractive due to being one of the wealthiest car markets.",
+        "No steep tariffs on Chinese imports have been imposed by the UK."
+      ]
+    },
+    {
+      "summary": "MI6 chief warns about the risks of AI and Russian cognitive warfare, stressing the closing gap between warfare and civilian life.",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+      "points": [
+        "Blaise Metreweli highlights \"potentially catastrophic risks\" of AI.",
+        "War spreading into new dimensions, including space and underground.",
+        "Cognitive warfare aims to divide societies and disrupt democracies."
+      ]
+    },
+    {
+      "summary": "Companies pay substantial sums to marketing agencies to artificially boost visibility on social media platforms like X.",
+      "significance": "The story reveals the high costs behind viral social media launches, showing that significant online visibility often requires substantial financial investment rather than organic growth.",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "points": [
+        "TypeSafe AI paid at least $100K for \"organic\" buzz for their $870M raise announcement.",
+        "Doomers AI charges a minimum of $200,000 to organize a launch, including seeding posts.",
+        "Technical creators on X charge $40 to $50 per thousand views, with prices scaling based on follower count."
+      ]
+    },
+    {
+      "summary": "Discussion on the feasibility of rewriting ESLint in Rust highlights challenges and benefits.",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "points": [
+        "ESLint team consists of volunteers with limited time, typically working 10 hours a week.",
+        "Switching to Rust would alienate the existing team and contributor base familiar with JavaScript.",
+        "Rewriting ESLint in Rust would complicate the interaction with the existing JavaScript-based ecosystem."
+      ]
+    },
+    {
+      "summary": "The article discusses the potential of software designed specifically for the Nix package manager, highlighting inefficiencies in current software that relies on mutable filesystems.",
+      "url": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
+      "points": [
+        "Nix's immutability allows for faster startup times and simpler code by skipping compatibility layers.",
+        "A Python script in Nixpkgs performs 8,167 redundant file lookups before printing its version.",
+        "Software built for Nix can leverage precomputed dependency knowledge, avoiding unnecessary runtime checks and I/O overhead."
+      ]
+    },
+    {
+      "summary": "Google's Play Integrity API excludes alternative operating systems, impacting app functionality on non-Google certified devices.",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "points": [
+        "Volkswagen's official app no longer supports custom ROMs like GrapheneOS and LineageOS.",
+        "European Union's Digital Identity Wallet requires Play Integrity, excluding older and custom devices.",
+        "GrapheneOS argues the exclusion is a business decision, not a security necessity, and opposes Google's business interests."
+      ]
+    },
+    {
+      "summary": "Lawrence Lessig argues for consistency in how society views the use of assistance by powerful figures versus ordinary people using AI.",
+      "significance": "Lessig argues for consistent standards in attributing authorship between powerful figures and ordinary people regarding the use of assistance in creating content.",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "points": [
+        "Lessig questions why ordinary people are shamed for using AI when powerful figures use staff without consequence.",
+        "He suggests adapting the same leniency towards AI use by ordinary people as is given to powerful figures using assistants.",
+        "The argument centers on cultural attitudes towards AI ethics and assistance in professional settings."
+      ]
+    },
     {
       "summary": "Separatist militants attacked a mining camp in Pakistan, taking at least 30 hostages, including at least two Australians.",
       "significance": "The attack highlights ongoing security risks for foreign workers in Pakistan\u2019s Balochistan province.",
@@ -3619,141 +3749,6 @@
         "George Russell took pole position, with teammate Kimi Antonelli in second.",
         "Max Verstappen qualified sixth, over half a second behind Russell.",
         "Russell and Verstappen had a verbal altercation after the Las Vegas Grand Prix."
-      ]
-    },
-    {
-      "summary": "Israeli PM Netanyahu proposes unity government with rotation deal, Eisenkot accepts, talks scheduled.",
-      "significance": "Eisenkot accepts Netanyahu's proposal for talks on forming a unity government, potentially altering Israel's political landscape.",
-      "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-      "points": [
-        "Netanyahu offered to rotate premiership with rival Gadi Eisenkot.",
-        "Eisenkot invited Netanyahu to immediate talks on Saturday.",
-        "Talks between Netanyahu and Eisenkot scheduled for early Sunday."
-      ]
-    },
-    {
-      "summary": "Gmail will end its \"Send as\" feature for non-hosted addresses in January 2027, affecting Cloudflare Email Routing users.",
-      "significance": "This change affects Cloudflare Email Routing users who rely on Gmail's \"Send as\" feature to reply from non-Gmail addresses, requiring them to adopt alternative solutions by January 2027.",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "points": [
-        "Gmail will stop allowing users to send emails as non-Google hosted addresses starting January 2027.",
-        "Cloudflare Email Routing users can continue using \"Send as\" by switching to Cloudflare's SMTP server or moving to a mailbox host.",
-        "Users have four options to maintain domain-based replies: use Cloudflare SMTP with a desktop app, move to a mailbox host, switch to Google Workspace, or use Cloudflare's inbox service."
-      ]
-    },
-    {
-      "summary": "Clojure introduces \"native regions,\" a borrow-checked sublanguage that allows for direct C code execution within the managed runtime, enhancing performance.",
-      "url": "https://yogthos.net/posts/2026-11-28-native-regions.html",
-      "points": [
-        "Native regions compile to C and run outside the managed runtime, returning Jolt arrays.",
-        "Regions avoid FFI overhead by directly manipulating Jolt's memory, reducing call overhead to a few nanoseconds.",
-        "Ownership and borrowing rules ensure memory safety, with arrays needing to be freed exactly once on every path."
-      ]
-    },
-    {
-      "summary": "Costa Rica barred UN rapporteur Francesca Albanese from entering the country on national security grounds.",
-      "significance": "Costa Rica's action against UN rapporteur escalates tensions over Palestinian territories' human rights issues.",
-      "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
-      "points": [
-        "Albanese, a critic of Israeli actions in Gaza and West Bank, was denied entry at San José airport.",
-        "Her visit was intended to receive an honorary doctorate from the University of Costa Rica.",
-        "UN human rights chief criticized Costa Rica's decision to bar Albanese."
-      ]
-    },
-    {
-      "summary": "Police forces are under investigation after a woman died in a car crash following a pursuit in Staffordshire.",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/28/woman-21-killed-car-crash-staffordshire-police-pursuit",
-      "points": [
-        "21-year-old woman killed in collision involving a Seat Ibiza and Vauxhall Astra.",
-        "Incident occurred in Hednesford, West Midlands, on Friday night.",
-        "Staffordshire and West Mercia police forces are being investigated by IOPC."
-      ]
-    },
-    {
-      "summary": "Donald Knuth suspends error bounties in his books due to an influx of AI-generated reports.",
-      "significance": "The story matters because it highlights the impact of AI-generated content on traditional reward systems for error reporting in academic publishing.",
-      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
-      "points": [
-        "Knuth has welcomed error reports for over fifty years.",
-        "Most recent reports are repeats of already known issues.",
-        "Knuth is overwhelmed and hopes to update error lists soon."
-      ]
-    },
-    {
-      "summary": "Advanced AI models now excel at generating code-defined images, offering more flexibility and utility compared to traditional image models.",
-      "significance": "This story highlights how code-driven AI illustrations offer greater flexibility and editability compared to traditional image models, impacting design and creative industries.",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "points": [
-        "Gemini 4 Neon successfully created an editable SVG poster for the Kakapo recovery project.",
-        "Code-driven images can be edited directly, avoiding the glitches common in bitmap graphics.",
-        "LLMs like Claude can now generate compelling designs and presentations using code-driven images."
-      ]
-    },
-    {
-      "summary": "Four deaths and one disappearance in six months at Panther beach in California raise safety concerns.",
-      "significance": "The article highlights the need for increased safety measures at Panther beach following multiple deaths and a disappearance, affecting visitors and local authorities.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/28/california-panther-beach-danger",
-      "points": [
-        "Four deaths and one disappearance occurred at Panther beach within six months.",
-        "Panther beach, located between Santa Cruz and Half Moon Bay, features 50ft shale cliffs.",
-        "The beach attracts young people seeking adventure, despite dangerous large waves."
-      ]
-    },
-    {
-      "summary": "Google ordered to stop building a Belgian datacentre due to unapproved planning modifications.",
-      "significance": "Belgian authorities order Google to halt datacentre construction due to lack of approved planning permits, highlighting regulatory non-compliance by tech giants.",
-      "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
-      "points": [
-        "Belgian authorities ordered Google to halt construction over lack of proper planning permit.",
-        "Inspectors found the building almost complete despite refusal of the permit modification.",
-        "The datacentre is located in the south of Belgium, in the Wallonia region."
-      ]
-    },
-    {
-      "summary": "EPA reports no elevated lead levels in Iowa's drinking water after the detonation of lead azide.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa",
-      "points": [
-        "EPA found no signs of increased lead levels in Iowa\u2019s drinking water post-detonation.",
-        "Detonation of the nation\u2019s entire stockpile of lead azide occurred on 25 November.",
-        "Event took place at the Iowa army ammunition plant in Middletown, Iowa."
-      ]
-    },
-    {
-      "summary": "Police arrested over 30 individuals in Southampton in connection with a child sexual abuse investigation.",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/28/child-sexual-abuse-investigation-southampton",
-      "points": [
-        "33 people have been arrested as part of the inquiry.",
-        "One man will be sentenced in January for assaulting a 17-year-old girl.",
-        "Another man faces trial next month for raping a 15-year-old."
-      ]
-    },
-    {
-      "summary": "Malicious GGUF LLM models with hidden malware on Hugging Face have affected over 2400 victims.",
-      "significance": "This story matters because it reveals a sophisticated malware distribution method through seemingly benign AI model files, affecting over 2400 victims on Hugging Face.",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "points": [
-        "Malware travels inside the model file, appended after the last tensor where loaders never read.",
-        "Largest campaign uploaded two GGUF models with a Windows remote access trojan hidden at the end of each file.",
-        "As of 27 November, the models had over 2400 downloads, though the number of affected users is likely lower."
-      ]
-    },
-    {
-      "summary": "US EPA reports no increase in lead contamination following the controlled detonation of lead azide in Iowa.",
-      "significance": "The EPA's findings reassure about environmental safety post-detonation, addressing public concerns over lead contamination following the Iowa explosion.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss",
-      "points": [
-        "EPA monitored for 30 hours post-detonation and collected over 3,200 samples.",
-        "Detonation involved nearly 5 tonnes of lead azide in 68 degrading drums.",
-        "Army engineers conducted the controlled explosion in Middletown, Iowa, 150 miles southwest of Des Moines."
-      ]
-    },
-    {
-      "summary": "Violent clashes occurred between police and protesters in Tirana on Albania's Independence Day.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
-      "points": [
-        "Clashes happened during ongoing protests demanding the prime minister's resignation.",
-        "Protests have been continuing for months.",
-        "Violence erupted in Tirana, the capital city of Albania."
       ]
     }
   ]
