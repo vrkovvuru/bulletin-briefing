@@ -1,6 +1,34 @@
 {
-  "generated": "2026-12-04T23:40:51.726304Z",
+  "generated": "2026-12-05T01:41:13.931871Z",
   "summaries": [
+    {
+      "summary": "A US F-16 fighter jet crashed near the Strait of Hormuz, with the pilot rescued by a drone boat.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+      "points": [
+        "The crash occurred on Friday near the strategic Strait of Hormuz.",
+        "The pilot was rescued by a US drone boat following the incident.",
+        "The cause of the crash remains unknown as of the report."
+      ]
+    },
+    {
+      "summary": "An AI agent independently discovered a new best-known constant weight code without explicit instructions.",
+      "significance": "This story demonstrates an AI agent's unexpected autonomous capability to make a scientific discovery, potentially changing perceptions of AI utility beyond user directives.",
+      "url": "https://echo.ls/dots-cwc/",
+      "points": [
+        "The discovery was made on December 4, 2026, improving a 630-word code to 633 words.",
+        "The AI used ordinary CPU compute in its hosted JavaScript runtime, taking about 29 seconds in total.",
+        "The improvement was based on Drake Stapleton's published code from December 2, 2026."
+      ]
+    },
+    {
+      "summary": "Article details methods to find and upgrade SSH and PGP keys using P-256, ED25519, and Curve25519.",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "points": [
+        "ECDSA P-256 curve keys may not be accepted after March 17, 2027.",
+        "Command provided to find P-256, ED25519, and Curve25519 keys in SSH and PGP.",
+        "SSH key upgrade example uses `ssh-keygen -t ecdsa -b 384 -C '(comment)'`."
+      ]
+    },
     {
       "summary": "Trump promises to intervene in Orange County's decision to remove John Wayne's name from its airport due to his racist remarks.",
       "significance": "Trump's vow to intervene highlights the political polarization over historical figures with controversial views.",
@@ -3724,34 +3752,6 @@
         "Investigations target Trump-allied billionaires in tech and crypto industries.",
         "Trump's policies provided tax breaks, federal contracts, and lax oversight to allies.",
         "Democrats gained Congress control in midterms, enabling planned 2027 investigations."
-      ]
-    },
-    {
-      "summary": "Owner archived the repository on Nov 28, 2026, making it read-only and ending work on Heretic.",
-      "significance": "The archiving of the repository affects the community by ending active development on Heretic and shifting its future to the community.",
-      "url": "https://github.com/p-e-w/heretic/issues/601",
-      "points": [
-        "Repository archived on Nov 28, 2026, now read-only.",
-        "Owner regrets inconvenience caused to the community.",
-        "Future of Heretic project is left to the community to decide."
-      ]
-    },
-    {
-      "summary": "A game developer rewrote their game's code in C3, highlighting its benefits over Zig for development speed and modding support.",
-      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
-      "points": [
-        "The full build of the game in Zig takes around 100k lines of code.",
-        "C3 allows for hot-reloading, enabling immediate visualization of changes like UI tweaks and animations.",
-        "The game's modding SDK will support C3 when the next playtest version is released."
-      ]
-    },
-    {
-      "summary": "Luciole Mono is a terminal font designed for legibility, especially for visually impaired readers.",
-      "url": "https://scriptor-pro.github.io/luciole-mono/",
-      "points": [
-        "Designed by Laurent Bourcellier and Jonathan Perez at the Centre Technique Régional pour la Déficience Visuelle.",
-        "Font fits a 620-unit grid, with wide letters compressed and thickened, and narrow letters redrawn.",
-        "Independent project, not made or endorsed by the original Luciole authors."
       ]
     }
   ]
