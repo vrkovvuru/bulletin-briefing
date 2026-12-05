@@ -2,6 +2,15 @@
   "date": "2026-12-05",
   "stories": [
     {
+      "title": "What you need to know about new White House press secretary Mike Waltz",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal.",
+      "alsoReportedBy": ["BBC News", "The Guardian", "Al Jazeera"]
+    },
+    {
       "title": "US military executes Fort Hood attacker by firing squad",
       "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -20,21 +29,39 @@
       "alsoReportedBy": ["The Guardian"]
     },
     {
-      "title": "Iran’s national identity in the face of the US-Israeli War",
-      "url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
-      "source": "Al Jazeera",
+      "title": "Young Nigerians going off campus and getting online as social media industry booms",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+      "source": "NPR",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Marc Lamont Hill speaks with professor Hamid Dabashi about Iranian national unity during the US-Israeli war.",
+      "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
       "alsoReportedBy": []
     },
     {
-      "title": "Man United fans block team bus, delaying Coventry match",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss",
+      "title": "How Google Maps is failing Palestinians",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Man United fans blocked the team’s bus from leaving the training ground, delaying their match against Coventry City.",
+      "summary": "Al Jazeera&#039;s Leila Warah explains how Google&#039;s mapping system is helping normalise Israel&#039;s occupation.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+      "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
+      "url": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "More than 1,000 demonstrators marched in Rome, waving Palestinian flags and opposing Italy&#039;s new anti-Semitism law.",
       "alsoReportedBy": []
     },
     {
@@ -56,48 +83,21 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Protesters marched in London against UK immigration reforms due to take effect in January.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+      "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
       "source": "The Guardian",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure. Continue reading...",
+      "summary": "Lawmakers and relatives cross Brooklyn Bridge to demand justice for Liang Jie Cai, who died after subway attack New York City politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jie Cai, a restaurant chef who died after being severely beaten in a subway train on his way home from work. “His life was not cheap. Our lives are not cheap,” Susan Zhuang, a New York City council member, who organized the rally and march, said in a statement. Noting that she, like Liang, is a Chinese immigrant, Zhuang said the city failed him, and called for a hate-crime investigation, “full accountability” for everyone involved, more police patrols and better language services for immigrant families. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "One Australian hostage killed by militants in Pakistan mine attack",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+      "title": "British businessman released after 18 years’ imprisonment in Dubai",
+      "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project An Australian hostage was among those killed ‌after armed militants attacked Canadian miner Barrick’s Reko Diq copper-goldmine project in Pakistan, the country’s foreign ministry has confirmed. A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. Continue reading...",
+      "summary": "Ryan Cornelius, 72, freed after pressure from UK government and UN group over his ‘arbitrary’ detention A British businessman has been released from “arbitrary” imprisonment in Dubai after 18 years. Ryan Cornelius, 72, was detained in the United Arab Emirates in 2008 on suspicion of fraud. He was convicted in 2011 along with three others of defrauding Dubai Islamic Bank (DIB). Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -110,15 +110,6 @@
       "alsoReportedBy": ["NPR World"]
     },
     {
-      "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-      "source": "NPR World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
-      "alsoReportedBy": []
-    },
-    {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -128,39 +119,21 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
-      "source": "Guardian World",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "In pursuing his own religious vendetta for a death by firing squad, the self-styled secretary of war has affirmed terror and made all Americans less safe Pete Hegseth finally got what he wanted. After all the legal to-ing and fro-ing, after all the talk of constitutional rights and “unlawful command influence”, after the brouhaha over his aborted plan to livestream the firing squad execution around the world, the defense secretary has at last put an end to the life of Nidal Hasan . Continue reading...",
+      "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
       "alsoReportedBy": []
     },
     {
-      "title": "Chicago man arrested in Michigan after allegedly activating sprinkler system on coast guard boat",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/chicago-man-arrested-michigan-coast-guard-boat",
-      "source": "Guardian World",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Authorities say man also shattered windows of government building before boat incident on state’s upper peninsula A 27-year-old Chicago man shattered the windows of a government building in Michigan on Friday night, before sneaking on to a US Coast Guard boat and activating its sprinkler system, state authorities say. It’s unclear how the man gained access to the Biscayne Bay, a 140ft vessel moored in St Ignace, a lakeside city at the south-eastern tip of Michigan’s upper peninsula. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people Get our breaking news email , free app or daily news podcast Victoria’s treaty with its First Nations people would deliver more than double its operating costs in economic returns over the next decade, an analysis has shown, challenging the new Coalition government’s push to scrap the landmark agreement . The report, conducted by economics and policy advisory firm Mandala on behalf of the Victorian Treaty Authority, found the treaty would contribute at least $2.3bn in economic value to the state over the next 10 years – 2.5 times its cost. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Bob’s insurance costs have risen by 533% since 2010. He’s not the only Australian worried about their premiums",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Guardian readers say basic insurance is becoming completely unaffordable as the industry points to major payouts made in the face of extreme weather and the climate crisis Get our breaking news email , free app or daily news podcast When Bob Russell did the maths earlier this month, he found the figure in front of him hard to believe. The cost of insuring his Brisbane home and contents had increased by 533% since 2010. Despite switching insurers four times in search of a better deal, the 76-year-old says his premium kept climbing. It almost doubled between 2020 and 2024, before rising by nearly a quarter again over the past two years. Continue reading...",
+      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
       "alsoReportedBy": []
     },
     {
@@ -173,12 +146,39 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
+      "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+      "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+      "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "summary": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a controversial cyberstalking law of two Nigerian journalists who reported on alleged government corruption has sparked outrage in the run-up to crucial elections in January. Daniel Ojukwu, a reporter with the Foundation for Investigative Journalism (FIJ), and his editor-in-chief, Fisayo Soyombo, were this week remanded in custody over charges related to cyberstalking and defamation. Both men pleaded not guilty. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "In pursuing his own religious vendetta for a death by firing squad, the self-styled secretary of war has affirmed terror and made all Americans less safe Pete Hegseth finally got what he wanted. After all the legal to-ing and fro-ing, after all the talk of constitutional rights and “unlawful command influence”, after the brouhaha over his aborted plan to livestream the firing squad execution around the world, the defense secretary has at last put an end to the life of Nidal Hasan . Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
+      "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency In the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles being dropped into metal drums. The voting system, unique to the small west African country, dates back to 1960 when the then British colony held its first election with universal suffrage. It is also used for parliamentary elections. It was instituted to solve two practical problems: low literacy rates of about 5-10%, and logistical difficulties stemming from the division of the country into two – a coastal colony centred on Bathurst (now Banjul) that extended about 10 miles inland, and the protectorate, a hinterland stretching 180 to 250 miles along both sides of the Gambia River into rural provinces. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Chicago man arrested in Michigan after allegedly activating sprinkler system on coast guard boat",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/chicago-man-arrested-michigan-coast-guard-boat",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Authorities say man also shattered windows of government building before boat incident on state’s upper peninsula A 27-year-old Chicago man shattered the windows of a government building in Michigan on Friday night, before sneaking on to a US Coast Guard boat and activating its sprinkler system, state authorities say. It’s unclear how the man gained access to the Biscayne Bay, a 140ft vessel moored in St Ignace, a lakeside city at the south-eastern tip of Michigan’s upper peninsula. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -200,9 +200,18 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Anthropic is not living up to its ideals",
-      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "url": "https://www.openbridge.no",
       "source": "Hacker News",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Software purpose built for Nix",
+      "url": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
+      "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
@@ -218,17 +227,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Post-Quantum GitHub SSH",
-      "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
-      "source": "Lobsters",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Software purpose built for Nix",
-      "url": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
+      "title": "addEventListener discards duplicates",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/",
       "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -263,8 +263,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "title": "RSS Still Works",
+      "url": "https://toolbox.rss.here.now/",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
