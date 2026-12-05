@@ -1,6 +1,72 @@
 {
-  "generated": "2026-12-05T17:42:36.113637Z",
+  "generated": "2026-12-05T19:41:55.350242Z",
   "summaries": [
+    {
+      "summary": "Anthropic and OpenAI are accelerating AI safeguards to protect internet cryptography.",
+      "significance": "The story matters because it indicates leading AI companies are rapidly implementing safeguards in response to discovered vulnerabilities that could compromise internet security.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+      "points": [
+        "Companies discovered weaknesses in the cryptography that secures internet data.",
+        "Measures are being sped up for both commercially available and internal AI models.",
+        "Announcement was made on Saturday to prevent potential attacks on internet security."
+      ]
+    },
+    {
+      "summary": "Defense Secretary Pete Hegseth oversaw the execution of Nidal Hasan by firing squad.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
+      "points": [
+        "Hasan executed by firing squad after legal battles.",
+        "Hegseth pursued execution despite constitutional rights debates.",
+        "Original plan included livestreaming the execution globally."
+      ]
+    },
+    {
+      "summary": "A Chicago man allegedly shattered government building windows and activated a sprinkler system on a Coast Guard boat in Michigan.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/chicago-man-arrested-michigan-coast-guard-boat",
+      "points": [
+        "27-year-old man from Chicago involved in the incidents.",
+        "Man shattered windows of a government building in St Ignace, Michigan.",
+        "Sprinkler system on a 140ft US Coast Guard boat was activated by the suspect."
+      ]
+    },
+    {
+      "summary": "Report claims Victorian treaty with Indigenous people could add $2.3bn to economy over a decade, contradicting government's push to scrap it.",
+      "significance": "The report challenges the Coalition government's push to scrap the treaty by showing potential economic benefits outweighing costs.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
+      "points": [
+        "Treaty's economic benefit is 2.5 times its cost over 10 years.",
+        "Analysis by Mandala supports treaty's economic, health, and incarceration benefits.",
+        "Coalition government is considering scrapping the landmark agreement."
+      ]
+    },
+    {
+      "summary": "Australian insurance costs have surged, with one man's premiums increasing by 533% since 2010.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation",
+      "points": [
+        "Bob Russell's insurance premium in Brisbane rose 533% since 2010.",
+        "Russell switched insurers four times but saw premiums almost double from 2020 to 2024.",
+        "The insurance industry cites extreme weather and climate crisis for major payouts."
+      ]
+    },
+    {
+      "summary": "Anthropic and OpenAI discovered mathematical weaknesses in internet cryptography and reported them to the US government.",
+      "significance": "The story matters as it highlights vulnerabilities in current cryptography, prompting a faster transition to post-quantum standards and increased security measures in AI labs.",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "points": [
+        "The weaknesses do not affect NIST\u2019s post-quantum standards and are not an immediate public threat.",
+        "Both companies are moving their systems to post-quantum cryptography by the first half of 2027.",
+        "They have restricted access to their findings and tightened security around their models."
+      ]
+    },
+    {
+      "summary": "A security flaw in OpenSSL led to predictable DKIM keys, affecting many domains even today.",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "points": [
+        "OpenSSL flaw from 2006-2008 limited key generation to 32,768 possible keys.",
+        "96 domains in the Tranco top million still use vulnerable DKIM keys.",
+        "Affected entities include a major standards organization and government departments."
+      ]
+    },
     {
       "summary": "Polls close in The Gambia's presidential election where incumbent Adama Barrow seeks a third term amid economic and democratic concerns.",
       "significance": "The election affects Gambians' hopes for addressing economic issues and democratic reforms, following the end of Jammeh's long rule.",
@@ -3683,71 +3749,6 @@
         "Lucy Powell cautions cyber-attacks on UK government departments may increase.",
         "Millions unable to access Department for Work and Pensions online services.",
         "Powell declines to speculate on Russia's involvement in the cyber-attack."
-      ]
-    },
-    {
-      "summary": "Education secretary Lucy Powell criticizes Channel 4's decision to air a documentary featuring Huw Edwards, amid calls from abuse survivors to cancel it.",
-      "url": "https://www.theguardian.com/media/2026/nov/29/channel-4-huw-edwards-documentary-lucy-powell",
-      "points": [
-        "Lucy Powell stated she would not watch the documentary.",
-        "Powell argued victims of sexual abuse have not received similar powerful platforms.",
-        "Survivors of sexual abuse are calling for Channel 4 to cancel the documentary."
-      ]
-    },
-    {
-      "summary": "Google Antigravity CLI version 1.5.17 consumes 4 times more Gemini quota per token when using a custom agent compared to version 1.5.16.",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "points": [
-        "Version 1.5.17 consumes 4x more quota per token with custom agents.",
-        "The issue affects the Gemini model and was not documented in the release notes.",
-        "Users report their 5-hour usage limits being drained much faster, in some cases within minutes."
-      ]
-    },
-    {
-      "summary": "Source code of classic Borland DOS compilers recovered and made readable from original binaries.",
-      "url": "https://github.com/abedegno/borland-reborn",
-      "points": [
-        "Project starts with Borland C++ 2.0's BCC.EXE and aims to rebuild 22 executables.",
-        "Repository includes 298 sources, verified through 1836 compiles against original binaries.",
-        "Recovered sources are for study and are derived from Borland's copyrighted programs."
-      ]
-    },
-    {
-      "summary": "Researchers propose a method to emulate high-precision matrix operations using lower-precision arithmetic, optimizing for fewer low-precision GEMMs.",
-      "significance": "The article introduces schemes that enable faster computations on GPUs using lower precision formats compared to native FP64, up to 83x faster on B300.",
-      "url": "https://arxiv.org/abs/2609.37693",
-      "points": [
-        "The method provides the first FP6 schemes and an FP8 scheme with fewer GEMMs than previous ones.",
-        "Implemented on Blackwell GPUs, the schemes run up to 83x faster than native FP64."
-      ]
-    },
-    {
-      "summary": "Former Philippine president Rodrigo Duterte's ICC trial begins, facing charges of crimes against humanity for his \"war on drugs\".",
-      "significance": "This story marks the first trial of an Asian leader at the ICC for crimes against humanity, stemming from a deadly anti-drug campaign.",
-      "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
-      "points": [
-        "Duterte is the first Asian leader to face trial at the ICC.",
-        "His \"war on drugs\" is accused of causing thousands of deaths.",
-        "The 81-year-old was arrested in Manila and is being held in the Netherlands."
-      ]
-    },
-    {
-      "summary": "Victorian Labor faces criticism over its election loss, accused of hubris and poor candidate selection.",
-      "significance": "The story highlights Victorian Labor Party's need for significant internal reforms following their lowest primary vote since federation.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/29/labor-reckoning-victorian-election-result-party-insiders-hubris",
-      "points": [
-        "Kos Samaras, a former Victorian Labor official, calls for a campaign review.",
-        "Labor\u2019s primary vote is at its lowest since federation.",
-        "Party urged to repair relationship with union movement."
-      ]
-    },
-    {
-      "summary": "Jess Wilson's Coalition won the Victorian election, aiming to boost police numbers and introduce harsher laws.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/29/coffee-office-and-photos-with-the-police-commissioner-jess-wilson-straight-to-work-after-victorian-election-win",
-      "points": [
-        "Coalition secured 50 seats, ending 12 years of Labor rule.",
-        "Wilson plans to add 3,000 officers to Victoria\u2019s police force.",
-        "New government will introduce harsher sentencing laws for child offenders."
       ]
     }
   ]

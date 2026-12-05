@@ -2,12 +2,21 @@
   "date": "2026-12-05",
   "stories": [
     {
-      "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
+      "summary": "The execution, the first carried out by the US military since 1961, has been the subject of a years-long legal battle.",
+      "alsoReportedBy": ["The Guardian", "Al Jazeera"]
+    },
+    {
+      "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
       "alsoReportedBy": ["The Guardian"]
     },
     {
@@ -17,33 +26,42 @@
       "category": "top",
       "categoryLabel": "Top Stories",
       "summary": "Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.",
+      "alsoReportedBy": ["BBC News"]
+    },
+    {
+      "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
       "alsoReportedBy": []
     },
     {
-      "title": "Polls close in The Gambia as Adama Barrow seeks third term",
-      "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
+      "title": "Nine killed in Baloch separatist attack on Pakistan mine",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Economic hardship and stalled democratic reforms weigh on voters.",
+      "summary": "Nine people were killed in an attack by Baloch separatists on the Reko Diq gold and copper mine in Pakistan.",
       "alsoReportedBy": []
     },
     {
-      "title": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
-      "url": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
+      "title": "Massive fire engulfs two warehouses in St Louis",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "The incident marks the first reported threat against the country&#039;s opposition since Machado&#039;s return in October.",
+      "summary": "A massive fire broke out at an abandoned five-storey brick warehouse in St Louis&#039;s Near North Riverfront neighbourhood.",
       "alsoReportedBy": []
     },
     {
-      "title": "Man Utd game goes ahead after fan protest blocked team bus",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+      "title": "Two men die in Channel crossing after girl's death",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
+      "summary": "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.",
       "alsoReportedBy": []
     },
     {
@@ -56,6 +74,15 @@
       "alsoReportedBy": []
     },
     {
+      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+      "source": "The Guardian",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
       "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
       "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
       "source": "NPR",
@@ -65,39 +92,21 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
-      "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
-      "source": "The Guardian",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Exclusive: Under proposed changes to SFI initiative, only farmers with ‘ambitious, joined-up plans’ would get payments Payments to farmers in England for restoring nature could be cut under plans to clamp down on pollution and destruction of habitat using regulation, the Guardian has learned. Sources within the Department for Environment, Food & Rural Affairs (Defra) and Natural England said the Treasury had asked for a demonstration of value for money of the sustainable farming incentive (SFI) budget, which ran to £738m in 2025-26. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
-      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
-      "source": "The Guardian",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the outgoing UN secretary general has said. It is rare for international diplomats to assert that Iran, as a signatory to the nuclear non-proliferation treaty (NPT), retains a right to enrich uranium, as long as it is not enriched beyond 3.75% and is subject to UN inspection. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "NPR's Eyder Peralta speaks with Manatee County Commissioner George Kruse about the budgetary impacts of a Florida constitutional amendment that cut property tax revenues.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Person shot by ICE officer in Texas amid scrutiny of immigration enforcement",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-shooting-texas",
+      "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Shooting is latest in series of incidents involving federal immigration officials since Trump returned to office A federal immigration officer shot a man on Friday afternoon in Texas, the San Antonio police department and the city’s mayor announced. Friday’s shooting is only the latest by Immigration and Customs Enforcement ( ICE ) officials amid the aggressive anti-immigrant crackdown that Donald Trump has pursued during his second presidency. Continue reading...",
+      "summary": "In pursuing his own religious vendetta for a death by firing squad, the self-styled secretary of war has affirmed terror and made all Americans less safe Pete Hegseth finally got what he wanted. After all the legal to-ing and fro-ing, after all the talk of constitutional rights and “unlawful command influence”, after the brouhaha over his aborted plan to livestream the firing squad execution around the world, the defense secretary has at last put an end to the life of Nidal Hasan . Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Chicago man arrested in Michigan after allegedly activating sprinkler system on coast guard boat",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/chicago-man-arrested-michigan-coast-guard-boat",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Authorities say man also shattered windows of government building before boat incident on state’s upper peninsula A 27-year-old Chicago man shattered the windows of a government building in Michigan on Friday night, before sneaking on to a US Coast Guard boat and activating its sprinkler system, state authorities say. It’s unclear how the man gained access to the Biscayne Bay, a 140ft vessel moored in St Ignace, a lakeside city at the south-eastern tip of Michigan’s upper peninsula. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -110,6 +119,15 @@
       "alsoReportedBy": []
     },
     {
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "alsoReportedBy": []
+    },
+    {
       "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
       "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -119,12 +137,30 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
+      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people Get our breaking news email , free app or daily news podcast Victoria’s treaty with its First Nations people would deliver more than double its operating costs in economic returns over the next decade, an analysis has shown, challenging the new Coalition government’s push to scrap the landmark agreement . The report, conducted by economics and policy advisory firm Mandala on behalf of the Victorian Treaty Authority, found the treaty would contribute at least $2.3bn in economic value to the state over the next 10 years – 2.5 times its cost. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Bob’s insurance costs have risen by 533% since 2010. He’s not the only Australian worried about their premiums",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Guardian readers say basic insurance is becoming completely unaffordable as the industry points to major payouts made in the face of extreme weather and the climate crisis Get our breaking news email , free app or daily news podcast When Bob Russell did the maths earlier this month, he found the figure in front of him hard to believe. The cost of insuring his Brisbane home and contents had increased by 533% since 2010. Despite switching insurers four times in search of a better deal, the 76-year-old says his premium kept climbing. It almost doubled between 2020 and 2024, before rising by nearly a quarter again over the past two years. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -137,24 +173,6 @@
       "alsoReportedBy": ["NPR World"]
     },
     {
-      "title": "Texas Democrat elected to state house declared ineligible to serve over financial felonies",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/texas-democrat-declared-ineligible-state-house",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Secretary of state issued decision day after a ruling affirmed he could determine Ericka Lomick’s eligibility A Texas Democrat elected to the state’s house of representatives has been declared ineligible to serve by the top state elections official due to past felony convictions. Texas’s secretary of state, Robert S Howden, issued the decision one day after the state supreme court ruled that he had the authority to determine whether Ericka Lomick was eligible to serve after winning during the 3 November midterm elections. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
-      "alsoReportedBy": []
-    },
-    {
       "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
       "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
       "source": "Guardian World",
@@ -164,21 +182,12 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
-      "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a controversial cyberstalking law of two Nigerian journalists who reported on alleged government corruption has sparked outrage in the run-up to crucial elections in January. Daniel Ojukwu, a reporter with the Foundation for Investigative Journalism (FIJ), and his editor-in-chief, Fisayo Soyombo, were this week remanded in custody over charges related to cyberstalking and defamation. Both men pleaded not guilty. Continue reading...",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Hacker News",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "",
       "alsoReportedBy": []
     },
     {
@@ -227,15 +236,6 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "source": "Hacker News",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "",
-      "alsoReportedBy": []
-    },
-    {
       "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
       "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
       "source": "Pragmatic Engineer",
@@ -263,21 +263,12 @@
       "alsoReportedBy": []
     },
     {
-      "title": "OpenEMR Electronic Health Record Platform Under Siege",
-      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Quoting Lawrence Lessig",
-      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "categoryLabel": "AI & Agents",
-      "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff. — Lawrence Lessig , Against AI-shaming Tags: lawrence-lessig , ai-ethics , ai",
       "alsoReportedBy": []
     },
     {
@@ -290,12 +281,12 @@
       "alsoReportedBy": ["Latent Space"]
     },
     {
-      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
       "source": "Simon Willison",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well. Tags: python , datasette , datasette-lite , psf , podcast-appearances , datasette-agent",
+      "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff. — Lawrence Lessig , Against AI-shaming Tags: lawrence-lessig , ai-ethics , ai",
       "alsoReportedBy": []
     },
     {
@@ -308,13 +299,13 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
       "source": "Simon Willison",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Datasette Lite documentation for full coverage of the different options supported by the tool. Tags: youtube , datasette , webassembly , pyodide , datasette-lite",
-      "alsoReportedBy": ["Simon Willison"]
+      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well. Tags: python , datasette , datasette-lite , psf , podcast-appearances , datasette-agent",
+      "alsoReportedBy": []
     },
     {
       "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
@@ -353,12 +344,21 @@
       "alsoReportedBy": []
     },
     {
-      "title": "November sponsors-only newsletter",
-      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
       "source": "Simon Willison",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy! Tags: newsletter",
+      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Datasette Lite documentation for full coverage of the different options supported by the tool. Tags: youtube , datasette , webassembly , pyodide , datasette-lite",
+      "alsoReportedBy": ["Simon Willison"]
+    },
+    {
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "source": "Latent Space",
+      "category": "ai",
+      "categoryLabel": "AI & Agents",
+      "summary": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
       "alsoReportedBy": []
     }
   ]
