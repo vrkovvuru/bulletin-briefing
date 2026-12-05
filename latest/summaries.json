@@ -1,6 +1,72 @@
 {
-  "generated": "2026-12-05T15:41:20.424754Z",
+  "generated": "2026-12-05T17:42:36.113637Z",
   "summaries": [
+    {
+      "summary": "Polls close in The Gambia's presidential election where incumbent Adama Barrow seeks a third term amid economic and democratic concerns.",
+      "significance": "The election affects Gambians' hopes for addressing economic issues and democratic reforms, following the end of Jammeh's long rule.",
+      "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
+      "points": [
+        "Over 1.14 million voters chose between Barrow and six challengers.",
+        "Unemployment among young Gambians aged 15 to 35 reached 11.5 percent.",
+        "Barrow aims to transform The Gambia into a middle-income country by 2031."
+      ]
+    },
+    {
+      "summary": "Plans to cut payments to English farmers for nature restoration could lead to rural unrest.",
+      "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
+      "points": [
+        "Treasury requested demonstration of value for money for the £738m SFI budget in 2025-26.",
+        "Only farmers with ambitious, integrated plans for nature restoration may receive payments.",
+        "Proposed changes aim to reduce pollution and habitat destruction through stricter regulation."
+      ]
+    },
+    {
+      "summary": "UN Secretary General suggests Iran-US conflict resolution through Hormuz reopening and US acknowledgment of Iran's nuclear rights.",
+      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+      "points": [
+        "António Guterres calls for defending UN charter by his successor.",
+        "Iran's right to enrich uranium domestically is tied to its NPT status.",
+        "Reopening the Strait of Hormuz is proposed as a condition for dialogue."
+      ]
+    },
+    {
+      "summary": "ICE officer shot a man in Texas on Friday, amid increased scrutiny over immigration enforcement.",
+      "significance": "Shooting highlights escalating tensions and scrutiny surrounding ICE actions under Trump's presidency.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-shooting-texas",
+      "points": [
+        "Shooting occurred in San Antonio, announced by local police and mayor.",
+        "Incident follows series of similar events since Trump's return to office.",
+        "Occurred during a period of aggressive anti-immigrant policies."
+      ]
+    },
+    {
+      "summary": "Texas Democrat Ericka Lomick, elected to state house, declared ineligible due to past felony convictions.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/texas-democrat-declared-ineligible-state-house",
+      "points": [
+        "Secretary of state Robert S Howden made the decision.",
+        "State supreme court ruled Howden could determine Lomick's eligibility.",
+        "Lomick won during the 3 November midterm elections."
+      ]
+    },
+    {
+      "summary": "OpenEMR, an EHR platform used by 100,000 providers, faced rapid exploitation of newly disclosed vulnerabilities, leading to credential theft and persistent backdoors.",
+      "significance": "The story highlights the rapid exploitation of newly disclosed OpenEMR vulnerabilities, affecting over 100,000 medical providers and potentially compromising data for over 200 million patients.",
+      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "points": [
+        "Attackers exploited five OpenEMR vulnerabilities within 24 hours of their CVE assignments on November 8, 2026.",
+        "Over 1,053 OpenEMR-specific attacks were captured between November 9 and November 27, 2026.",
+        "One attacker, using an IP from Switzerland, executed 594 SQLi attacks across multiple countries, extracting MySQL and OpenEMR credentials."
+      ]
+    },
+    {
+      "summary": "Podcast episode discusses Python 3.15 and the transition to using Python 3.11.",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "points": [
+        "Python 3.15 release allows adoption of Python 3.11.",
+        "Discussion includes Datasette Lite and Datasette Agent projects.",
+        "PyCon US 2027 Call for Proposals deadline is December 19th."
+      ]
+    },
     {
       "summary": "Russian drones attacked a group of people, including children, near a Christmas tree in Zaporizhzhia, injuring five.",
       "significance": "Attack highlights escalation of civilian targeting in Ukraine conflict.",
@@ -3682,74 +3748,6 @@
         "Coalition secured 50 seats, ending 12 years of Labor rule.",
         "Wilson plans to add 3,000 officers to Victoria\u2019s police force.",
         "New government will introduce harsher sentencing laws for child offenders."
-      ]
-    },
-    {
-      "summary": "BugStage is a Git web server and discussion board tailored for single-maintainers to manage and share open-source projects.",
-      "significance": "BugStage offers a tailored Git web server and discussion board, aiding single-maintainers in managing open-source projects with a focus on ease of use and small contributions.",
-      "url": "https://bugstage.dev",
-      "points": [
-        "Provides a convenient interface for users to report bugs, suggest improvements, and subscribe to project events.",
-        "Currently lacks CI/CD support but allows for custom build flows using PocketBase server-side hooks and Web APIs.",
-        "Suitable for single-maintainers due to limited permissions for external collaborators and moderators."
-      ]
-    },
-    {
-      "summary": "Federal regulators closed United Fidelity Bank, the largest U.S. bank failure since 2024.",
-      "significance": "The closure of United Fidelity Bank marks the largest U.S. bank failure since 2024, highlighting ongoing challenges in the banking sector and affecting nearly $6 billion in assets.",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
-      "points": [
-        "First Citizens Bank will take over United Fidelity's nearly $6 billion in assets.",
-        "United Fidelity's collapse is the seventh U.S. bank failure this year, costing $1.83 billion to the Deposit Insurance Fund.",
-        "Frank B. Holding, Jr., CEO of First Citizens, called the acquisition \"financially and strategically compelling."
-      ]
-    },
-    {
-      "summary": "Greens leader suggests party could become official opposition in Victoria, following significant gains.",
-      "significance": "The Greens' potential rise to official opposition signals a significant shift in Victorian politics, challenging the Labor party's traditional role and positioning the Greens to hold the Coalition accountable.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
-      "points": [
-        "Greens and Victorian Socialists have a combined vote slightly higher than Labor.",
-        "Greens experienced a 15% swing and could secure up to eight seats in Melbourne.",
-        "Labor received its worst primary vote in over a century, losing voters to the Greens."
-      ]
-    },
-    {
-      "summary": "Kmart played monthly music tapes over their PA system from 1991 to 1999.",
-      "url": "https://www.attentionshoppers.net/",
-      "points": [
-        "Tape-Athon Corporation leased tapes to Kmart from 1991 until July.",
-        "Tower Sound & Communications took over in December 1991, providing monthly and weekly tapes.",
-        "A former employee uploaded the tapes to the Internet Archive, preserving the music."
-      ]
-    },
-    {
-      "summary": "A Nigerian artist's beat went viral on TikTok, leading to a cultural movement despite his exclusion from a music video.",
-      "url": "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
-      "points": [
-        "Lawal Habeeb Kola, a student in Ilorin, produced beats that gained popularity on TikTok in 2022.",
-        "His beat became viral after a hypeman added ad-libbed vocals to it.",
-        "Despite his beat's success, Kola was excluded from a music video shoot in Lagos."
-      ]
-    },
-    {
-      "summary": "Victorian Coalition led by Jess Wilson won a majority government, marking a historic defeat for Labor.",
-      "significance": "The Coalition's majority win marks a historic defeat for Labor, signaling a significant shift in Victorian politics.",
-      "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-      "points": [
-        "Labor suffered a 'stunning and catastrophic rejection' according to Paterson.",
-        "One Nation expects to win 3-4 seats.",
-        "Jess Wilson's Coalition secured a majority government after Labor's 12-year rule."
-      ]
-    },
-    {
-      "summary": "PocketBase has moved off GitHub and is now read-only.",
-      "significance": "PocketBase's move off GitHub to a new home changes where users track updates and releases, requiring them to subscribe to a new location.",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "points": [
-        "Repository was archived by the owner on Oct 26, 2026.",
-        "No GitHub mirror will be maintained by the owner.",
-        "Users must resubscribe to the new location for updates."
       ]
     }
   ]
