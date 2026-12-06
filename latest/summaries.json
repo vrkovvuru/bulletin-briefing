@@ -1,6 +1,107 @@
 {
-  "generated": "2026-12-06T05:42:05.086772Z",
+  "generated": "2026-12-06T13:43:38.859767Z",
   "summaries": [
+    {
+      "summary": "Senate Democratic leader Chuck Schumer announced he will not seek reelection in 2028.",
+      "significance": "Schumer's decision not to seek reelection in 2028 signals a leadership transition for Senate Democrats.",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+      "points": [
+        "Schumer, 76, has served five Senate terms since 1974 and is currently the Senate Majority leader.",
+        "He stated it was \"time to pass the torch\" to the next generation.",
+        "His retirement sets up contests for his successor as top Senate Democrat and his NY Senate seat."
+      ]
+    },
+    {
+      "summary": "Two men were arrested after an 11-year-old girl died crossing the English Channel.",
+      "url": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "11-year-old girl from Turkey died after being airlifted to hospital on Friday.",
+        "Two men, aged 23 and 26 from Sierra Leone, arrested on suspicion of manslaughter.",
+        "823 migrants crossed the Channel on 13 small boats on Saturday, highest of 2026."
+      ]
+    },
+    {
+      "summary": "Latin America's conservative political surge, dubbed the \"orange wave,\" is showing signs of weakening despite recent gains.",
+      "url": "https://www.theguardian.com/world/2026/dec/06/latin-america-rightwing-surge-orange-tide-falters-trumpism",
+      "points": [
+        "Donald Trump claimed significant progress for South America's rightwing movement last year.",
+        "The conservative trend, nicknamed after Trump's \"bronzed complexion,\" has started to falter across the continent."
+      ]
+    },
+    {
+      "summary": "A person reflects on reaching the age at which their mother, father, and brother all died, focusing on the recent loss of her brother.",
+      "url": "https://www.theguardian.com/society/2026/dec/06/im-exactly-the-age-my-mother-father-brother-died-is-death-snapping-at-my-heels",
+      "points": [
+        "The brother, Robert, died at 69 after a 10-year battle with Parkinson\u2019s disease.",
+        "Robert transformed from a strapping engineer to a frail man reliant on carers.",
+        "The family drove to Penarth, a Victorian seaside resort and Robert\u2019s favorite spot, after his death."
+      ]
+    },
+    {
+      "summary": "Mariella Frostrup denies racism claims after calling AJ Odudu aggressive on a TV show.",
+      "significance": "Frostrup's stance on using \"aggressive\" in context of AJ Odudu sparks debate over language and racism in media, prompting Ofcom complaints.",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/06/mariella-frostrup-denies-racism-claims-im-a-celebrity-row",
+      "points": [
+        "Frostrup received nearly 900 complaints to Ofcom.",
+        "She would use the word \"aggressive\" again, despite its racist connotations for some.",
+        "The incident occurred during an episode of ITV\u2019s I\u2019m a Celebrity."
+      ]
+    },
+    {
+      "summary": "Ohio towns, including Utica, accept ICE funding despite low immigration populations, upsetting residents.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/ice-ohio-towns-immigration-contracts",
+      "points": [
+        "Utica, with a population of about 2,000, has only four police officers.",
+        "Local administrators in Ohio towns accepted ICE funding last summer.",
+        "Residents are upset over towns accepting ICE money, deeming it unnecessary."
+      ]
+    },
+    {
+      "summary": "Accused former Alabama priest now works for a youth-mentoring non-profit, sparking concern from his accuser.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/alabama-catholic-priest-sexual-abuse-allegations",
+      "points": [
+        "Heather Jones claims Sullivan paid her to stay silent about their sexual relationship when she was 17.",
+        "Sullivan resigned from the Roman Catholic clergy due to the accusation.",
+        "Jones hopes the non-profit considered the situation \"thoughtfully\" before hiring him."
+      ]
+    },
+    {
+      "summary": "OpenSSH now supports composite ML-DSA 87 / ECDSA p384 cryptographic methods.",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "points": [
+        "Support added through code updates in various files.",
+        "Involves changes in files like poly1305.o, chacha.o, and cipher-chachapoly.o.",
+        "Copyright attributed to Tatu Ylonen from Espoo, Finland."
+      ]
+    },
+    {
+      "summary": "Intel confirms a Hyper-Threading flaw affecting multiple CPU generations, including Alder Lake, Raptor Lake, and Meteor Lake, with no silicon fix available.",
+      "significance": "Intel confirms unfixable Hyper-Threading flaw affecting multiple CPU generations, potentially impacting performance without a hardware solution.",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "points": [
+        "The flaw affects Alder Lake (ADL095), Raptor Lake and Refresh (RPL081), Meteor Lake (MTL085), and Core Ultra 200U processors (ARL080).",
+        "Intel marks the issue as \"No Fix\" for silicon but suggests BIOS or firmware updates may mitigate the problem.",
+        "Real-world performance impact is unclear as Intel has not disclosed which instructions trigger the bug or how often it occurs."
+      ]
+    },
+    {
+      "summary": "A guide on creating a Rust application for an ARM-based microcontroller from scratch without third-party solutions.",
+      "url": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
+      "points": [
+        "Microcontroller setup includes a \"Nano Debugger\" USB interface, an LED, a button, and a capacitive touch button.",
+        "Rust compiler requires a target tuple to build for ARMv6-M ISA, using `thumbv6m-none-eabi` for bare-metal support.",
+        "Linker script is necessary to map binary data and runtime data to correct memory addresses for flashing onto the microcontroller."
+      ]
+    },
+    {
+      "summary": "A comparison between Intel Xe3 and Apple M2 GPUs reveals a significant performance gap in bfloat16 operations.",
+      "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+      "points": [
+        "MatMul 4096x4096 (torch.bfloat16): Intel Xe3 achieved 17.30 TFLOPS vs Apple M2's 1.25 TFLOPS.",
+        "The bf16 matmul gap is 13.8x, with Intel Xe3 at 7.94 ms/iter vs Apple M2 at 109.59 ms/iter.",
+        "Apple M2 lacks native bf16 support, leading to slower performance compared to Intel Xe3's native bf16 path."
+      ]
+    },
     {
       "summary": "Kourtney Kardashian shares a list of topics to avoid at family gatherings, inspired by her own holiday table rules.",
       "significance": "Kourtney Kardashian's list of topics to avoid at family gatherings offers guidance inspired by her own holiday table rules, affecting how families might approach conversations during festive meals.",
@@ -3649,112 +3750,6 @@
         "The object, ~590 km wide, was found in public archives from 2013 to 2019 and in 2025 Rubin data.",
         "It has a 12-year track record and orbits every 410 Earth years, twice as far out as Pluto.",
         "The discovery is a borderline candidate for dwarf planet status due to its large size and round shape potential."
-      ]
-    },
-    {
-      "summary": "Cyanobacterium Synechococcus nidulans CCALA 188 adapts to simulated Martian conditions, altering its biochemical profile and lipid composition.",
-      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-      "points": [
-        "Researchers used simulated Martian regolith leachate and synthetic human urine as growth mediums.",
-        "The cyanobacterium showed a specific growth rate of about 0.018 per hour in Martian medium.",
-        "Cultures under pure CO2 initially faced acidification but adapted, restoring biomass levels after six days."
-      ]
-    },
-    {
-      "summary": "Simon Willison discusses the impact of coding agents on software engineering in a podcast.",
-      "significance": "The story highlights how coding agents are changing software engineering, emphasizing the enduring importance of experienced engineers despite automated coding.",
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "points": [
-        "Podcast recorded on November 16th, discussing changes in software engineering due to coding agents.",
-        "Willison argues experienced engineers are still needed for understanding build possibilities, trade-offs, and ensuring performance and security.",
-        "Willison mentions a prediction that 50% of engineers write 95% of their code with AI assistance, which is currently observed."
-      ]
-    },
-    {
-      "summary": "Spain's conservative and far-right parties won a majority, ending Pedro Sánchez's eight-year tenure.",
-      "significance": "The story marks the first entry of the far right into a Spanish government since Franco's dictatorship, signaling a significant shift to the right in Spanish politics.",
-      "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
-      "points": [
-        "Conservative PP and far-right Vox secured enough seats to form a new government.",
-        "This marks the first time the far-right will enter a Spanish government since Franco's dictatorship.",
-        "Sánchez called the snap election in October, which backfired, due to opposition blocking housing crisis legislation."
-      ]
-    },
-    {
-      "summary": "US regulators shut down United Fidelity Bank, the seventh US bank failure of 2026.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
-      "points": [
-        "United Fidelity Bank had branches in four states and the US Virgin Islands.",
-        "The bank was deemed in \u201cunsafe or unsound condition to transact business\u201d.",
-        "This is the biggest US bank failure since 2024."
-      ]
-    },
-    {
-      "summary": "France narrowly defeats South Africa in the Nations Championship final with a late try.",
-      "significance": "France's victory in the Nations Championship finale not only crowns them world No. 1 but also marks a significant win for the Northern Hemisphere in the Hemisphere Challenge.",
-      "url": "https://www.theguardian.com/sport/2026/nov/29/south-africa-france-nations-championship-grand-final-rugby-union-match-report",
-      "points": [
-        "France scored 40 points, South Africa 34 in the final.",
-        "France ascended to No 1 in the world rankings.",
-        "The win also secured the Hemisphere Challenge for the northern teams."
-      ]
-    },
-    {
-      "summary": "Interactive map details the workings of the US economy, including financial data and economic players.",
-      "significance": "The interactive map provides a comprehensive, accessible guide to understanding the complex workings of the US economy, its components, and global connections.",
-      "url": "https://economy.fogpier.com/",
-      "points": [
-        "Fed funds target range unchanged since October 28, 2026",
-        "Core consumer price inflation at 2.6% as of September 2026",
-        "US federal debt totals $32.8T, with Japan owning the most US Treasuries",
-        "Dollar involved in 89% of global currency trades, holding 60% of central bank reserves"
-      ]
-    },
-    {
-      "summary": "Nvidia CEO Jensen Huang to be questioned by Democrats on information shared with Alice Huang amid concerns over China's access to US chip technology.",
-      "significance": "Lawmakers seek to determine if Nvidia CEO shared sensitive information with Alice Huang, addressing concerns over China's access to advanced US technology.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
-      "points": [
-        "House intelligence committee will question Jensen Huang next week.",
-        "Concerns revolve around potential access by China to top US chip technology.",
-        "Incoming committee chair Jim Himes will lead the questioning."
-      ]
-    },
-    {
-      "summary": "Spanish voters participated in a snap general election for both houses of parliament.",
-      "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
-      "points": [
-        "Prime Minister Pedro Sánchez called for the snap election.",
-        "Polls closed at 20.00 Madrid time, with first results expected an hour later.",
-        "A prime minister needs 176 votes for an absolute majority in the first round of investiture debate."
-      ]
-    },
-    {
-      "summary": "A privacy-focused European company developed a \u20ac1 email service but faces EU cybersecurity regulations that complicate its launch.",
-      "significance": "This story highlights the privacy risks for European publishers using US-based email services and the challenges of providing EU-focused alternatives due to European laws.",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-      "points": [
-        "The service would offer email inboxes for \u20ac1 a month, with servers in Europe.",
-        "EU cybersecurity directive (NIS2) classifies email providers as critical entities, regardless of size.",
-        "The regulation requires registration, risk analysis, and incident reporting, complicating the launch."
-      ]
-    },
-    {
-      "summary": "Post-quantum cryptography methods are inadvertently bypassing government censorship efforts, particularly in Turkey.",
-      "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
-      "points": [
-        "Turkey's ISPs, like Turk Telekom, use deep packet inspection (DPI) to censor internet traffic.",
-        "Post-quantum cryptography significantly increases packet sizes, causing them to be split and bypass DPI.",
-        "The increase in size is over 3x, due to the inclusion of post-quantum algorithms like X25519."
-      ]
-    },
-    {
-      "summary": "Tufte CSS sidenotes can cause issues with browser reader modes and mobile devices.",
-      "url": "https://kyo.iroiro.party/en/posts/why-not-tufte-css/",
-      "points": [
-        "Sidenotes can disrupt text selection and copying on web pages.",
-        "Inline sidenotes may not work well with screen readers and text-mode browsers.",
-        "The \"⊕\" symbol for collapsed sidenotes can be confusing and tempting to click."
       ]
     }
   ]
