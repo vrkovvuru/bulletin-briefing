@@ -1,6 +1,54 @@
 {
-  "generated": "2026-12-06T15:42:23.685255Z",
+  "generated": "2026-12-06T17:42:28.776037Z",
   "summaries": [
+    {
+      "summary": "Report suggests Labour needs \"neighbourhood recovery teams\" to prevent waste in England\u2019s poorest areas.",
+      "significance": "The report suggests targeted support through 'neighbourhood recovery teams' could prevent billions in wasted public spending by addressing deep-seated issues in England's poorest areas.",
+      "url": "https://www.theguardian.com/society/2026/dec/06/targeted-neighbourhood-recovery-teams-in-england-would-stop-billions-of-pounds-being-wasted-says-report",
+      "points": [
+        "Commission recommends 30 to 40 member teams for 258 low-income areas.",
+        "Teams aim to address issues like poor health, crime, and unemployment.",
+        "Report claims the initiative would pay for itself by avoiding billions in waste."
+      ]
+    },
+    {
+      "summary": "A cryptogram in the window of a Zürich law firm was deciphered, revealing the original text and the artist behind it.",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "points": [
+        "The cryptogram is located in an office building near the Höschgasse tram stop in Zürich.",
+        "The text is right-justified and appears to be read right-to-left from the outside, left-to-right from inside.",
+        "The cryptogram consists of 6 panels with 48 potential symbols, suggesting a simple substitution cipher."
+      ]
+    },
+    {
+      "summary": "Mt. Gox's trustee extends the repayment deadline to October 2027, over 13 years after the exchange froze withdrawals.",
+      "significance": "Mt. Gox's prolonged repayment process highlights the lasting financial impacts on creditors over a decade after the exchange's collapse.",
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+      "points": [
+        "The repayment deadline has been extended four times, with the latest set for 31 October 2027.",
+        "The estate still holds about 34,387 BTC, according to Arkham Intelligence.",
+        "About 850,000 BTC was reported missing in February 2014, with about 200,000 BTC found in an old wallet."
+      ]
+    },
+    {
+      "summary": "Forester, a tool for scientific and mathematical hypertexts, saw a 10x performance boost in its latest release.",
+      "url": "https://www.forester-notes.org/K9UX/",
+      "points": [
+        "Full build time reduced from 15.6 seconds to 1.4 seconds.",
+        "Performance improvements include multicore programming and single-threaded optimizations.",
+        "The tool uses OCaml 5, leveraging multicore features for the first time in Forester 6."
+      ]
+    },
+    {
+      "summary": "Researchers from OpenAI and Anthropic discovered mathematical weaknesses in internet cryptography, urging a transition to post-quantum standards.",
+      "significance": "The story highlights vulnerabilities in internet cryptography, supporting the move towards post-quantum standards to ensure future security.",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "points": [
+        "Weaknesses found do not affect NIST\u2019s post-quantum standards.",
+        "Findings are not an immediate threat to public internet security.",
+        "Researchers support accelerating the shift to post-quantum cryptography."
+      ]
+    },
     {
       "summary": "Australians gathered at Bondi Beach to commemorate the victims of the mass shooting that occurred a year ago.",
       "significance": "Australians commemorate the 16 victims of the country's deadliest mass shooting in decades, marking a year since the Bondi attack.",
@@ -3700,53 +3748,6 @@
         "Roc compiles to standalone binaries and WebAssembly, with hot reloading included.",
         "Roc's performance benchmarks show a median slowdown of 2.6% on an M1 MacBook Pro compared to C's libdeflate.",
         "The language aims for fast feedback loops, with median build times of 1s for small projects on an M5 MacBook Pro."
-      ]
-    },
-    {
-      "summary": "A global trading firm announces the start of their Advent of Code event on December 1st.",
-      "url": "https://adventofcode.com/2026/",
-      "points": [
-        "Event starts December 1st at midnight EST (UTC-5).",
-        "Firm operates in New York, London, Hong Kong, Singapore, and Amsterdam.",
-        "Uses machine learning, statistics, distributed systems, and programmable hardware for trading."
-      ]
-    },
-    {
-      "summary": "The article discusses advancements in AI for robotics and autonomous scientific experiments, highlighting the current capabilities and limitations of AI systems in these areas.",
-      "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
-      "points": [
-        "WorldLeague benchmark shows top AI system Claude Fable 5.2 achieving a success score of 21.67% in simulated robot tasks.",
-        "MatScope tests reveal AI systems struggle with fully autonomous science experiments, with success rates ranging from 13.5% to 19%.",
-        "Despite improvements, AI systems still face challenges in transferring knowledge and updating predictions based on new data in scientific tasks."
-      ]
-    },
-    {
-      "summary": "Polly Bennett, a movement director, discusses her crucial but often overlooked role in transforming actors for film roles.",
-      "significance": "Polly Bennett's work as a movement director significantly impacts actors' performances, as evidenced by Rami Malek's Oscar win, but remains largely unrecognized in Hollywood.",
-      "url": "https://www.theguardian.com/stage/2026/nov/30/movement-director-polly-bennett-saltburn-bohemian-rhapsody-elvis-beatles",
-      "points": [
-        "Polly Bennett credits with helping Rami Malek win an Oscar",
-        "Austin Butler's portrayal of Elvis and Timothée Chalamet as Bob Dylan enhanced by Bennett",
-        "Bennett and Ellen Kane established a network to advocate for movement directors' recognition"
-      ]
-    },
-    {
-      "summary": "Union chief criticizes Mahmood\u2019s migration changes, arguing they will penalize exploited foreign care workers.",
-      "url": "https://www.theguardian.com/society/2026/nov/30/shabana-mahmood-migration-changes-punish-exploited-care-workers-union-chief",
-      "points": [
-        "Unison estimates up to 100,000 care workers may face a 10-year wait for settled status.",
-        "Care workers currently exploited by 'rogue bosses' could be excluded from fast-track settlement.",
-        "The changes would extend the qualification period for indefinite leave to remain from five to ten years."
-      ]
-    },
-    {
-      "summary": "Sudoku puzzles have unstated rules that can help solve them, though some consider their use controversial.",
-      "significance": "The story matters because it reveals unstated rules and advanced solving techniques in Sudoku, affecting how enthusiasts approach and solve puzzles.",
-      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-      "points": [
-        "Unique Rectangles and Bivalue Universal Graves (BUG) are techniques based on the assumption of puzzle validity.",
-        "A \"deadly pattern\" in Sudoku allows for multiple solutions, which is avoided by using the unstated rule.",
-        "The iOS app \":) Sudoku +\" offers puzzles where these techniques can be applied, particularly on \"Annoying\" or \"Devious\" difficulty levels."
       ]
     }
   ]
