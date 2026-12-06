@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-06T03:40:44.918920Z",
+  "generated": "2026-12-06T05:42:05.086772Z",
   "summaries": [
+    {
+      "summary": "Kourtney Kardashian shares a list of topics to avoid at family gatherings, inspired by her own holiday table rules.",
+      "significance": "Kourtney Kardashian's list of topics to avoid at family gatherings offers guidance inspired by her own holiday table rules, affecting how families might approach conversations during festive meals.",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/06/chat-christmas-what-no-one-wants-to-hear",
+      "points": [
+        "Kourtney posted a list of conversation no-nos on Instagram.",
+        "Topics include body image, dietary choices, and parenting styles.",
+        "The list also mentions pilates memberships and the Twilight Saga debate."
+      ]
+    },
+    {
+      "summary": "CIA chief John Ratcliffe states Putin won't consider a Ukraine peace deal until at least spring.",
+      "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
+      "points": [
+        "Putin plans to continue the conflict through winter, aiming to weaken Kyiv.",
+        "Putin may reconsider negotiations if Russian public opinion shifts due to Ukrainian strikes on Moscow and St Petersburg.",
+        "The Kremlin's war assessment is more optimistic compared to US intelligence views."
+      ]
+    },
+    {
+      "summary": "Wilson government considers cancelling Melbourne's Suburban Rail Loop project, orders review.",
+      "significance": "The story matters as it indicates a potential cancellation of Melbourne\u2019s Suburban Rail Loop, a costly transport project, under review by the new Wilson government.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered",
+      "points": [
+        "Jess Wilson orders three-month review of costly project already under construction.",
+        "Review to determine if eastern arm can proceed without completing the full loop.",
+        "Sir Rod Eddington leading the investigation into the controversial transport project."
+      ]
+    },
+    {
+      "summary": "Human remains and part of a surfboard found after a suspected shark attack on a surfer near Narooma, NSW.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+      "points": [
+        "Human remains and part of a surfboard found at Handkerchief beach.",
+        "Victim, a man in his 20s, was reported attacked by a shark on Sunday.",
+        "Search and rescue operation, including a helicopter, was called off."
+      ]
+    },
+    {
+      "summary": "Microsoft releases MAI Transcribe 2.5, a speech recognition model that outperforms its predecessor in accuracy and speed.",
+      "significance": "MAI Transcribe 2.5 significantly improves speech recognition accuracy and speed, affecting businesses and professionals reliant on precise transcription and speaker diarization.",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "points": [
+        "MAI Transcribe 2.5 reduces the word error rate by 23% relative to MAI Transcribe 2.",
+        "It ranks first on FLEURS across 64 languages with an average word error rate of 4.5%.",
+        "The model significantly improves speaker diarization, reducing the Word Diarization Error Rate."
+      ]
+    },
+    {
+      "summary": "Gaia mission releases a comprehensive dataset detailing over 2.8 billion stars and celestial objects, including new exoplanets and dormant black holes.",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "points": [
+        "Gaia Data Release 4 includes over 400 TB of new information from 1.5 trillion observations over 66 months.",
+        "The dataset identifies 23 new dormant black holes, including one as massive as 37 Suns and the closest known one at 650 light-years away.",
+        "Gaia enables the first comprehensive census of giant exoplanets, identifying several thousand possible exoplanets, with hundreds confirmed."
+      ]
+    },
     {
       "summary": "India deploys commandos, drones, and goats to find a tiger named T37 that escaped from a zoo in Tamil Nadu.",
       "url": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
@@ -3698,62 +3755,6 @@
         "Sidenotes can disrupt text selection and copying on web pages.",
         "Inline sidenotes may not work well with screen readers and text-mode browsers.",
         "The \"⊕\" symbol for collapsed sidenotes can be confusing and tempting to click."
-      ]
-    },
-    {
-      "summary": "Nearly 2 billion credentials were exposed in a publicly accessible database, posing a significant cybersecurity threat.",
-      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-      "points": [
-        "Cybersecurity researcher Jeremiah Fowler discovered the leak, which is over 13 times larger than a previous exposure.",
-        "The database included thousands of Tor.onion addresses, potentially providing access to dark web services.",
-        "The credentials could put individuals and businesses at risk, including exposing financial and social media accounts."
-      ]
-    },
-    {
-      "summary": "Thames Water creditors plan to offer the UK government a \"golden share\" as part of a rescue package for the debt-ridden water firm.",
-      "significance": "The proposed \"golden share\" offer gives the UK government influence over Thames Water's future, as creditors seek to finalize a rescue package for the debt-ridden utility.",
-      "url": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
-      "points": [
-        "Consortium led by US hedge funds to offer enhanced deal as early as Monday.",
-        "\"Golden share\" would give UK government influence over Thames Water's future.",
-        "Thames Water is the UK's largest water company facing significant debt issues."
-      ]
-    },
-    {
-      "summary": "Beaver releases in England may halt after two beavers died from bovine tuberculosis, a disease deadly to cattle.",
-      "url": "https://www.theguardian.com/world/2026/nov/29/beaver-releases-in-england-in-doubt-after-two-found-dead-with-disease-lethal-to-cattle",
-      "points": [
-        "Farmers demand review of wild beaver releases due to bovine tuberculosis cases.",
-        "Bovine tuberculosis justifies mass culling of badgers, also carriers of bTB.",
-        "Two released beavers found dead with bovine tuberculosis in England."
-      ]
-    },
-    {
-      "summary": "US travelers faced busy airports and adverse weather conditions during the Thanksgiving holiday weekend.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend",
-      "points": [
-        "Over 17 million passengers were screened during the holiday period.",
-        "Weather warnings included rainfall, thunderstorms, and heavy winds across multiple regions.",
-        "Travelers faced potential delays due to adverse weather and previous technology failures."
-      ]
-    },
-    {
-      "summary": "Researchers demonstrate a method called TrojanMaxxing to insert backdoors into vision-language models using weight-space programming.",
-      "significance": "This story matters because it demonstrates that backdoors can be inserted into VLMs without training, simply by using weight-space programming, potentially compromising model security.",
-      "url": "https://arxiv.org/abs/2611.27425",
-      "points": [
-        "Claude Opus 5.5 and Mythos 5.2 agents achieve 93%-100% attack success rates on content moderation.",
-        "The method maintains clean accuracy while inserting backdoors without any optimization or training.",
-        "TrojanMaxxing reframes backdoor insertion as a weight-space programming task, allowing targeted edits to model weights."
-      ]
-    },
-    {
-      "summary": "Regular use of failover mechanisms ensures they work effectively during emergencies.",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "points": [
-        "Frequent failover exercises help identify and address architectural issues.",
-        "Using failover during software releases can automate and familiarize teams with the process.",
-        "Automated failure detection and recovery should be tested separately for unexpected failures."
       ]
     }
   ]
