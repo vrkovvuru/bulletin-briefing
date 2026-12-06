@@ -1,6 +1,73 @@
 {
-  "generated": "2026-12-05T23:41:27.991Z",
+  "generated": "2026-12-06T01:42:17.998392Z",
   "summaries": [
+    {
+      "summary": "British businessman Ryan Cornelius, 72, freed after 18 years of \"arbitrary\" imprisonment in Dubai.",
+      "significance": "The release highlights the impact of international pressure on resolving long-term arbitrary detentions.",
+      "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
+      "points": [
+        "Ryan Cornelius detained in 2008, convicted in 2011 for alleged fraud against Dubai Islamic Bank.",
+        "UK government and UN group pressured for his release.",
+        "Imprisoned for 18 years, accused of defrauding with three others, including Charles Ridley."
+      ]
+    },
+    {
+      "summary": "Activists in New York City protested against the city's plan to demolish and rebuild a public housing development in Chelsea.",
+      "significance": "The rally highlights ongoing housing issues and the impact of redevelopment plans on public housing residents in New York City.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-public-housing-rally",
+      "points": [
+        "Protesters rallied outside Gracie Mansion, the mayor's residence.",
+        "The plan involves replacing Fulton and Elliott-Chelsea houses with mixed-income units.",
+        "Some protesters are victims of a Flatbush building collapse needing permanent housing."
+      ]
+    },
+    {
+      "summary": "The article discusses memory systems for AI agents, drawing parallels with human memory and emphasizing the importance of encoding, consolidating, and retrieving information effectively.",
+      "significance": "The story matters as it proposes a more efficient memory system design for AI agents, suggesting that agentic search over an event log outperforms specialized memory systems, impacting AI memory engineering.",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "points": [
+        "Models with anterograde amnesia use engineered memory systems like polaroids, notes, and tattoos to maintain context.",
+        "Running SQL queries and searching event logs outperforms specialized memory systems in memory benchmarks.",
+        "Memory systems are classified into open-loop and closed-loop, with the latter using feedback to adjust and improve memory over time."
+      ]
+    },
+    {
+      "summary": "Minisign 2, featuring SLH-DSA signatures, is now available to address post-quantum cryptography concerns.",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "points": [
+        "Minisign 2 uses SLH-DSA, a conservative hash-based scheme, for post-quantum security.",
+        "SLH-DSA signatures have 32-byte public keys, matching Ed25519 sizes.",
+        "Minisign 2 is designed as a simple update, allowing existing implementations to easily support it."
+      ]
+    },
+    {
+      "summary": "Mainline Linux runs on a 4 MB Macintosh Plus with networking and a desktop via 800K floppies.",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "points": [
+        "Requires 4 MB RAM and 800K floppy drive.",
+        "Two floppies needed for full desktop with networking.",
+        "Custom ultra-light desktop environment called Nugget Advanced Desktop System (NADS)."
+      ]
+    },
+    {
+      "summary": "Introduction to Datasette Agent, an AI assistant for analyzing SQLite databases, showcased in a video demo.",
+      "significance": "Datasette Agent introduces AI capabilities for analyzing SQLite databases, enhancing data exploration and visualization with annotations.",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "points": [
+        "Datasette Agent integrates with Datasette Charts to add annotations explaining data gaps.",
+        "Video demo available on agent.datasette.io, accessible via GitHub sign-in.",
+        "Datasette.io homepage updated to include the advent calendar featuring Datasette Agent."
+      ]
+    },
+    {
+      "summary": "Datasette-llm 0.2a0 release adds a sub-command to Datasette for easier LLM command access.",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "points": [
+        "Adds datasette llm sub-command for standard LLM commands",
+        "Allows configuring API keys directly via datasette llm keys set openai",
+        "Previously required direct LLM use, now integrated with Datasette installation methods"
+      ]
+    },
     {
       "summary": "A march across the Brooklyn Bridge demands justice for Liang Jie Cai, a chef killed in a subway attack.",
       "significance": "The march demands justice and highlights the community's call for accountability and better support for immigrants following the fatal subway attack on chef Liang Jie Cai.",
@@ -3687,70 +3754,6 @@
         "87% of Green voters and 74% of Reform voters support further action.",
         "Over 2,000 people were polled by the Child Poverty Action Group (CPAG).",
         "Campaigners want Andy Burnham to address child poverty in his upcoming 10-year plan."
-      ]
-    },
-    {
-      "summary": "A poll indicates over 20% of Conservative voters might switch to Labour to prevent Reform UK's success.",
-      "url": "https://www.theguardian.com/politics/2026/nov/29/tory-voters-will-back-labour-to-block-reform-survey-finds",
-      "points": [
-        "22% of Tory voters willing to vote Labour in key seats.",
-        "Compass report highlights potential for tactical voting.",
-        "Study suggests significant advantage for Labour in upcoming election."
-      ]
-    },
-    {
-      "summary": "Victorian Liberals' victory is seen as a model for federal Liberals to challenge Labor, focusing on economic concerns.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor",
-      "points": [
-        "Victorian Liberals won despite Labor's national advantage, highlighting a potential strategy shift.",
-        "Federal Liberals aim to use voters' economic worries, like inflation and unemployment, to their advantage.",
-        "The playbook suggests a disciplined focus on unity and economic issues to defeat the Labor government."
-      ]
-    },
-    {
-      "summary": "Greens lead in Victoria's lower house, potentially becoming the official opposition as Labor faces a significant defeat.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/30/with-victoria-entering-uncharted-territory-are-the-greens-ready-to-be-opposition-while-labor-becomes-a-party-of-activism",
-      "points": [
-        "Greens currently lead in seats, though Labor may overtake with further counts.",
-        "Outgoing Labor MP suggested extreme activism, chaining to infrastructure.",
-        "Labor faces loss of parliamentary resources and prestige if Greens become opposition."
-      ]
-    },
-    {
-      "summary": "Farmers and traditional owners in the NT unite to oppose plans for the region to host numerous datacenters.",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb",
-      "points": [
-        "Alliance formed to prevent Northern Territory from becoming a datacenter 'dumping ground'.",
-        "Proposal includes a hyperscale datacenter campus 370km south of Katherine.",
-        "NT's business minister Robyn Cahill previously made viral claims about groundwater use and Earth's magnetic poles."
-      ]
-    },
-    {
-      "summary": "Britons are increasingly buying Christmas trees and festive food earlier, with a significant rise in sales this November.",
-      "url": "https://www.theguardian.com/business/2026/nov/29/christmas-earlier-order-trees-party-food-november",
-      "points": [
-        "Christmas tree purchases at RHS plant centres up 70.5% compared to 2024.",
-        "Sales increased by 31.6% compared to the previous year.",
-        "Mince pies are also notably popular this early season."
-      ]
-    },
-    {
-      "summary": "UK manufacturers demand significant electricity price reforms to boost industry and economy.",
-      "url": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
-      "points": [
-        "Made UK proposes moving policy costs from electricity bills to general taxation.",
-        "Suggested reform could reduce average household bills by £350.",
-        "A medium-sized manufacturer could save £500,000 annually under proposed changes."
-      ]
-    },
-    {
-      "summary": "A proposal tracker for Go updates provides summaries of accepted and implemented proposals, offering a quicker overview than GitHub.",
-      "significance": "This story matters as it provides a more accessible and efficient way for developers to track and understand upcoming changes in Go, improving their ability to stay updated without diving into lengthy GitHub discussions.",
-      "url": "https://antonz.org/go-proposals/",
-      "points": [
-        "The tracker includes a weekly digest and an RSS feed for updates.",
-        "Summaries are generated by an LLM and reviewed to ensure accuracy.",
-        "The site uses plain HTML and CSS for faster loading compared to GitHub."
       ]
     }
   ]
