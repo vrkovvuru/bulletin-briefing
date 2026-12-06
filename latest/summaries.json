@@ -1,6 +1,81 @@
 {
-  "generated": "2026-12-06T21:42:11.885108Z",
+  "generated": "2026-12-06T23:42:47.748331Z",
   "summaries": [
+    {
+      "summary": "US military killed two people in a strike on a suspected drug-smuggling boat in the Caribbean.",
+      "significance": "The story highlights the escalating death toll in US military strikes against alleged drug smugglers in the Caribbean, underlining the lethal approach of the Trump administration's anti-drug campaign.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
+      "points": [
+        "At least 248 people have been killed in similar strikes since September 2025.",
+        "The Trump administration targets those it labels as \u201cnarcoterrorists\u201d in Latin America.",
+        "The latest strike occurred on Saturday in the Caribbean Sea."
+      ]
+    },
+    {
+      "summary": "NHS plans to name hospitals with worst corridor care and sack failing bosses to address patient overflow issues.",
+      "url": "https://www.theguardian.com/society/2026/dec/06/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-effort-to-tackle-crisis",
+      "points": [
+        "Over 100,000 patients left in overflow areas monthly.",
+        "Corridor care becomes a key performance measure for the first time.",
+        "Failing hospital bosses face the possibility of being sacked."
+      ]
+    },
+    {
+      "summary": "UK influencers risk losing audience trust by mislabeling ads, despite record profits in 2026.",
+      "url": "https://www.theguardian.com/media/2026/dec/06/online-creators-risk-losing-audience-trust-by-flouting-ad-rules-report-warns",
+      "points": [
+        "British creators made millions in 2026 by promoting brands online.",
+        "A quarter of paid Instagram posts by influencers are mislabelled as ads.",
+        "Mislabelling means consumers are unaware they are viewing advertisements."
+      ]
+    },
+    {
+      "summary": "The creator of SQLite, D. Richard Hipp, discusses the challenges of maintaining the widely-used database engine as AI-driven bug reports surge.",
+      "significance": "The story marks the transition from human-led to AI-assisted development in SQLite, reflecting broader industry shifts towards automation.",
+      "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "points": [
+        "SQLite, created by D. Richard Hipp, is used in over a trillion active databases worldwide.",
+        "Hipp received up to forty bug reports per day, a significant increase from the previous three to four per day.",
+        "SQLite version 3.54.1 is the last human-written release, marking a shift due to the influx of AI-generated reports."
+      ]
+    },
+    {
+      "summary": "An in-depth walkthrough of the German Enigma machine, detailing its components and encryption process.",
+      "url": "https://raemond.com/enigma/",
+      "points": [
+        "Enigma machine used between 1932 and the end of WWII for secret communications.",
+        "Machine consists of a battery, bulbs, and rotors with 26 pins and plates connected by wires.",
+        "Encryption process involves pressing a key, advancing rotors, and reflecting current through a fixed reflector."
+      ]
+    },
+    {
+      "summary": "Open-source firmware for MediaTek MT7601U USB WiFi cards is available on GitHub.",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "points": [
+        "Requires GNU Make, Python 3.10+, and a host C compiler for installation.",
+        "Supports WPA/RSN group rekey during WoW with native HMAC-MD5/SHA1 and AES key unwrap.",
+        "Implements Andes LED command 16 for various lighting modes controlled via the Linux driver."
+      ]
+    },
+    {
+      "summary": "The article argues for a more structured approach to AI Engineering by applying systems thinking and process engineering to address bottlenecks and constraints.",
+      "url": "https://latent.space/p/aisys/",
+      "points": [
+        "The author identifies four constraints in AI Engineering: model intelligence, cost, data, and compute/infrastructure.",
+        "The article suggests using the Theory of Constraints to pinpoint and solve limitations in AI systems.",
+        "It proposes a new field, AI Systems Engineering, to apply systematic methods to AI Engineering challenges."
+      ]
+    },
+    {
+      "summary": "Datasette Apps allow building custom HTML+JS applications within Datasette for querying databases.",
+      "significance": "Datasette Apps enable users to create custom HTML+JS applications that interact with Datasette's databases, demonstrated through a pelican sightings dashboard.",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "points": [
+        "Datasette Apps run in a sandbox with controlled access to database queries.",
+        "A demo showcases a custom dashboard app using iNaturalist pelican sightings data.",
+        "More details are available in the datasette-apps README."
+      ]
+    },
     {
       "summary": "Tottenham nearly secured a win against Arsenal in the north London derby, with Kudus scoring a spectacular goal before Gabriel equalized.",
       "significance": "Tottenham nearly ends Arsenal's dominance in north London derbies with a strong performance and Kudus's impressive goal.",
@@ -3674,81 +3749,6 @@
         "Burnham calls for international action on AI during UK\u2019s G20 presidency.",
         "Anthropic delays next AI model for security checks to mitigate risks.",
         "Burnham warns AI's rapid development could lead to significant harm."
-      ]
-    },
-    {
-      "summary": "GCSE exam time in England to be reduced by three hours as part of a curriculum overhaul emphasizing practical skills.",
-      "url": "https://www.theguardian.com/education/2026/nov/30/gcse-exam-time-cut-england-curriculum-education",
-      "points": [
-        "Education secretary Lucy Powell requested Ofqual to review and cut exam times.",
-        "The change aims to reduce the exam burden on students and focus more on practical skills.",
-        "Powell warns teaching GCSE topics earlier could turn schools into \u201cearly exam factories.\u201d"
-      ]
-    },
-    {
-      "summary": "Pregnant New Mexico prisoner Rebecca Taylor escaped custody, stole a transport vehicle, and was on the run for four days.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/30/new-mexico-prison-escape",
-      "points": [
-        "Rebecca Taylor, 26, stole a Dodge Journey transport vehicle during a stop at a fast-food restaurant.",
-        "Taylor escaped after a prenatal appointment and was captured four days later on Sunday evening.",
-        "The escape occurred while en route back to the Western New Mexico correctional facility in Grants from Albuquerque."
-      ]
-    },
-    {
-      "summary": "U.S. public sector cyber defenders can use Claude Mythos 5.2 in AWS GovCloud to find and fix vulnerabilities.",
-      "significance": "This story matters because it enables U.S. public sector cyber defenders to identify and fix vulnerabilities more efficiently using advanced AI in a secure cloud environment, enhancing national cybersecurity.",
-      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-      "points": [
-        "Claude Mythos 5.2 is the first advanced cybersecurity model available in AWS GovCloud (US).",
-        "Booz Allen used Claude Mythos Preview to review eight production systems across 138 repositories in twelve days.",
-        "Access to Mythos 5.2 in AWS GovCloud (US) is limited to verified organizations through the Cyber Verification Program (CVP)."
-      ]
-    },
-    {
-      "summary": "A CDN77 investigation revealed that hidden TCP throttling in the Linux kernel was causing random slowdowns in download speeds.",
-      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-      "points": [
-        "The issue was linked to the cgroup memory controller, which throttles every connection when under memory pressure.",
-        "The problem affected nginx, causing download speeds to drop for hours before recovering on their own.",
-        "Memory pressure was detected when reclaim fell short, setting a flag that throttled all connections within the cgroup for at least one second."
-      ]
-    },
-    {
-      "summary": "North Korean leader Kim Jong-un is invited to China for a state visit by Chinese President Xi Jinping.",
-      "significance": "The state visit signals potential shifts in North Korea's diplomatic alignments amid speculation of a Trump-Kim summit.",
-      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
-      "points": [
-        "Kim could travel to China as early as Monday.",
-        "The visit comes amid speculation about a potential meeting between Kim and Trump.",
-        "Both countries' state media confirmed the planned state visit without specifying the date or location in China."
-      ]
-    },
-    {
-      "summary": "Two Albanian men pleaded guilty to burglarizing William and Catherine's home in Norfolk.",
-      "url": "https://www.bbc.co.uk/news/articles/cqm25l1m7rl5o?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Mirgen Doku, 34, and Arilen Ndoci, 32, stole six pairs of cufflinks and a clock.",
-        "The burglary occurred at Anmer Hall on November 23, which was gifted to William and Catherine in 2011.",
-        "The suspects were spotted on drone footage and arrested within the estate's grounds."
-      ]
-    },
-    {
-      "summary": "Burnham to raise AI concerns at Commons liaison committee, focusing on recent DWP cyber-attack and AI's rapid advancement.",
-      "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
-      "points": [
-        "Burnham highlights DWP cyber-attack 'enabled by AI' during committee appearance.",
-        "PM to discuss AI safety and its rapid advancement at G20 presidency.",
-        "Burnham emphasizes genuine environmental concerns despite recent focus on AI."
-      ]
-    },
-    {
-      "summary": "A Russian tourist was killed by a hippo attack in St Lucia, South Africa.",
-      "significance": "The story highlights the dangers of wildlife encounters in tourist areas, emphasizing the need for caution around hippos, even in seemingly safe environments.",
-      "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "The victim, a 42-year-old doctor, was walking back to her accommodation when attacked.",
-        "The St Lucia estuary has one of South Africa's largest hippo populations but few human attacks.",
-        "Hippos are known to be very dangerous at night, especially when with their young."
       ]
     }
   ]
