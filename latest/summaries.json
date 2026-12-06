@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-06T19:42:06.569408Z",
+  "generated": "2026-12-06T21:42:11.885108Z",
   "summaries": [
+    {
+      "summary": "Tottenham nearly secured a win against Arsenal in the north London derby, with Kudus scoring a spectacular goal before Gabriel equalized.",
+      "significance": "Tottenham nearly ends Arsenal's dominance in north London derbies with a strong performance and Kudus's impressive goal.",
+      "url": "https://www.theguardian.com/football/2026/dec/06/tottenham-arsenal-premier-league-match-report",
+      "points": [
+        "Mohammed Kudus scored a stunning scissors-kick goal for Tottenham in the first half.",
+        "Arsenal's Gabriel equalized, salvaging a draw for his team.",
+        "Arsenal had won seven of the previous eight north London derbies under Mikel Arteta."
+      ]
+    },
+    {
+      "summary": "Likely new Israeli PM Gadi Eisenkot faces challenges in repairing Israel-US relations after Netanyahu's tenure.",
+      "significance": "Eisenkot's potential leadership may attempt to repair Israel's strained relationship with the US, previously strained under Netanyahu's tenure.",
+      "url": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us",
+      "points": [
+        "Gadi Eisenkot likely to oust Benjamin Netanyahu as PM.",
+        "Netanyahu's legacy viewed negatively in Washington, creating scepticism.",
+        "Eisenkot aims to distance Israel from Netanyahu's toxic legacy, facing an uphill battle."
+      ]
+    },
+    {
+      "summary": "Southern California beaches in Los Angeles and Ventura are closed due to storm-related sewage spills, posing health risks.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff",
+      "points": [
+        "Closure affects beaches from Ventura county line to Las Tunas State Beach.",
+        "Los Angeles and Ventura health departments issued warnings on Thursday and Friday.",
+        "Beaches are scheduled to remain closed until Monday."
+      ]
+    },
+    {
+      "summary": "British runner Mike Humphreys, injured in a Colombia crash, shows signs of improvement.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Humphreys, 40, was hit by a motorcycle in Riohacha on November 30.",
+        "He was flown to Medellín for surgery on his stomach, pelvis, and leg.",
+        "The crash happened five days before he was to finish his run across South America."
+      ]
+    },
+    {
+      "summary": "The article discusses error handling patterns in the Rye programming language, focusing on adding context to failures, creating failures, and recovering from them.",
+      "url": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/",
+      "points": [
+        "The article introduces three error handling patterns: adding context to failure and passing it up, creating failure and passing up, and recovering and continuing.",
+        "In Rye, failure objects can be constructed with a string, integer, word, parent failure, or a combination of these.",
+        "The patterns aim to make intent visible across all core mechanisms, improving on the ergonomic loop approach typical in lower-level languages."
+      ]
+    },
+    {
+      "summary": "Secretary of Commerce Howard Lutnick interfered in internal Commerce Department investigations into Nvidia chip exports to China, leading investigators to contact the FBI.",
+      "significance": "The story highlights significant interference by high-ranking officials in crucial export investigations, potentially compromising U.S. national security and leading to FBI involvement.",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "points": [
+        "Lutnick and Undersecretary Jeffrey Kessler held up inquiries into foreign entities suspected of selling Nvidia chips to China.",
+        "Investigators reported that 50 or 60 investigations into Nvidia chip exports were \"macheted down\" after meetings with Nvidia\u2019s leadership.",
+        "Megaspeed, involved in an affair with Nvidia CEO Jensen Huang, bought $13 billion worth of Nvidia servers despite discouragement from Commerce officials."
+      ]
+    },
     {
       "summary": "Right-wing parties are gaining more votes across Europe, reflecting a decade-long trend.",
       "url": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss",
@@ -3692,61 +3749,6 @@
         "The victim, a 42-year-old doctor, was walking back to her accommodation when attacked.",
         "The St Lucia estuary has one of South Africa's largest hippo populations but few human attacks.",
         "Hippos are known to be very dangerous at night, especially when with their young."
-      ]
-    },
-    {
-      "summary": "Jane Kim, newly elected California insurance commissioner, plans to introduce a state-run wildfire insurance program.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/30/california-insurance-commissioner-wildfire-insurance",
-      "points": [
-        "Kim was elected in November, aiming to address the homeowner insurance crisis.",
-        "The plan guarantees wildfire insurance for every home in California.",
-        "Major insurers are currently dropping homeowners and refusing new policies in the state."
-      ]
-    },
-    {
-      "summary": "Scottish Mortgage Investment Trust warns against fraudulent claims of its liquidation.",
-      "url": "https://www.theguardian.com/business/2026/nov/30/baillie-gifford-scottish-mortgage-investment-trust-false-claims-baillie-gifford",
-      "points": [
-        "Two fraudulent statements claimed the trust was in liquidation.",
-        "The trust manages assets worth £21.9bn.",
-        "Baillie Gifford, the manager, plans to take legal action."
-      ]
-    },
-    {
-      "summary": "Study reveals commercial companies promoting whole-body MRI scans to healthy Australians may violate advertising rules by spreading misleading information.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/01/whole-body-mri-scans-companies-aggressively-promoting-could-breach-australian-advertising-rules-ntwnfb",
-      "points": [
-        "Study finds nearly all companies fail to mention medical recommendations against scans for asymptomatic individuals.",
-        "Whole-body MRIs are often promoted on social media by celebrities and wellness influencers."
-      ]
-    },
-    {
-      "summary": "Spain's election defeat of Pedro Sánchez marks the decline of the EU's center-left parties to holding power in only three member states.",
-      "url": "https://www.theguardian.com/world/2026/nov/30/sanchez-defeat-latest-stage-of-centre-left-vertiginous-fall-across-eu",
-      "points": [
-        "Centre left now holds PM positions in just three of the EU\u2019s 27 member states.",
-        "Sánchez\u2019s defeat by conservatives and far-right Vox signals the decline.",
-        "The once-powerful Party of European Socialists is now marginalized."
-      ]
-    },
-    {
-      "summary": "Jensen Huang's reinstatement as CEO of NVIDIA criticized for compromising national security and violating workplace policies.",
-      "significance": "The story highlights the tech industry's failure to hold leaders accountable for violating workplace policies, potentially undermining efforts to improve workplace harassment prevention.",
-      "url": "https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/",
-      "points": [
-        "Huang faced no consequences for his actions.",
-        "Many tech leaders publicly celebrate his return as CEO.",
-        "Question raised on message sent to women in the industry."
-      ]
-    },
-    {
-      "summary": "PM urges Channel 4 to heed critics of an upcoming interview with Huw Edwards.",
-      "significance": "The story highlights political pressure on media outlets regarding controversial content, affecting journalistic freedom and public discourse.",
-      "url": "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Andy Burnham warns hearing perpetrators can drown out victims' voices.",
-        "Channel 4's documentary about Edwards, who pleaded guilty in 2024, airs Tuesday.",
-        "PM states it's not his place to dictate broadcast content to Channel 4."
       ]
     }
   ]
