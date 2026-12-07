@@ -1,6 +1,118 @@
 {
-  "generated": "2026-12-07T05:42:32.400698Z",
+  "generated": "2026-12-07T13:43:18.754499Z",
   "summaries": [
+    {
+      "summary": "Britain's decision on UAE diplomat Lana Nusseibeh's bid for UN secretary general could determine the UN's future leadership.",
+      "significance": "The UK's decision on Nusseibeh's UN bid could impact the organization's integrity and stance on human rights.",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/07/un-uae-uk-lana-nusseibeh",
+      "points": [
+        "Britain is the last holdout against Nusseibeh's controversial candidacy.",
+        "Nusseibeh faces opposition from Sudanese citizens, human rights groups, and Bernie Sanders.",
+        "Objections stem from the UAE's support for Sudan's Rapid Support Forces, accused of war crimes."
+      ]
+    },
+    {
+      "summary": "US population may decline for only the second time since 1970 due to Trump's immigration policies.",
+      "significance": "The study indicates US population decline, attributing it to Trump's immigration policies, marking a significant shift since 1970.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/us-population-decline",
+      "points": [
+        "Potential drop of 340,000 to 890,000 people this year.",
+        "Further decline of 700,000 people forecasted for 2027 and 2028.",
+        "Current US population is around 342 million."
+      ]
+    },
+    {
+      "summary": "German car industry faces deepening gloom with a significant drop in orders in October.",
+      "url": "https://www.theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week",
+      "points": [
+        "Orders for automotive industry fell 7.9% month on month in October.",
+        "Factory sector declined by 3.1% in October, influenced by automotive downturn.",
+        "Mercedes agreed to suspend the 35-hour work week, indicating operational scaling back."
+      ]
+    },
+    {
+      "summary": "Dow Chemical plant released over 40 tons of a toxic chemical into the air and Mississippi River, affecting drinking water for about a million Louisianans.",
+      "url": "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana",
+      "points": [
+        "Over 40 tons of 1,4-dioxane, a likely cancer-causing toxin, were unlawfully released.",
+        "The chemical release occurred in 2024 and was reported to authorities over two years ago.",
+        "The incident happened upstream from where about a million Louisianans get their drinking water."
+      ]
+    },
+    {
+      "summary": "Family of British table football champion Callum Oakes criticizes UK government for lack of support after his detention by US immigration officers.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/07/british-table-football-champion-callum-oakes-detained-ice",
+      "points": [
+        "Callum Oakes detained at Louis Armstrong New Orleans International Airport on December 2.",
+        "Oakes, from Darlington, County Durham, was held by six US enforcement officers.",
+        "Family describes Oakes' situation as \"deeply unjust\" and criticizes UK government's response."
+      ]
+    },
+    {
+      "summary": "A critical RCE vulnerability in TeamViewer clients has been fixed, urging immediate updates.",
+      "significance": "A critical RCE exploit in TeamViewer clients could allow network-based code execution, urging immediate updates from all users.",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "points": [
+        "Fixed versions available for all supported platforms",
+        "Server-side protection limits new connections to updated devices",
+        "No indication of exploitation at the time of publication"
+      ]
+    },
+    {
+      "summary": "Cryptographers suspect P-256 offers less security than expected, potentially compromising internet encryption.",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "points": [
+        "P-256 likely offers less than the expected 128 bits of security.",
+        "OpenAI instructed researchers to avoid using AI to solve cryptography-breaking math problems.",
+        "Chrome plans to distrust P-256 CA keys starting March 15, 2027."
+      ]
+    },
+    {
+      "summary": "Developers argue for code rewrites to improve software quality, but management often prioritizes short-term metrics over long-term benefits.",
+      "url": "https://blog.happyfellow.dev/economics-be-damned/",
+      "points": [
+        "Management may reject rewrites due to preference for short-term metrics, despite potential long-term benefits.",
+        "Rewrites can be seen as risky and expensive, with outages being cheaper to manage.",
+        "Developers may prioritize code quality and craftsmanship over business-focused decisions."
+      ]
+    },
+    {
+      "summary": "A tech enthusiast sets up a LoRa-based sensor system to monitor an off-grid Alpine hut.",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "points": [
+        "Uses EBYTE E32 868 MHz module for up to 3 km communication.",
+        "System includes temperature, solar output, and battery status sensors.",
+        "Initial tests show reliable communication despite weather conditions."
+      ]
+    },
+    {
+      "summary": "The smooth 4D Poincaré conjecture, a significant problem in geometric topology, has been disproven using AI.",
+      "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+      "points": [
+        "The disproof uses \"lasagna modules\" developed by the author with Kevin Walker and Paul Wedrich.",
+        "The proof involves Khovanov\u2013Rozansky link homology as an input.",
+        "There is currently no Lean proof of the lasagna algebra approach, raising questions about its validity."
+      ]
+    },
+    {
+      "summary": "The article discusses common issues, termed \"LLM UI Smells,\" in UI design generated by language models like Claude and how to identify and avoid them.",
+      "significance": "The article highlights common issues in LLM-generated UI designs and provides methods to identify and avoid them, affecting developers and designers using LLMs.",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "points": [
+        "Taylor Finley compiled a list of these issues in a Gist.",
+        "Issues include \"Monospace 'Eyebrows'\" and \"Context Leakage in Copy & Headers.\"",
+        "The Gist can be used to audit UI designs for these problems."
+      ]
+    },
+    {
+      "summary": "News on AI advancements includes Huawei's AscendGYM benchmark for chip optimization, Lawrence Livermore's SciResearch-Eval for AI-driven scientific judgment, and a mention of a new AI startup from Stanford professors.",
+      "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+      "points": [
+        "Chinese researchers release AscendGYM, a benchmark for optimizing Huawei's Ascend NPUs, with Opus 5 performing best in tests.",
+        "Lawrence Livermore National Laboratory introduces SciResearch-Eval, testing AI's ability to handle uncertainty in scientific experiments, with GPT-6 Astra and Claude Fable 5.2 showing reliability.",
+        "Stanford professors are launching a new AI startup aimed at defining the future of AI models."
+      ]
+    },
     {
       "summary": "Malaysia repatriates over 1,400 Myanmar nationals despite rights groups' concerns.",
       "significance": "Malaysia's repatriation of Myanmar nationals follows UN court's genocide ruling, raising concerns over refugees' safety upon return.",
@@ -3641,117 +3753,6 @@
         "Joint notice issued by State Department, Homeland Security, and US Trade Representative.",
         "Companies face risks of proprietary information confiscation and compliance with US laws.",
         "Travel disruptions for executives and workers are also cited as a significant risk."
-      ]
-    },
-    {
-      "summary": "Greens will support Labor's EU trade deal, ensuring ratification of the $10bn-a-year agreement next year.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-support-labor-eu-trade-deal",
-      "points": [
-        "Greens' support in Senate expected to ratify enabling laws early next year.",
-        "Agreement covers 98% of Australia\u2019s goods exported to EU to be duty-free.",
-        "Decade-long talks between Australia and EU to finalize the trade deal."
-      ]
-    },
-    {
-      "summary": "UAE and US are reportedly conducting covert drone strikes in Somalia that have led to civilian deaths.",
-      "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
-      "points": [
-        "Strikes are being carried out from a shared airbase in northern Somalia.",
-        "The campaign involves drone \"ghost strikes\" that are highly secretive.",
-        "Both UAE and US are involved, but details of the operations remain undisclosed."
-      ]
-    },
-    {
-      "summary": "Labour faces union conflict as public sector workers may experience real-terms pay cuts next year.",
-      "url": "https://www.theguardian.com/society/2026/nov/30/labour-unions-public-sector-pay-real-terms-cut",
-      "points": [
-        "Chancellor John Healey proposes a 2.4% pay limit for 2027-28.",
-        "Limit applies to workers such as nurses, prison officers, and local government staff.",
-        "Higher pay increases could lead to cuts in frontline services."
-      ]
-    },
-    {
-      "summary": "Delia Smith supports campaign against a £1.2bn datacentre in Norfolk due to environmental concerns.",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
-      "points": [
-        "Delia Smith joins activists opposing the Norwich Apex datacentre.",
-        "Datacentre construction planned to start in autumn 2027 near Marston Marsh.",
-        "Campaigners warn of noise and light pollution affecting local wildlife and residents."
-      ]
-    },
-    {
-      "summary": "Woman's body found in Sydney waters; two children later found dead in a unit.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/01/woman-dead-sydney-wedding-cake-rock-two-children-deceased-riverwood-ntwnfb",
-      "points": [
-        "Woman's body recovered from water off Sydney\u2019s southeast.",
-        "Boy and girl found deceased in a unit in Sydney\u2019s south.",
-        "Police investigating link to fisherman who drowned in Cronulla on Sunday."
-      ]
-    },
-    {
-      "summary": "Behringer is shutting down its German development center in Willich after 37 years.",
-      "significance": "The shutdown of Behringer's German development center after 37 years affects long-term employees and marks a significant shift in the company\u2019s operations.",
-      "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
-      "points": [
-        "Company founder Uli Behringer reportedly informed staff of the decision in late November 2026.",
-        "All employees received termination notices, with some placed on irrevocable leave.",
-        "Employees claim the decision was based on personal reasons rather than business needs."
-      ]
-    },
-    {
-      "summary": "Anthropic is set to release a paper detailing a quantum algorithm that undermines certain post-quantum cryptographic methods.",
-      "url": "https://scottaaronson.blog/?p=10405",
-      "points": [
-        "The paper, titled \"Quasi-Polynomial Quantum Algorithms for Integral Lattices and Module Lattices,\" will be announced by Anthropic later.",
-        "The algorithm challenges the security of RingLWE and ModuleLWE cryptographic methods, previously considered quantum-resistant.",
-        "Despite the breakthrough, current encryption systems are not immediately threatened due to impractical constants and the need for scalable quantum computers."
-      ]
-    },
-    {
-      "summary": "CrowdGPT is a community-driven AI project that trains a shared AI model using the idle computing power of participants' personal computers.",
-      "url": "https://www.crowdgpt.net/",
-      "points": [
-        "Uses consumer GPUs to train AI without new datacenters.",
-        "Participants' computers train on 10MB data chunks from a public dataset.",
-        "Model weights and training data are 100% free and open on HuggingFace."
-      ]
-    },
-    {
-      "summary": "Prime Minister-Designate Gadi Eisenkot must form a coalition by December 6 to resolve Israel's political deadlock.",
-      "significance": "Eisenkot's ability to form a coalition by December 6 could determine Israel's government and its policy towards Palestinians.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock?traffic_source=rss",
-      "points": [
-        "Eisenkot has until December 6 to form a government.",
-        "Netanyahu proposes a rotating Premiership, starting with Eisenkot.",
-        "Outcome uncertain, affecting policies towards Palestinians in Gaza and West Bank."
-      ]
-    },
-    {
-      "summary": "Anthropic, the company behind Claude AI chatbot, has reportedly cracked advanced data protection encryption and delayed its next model release.",
-      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-      "points": [
-        "Anthropic discovered a method to break encryption secure against future quantum computers.",
-        "The company delayed its next AI model release by at least six weeks to address safety concerns.",
-        "Anthropic is valued at $1.3tn (£1tn) and is known for its Claude AI chatbot."
-      ]
-    },
-    {
-      "summary": "House Democrats are planning legislation to prohibit US officials from betting on prediction markets.",
-      "significance": "The proposed legislation aims to address ethical concerns following instances of political figures betting on events related to their work through prediction markets.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/30/democrats-propose-prediction-market-ban-on-officials",
-      "points": [
-        "Bill aims to ban federal leaders from using prediction markets like Kalshi and Polymarket.",
-        "Focus on regulating bets related to officials' areas of work due to lack of current regulation.",
-        "Legislation to be introduced on Monday in response to multiple cases of inappropriate betting."
-      ]
-    },
-    {
-      "summary": "Vistry's share price plummeted 75% in a day, indicating failure of its self-help strategy.",
-      "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/nov/30/vistry-muddle-through-strategy-hits-wall",
-      "points": [
-        "Vistry's share price dropped 75% in a single day.",
-        "CEO Adam Daniels was confident in August that no equity raise would be needed.",
-        "Vistry owns the Bovis and Countryside housebuilding brands."
       ]
     }
   ]
