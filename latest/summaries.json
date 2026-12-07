@@ -1,6 +1,62 @@
 {
-  "generated": "2026-12-07T21:42:39.262573Z",
+  "generated": "2026-12-07T23:42:08.196233Z",
   "summaries": [
+    {
+      "summary": "An unusually old wolf, nicknamed Guy Fieri, challenges perceptions about the lifespan and aging of wolves.",
+      "significance": "Guy Fieri the wolf's longevity challenges existing knowledge about typical wolf lifespans and could alter understanding of animal elders.",
+      "url": "https://www.theguardian.com/environment/2026/dec/07/guy-fieri-wolf-north-america-ageing-research",
+      "points": [
+        "Guy Fieri, the wolf, has white tufts of fur resembling the celebrity chef.",
+        "Most wolves in North America rarely survive past three years of age.",
+        "Guy Fieri's advanced age and visible signs of aging are uncommon among wolves."
+      ]
+    },
+    {
+      "summary": "Indigenous deaths in Australian custody hit record levels amid tough-on-crime policies.",
+      "significance": "The record number of Indigenous deaths in Australian custody highlights the impact of tough-on-crime policies and reflects a national crisis.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/deaths-in-custody-crisis-grows-as-australia-marks-grim-milestone-for-second-year-in-a-row-ntwnfb",
+      "points": [
+        "147 people died in custody between July 2025 and June 2026.",
+        "122 deaths occurred in prison, the highest since records began.",
+        "Legal service attributes high numbers to political competition on crime toughness."
+      ]
+    },
+    {
+      "summary": "New bipartisan bill mandates traffic detection technology for US military and civilian aircraft to prevent midair collisions.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/military-civilian-aircraft-traffic-detention-bill",
+      "points": [
+        "Bill response to 2025 crash near Washington DC that killed 67 people.",
+        "Technology alerts pilots to nearby air traffic to avoid collisions.",
+        "Based on NTSB recommendations post-January 2025 midair collision."
+      ]
+    },
+    {
+      "summary": "Ofsted will pause school inspections during Sats and the week before Christmas to ease pressure on headteachers.",
+      "url": "https://www.theguardian.com/education/2026/dec/07/ofsted-school-inspections-during-sats-week-before-christmas-lucy-powell-headteachers",
+      "points": [
+        "Lucy Powell, education secretary, to outline reforms on Tuesday.",
+        "Reforms aim to rebuild trust and reduce stress on headteachers.",
+        "Complaints from headteachers about the current inspection system's impact on mental health."
+      ]
+    },
+    {
+      "summary": "A 21-year-old Linux kernel flaw allows bypassing stateful firewall rules via crafted IPv6 packets, impacting versions from 2.6.15 to 7.3.x.",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "points": [
+        "Vulnerability (CVE-2026-139281, CVSS 9.1) discovered in the IPv6 fragment reassembly code.",
+        "Affects Linux kernels from 2.6.15 (January 2006) to 7.3.x, impacting virtually all Linux systems using IPv6 with stateful firewall rules.",
+        "Patched versions include 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6, and mainline 7.4-rc1."
+      ]
+    },
+    {
+      "summary": "Cohere launched Transcribe 2, a new speech-to-text model family, with a web app for live transcription.",
+      "significance": "This story matters as it showcases a new web app enabling live transcription using Cohere Transcribe 2 models, enhancing real-time speech-to-text capabilities.",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "points": [
+        "The web app supports uploading audio or live microphone input for transcription using either model.",
+        "Live transcription mode processes audio in segments up to 20 seconds, updating transcriptions as new audio is captured."
+      ]
+    },
     {
       "summary": "A car crash off a cliff in the Blue Mountains resulted in a nine-year-old's death, a teenage girl in critical condition, and a woman rescued.",
       "url": "https://www.theguardian.com/australia-news/2026/dec/07/child-dead-after-car-plunges-over-blue-mountains-cliff-west-of-sydney",
@@ -3694,62 +3750,6 @@
         "Russian attacks reportedly damage UK ambassador\u2019s residence in Kyiv.",
         "Dutch PM claims Russia is losing about 50,000 soldiers monthly.",
         "NATO shifts from air policing to air defense in response to Russian threats."
-      ]
-    },
-    {
-      "summary": "An article ranks common coding practices deemed as \"slop\" and suggests remedies.",
-      "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
-      "points": [
-        "🤖🤖⚪ MacGyver Class patterns are disguised well enough to pass as real code but can cause hard-to-catch bugs.",
-        "🚫💥 Excessive line-by-line testing is discouraged as it went out of fashion for good reasons.",
-        "🤖🤖⚪ Preparing work without encoding results in the type system is common slop, leading to potential edge case issues."
-      ]
-    },
-    {
-      "summary": "age updates to support post-quantum cryptography to protect against future quantum computer threats.",
-      "significance": "This story matters because it highlights the necessity of transitioning to post-quantum cryptography to protect files from future quantum computer threats.",
-      "url": "https://age-encryption.org/pq-warning",
-      "points": [
-        "age v1.3.0 and rage 0.13.0 now support new post-quantum key types.",
-        "Future versions of age and rage will block encrypting with legacy non-PQ keys.",
-        "age-plugin-yubikey 0.6.0 can generate hybrid post-quantum keys on all platforms."
-      ]
-    },
-    {
-      "summary": "Anthropic suspended access to its Claude model for a company during the busiest week of the year, impacting their operations.",
-      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-      "points": [
-        "Suspension occurred a week after an initial warning about potential policy violations.",
-        "Company spends approximately $1,300 daily on model usage, with $1,000 on Claude Opus 5.5.",
-        "The suspension happened right before and during the critical period following Black Friday."
-      ]
-    },
-    {
-      "summary": "Nvidia CEO Jensen Huang arrives for Capitol Hill hearings regarding allegations of an affair with a supposed Chinese spy.",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-      "points": [
-        "Huang denies believing Alice Huang to be a Chinese spy as hearings commence.",
-        "Senate Democrats schedule a secret ballot election for their leadership on Tuesday.",
-        "Democrats need 29 votes out of 56 seats for a majority to win the Senate leadership."
-      ]
-    },
-    {
-      "summary": "Uruguay leads Latin America in electric car adoption despite economic challenges.",
-      "significance": "Uruguay's success with electric vehicles sets a precedent for other developing nations, demonstrating that strong policies and incentives can drive widespread EV adoption despite economic challenges.",
-      "url": "https://www.theguardian.com/global-development/2026/dec/01/uruguay-green-energy-ev-car-boom-industry-latin-america",
-      "points": [
-        "70% of new cars sold in Uruguay are electric.",
-        "Juan Pablo Gagliardi frequently waits for public chargers in Montevideo.",
-        "Ana Giménez switched to an EV in July due to rising fuel costs."
-      ]
-    },
-    {
-      "summary": "British and eurozone manufacturing sectors show significant growth in November, driven by increased spending and output.",
-      "url": "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
-      "points": [
-        "Eurozone manufacturing PMI reached a four-and-a-half-year high in November.",
-        "Eurozone inflation fell to 3.7%, despite supply chain disruptions causing higher costs.",
-        "British factories benefited from increased spending on AI and defense."
       ]
     }
   ]
