@@ -1,6 +1,88 @@
 {
-  "generated": "2026-12-07T17:42:46.135810Z",
+  "generated": "2026-12-07T19:42:37.813547Z",
   "summaries": [
+    {
+      "summary": "Christopher Nolan\u2019s film adaptation of The Odyssey leads Golden Globes nominations with nine, overshadowing other notable films.",
+      "significance": "The Odyssey's Golden Globes surge signals the film's significant impact and reinforces Christopher Nolan's influence on the awards season.",
+      "url": "https://www.theguardian.com/film/2026/dec/07/christopher-nolans-the-odyssey-awards-season-nominations-golden-globes-surge",
+      "points": [
+        "The Odyssey received nine nominations, leading the Golden Globes field.",
+        "You Can See Everything, despite its popularity, received only one nomination.",
+        "Dune: Part Three secured a single nomination for Hans Zimmer\u2019s music."
+      ]
+    },
+    {
+      "summary": "Severe winter weather in Gaza has damaged over 103,600 tents housing displaced Palestinians.",
+      "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
+      "points": [
+        "Over 1,000 displacement camps declared disaster areas.",
+        "Hundreds of thousands of displaced Palestinians affected.",
+        "High winds and heavy rain caused flooding and damage."
+      ]
+    },
+    {
+      "summary": "Andy Burnham is considering turning Thames Water into a customer-owned mutual.",
+      "significance": "The story matters as it potentially shifts control of Thames Water from investors to customers, marking a significant change in the utility's governance and ownership model.",
+      "url": "https://www.theguardian.com/politics/audio/2026/dec/07/will-andy-burnham-hand-thames-water-over-to-customers-podcast",
+      "points": [
+        "Andy Burnham is exploring a model similar to John Lewis or the Co-op for Thames Water.",
+        "Questions exist about how Thames Water's debt would be managed under new ownership."
+      ]
+    },
+    {
+      "summary": "Counter-terrorism police are investigating two suspicious packages found at a military barracks in Oxfordshire.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/07/bomb-disposal-team-called-after-suspicious-package-sent-to-oxfordshire-barracks",
+      "points": [
+        "Two suspicious items found at Vauxhall barracks in Didcot.",
+        "Similar to explosive devices recently posted in Northern Ireland.",
+        "Investigation led by Counter Terrorism Policing South East (CTPSE)."
+      ]
+    },
+    {
+      "summary": "BBC board held urgent talks due to public backlash against plans to extend the licence fee to streaming services.",
+      "url": "https://www.theguardian.com/media/2026/dec/07/bbc-urgent-talks-public-backlash-plans-licence-fee-streaming-netflix",
+      "points": [
+        "Public opposes extending licence fee to services like Netflix.",
+        "Talks indicate growing opposition to the proposed funding changes."
+      ]
+    },
+    {
+      "summary": "GitHub lacks tools for open source maintainers to collectively moderate spam effectively.",
+      "significance": "GitHub's lack of collective moderation tools affects open source maintainers' ability to efficiently manage spam and collaborate, highlighting the need for improved moderation primitives.",
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "points": [
+        "GitHub's current moderation tools are limited to individual accounts and organizations.",
+        "Open source maintainers often lack moderation privileges on the organizations they work with.",
+        "Implementing shared blocklists could help mitigate spam issues collaboratively."
+      ]
+    },
+    {
+      "summary": "Ocean conservationists are using AI agents to build software despite limited resources, marking a shift in how problems are solved in the field.",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "points": [
+        "Conservationists are creating custom tagging systems, fundraising sites, and integrating complex software using AI agents.",
+        "Field workers are leveraging AI despite having minimal coding experience and limited infrastructure.",
+        "The trend indicates a shift where users are increasingly relying on AI to solve specific problems, bypassing traditional engineering methods."
+      ]
+    },
+    {
+      "summary": "An author details the custom tech stack they developed for writing a book, highlighting the challenges and benefits of using Asciidoctor and Markdown.",
+      "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
+      "points": [
+        "The author created a custom Markdown compiler, specialized linters, and a build system to manage book writing.",
+        "Asciidoctor, while generating multiple outputs from a single source, has a confusing syntax and limited layout options.",
+        "The author used Nix as a build system to manage the book's tooling without resorting to manual tweaks in Adobe InDesign."
+      ]
+    },
+    {
+      "summary": "Small acts of kindness have a bigger impact than people think, but many underestimate their value due to social anxiety and pessimistic assumptions.",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "points": [
+        "People often underestimate how much others value small acts of kindness, leading to missed opportunities for connection.",
+        "The \"liking gap,\" identified by researchers, shows people consistently misjudge how much others like them during conversations.",
+        "Recipients of kind gestures focus on the warmth behind the act, while givers often overthink the value of what they're giving."
+      ]
+    },
     {
       "summary": "Tesla and SpaceX have ended discussions and dissolved committees formed to explore a potential merger.",
       "significance": "The story matters as it affects shareholders and investors of both Tesla and SpaceX, impacting stock prices and future business strategies.",
@@ -3668,88 +3750,6 @@
         "Tent offers vital support to children with autism in Gaza.",
         "Israel\u2019s ongoing war disrupts access to specialized care for thousands.",
         "Conditions for children with autism have worsened due to lack of support."
-      ]
-    },
-    {
-      "summary": "Former Extinction Rebellion activist Rupert Read predicts civilisation collapse due to climate change but offers potential solutions.",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/01/civilisation-is-going-to-collapse-philosopher-rethinking-fight-against-climate-catastrophe",
-      "points": [
-        "Rupert Read, a 60-year-old former philosophy academic, warns of civilisation collapse due to climate change.",
-        "The recent Cop summit acknowledged surpassing the 1.5C limit on global heating agreed upon in Paris a decade ago.",
-        "The British government warns of biodiversity loss and ecosystem collapse, potentially lowering GDP by up to 12% by 2030."
-      ]
-    },
-    {
-      "summary": "Culture secretary Lisa Nandy expresses doubt over public interest justification for a documentary on Huw Edwards.",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
-      "points": [
-        "Nandy promotes accelerated legislation to ban ticket touting, aiming to curb inflated prices.",
-        "New law will prohibit reselling tickets above face value, addressing fan complaints.",
-        "Announcement follows agreement to introduce draft bill for parliamentary scrutiny."
-      ]
-    },
-    {
-      "summary": "A large patch-set for Squashfs aims to fix numerous AI-generated issues and style problems.",
-      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-      "points": [
-        "[08/23] patch breaks squashfs_lookup() when pr_debug is enabled.",
-        "[10/23] requires fragment index to align exactly with next table start.",
-        "[22/23] fixes a regression in mainline (5641371fd0b3) dependent on [14/23]."
-      ]
-    },
-    {
-      "summary": "Draftmux is a macOS GUI tool that helps refine text generated by coding agents with live previews and editing options.",
-      "significance": "Draftmux streamlines text refinement for coding agents, enhancing efficiency and accuracy in writing PR descriptions, issues, or Slack updates.",
-      "url": "https://draftmux.raine.dev/",
-      "points": [
-        "Draftmux allows users to see text formatted as it will appear in GitHub, Slack, or other platforms.",
-        "Users can select text for alternatives or ask the agent to shorten or tighten specific parts.",
-        "The tool can open files as drafts and maintain an agent session within the file's directory."
-      ]
-    },
-    {
-      "summary": "Bob, a former software engineer, transformed his hobby into a niche software company for car enthusiasts and mechanics, now facing challenges and downsizing.",
-      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-      "points": [
-        "Bob founded his company in 1999 at age 21, selling a few thousand copies of a product.",
-        "Bob decided to fire all but three of his best engineers, leaving a skeleton crew.",
-        "Bob's renewed focus on AI tools like Claude and Codex may disrupt his niche market, potentially threatening his business."
-      ]
-    },
-    {
-      "summary": "Article discusses the reliability of mathematical proofs verified by the Lean theorem prover, emphasizing the need for thorough testing, especially for AI-generated code.",
-      "url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
-      "points": [
-        "38 out of 290 OpenAI theorems with Lean code do not state the main theorem of the paper.",
-        "A Lean repository for the Hodge conjecture relies on over 10,000 lines of code.",
-        "Anthropic generated 13 million lines of Lean code, which the author couldn't compile due to memory constraints."
-      ]
-    },
-    {
-      "summary": "Confidence coaches offer tips for navigating social events during party season with ease.",
-      "significance": "The story offers practical advice from experts to help socially anxious individuals navigate and enjoy festive social events with more confidence.",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/01/how-to-survive-party-season-17-expert-tips-for-socialising-with-confidence",
-      "points": [
-        "Tips cover overcoming nerves, starting conversations, and knowing when to leave.",
-        "Advice includes preparation methods for those feeling anxious about attending events.",
-        "Experts provide guidance on making an entrance and engaging in social dancing."
-      ]
-    },
-    {
-      "summary": "A new documentary, The Altruists, explores the rise and fall of Sam Bankman-Fried, the founder of FTX convicted of $8bn fraud.",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/01/the-boy-who-stole-billions-review-baffled-by-netflixs-crypto-drama-watch-this-series-instead",
-      "points": [
-        "Sam Bankman-Fried convicted of one of the largest financial frauds in US history, involving $8bn.",
-        "The documentary features interviews with Bankman-Fried from prison and his parents.",
-        "Caroline Ellison, Bankman-Fried's former CEO and girlfriend, declined to participate in the documentary."
-      ]
-    },
-    {
-      "summary": "Former Syrian major general Bassam al-Hassan arrested in Lebanon for alleged role in 2013 chemical attacks.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
-      "points": [
-        "Bassam al-Hassan wanted by France for involvement in chemical weapons attacks.",
-        "Al-Hassan was reportedly under US protection in Lebanon."
       ]
     }
   ]
