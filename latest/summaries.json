@@ -1,6 +1,99 @@
 {
-  "generated": "2026-12-07T15:43:07.174951Z",
+  "generated": "2026-12-07T17:42:46.135810Z",
   "summaries": [
+    {
+      "summary": "Tesla and SpaceX have ended discussions and dissolved committees formed to explore a potential merger.",
+      "significance": "The story matters as it affects shareholders and investors of both Tesla and SpaceX, impacting stock prices and future business strategies.",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+      "points": [
+        "Elon Musk supported the idea but noted shareholder approval was necessary.",
+        "Regulatory hurdles included SpaceX's Pentagon contracts and Tesla's operations in China.",
+        "Tesla's share price dropped 11% on Monday following the announcement."
+      ]
+    },
+    {
+      "summary": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets UK officials and Prince William.",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "UK to deliver a new package of long-range Storm Shadow missiles to Ukraine next month.",
+        "Zelensky met Prince William at Kensington Palace, where William expressed continued support for Ukraine.",
+        "Burnham warns that unchecked Russian aggression could lead to direct threats to Europe."
+      ]
+    },
+    {
+      "summary": "Canadian pilot Steven Mylrea, who dropped leaflets over Cuba, is reportedly missing after a Florida crash, but his social media profile appears active.",
+      "significance": "The story matters as it reports on the mysterious circumstances surrounding a pilot who went missing after a crash, despite social media activity suggesting otherwise.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
+      "points": [
+        "Pilot Steven Mylrea, 37, flew over Cuba's capital on Friday.",
+        "Mylrea's plane reportedly crashed in the Florida Everglades.",
+        "Despite the crash report, Mylrea's social media profile seems active."
+      ]
+    },
+    {
+      "summary": "US Supreme Court hears arguments on parental rights in cases involving transgender youth seeking gender-affirming care in state shelters.",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+      "points": [
+        "Researchers predict US population could decline by 340,000 to 890,000 this year.",
+        "Potential population drop attributed to Trump's immigration policies by Brookings.",
+        "US population decline forecasted for only the second time since census records began in 1970."
+      ]
+    },
+    {
+      "summary": "Former South African footballer Thando Mngomeni was found murdered in Johannesburg.",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Mngomeni, 43, was found naked with stab wounds on a street in Johannesburg.",
+        "Police confirmed they are investigating the murder case but no arrests have been made yet.",
+        "South Africa reports about 60 murders a day, according to the latest crime statistics."
+      ]
+    },
+    {
+      "summary": "New York Governor Kathy Hochul proposes $3bn in tax increases on corporations and wealthy residents to fund universal childcare.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/hochul-new-york-taxes-wealthy-childcare",
+      "points": [
+        "Governor Kathy Hochul proposes $3bn in tax hikes.",
+        "Tax increases targeted at corporations and wealthy residents.",
+        "Plan unveiled in New York Post op-ed as part of upcoming state budget."
+      ]
+    },
+    {
+      "summary": "Israeli opposition leader Eisenkot forms new coalition government, faces Knesset confidence vote next week.",
+      "url": "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel",
+      "points": [
+        "Eisenkot admits uncertainty about coalition members.",
+        "Confidence vote scheduled for next week in Knesset.",
+        "Eisenkot justifies move as necessary to counter Netanyahu's government."
+      ]
+    },
+    {
+      "summary": "A Brooklyn venue faces artist boycotts after hosting a Palantir holiday party.",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/07/palantir-pioneer-works-artists-boycott-brooklyn",
+      "points": [
+        "Over 30 exhibitors withdrew from the annual Press Play festival.",
+        "Cancelled events include an upcoming books fair, two art exhibitions, and live music.",
+        "The venue, Pioneer Works, is a non-profit live music and art exhibition space."
+      ]
+    },
+    {
+      "summary": "Researchers analyzed the backhaul infrastructure of residential proxies, revealing how these systems operate and identifying thousands of backhaul IP addresses.",
+      "significance": "The study reveals the backhaul infrastructure of residential proxies, enabling network operators to detect and mitigate abuse from these systems, affecting educational institutions and network security practices.",
+      "url": "https://arxiv.org/abs/2612.07426",
+      "points": [
+        "Identified 3,900 unique backhaul IP addresses over eight months.",
+        "Found that 80% of connected institutional customers in a large NREN had proxy exits.",
+        "Exits often reside on personal devices on campuses, showing weekly and term-time usage patterns."
+      ]
+    },
+    {
+      "summary": "Little Snitch 7, a network monitor and firewall for macOS, is now available, offering enhanced privacy and control over internet connections.",
+      "url": "https://www.obdev.at/products/littlesnitch/index.html",
+      "points": [
+        "Little Snitch alerts users whenever an app seeks internet connection, allowing them to decide whether to allow or deny it.",
+        "The tool includes a redesigned Control Center for managing network activity directly from the menu bar.",
+        "Little Snitch encrypts DNS requests using trusted services like Quad9 to secure browsing activity."
+      ]
+    },
     {
       "summary": "Israel's parliament enters a seven-day countdown to vote on Gadi Eisenkot's government formation.",
       "significance": "Israel's parliament begins seven-day countdown to vote on Eisenkot government, signaling potential ousting of Netanyahu.",
@@ -3657,100 +3750,6 @@
       "points": [
         "Bassam al-Hassan wanted by France for involvement in chemical weapons attacks.",
         "Al-Hassan was reportedly under US protection in Lebanon."
-      ]
-    },
-    {
-      "summary": "Media is dominated by videos of people sitting and talking, often with chunky black microphones.",
-      "url": "https://www.theguardian.com/news/2026/dec/01/the-rest-is-chat-how-we-became-obsessed-with-watching-people-talk",
-      "points": [
-        "Visual age marked by endless feeds of people chatting with microphones.",
-        "Settings vary from airport lounges to wine bars, all featuring chunky black mics.",
-        "Despite diverse backdrops, the focus remains on conversation and the presence of microphones."
-      ]
-    },
-    {
-      "summary": "Victorian Greens are projected to become the new opposition after securing more seats than Labor in the state election.",
-      "significance": "The Greens' rise to opposition in Victoria signals a significant shift in the state's political landscape, challenging traditional Labor dominance.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor",
-      "points": [
-        "Greens projected to win eight seats in Victoria\u2019s lower house.",
-        "Labor secured only four seats, conceding defeat to the Greens.",
-        "Greens won the historically Labor-held seat of Williamstown."
-      ]
-    },
-    {
-      "summary": "US military killed six people in a boat strike in the Caribbean, targeting suspected narco-traffickers.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/30/us-military-caribbean-boat-strike",
-      "points": [
-        "The strike is part of Trump's administration efforts, totaling over 240 deaths.",
-        "US Southern Command labeled the operation as a \"lethal, kinetic strike.\"",
-        "The targeted vessel was operating along known drug trafficking routes."
-      ]
-    },
-    {
-      "summary": "Anthropic's research on lattice cryptography reveals potential vulnerabilities in structured lattices but strengthens unstructured lattice systems' security.",
-      "significance": "Anthropic's findings on lattice cryptography provide insights that could affect the post-quantum security of cryptographic standards, influencing ongoing transitions to more secure systems.",
-      "url": "https://cirg.org/statements/1/",
-      "points": [
-        "Anthropic's attack algorithm requires vastly more computation than previous attacks on NIST's structured-lattice standards.",
-        "The attack's asymptotic running time is significantly costly, far beyond practical quantum computation.",
-        "Researchers recommend adopting the highest security levels for current NIST standards and prioritizing the standardization of diverse cryptosystems."
-      ]
-    },
-    {
-      "summary": "Cloudflare's Clairic and Clairic-flash models are now open-weight, offering improved extraction capabilities from various document types.",
-      "url": "https://blog.cloudflare.com/open-clairic/",
-      "points": [
-        "Clairic-flash, a 9-billion-parameter model, delivers strong performance in a compact size.",
-        "Clairic's new architecture boosts accuracy in text and image extraction, reducing errors from 207 to 0 on internal benchmarks.",
-        "Pricing for Clairic is $0.24 per M input tokens, while Clairic-flash remains at $0.10 per M input tokens, with a promotional discount until December 1, 2026."
-      ]
-    },
-    {
-      "summary": "Canada warns public websites may temporarily go offline due to detected AI-enabled cyber attacks.",
-      "significance": "The story highlights the growing threat of AI-enabled cyber attacks on public services, potentially disrupting government websites and services in Canada.",
-      "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
-      "points": [
-        "Canadian government detected unauthorized AI activity in digital networks over several weeks.",
-        "Public websites and services may go offline as a precautionary measure.",
-        "Shutdowns will allow for security patches to be installed."
-      ]
-    },
-    {
-      "summary": "El Niño-induced drought is causing severe water shortages and agricultural damage in Pacific islands like Fiji, Tonga, and Solomon Islands.",
-      "url": "https://www.theguardian.com/world/2026/dec/01/el-nino-drought-grips-pacific-fiji-tonga-solomon-islands-extreme-weather",
-      "points": [
-        "Fijian farmer Lavenia Kaumaitotoya lost her 7.2-hectare horticultural business to a fire.",
-        "The drought is driven by the strongest El Niño in recent memory.",
-        "Hospitals in affected areas are also experiencing water shortages."
-      ]
-    },
-    {
-      "summary": "Sara Brenner, former RFK Jr adviser and FDA's principal deputy commissioner, named acting FDA commissioner.",
-      "significance": "The appointment of Sara Brenner as acting FDA commissioner follows the withdrawal of Heidi Overton's nomination and maintains continuity from Brenner's previous high-ranking position at the agency.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/30/sara-brenner-fda-chair",
-      "points": [
-        "Brenner previously served as FDA\u2019s No. 2 position, principal deputy commissioner.",
-        "Robert F Kennedy Jr, health secretary, has ties to Brenner.",
-        "Trump withdrew Heidi Overton\u2019s nomination two weeks prior."
-      ]
-    },
-    {
-      "summary": "Driver Sean Higgins pleaded guilty to vehicular homicide for killing NHL player Johnny Gaudreau and his brother Matthew in a 2024 New Jersey crash.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/30/driver-new-jersey-johnny-gaudreau-crash-guilty",
-      "points": [
-        "Higgins faces up to 20 years in prison.",
-        "Crash occurred near the Gaudreau brothers' childhood home in South Jersey.",
-        "Higgins admitted to being impaired by alcohol and driving recklessly."
-      ]
-    },
-    {
-      "summary": "Albanese distances federal Labor from Victorian Labor's defeat, calling it a referendum on the state government.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/01/albanese-distances-himself-from-labor-loss-and-says-victorian-defeat-a-referendum-on-state-government",
-      "points": [
-        "Albanese states Victorian government was \"not a positive\" for federal Labor in 2025 election.",
-        "Victorian Labor government was in power for 12 years before the recent defeat.",
-        "Prime minister made comments in first detailed response since Victorian election results."
       ]
     }
   ]
