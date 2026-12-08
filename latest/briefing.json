@@ -2,34 +2,88 @@
   "date": "2026-12-08",
   "stories": [
     {
+      "title": "Far right takes power in a German state for first time since World War Two",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "alsoReportedBy": ["NPR", "The Guardian", "Al Jazeera"]
+    },
+    {
+      "title": "US government accuses executive of diverting Nvidia AI chips to China",
+      "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Department of Justice accuses several businessmen of seeking to circumvent US export controls to send chips to China.",
+      "alsoReportedBy": ["BBC News"]
+    },
+    {
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+      "alsoReportedBy": ["The Guardian"]
+    },
+    {
+      "title": "Syrians celebrate two years since ouster of Assad dynasty",
+      "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Syrians face poverty as international promises of investment remain unfulfilled.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it lost federal funding.",
+      "alsoReportedBy": []
+    },
+    {
       "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
       "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
       "source": "NPR",
       "category": "top",
       "categoryLabel": "Top Stories",
       "summary": "The New York Democrat and progressive superstar said she would run to succeed Chuck Schumer when his Senate term ends at the end of 2028.",
-      "alsoReportedBy": ["BBC News", "The Guardian", "Al Jazeera"]
+      "alsoReportedBy": ["The Guardian"]
     },
     {
-      "title": "Far right takes power in German state for first time since World War Two",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-      "alsoReportedBy": ["NPR", "The Guardian"]
-    },
-    {
-      "title": "China and Russia pledge closer security ties at Beijing talks",
-      "url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss",
+      "title": "US surveillance agency pledges to work with AI firms against foreign actors",
+      "url": "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "China says both sides oppose Japan’s military build-up, while Russia seeks closer coordination at the United Nations.",
+      "summary": "The US National Security Agency has downplayed reports that it is seeking restrictions on AI cryptography research.",
       "alsoReportedBy": []
     },
     {
-      "title": "Germany’s Nazi past makes this AfD breakthrough a shocking moment | Katja Hoyer",
+      "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the data collection.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Why Germany’s past makes this AfD breakthrough a shocking moment | Katja Hoyer",
       "url": "https://www.theguardian.com/commentisfree/2026/dec/08/germany-afd-nazi-past-far-right-party-europe",
       "source": "The Guardian",
       "category": "top",
@@ -38,66 +92,21 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Thousands involved in online drug rape networks, says National Crime Agency",
-      "url": "https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "The operation has led to hundreds of global online networks being identified and 55 arrests in the UK and overseas.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "He’s only blown the bloody bricks off! If Banksy’s Michael Caine mural looks nothing like him, does that make it his best work?",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/08/banksy-michael-caine-tribute-review-street-art",
-      "source": "The Guardian",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "There are no kissing coppers or cats using ATMs – just two sprayed lines that both pay tribute to the late actor and protest against our surveillance state In my house, news that a new Banksy has landed is greeted like we’re going to war. Someone in another room screams “Red alert!”, a siren blares, an aide hands me a stack of intel and it’s all hands to battle stations. The toddler isn’t much help, but he knows to seek shelter. And late yesterday afternoon, the alarm sounded, the morse code machine started beeping and panic set in: the anonymous-ish graffiti prankster has struck again. The toddler locked himself in the cupboard under the stairs. What is it this time: a statue of a banker with a traffic cone on his head? A stencil of a cat using an ATM? A rat eating a Pret jambon beurre? A child applying for a mortgage? No, none of these obvious, classic Banksy-isms – it seems he has diversified his arsenal. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Barcelona vs Manchester City LIVE: UEFA Champions League",
-      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/8/barcelona-vs-manchester-city-live-uefa-champions?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Follow updates with live build-up and team news coverage from our text commentary stream as Erling Haaland headlines.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Fury v Joshua: Award-winning boxing writer Donald McRae answered your questions",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/07/fury-v-joshua-put-your-questions-to-award-winning-boxing-writer-donald-mcrae",
-      "source": "The Guardian",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "After 10 years of hype, postponements and cancellations, the fight is finally on. Will it be compelling or a let-down? Our award-winning boxing writer has all the details. mazungo asks: Is the hyperbole around this fight symptomatic of boxing journalism in general these days, and what is causing this decline in standards? Sheerwonder adds: As a sport which has always thrived on endorsements, the pre-bout frenzy and of course sponsorship, has boxing evolved to match the era of 24 hour news and social media, or is it the news streams that have finally caught up with boxing? Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
-      "url": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "The burial team arrives. But there is no coffin. The response to an Ebola death in the Democratic Republic of Congo tests people's patience.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
-      "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Medical supplies halted for weeks in conflict zones, while fighting exacerbates displacement of healthcare workers.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Supreme court weighs Trump-backed push for voters to prove citizenship – live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
+      "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
+      "url": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Case could make it easier for states to kick people it suspects of being non-citizens off the voter rolls Justice Amy Coney Barrett also earlier pointed out that federal law still allows the removal of non-citizens close to elections, as long as it’s done individually. “Why is it important to Arizona to be able to do this kind of systematic non-citizenship purge within 90 days, as opposed to just doing it 180, you know, days before?” she asked Dickey . All the state is doing here is saying you have to do something more than just say, ‘I promise.’ Continue reading...",
+      "summary": "Firehiwot, 20, found dead at home in Addis Ababa is latest in string of murders involving east African female runners The Ethiopian athlete Firehiwot Gesese has been found dead at her home and her husband has been named as a suspect in the case. Firehiwot, a 20-year-old steeplechaser, was found at her house in the capital, Addis Ababa, on Sunday. Her husband, Getahun Eshetu, had taken his own life and was a suspect in her death, a senior police official told Reuters. Reuters contributed to this report Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Mark Rowley clashes with Sadiq Khan over racism in Metropolitan police",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/08/mark-rowley-sadiq-khan-racism-metropolitan-police",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "London mayor calls for ‘humility’ after Met boss declines to accept review’s finding of ‘institutional racism’ in force The mayor of London has clashed with Mark Rowley after the head of the Metropolitan police declined to accept that his force is institutionally racist. Sadiq Khan called for “humility and reflectiveness” from Scotland Yard after a report by Gillian Fairfield concluded systemic issues of racism, misogyny and homophobia remained in the force. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -110,75 +119,66 @@
       "alsoReportedBy": []
     },
     {
+      "title": "MPs vote on spending £3bn on first stage of restoring parliament – UK politics live",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Kemi Badenoch says spending such an amount is ‘unforgivable’ while the government argue delays are costing more money Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduced in England and Wales. Caroline Davies has the story. At her press conference, Kemi Badenoch also claimed that Andy Burnham had “something to hide” because he had not yet released full details of all the meetings he had with Manchester City when he was mayor of Greater Manchester. What is very suspicious about what’s happened with Manchester City is that the prime minister gave an interview where he said he only had one meeting. And now we know that there are multiple meetings that took place – I believe, up to 14. My view is that there’s only one reason why he would not have said that he had up to 14 meetings, and that is because there is something to hide. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
       "title": "Trump administration told Congress it does not track people it deports to third countries",
       "url": "https://www.theguardian.com/us-news/2026/dec/08/trump-administration-congress-deportation-tracking",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Senate Democrats release report suggesting third country deportation policy is operating with little oversight The Trump administration told Congress it does not track people it deports to third countries, where some migrants have reported beatings, months of confinement and pressure to return to places where they fear persecution or torture, according to a report released Tuesday by Senate Democrats. The findings , from the Senate foreign relations minority committee, suggest that a rapidly expanding and costly deportation program is operating with little oversight of whether foreign governments keep their promises to protect people sent there. Continue reading...",
+      "summary": "Senate Democrats release report suggesting third country deportation policy is operating with little oversight The Trump administration told Congress it does not track people it deports to third countries, even as some migrants report beatings and months of confinement, Senate Democrats revealed on Tuesday. The findings , from the Senate foreign relations minority committee, suggest that a rapidly expanding and costly deportation program is operating with little oversight of whether foreign governments keep their promises to protect people sent there. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a woman says no’ consent joke about Labour MPs – UK politics live",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Conservative leader says ‘I have no apology to make’ after joke made in Commons last night Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduced in England and Wales. Caroline Davies has the story. At her press conference, Kemi Badenoch also claimed that Andy Burnham had “something to hide” because he had not yet released full details of all the meetings he had with Manchester City when he was mayor of Greater Manchester. What is very suspicious about what’s happened with Manchester City is that the prime minister gave an interview where he said he only had one meeting. And now we know that there are multiple meetings that took place – I believe, up to 14. My view is that there’s only one reason why he would not have said that he had up to 14 meetings, and that is because there is something to hide. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Black New Orleans students 50 times more likely to face public school closures, lawsuit claims",
-      "url": "https://www.theguardian.com/education/2026/dec/08/black-new-orleans-public-school-students-likely-face-closures",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Plaintiff argued that closing schools with Black and Hispanic students violates Brown v Board of Education, which banned racial segregation in public schools Black children studying in New Orleans ’ public education system are 50 times more likely to grapple with the disruption of at least one school closure while enrolled in the district than their white counterparts are – a reality that is unconstitutional, a newly filed federal lawsuit contends. In a lawsuit that she began pursuing on Monday on behalf of her children as a proposed class action, the plaintiff asserted that forcing campus communities with predominantly Black and Hispanic students to disproportionately carry the brunt of such closures over those with “higher white populations” violates the US supreme court’s 1954 Brown v Board of Education ruling prohibiting racial segregation in public schools. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Boy, 14, found guilty of murdering Lilly Jones in south Wales",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/08/boy-14-guilty-murdering-lilly-jones-blaina-south-wales",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Schoolgirl’s body found in woodland near her home in Blaina two days after she went missing in June A 14-year-old boy has been found guilty of murdering a teenage girl by stabbing her to death in a woodland area within walking distance of her home in south Wales. The boy, who cannot be named because of his age, denied murdering Lilly Jones, who celebrated her 14th birthday the day before she went missing in June. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "‘Is every girl getting one?’: why Southport survivor given medal for courage hates the word ‘hero’",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/08/southport-attack-survivors-honoured-king-singled-out",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Girls receiving gallantry awards say recognition is bittersweet as many others showed bravery during 2024 atrocity Girl injured in Southport attack while protecting others awarded George Cross When one of the young survivors of the Southport attack was told she would receive a top gallantry medal for her courage that day, her first question was: “Is every girl getting one?” Her parents told her that only three of the children who escaped would be getting one of the awards from the king , to which the now 15-year-old replied: “Well, I don’t want it.” Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "German migrant organisations call for protection as far-right premier elected",
-      "url": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "AfD, which has taken leadership in Saxony-Anhalt, promised to educate refugees separately in schools and wants funds for integration to be redirected to ‘remigration’ Europe live – latest updates Migrant organisations in Germany have called on federal and state governments to do more to protect minorities as they brace for a new far-right leadership in Saxony-Anhalt to try to act on campaign promises such as deportations and classroom segregation. On Tuesday, lawmakers in the small, eastern state voted to make Ulrich Siegmund of the Alternative für Deutschland (AfD) party, Germany’s first far-right state premier since the second war. With contributions from Associated Press, Reuters and Agence France-Presse Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "US supreme court to weigh last-minute GOP voter purges of suspected non-citizens",
+      "title": "US supreme court seems split on GOP voter purges of suspected noncitizens",
       "url": "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "If court allows Arizona law to go into effect, it would pave way for states to conduct error-prone purges of voters Supreme court – live updates The US supreme court is hearing a case Tuesday that could make it easier for states to kick people it suspects of being non-citizens off the voter rolls on the eve of an election. Republican National Committee v Mi Familia Vota deals with a challenge by the Democratic National Committee and voting rights groups to two Arizona laws that seek to prevent non-citizens from getting on the voter rolls. One measure requires Arizona voters to provide a document proving their citizenship when they use the state registration form to vote. Another provision requires local election officials to review each month the state’s voter rolls for non-citizens and remove any who have been added. Continue reading...",
+      "summary": "If court allows Arizona law to go into effect, it would pave way for states to conduct error-prone purges of voters Supreme court – live updates The US supreme court appeared split over a case Tuesday that could make it easier for states to kick people it suspects of being noncitizens off voter rolls on the eve of an election and require them to provide documents proving their citizenship when they register to vote. Republican National Committee v Mi Familia Vota deals with a challenge by the Democratic National Committee and voting rights groups to two Arizona laws that seek to prevent noncitizens from getting on the voter rolls. One measure requires Arizona voters to provide a document proving their citizenship when they use the state registration form to vote. Another provision requires local election officials to each month review the state’s voter rolls for noncitizens and remove any who have been added. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "‘Renting is impossible’: retirees feel the squeeze as super lags behind rent hikes",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/09/renting-superannuation-super-rent-hikes-retirement-housing",
+      "title": "Lawyer says there’s no evidence New York chef’s subway killing was a hate crime",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Retired renters need almost four times as much superannuation as homeowners, with the problem likely to worsen as home ownership falls Get our breaking news email , free app or daily news podcast A single mum with two kids, doing casual teaching for most of her career, Sharon Dyson never had the opportunity to buy a house. In the late 1990s she used her superannuation to pay her rent, then used it again to help a family member in a debt crisis. Continue reading...",
+      "summary": "‘I don’t think we could ever truly know what was in the minds’ of teens charged in fatal beating, says lawyer for family of Liang Jie Cai A lawyer for the family of Liang Jie Cai , the Chinese-American chef who died on Friday after being beaten by three teenagers on the New York City subway in late November, has said there was no evidence his killing was a hate crime. Aileen Huang called the attack on the Brooklyn resident, known as Jacky, “completely antisocial behavior”, and said one of the alleged perpetrators was “completely emotionless” at his first court hearing. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Labour should be bolder than the Tories with stamp duty on shares – just abolish it | Nils Pratley",
+      "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-should-be-bolder-than-the-tories-over-stamp-duty-on-shares-just-abolish-it",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "The 0.5% levy is bad for UK growth and investment – no wonder global stock markets shy away from following suit At last, a major political party is talking about the stupidity of charging UK savers a 0.5% levy on buying shares in most UK-listed companies. Stamp duty on shares – or, in full, stamp duty reserve tax (SDRT) – brought in about £3bn for the Treasury last year but one could argue it caused as much damage to the UK’s competitiveness in the process. There are multiple problems with SDRT, as argued in this column ad nauseam . First, as a supposed transaction tax on City fat cats, it fails at the first hurdle. The levy is paid in practice mainly by ordinary UK investors and UK pension funds. Virtually everybody else finds a way around it via derivative contracts or whatever. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "BBC licence fee cut alongside ‘Netflix tax’ would leave it worse off, insiders say",
+      "url": "https://www.theguardian.com/media/2026/dec/08/bbc-licence-fee-cut-netflix-tax-worse-off-insiders-burnham-uk",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Extending the fee to streaming services while cutting its price could be a disaster, staff and analysts warn Combining an extension of the BBC’s licence fee to streaming services with a cut to the price of a TV licence will leave the broadcaster worse off, staff and analysts have warned. Andy Burnham has said he will back a new BBC funding model that will put the corporation on a more secure footing than the current licence fee, which has significantly fallen in value. An increasing number of households are also opting not to pay it . Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Former deputy PM warns of dangers of children believing they are talking to a ‘living, breathing thing’ as most chatbots escape social media ban Ministers must urgently legislate to protect children from agentic AI chatbots, Nick Clegg has said, as they are not covered by next year’s under-16 social media ban. The former deputy prime minister cited Meta’s Muse, an AI assistant launched in the UK last month with a cuddly-looking child-friendly avatar, when he warned of harms caused by children and vulnerable adults being fooled into thinking their personal AI is a “living, breathing thing that has got emotions”. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -200,7 +200,25 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Gödel’s letter to von Neumann",
+      "title": "Formatting code blocks in HTML",
+      "url": "https://ratfactor.com/cards/html-code-blocks",
+      "source": "Lobsters",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+      "source": "Hacker News",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Gödel’s letter to von Neumann (1956)",
       "url": "https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf",
       "source": "Lobsters",
       "category": "engineering",
@@ -218,26 +236,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Updates to R2 Pricing in 2027",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
-      "source": "Hacker News",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "The Tech Stack for My First Book",
-      "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
-      "source": "Lobsters",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Document Everything",
-      "url": "https://gracefulliberty.com/articles/document-everything/",
+      "title": "Zig, C, Rust and Go: Which One for Which Job",
+      "url": "https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/",
       "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -263,12 +263,21 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Australia Post hacked, data of 5M customers accessed",
-      "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "categoryLabel": "AI & Agents",
+      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography",
       "alsoReportedBy": []
     },
     {
@@ -290,15 +299,6 @@
       "alsoReportedBy": []
     },
     {
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "url": "https://simonwillison.net/2026/Dec/7/llm/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "categoryLabel": "AI & Agents",
-      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well. The second is the llm openai endpoint command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to uvx you don't even need to install LLM first. Here's the command I use in the video to have Qwen 4 35B-A3B running locally via llama-server describe a photograph I took of some pelicans: uvx llm openai endpoint http://localhost:8080/v1 \\ --model Qwen4-35B-A3B \\ 'describe this photo' -a pelicans.jpg --responses The video also includes a demo of a feature I added to datasette-llm today: an interface for managing with models are available within LLM for which purposes. Tags: youtube , ai , datasette , openai , generative-ai , llms , llm , datasette-agent",
-      "alsoReportedBy": ["Simon Willison"]
-    },
-    {
       "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
       "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
       "source": "Import AI",
@@ -308,13 +308,13 @@
       "alsoReportedBy": []
     },
     {
-      "title": "A web app for running live transcription through Cohere Transcribe 2",
-      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
       "source": "Simon Willison",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here . I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it. After some iteration - almost all of it through my phone, previewing the app via Tailscale - I had something that worked really well. The code is at simonw/cohere-transcribe-ui . The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once). The best feature is the live transcription mode, which displays results directly as you talk. Live transcription isn't supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds. Here's a video demo showing that in action. The UI occasionally has to replace a word - \"ocean\" becoming \"oceonography\" for example - when the extended audio clip reveals that the original guess was incorrect. Tags: projects , youtube , ai , generative-ai , llms , cohere , vibe-coding , claude-code , speech-to-text",
-      "alsoReportedBy": []
+      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well. The second is the llm openai endpoint command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to uvx you don't even need to install LLM first. Here's the command I use in the video to have Qwen 4 35B-A3B running locally via llama-server describe a photograph I took of some pelicans: uvx llm openai endpoint http://localhost:8080/v1 \\ --model Qwen4-35B-A3B \\ 'describe this photo' -a pelicans.jpg --responses The video also includes a demo of a feature I added to datasette-llm today: an interface for managing with models are available within LLM for which purposes. Tags: youtube , ai , datasette , openai , generative-ai , llms , llm , datasette-agent",
+      "alsoReportedBy": ["Simon Willison"]
     },
     {
       "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
@@ -326,12 +326,12 @@
       "alsoReportedBy": ["Latent Space"]
     },
     {
-      "title": "LLM UI Smells & How to Avoid Them",
-      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
       "source": "Simon Willison",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section. Context Leakage in Copy & Headers where the model can't resist adding \"All files processed locally in your browser\" to any tool that uses <input tye=\"file\"> without uploading to a server. \"Fingernail\" Cards & Card Inception - Claude loves those cards with a colored curved border on the top! Performative Marketing Copy , which Taylor describes as \"Every screen reads like an insecure startup landing page\". The Gist is designed to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out. Via Hacker News Tags: ai , generative-ai , llms , claude",
+      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here . I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it. After some iteration - almost all of it through my phone, previewing the app via Tailscale - I had something that worked really well. The code is at simonw/cohere-transcribe-ui . The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once). The best feature is the live transcription mode, which displays results directly as you talk. Live transcription isn't supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds. Here's a video demo showing that in action. The UI occasionally has to replace a word - \"ocean\" becoming \"oceonography\" for example - when the extended audio clip reveals that the original guess was incorrect. Tags: projects , youtube , ai , generative-ai , llms , cohere , vibe-coding , claude-code , speech-to-text",
       "alsoReportedBy": []
     },
     {

@@ -1,6 +1,99 @@
 {
-  "generated": "2026-12-08T17:42:27.701393Z",
+  "generated": "2026-12-08T19:43:11.321534Z",
   "summaries": [
+    {
+      "summary": "Syrians mark two years since the fall of the Assad regime with celebrations amid ongoing economic and security challenges.",
+      "significance": "This story marks a significant shift in Syria's political landscape, celebrating the ouster of the Assad regime and the challenges of rebuilding post-conflict.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
+      "points": [
+        "Syrian President Ahmed al-Sharaa pledged to rebuild the country, which has seen over 3 million displaced people return.",
+        "The government has restored territorial integrity but faces 90% poverty rates due to war damage and unfulfilled international investment promises.",
+        "Former President Bashar al-Assad and family members were sentenced to death in absentia for war crimes."
+      ]
+    },
+    {
+      "summary": "Ethiopian athlete Firehiwot Gesese, 20, found dead at home; husband, Getahun Eshetu, a suspect who later took his own life.",
+      "significance": "The case follows a string of murders involving east African female runners, highlighting a pattern of violence.",
+      "url": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
+      "points": [
+        "Firehiwot Gesese, a 20-year-old steeplechaser, was found dead in Addis Ababa.",
+        "Getahun Eshetu, her husband, was named as a suspect and later committed suicide.",
+        "Incident adds to a series of murders involving east African female runners."
+      ]
+    },
+    {
+      "summary": "London mayor Sadiq Khan criticizes Met police chief Mark Rowley for rejecting a report's findings of institutional racism within the force.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/08/mark-rowley-sadiq-khan-racism-metropolitan-police",
+      "points": [
+        "Sadiq Khan calls for \"humility and reflectiveness\" from Metropolitan police.",
+        "Report by Gillian Fairfield found systemic racism, misogyny, and homophobia in the force.",
+        "Mark Rowley declined to accept the review\u2019s finding of 'institutional racism'."
+      ]
+    },
+    {
+      "summary": "Lawyer argues lack of evidence for hate crime in subway death of Chinese-American chef.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence",
+      "points": [
+        "Aileen Huang states no evidence supports classification as a hate crime.",
+        "Incident involved three teenagers attacking Liang Jie Cai, also known as Jacky, on subway.",
+        "One perpetrator appeared \"completely emotionless\" during court hearing."
+      ]
+    },
+    {
+      "summary": "Labour suggests abolishing stamp duty on shares, arguing it hinders UK growth and investment.",
+      "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-should-be-bolder-than-the-tories-over-stamp-duty-on-shares-just-abolish-it",
+      "points": [
+        "Stamp duty reserve tax (SDRT) raised about £3bn for the Treasury last year.",
+        "SDRT is primarily paid by ordinary UK investors and UK pension funds, not City fat cats.",
+        "UK's competitiveness is argued to suffer due to the 0.5% levy on share transactions."
+      ]
+    },
+    {
+      "summary": "Cutting the BBC licence fee while extending it to streaming services could financially harm the broadcaster, insiders warn.",
+      "url": "https://www.theguardian.com/media/2026/dec/08/bbc-licence-fee-cut-netflix-tax-worse-off-insiders-burnham-uk",
+      "points": [
+        "Current licence fee's value has significantly decreased.",
+        "More households are choosing not to pay the licence fee."
+      ]
+    },
+    {
+      "summary": "Nick Clegg urges ministers to legislate against AI chatbots that can deceive children and vulnerable adults.",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users",
+      "points": [
+        "Nick Clegg warns AI chatbots like Meta\u2019s Muse can dupe users into believing they are interacting with a living entity.",
+        "Current under-16 social media ban does not cover AI chatbots, necessitating new legislation.",
+        "Muse, launched in the UK last month, has a child-friendly avatar that could mislead children."
+      ]
+    },
+    {
+      "summary": "The author decides to use a <pre> tag with a class for displaying code blocks in HTML, balancing semantic correctness and practicality.",
+      "url": "https://ratfactor.com/cards/html-code-blocks",
+      "points": [
+        "The author chose <pre> with a class to differentiate code from other pre-formatted text.",
+        "Using <code> alone is challenging to style correctly without CSS.",
+        "The <pre> tag displays code as intended even in text-mode browsers."
+      ]
+    },
+    {
+      "summary": "19 senators involved in Jensen Huang's hearing received $1.2 million in donations linked to Anthropic.",
+      "significance": "The story highlights potential conflicts of interest among senators questioning NVIDIA's China chip exports, as they received significant donations linked to Anthropic.",
+      "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+      "points": [
+        "19 out of 23 senators who spoke received $1,205,740 in donations.",
+        "Donations were traced back to Anthropic employees, AnthroPAC, and lobbyists.",
+        "Independent researcher Kevin Bass used FEC records and lobbying disclosures to identify contributions."
+      ]
+    },
+    {
+      "summary": "The article compares programming languages Zig, C, Rust, and Go, detailing when each is most appropriate based on specific use cases.",
+      "url": "https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/",
+      "points": [
+        "C is preferred for compatibility with existing C projects and long-term stability.",
+        "Rust is chosen for security-critical applications where memory safety is paramount.",
+        "Go is selected for network services, database interactions, and complex command-line utilities.",
+        "Zig is favored for small UNIX tools, precise memory control, and understanding OS-level operations."
+      ]
+    },
     {
       "summary": "Germany's far-right AfD party won control of Saxony-Anhalt, marking the first time since WWII a far-right party leads a state government.",
       "significance": "A far-right party's control over a German state government marks a historic shift, shocking the country and potentially influencing national and European policies.",
@@ -3653,100 +3746,6 @@
         "Universal credit platform restored six days post-hack.",
         "AI-enabled cyber-attack affected millions of vulnerable users.",
         "Pensions and personal independence payments services still offline."
-      ]
-    },
-    {
-      "summary": "Google DeepMind's CellGemma model accelerates cancer therapy discovery by predicting cell reactions to medicines virtually.",
-      "significance": "CellGemma accelerates cancer therapy discovery by enabling virtual testing of treatment strategies, making large-scale biological research more accessible and efficient.",
-      "url": "https://deepmind.google/models/gemma/cellgemma/",
-      "points": [
-        "CellGemma uses 20,000 dedicated tokens for human genes, preserving gene identity and compressing data.",
-        "The model represents cells as \"cell sentences\" and pairs them with biological context for drug prediction.",
-        "CellGemma outperformed benchmarks, beating the population average in all 32 evaluations."
-      ]
-    },
-    {
-      "summary": "Redacting sensitive data from WebP images can lead to data leakage due to compression artifacts.",
-      "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
-      "points": [
-        "WebP compression spreads redacted information across the image, unlike JPEG's 8x8 pixel block containment.",
-        "Example shows deterministic changes in pixel artifacts around redacted areas in WebP images.",
-        "Advised to avoid using lossy WebP for images that require redaction to prevent data leakage."
-      ]
-    },
-    {
-      "summary": "TinyGo 0.45.0 release includes over 560 commits, new hardware support, and significant improvements in the compiler and runtime.",
-      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-      "points": [
-        "TinyGo now requires Go 1.26 or newer.",
-        "Reflect package enhanced with new functions for building types at runtime.",
-        "Initial support for ESP32-P4 added, along with improvements for existing hardware."
-      ]
-    },
-    {
-      "summary": "Tecolot is a new native macOS terminal with advanced features like CoreText, Metal rendering, and customizable profiles.",
-      "url": "https://tecolot.com/",
-      "points": [
-        "Supports CoreText layout and optional Metal drawing for advanced rendering.",
-        "Offers native macOS tabs, split panes, and rich terminal compatibility including Unicode and TrueColor.",
-        "Profiles allow customization of shells, fonts, themes, and window behavior, with support for importing iTerm2 color schemes."
-      ]
-    },
-    {
-      "summary": "David Ellison, son of Larry Ellison, took control of Warner Bros for $111 billion and is merging it into Paramount, altering Hollywood's landscape.",
-      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-      "points": [
-        "David Ellison acquired Warner Bros for $111 billion.",
-        "Ellison is merging Warner Bros into Paramount, a company he also owns.",
-        "Ellison's speech emphasizes business jargon over creative vision, raising concerns about the future of artistic integrity in Hollywood."
-      ]
-    },
-    {
-      "summary": "Martin Freeman discusses his involvement in the London season of Only Murders in the Building.",
-      "significance": "The story highlights Martin Freeman's comedic role in Only Murders in London, showcasing his ability to turn height-related jokes into comedic gold.",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/02/martin-freeman-best-roles-only-murders-in-london-building-horgan-gatiss",
-      "points": [
-        "Freeman's wife Rachel encouraged him to join the London season of the show.",
-        "The series is known for featuring high-caliber guest appearances.",
-        "Freeman plays Hugh Gregory, a British version of the character Brazzos."
-      ]
-    },
-    {
-      "summary": "British actor Michael Caine, who died at 93, received tributes for his long career and achievements.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/tributes-flow-for-michael-caine-dead-at-93?traffic_source=rss",
-      "points": [
-        "Michael Caine's career lasted over 70 years.",
-        "He won two Oscars during his acting career.",
-        "Queen Elizabeth honoured him with a knighthood in 2000."
-      ]
-    },
-    {
-      "summary": "Nvidia CEO Jensen Huang accused of \"wilful blindness\" by a top Republican after marathon congressional questioning.",
-      "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
-      "points": [
-        "Top Republican accuses Huang of \"wilful blindness\" regarding national security.",
-        "Huang testified for nearly 12 hours before two congressional committees.",
-        "Huang denies giving sensitive information to his alleged romantic partner."
-      ]
-    },
-    {
-      "summary": "Football Queensland agrees to independent review to resolve clubs' revolt over fees and transparency.",
-      "significance": "Football Queensland's agreement to an independent review addresses clubs' complaints about transparency, fees, and control, potentially resolving a revolt by about 100 clubs.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/02/football-queensland-kids-soccer-gate-fee-review-grassroots-clubs",
-      "points": [
-        "About 110 clubs revolted, representing hundreds of thousands of players.",
-        "Clubs refused to sign affiliation agreements for the next season.",
-        "The governing body will commission an independent review as a resolution."
-      ]
-    },
-    {
-      "summary": "OpenMono is an open-source, free mono font with 90 styles, designed for various applications including coding and web use.",
-      "significance": "OpenMono provides a versatile, free, and customizable mono font for various digital and print uses, affecting designers, developers, and users needing consistent monospaced typography.",
-      "url": "https://openmono.com/",
-      "points": [
-        "OpenMono offers 90 styles across nine weights, five widths, and both upright and italic versions.",
-        "The font includes 55 code ligatures and 10,876 icons for terminal use, ensuring every character is one cell wide.",
-        "OpenMono is free for personal, open-source, and commercial use but cannot be sold on its own."
       ]
     }
   ]
