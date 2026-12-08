@@ -1,6 +1,99 @@
 {
-  "generated": "2026-12-08T15:42:14.642299Z",
+  "generated": "2026-12-08T17:42:27.701393Z",
   "summaries": [
+    {
+      "summary": "Germany's far-right AfD party won control of Saxony-Anhalt, marking the first time since WWII a far-right party leads a state government.",
+      "significance": "A far-right party's control over a German state government marks a historic shift, shocking the country and potentially influencing national and European policies.",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/08/germany-afd-nazi-past-far-right-party-europe",
+      "points": [
+        "Ulrich Siegmund of AfD elected as premier with 44 of 83 votes.",
+        "AfD gained nearly 44% in September's regional elections.",
+        "Event caused significant shock in Germany, especially in political circles."
+      ]
+    },
+    {
+      "summary": "Banksy created a new mural paying tribute to the late Michael Caine while also protesting surveillance.",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/08/banksy-michael-caine-tribute-review-street-art",
+      "points": [
+        "Mural consists of only two sprayed lines, unlike typical detailed Banksy works.",
+        "Artwork both honors Michael Caine and critiques surveillance states.",
+        "Banksy's new piece deviates from his usual recognizable themes and subjects."
+      ]
+    },
+    {
+      "summary": "Trump administration informs Congress it lacks tracking for deported individuals sent to third countries.",
+      "significance": "The story highlights lack of oversight in third-country deportations, potentially exposing migrants to abuse and persecution.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/trump-administration-congress-deportation-tracking",
+      "points": [
+        "Report highlights migrants facing beatings, confinement, and pressure to return to dangerous areas.",
+        "Senate Democrats' report indicates deportation program operates with minimal oversight.",
+        "Foreign governments' promises to protect deported individuals are not adequately monitored."
+      ]
+    },
+    {
+      "summary": "Conservative leader Kemi Badenoch defends her controversial consent joke and questions Andy Burnham's transparency regarding Manchester City meetings.",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+      "points": [
+        "Badenoch claims no apology needed for her Commons joke about consent",
+        "Accuses Burnham of having \"something to hide\" over undisclosed Manchester City meetings",
+        "Suggests Burnham had up to 14 meetings with Manchester City, contrary to his claims"
+      ]
+    },
+    {
+      "summary": "A 14-year-old boy was found guilty of murdering Lilly Jones, 14, by stabbing her in a woodland near her home in south Wales.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/08/boy-14-guilty-murdering-lilly-jones-blaina-south-wales",
+      "points": [
+        "The victim, Lilly Jones, went missing the day after her 14th birthday in June.",
+        "The body was discovered in woodland within walking distance of her home in Blaina.",
+        "The accused, a 14-year-old boy, denied the charges but was found guilty."
+      ]
+    },
+    {
+      "summary": "A Southport attack survivor, awarded a gallantry medal, questions the fairness of the recognition.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/08/southport-attack-survivors-honoured-king-singled-out",
+      "points": [
+        "Girl injured while protecting others in Southport attack awarded George Cross.",
+        "Survivor initially asked if \"every girl\" would receive a medal.",
+        "Only three children escaping the attack will receive awards from the king."
+      ]
+    },
+    {
+      "summary": "German migrant groups demand protection amid the election of a far-right premier in Saxony-Anhalt.",
+      "url": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt",
+      "points": [
+        "Ulrich Siegmund of AfD became Saxony-Anhalt's first far-right state premier since WWII.",
+        "AfD plans to segregate refugee education and redirect integration funds to 'remigration.'",
+        "Migrant organizations urge federal and state governments to enhance minority protections."
+      ]
+    },
+    {
+      "summary": "US Supreme Court to consider Arizona's voter purge law, potentially allowing states to remove suspected non-citizens before elections.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges",
+      "points": [
+        "Case involves Republican National Committee v Mi Familia Vota.",
+        "Arizona law requires citizenship proof for voter registration.",
+        "Law also mandates monthly review and removal of suspected non-citizens from voter rolls."
+      ]
+    },
+    {
+      "summary": "Nano Banana 3 offers precise image editing capabilities, allowing users to isolate and edit objects within images without affecting the rest of the scene.",
+      "significance": "Nano Banana 3 enhances image editing precision, allowing users to make detailed adjustments to specific objects within images without altering the rest of the scene.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "points": [
+        "Nano Banana 3 supports transparent backgrounds and can upscale images up to 8K.",
+        "The model is available today in tools like Adobe, Figma, and Google AI Studio.",
+        "It uses spatial understanding to isolate objects for precise editing with simple prompts."
+      ]
+    },
+    {
+      "summary": "Australia Post suffered a cybersecurity incident affecting data of 5 million customers and 335,000 staff.",
+      "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+      "points": [
+        "Data accessed included names, addresses, email addresses, and in some cases, salary information.",
+        "The hack did not involve banking or credit card details, tax file numbers, passports, or driver\u2019s licenses.",
+        "The federal opposition criticized the delay in informing the public about the breach, which took four days."
+      ]
+    },
     {
       "summary": "Lauren Laverne will step down as the host of Desert Island Discs after eight years.",
       "significance": "Lauren Laverne's departure from Desert Island Discs after eight years affects the show's continuity and impacts its listeners, following her significant contribution to the program's history.",
@@ -3654,99 +3747,6 @@
         "OpenMono offers 90 styles across nine weights, five widths, and both upright and italic versions.",
         "The font includes 55 code ligatures and 10,876 icons for terminal use, ensuring every character is one cell wide.",
         "OpenMono is free for personal, open-source, and commercial use but cannot be sold on its own."
-      ]
-    },
-    {
-      "summary": "Lanlan Yang admits to drunk driving that led to a crash in Sydney, injuring Kyle Sandilands' driver.",
-      "significance": "Yang's guilty plea for dangerous driving changes legal proceedings, leading to the withdrawal of remaining charges in the high-profile Sydney crash.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/02/lanlan-yang-high-profile-sydney-chinese-heiress-pleads-guilty-dangerous-driving-rolls-royce-crash-ntwnfb",
-      "points": [
-        "Yang crashed her $1.5m Rolls Royce into a Mercedes at 3:30am on July 26, 2025.",
-        "The crash occurred in Sydney\u2019s eastern suburbs, injuring George Plassaras.",
-        "Police withdrew remaining charges after Yang pleaded guilty to dangerous driving causing serious injury."
-      ]
-    },
-    {
-      "summary": "Australia faces its first summer heatwave with all mainland states expecting temperatures over 40C.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/02/heatwave-australia-temperatures-40c-100f-warning",
-      "points": [
-        "Temperatures in New South Wales and adjacent inland areas forecast to spike into the 40s.",
-        "Heatwave expected to peak on Thursday and Friday.",
-        "Paramedics advise people to stay indoors to avoid extreme heat."
-      ]
-    },
-    {
-      "summary": "Israeli airstrike devastates Nasser hospital in southern Gaza during a ceasefire.",
-      "url": "https://www.theguardian.com/news/audio/2026/dec/02/the-hospital-bombed-in-a-ceasefire-podcast",
-      "points": [
-        "Surgeon Goher Rahbour, volunteering from UK, was awake at hospital during attack on 12 November.",
-        "General director Ahmed al-Fara also discusses the devastating impact of the airstrike."
-      ]
-    },
-    {
-      "summary": "Warren Buffett, the billionaire investor, shared his business wisdom through annual letters to Berkshire Hathaway shareholders.",
-      "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-business-letters-advice",
-      "points": [
-        "Buffett transformed Berkshire from a $25m textile business to a $1.2tn conglomerate.",
-        "He advises against large purchases without demonstrated consistent earning power.",
-        "Buffett prefers simple businesses and management in place, avoiding complex technologies."
-      ]
-    },
-    {
-      "summary": "Author criticizes the overhyped reporting of obscure AI-discovered vulnerabilities, arguing it causes unnecessary alarm and fatigue among cybersecurity defenders.",
-      "significance": "The story highlights the need for restraint in reporting impractical vulnerabilities to prevent desensitization and fatigue among defenders, ensuring rapid response for truly critical bugs.",
-      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-      "points": [
-        "Author identifies log4shell, react2shell, and wp2shell as truly internet-breaking bugs due to their ease of exploitation and mass impact.",
-        "java4shell, discovered in September 22nd, is an example of a vulnerability that did not warrant mass panic due to its limited impact.",
-        "The author calls for responsible vulnerability marketing, emphasizing the need to prioritize bugs based on their mass exploitation risk and ease of exploitation."
-      ]
-    },
-    {
-      "summary": "Heretic is a tool maintained by a community for modifying language models without training, focusing on censorship removal and behavior steering.",
-      "url": "https://github.com/Vinay-Umrethe/heretic",
-      "points": [
-        "Heretic benchmarks system hardware to determine optimal batch size.",
-        "Models modified by Heretic can be benchmarked using standard metrics like MMLU and GSM8K.",
-        "Users can upload processed models to Hugging Face with optional reproducibility information."
-      ]
-    },
-    {
-      "summary": "Renowned British actor Michael Caine, known for films like \"Alfie\" and \"The Dark Knight,\" has died at 93.",
-      "significance": "The death of Michael Caine, a British cultural icon and acclaimed actor, affects fans and impacts the film industry he significantly contributed to.",
-      "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-alfie-get-carter-british-cinema-dies",
-      "points": [
-        "Caine died peacefully at home, surrounded by family.",
-        "His career spanned over 60 years, featuring in classics like \"Alfie\" and \"The Italian Job.\"",
-        "He was 93 years old at the time of his death."
-      ]
-    },
-    {
-      "summary": "Australian economic growth slowed to 0.3% in the September quarter due to higher interest rates and oil prices.",
-      "significance": "The story highlights Australians reducing spending due to higher interest rates and oil prices, leading to weaker-than-expected economic growth.",
-      "url": "https://www.theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending",
-      "points": [
-        "Real GDP growth of 0.3% in Q3 was weaker than economists' expectations.",
-        "Annual growth rate decreased from 2% in June to 1.9%.",
-        "Higher costs of importing equipment for datacentres impacted economic boost."
-      ]
-    },
-    {
-      "summary": "Major League Baseball faces a lockout as owners and players fail to reach an agreement on a salary cap.",
-      "url": "https://www.theguardian.com/sport/2026/dec/01/major-league-baseball-lockout",
-      "points": [
-        "Owners will lock out players at 11.59pm EST Tuesday, marking the 10th work stoppage in MLB history.",
-        "Negotiations ended 8.5 hours before the current collective bargaining agreement expired.",
-        "The lockout threatens the scheduled opening day on 24 March and possibly the entire 2027 season."
-      ]
-    },
-    {
-      "summary": "Report reveals 'homelessness tycoons' profiting from renting properties to councils for homeless accommodation.",
-      "url": "https://www.theguardian.com/society/2026/dec/02/homelessness-tycoons-making-millions-housing-crisis-england-report",
-      "points": [
-        "£768m spent by councils in 2025-26 on temporary accommodation through intermediary companies.",
-        "237 intermediary companies involved in the \"rent-to-rent\" market for housing the homeless.",
-        "Research highlights transformation of public funds into private wealth through this market."
       ]
     }
   ]
