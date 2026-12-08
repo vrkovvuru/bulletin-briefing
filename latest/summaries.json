@@ -1,6 +1,79 @@
 {
-  "generated": "2026-12-08T03:42:18.400516Z",
+  "generated": "2026-12-08T05:42:01.342608Z",
   "summaries": [
+    {
+      "summary": "Successful OnlyFans creators, like Siri Dahl, face relationship challenges due to the site's emphasis on fostering intimate connections with subscribers.",
+      "significance": "The story highlights that OnlyFans creators who succeed most are those offering relational intimacy rather than explicit content, impacting their personal relationships.",
+      "url": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
+      "points": [
+        "Siri Dahl, an OnlyFans creator, lives in the San Fernando Valley, a known porn industry hub.",
+        "Dahl and her fiancé Coco have shot scenes together in their affluent home.",
+        "The article raises questions about maintaining personal intimacy amidst professional sexual content creation."
+      ]
+    },
+    {
+      "summary": "Etiquette experts offer 43 rules to navigate Christmas social stresses, from office parties to gift-giving dilemmas.",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/08/christmas-etiquette-rules",
+      "points": [
+        "43 rules cover everything from mistletoe to regifting.",
+        "Experts aim to ease stress and tension during the holiday season.",
+        "Guidelines include how to politely decline holiday party accessories."
+      ]
+    },
+    {
+      "summary": "A new documentary reveals Desmond Tutu's aggressive stance against Reagan and Thatcher over apartheid sanctions.",
+      "url": "https://www.theguardian.com/film/2026/dec/08/reagan-fierce-furious-archbishop-desmond-tutu-apartheid-south-africa",
+      "points": [
+        "Tutu met Reagan in 1984, frustrated by his resistance to sanctions.",
+        "Tutu told reporters in 1986: \"The west as represented by President Reagan can go to hell.\"",
+        "The documentary by Sam Pollard shows Tutu's fierce resistance, contrasting his peaceful image."
+      ]
+    },
+    {
+      "summary": "Woolworths shut down online shopping services after experiencing a second cyber-attack within days.",
+      "significance": "Cyber-attack forces Woolworths to temporarily shut down online shopping services in Australia and New Zealand, affecting customers' ability to shop and earn rewards.",
+      "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+      "points": [
+        "Attack affects online shopping in Australia and New Zealand.",
+        "Woolworths promises to fix the issue as soon as possible."
+      ]
+    },
+    {
+      "summary": "Alan Jones, a former radio host, is on trial for allegedly indecently assaulting a young athlete he sponsored and introduced to figures like John Howard.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/alan-jones-introduced-young-athlete-he-allegedly-assaulted-to-high-profile-people-such-as-john-howard-court-hears-ntwnfb",
+      "points": [
+        "Jones faces 19 counts of indecent assault and two counts of sexual touching.",
+        "Prosecutor claims the athlete, known as complainant J, did not consent to any sexual contact.",
+        "Jones introduced the athlete to high-profile individuals including former PM John Howard."
+      ]
+    },
+    {
+      "summary": "Royal commission hears CFMEU targeted contractors for disruption campaigns when annoyed with them.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/big-build-royal-commission-cfmeu-victoria-worksite-disruptions-ntwnfb",
+      "points": [
+        "Former staffer Matthew Phelan testified the union aimed to \"cause havoc\" at worksites.",
+        "Inquiry examines if an industrial relations manager was fired to avoid future disruptions.",
+        "Incident involves potential indirect government direction in sacking the manager."
+      ]
+    },
+    {
+      "summary": "Reserve Bank of Australia maintains cash rate at 4.85%, offering temporary relief to mortgage holders.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+      "points": [
+        "Reserve Bank's decision comes at the final meeting of 2026.",
+        "Governor Michele Bullock predicts a difficult year for Australians in 2027.",
+        "Despite holding rates, Bullock notes inflation remains high and financial conditions must stay restrictive."
+      ]
+    },
+    {
+      "summary": "A researcher found a zero-day RCE vulnerability in Zoom's custom video codec after extensive analysis.",
+      "url": "https://mrbruh.com/zoom/",
+      "points": [
+        "The researcher spent about 60 to 70 hours over four days to identify the vulnerability.",
+        "The vulnerability involves a buffer overflow in the video decoder's handling of SPS and SEI frames.",
+        "Zoom's servers control the \"Scalable Video Coding\" feature required to trigger the vulnerability remotely."
+      ]
+    },
     {
       "summary": "Sky News guest Ryan Williams breached TV code with Islamophobic remarks on a September 2025 episode.",
       "significance": "Acma's ruling highlights consequences for media guests who make Islamophobic remarks, setting a precedent for future television content.",
@@ -3677,81 +3750,6 @@
         "Take-Two issued DMCA notices leading to the takedown of over 3,007 repositories on GitHub.",
         "The campaign targets projects like VIctory, despite these projects requiring users to supply their own files.",
         "GitHub reinstated youtube-dl and announced a $1 million fund to protect developers against unwarranted claims."
-      ]
-    },
-    {
-      "summary": "ATProto launches a public beta for its new \"Spaces\" feature, allowing users to share data within specific groups.",
-      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-      "points": [
-        "Spaces enable sharing data with specific groups, ranging from personal journals to large communities.",
-        "Over 1,300 Personal Data Store (PDS) hosts have enabled Spaces support within 24 hours of the release.",
-        "The feature supports interoperability across apps like Bluesky, Self Hosted Social, and others, enhancing the open social internet."
-      ]
-    },
-    {
-      "summary": "AT Protocol launches Spaces Public Beta, enabling private and selective data sharing within groups.",
-      "significance": "AT Protocol's Spaces Public Beta introduces private data sharing, expanding the capabilities of the open social internet beyond public mirroring.",
-      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
-      "points": [
-        "Spaces allows data sharing with specific groups rather than the entire public internet.",
-        "Data remains on Personal Data Servers (PDS), with bsky.social being the most popular.",
-        "Feature targets developers to build applications leveraging private data sharing capabilities."
-      ]
-    },
-    {
-      "summary": "Emergency services respond to a suspicious package report at RAF Molesworth in Cambridgeshire.",
-      "significance": "The report of a suspicious package at RAF Molesworth highlights ongoing security concerns at a base used by the US Air Force and NATO for critical operations.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3wg78j8qdwo?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Ministry of Defence confirms emergency services are responding to the incident.",
-        "US Air Force states an investigation has been initiated regarding the suspicious package.",
-        "RAF Molesworth is used by the US Air Force and NATO for intelligence and communications."
-      ]
-    },
-    {
-      "summary": "The Supreme Court is reviewing challenges to assault weapons bans nearly 14 years after the Sandy Hook shooting.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/14-years-after-sandy-hook-could-us-assault-weapons-bans-be-overturned?traffic_source=rss",
-      "points": [
-        "Supreme Court hearing new challenges to existing assault weapons bans.",
-        "Sandy Hook shooting occurred nearly 14 years ago.",
-        "Ruling could significantly impact gun laws nationwide."
-      ]
-    },
-    {
-      "summary": "Michael Caine, the charismatic British actor known for his distinctive voice and style, has died at 93.",
-      "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-sensationally-charismatic-actor-unmistakable-movie-brand",
-      "points": [
-        "Caine was a key figure in British cinema, often compared to Jean Gabin and Humphrey Bogart.",
-        "He began his career in repertory theatre and was known for roles like Alfie and in Zulu.",
-        "In his final roles, including Christopher Nolan's \"Tenet,\" Caine played establishment types, highlighting his career arc."
-      ]
-    },
-    {
-      "summary": "Young disabled people could lose significant monthly benefits under proposed changes, risking poverty and job prospects.",
-      "significance": "Young disabled individuals may face increased poverty and reduced employment opportunities if disability benefits are removed.",
-      "url": "https://www.theguardian.com/world/2026/dec/01/young-disabled-people-lose-hundreds-benefits-overhaul",
-      "points": [
-        "Charities warn the Milburn proposals could plunge young disabled individuals into poverty.",
-        "The review suggests scrapping £3.6bn in disability benefits for under-25s.",
-        "Savings are proposed to be reinvested in a jobs and skills program for youth."
-      ]
-    },
-    {
-      "summary": "Southern California faces severe storms causing flash flooding, school and business closures.",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
-      "points": [
-        "Los Angeles Unified Schools temporarily relocating four schools due to flooding risks.",
-        "Universal Studios Hollywood, Los Angeles Zoo, LACMA, and Six Flags Magic Mountain closed Tuesday.",
-        "Storms bring at least one inch of rain per hour, warning of significant flooding."
-      ]
-    },
-    {
-      "summary": "Drag performers dressed as Dolly Parton protested a proposed Ohio bill banning drag shows.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/01/ohio-drag-ban-dolly-parton",
-      "points": [
-        "Protesters wore bleach-blond wigs and colorful dresses to rally against the legislation.",
-        "The bill, house bill 249, targets gender presentation and is being pushed before January.",
-        "Democratic governor Amy Acton will take office in January, along with a new legislature."
       ]
     }
   ]
