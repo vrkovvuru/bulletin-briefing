@@ -2,13 +2,22 @@
   "date": "2026-12-07",
   "stories": [
     {
-      "title": "NASA reveals breathtaking first images from Roman Space Telescope",
-      "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
+      "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "NASA has released the first images from its Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting on Monday.",
+      "alsoReportedBy": ["BBC News", "Al Jazeera"]
+    },
+    {
+      "title": "Australian police arrest citizen accused of spying for China",
+      "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "NASA has released the first images from its Roman Space Telescope, showing the Milky Way&#039;s heart and distant galaxies.",
-      "alsoReportedBy": ["BBC News", "NPR"]
+      "summary": "Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China&#039;s state security.",
+      "alsoReportedBy": ["BBC News"]
     },
     {
       "title": "UK social media ban for under-16s to start on 26 May",
@@ -18,6 +27,24 @@
       "categoryLabel": "Top Stories",
       "summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
       "alsoReportedBy": ["BBC News", "The Guardian"]
+    },
+    {
+      "title": "India’s Modi mocked over staged ‘act of devotion’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indias-modi-mocked-over-staged-act-of?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Indian PM Modi’s latest temple visit has sparked online jokes, with netizens mocking the elaborate camera arrangements.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Reports of up to 100 killed in southern Somalia",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader",
+      "alsoReportedBy": []
     },
     {
       "title": "Girl awarded George Cross for heroism during Southport attack",
@@ -38,30 +65,12 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Iran&#039;s top diplomat calls for a deal that ensures &#039;real peace&#039; and warns the country is prepared to fight back hard.",
-      "alsoReportedBy": []
-    },
-    {
       "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
       "url": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
       "source": "NPR",
       "category": "top",
       "categoryLabel": "Top Stories",
       "summary": "That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came on Monday.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
-      "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Myanmar and Israel are not among the 133 signatories of a declaration on upholding the rules of war.",
       "alsoReportedBy": []
     },
     {
@@ -83,21 +92,21 @@
       "alsoReportedBy": []
     },
     {
-      "title": "How 23/5 stock trading could change the markets",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "NPR's Sacha Pfeiffer speaks with Bidisha Chakrabarty, chair of the department of finance at Iowa State University, about the new extended trading hours in U.S. stock exchanges.",
-      "alsoReportedBy": []
-    },
-    {
       "title": "Nvidia shares fall further as Huang's affair delays financial filing",
       "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
       "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Anti-Islam onslaught by bacon-wearing Sky News guest breached TV code, Acma finds",
+      "url": "https://www.theguardian.com/media/2026/dec/08/islam-rant-by-bacon-wearing-sky-news-guest-ryan-williams-breached-tv-code-acma-ntwnfb",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "September 2025 episode of Freya Fires Up included offensive statements about Muslims by guest and Scottish national, Ryan Williams An Islamophobic diatribe by a guest wearing bacon rashers on a Sky After Dark program has breached a television code of practice. The Australian Communications and Media Authority (Acma) said a September 2025 episode of Freya Fires Up included offensive statements about Islam after guest and Scottish national, Ryan Williams, used inflammatory language to link Islam to acts of violence against women and children. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -110,12 +119,12 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+      "title": "Texas district attorney to launch separate investigation into ICE agent’s shooting of man",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/separate-investigation-texas-ice-shooting",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Connecticut senator Richard Blumenthal said on Monday that records show Nvidia boosted its donation just weeks before the president agreed to let the company sell advanced AI chips to China Sign up for the Breaking News US email Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning point, with a forecast that the US population is set to decline for only the second time since census records began in 1970. Researchers at the Brookings Institution and the American Enterprise Institute attributed the decline largely to Donald Trump’s policies toward legal and illegal immigration. The Brookings study found a potential drop of 340,000 to 890,000 people this year , and a further 700,000 in 2027 and 2028. The current population of the US is around 342 million. Continue reading...",
+      "summary": "The Bexar county will work with San Antonio police to investigate whether the agent was justified in shooting José Marcos Izaguirre The district attorney for Bexar county in Texas said on Monday his office will launch a separate investigation to ⁠determine whether a US Immigration and Customs Enforcement (ICE) agent was justified in shooting and wounding a man in San Antonio on Friday. Authorities have ⁠identified the victim as ⁠José Marcos Izaguirre, ​a 48-year-old Honduran man, who was shot by an agent from ICE’s Enforcement and Removal Operations while being pursued on the city’s ⁠north side. He remained in fair condition as of Monday, local media reported. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -128,30 +137,30 @@
       "alsoReportedBy": ["BBC World"]
     },
     {
-      "title": "What we know about New York subway killing of chef Liang Jie Cai",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "White House uses $300m in settlement funds for Trump's DC projects",
-      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Blue Mountains crash: Boy dies and teenage girl critical as woman rescued after car plunges off cliff",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/child-dead-after-car-plunges-over-blue-mountains-cliff-west-of-sydney",
+      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "A 14-year-old boy managed to climb up the cliff to call for help at Hawkesbury Heights, while woman airlifted to hospital Get our breaking news email , free app or daily news podcast A nine-year-old boy has died while another three children were injured – one critically – and a woman had to be rescued from the wreckage after a car drove over a cliff in the Blue Mountains on Monday afternoon. New South Wales police said emergency services were called to the nearby lookout on Hawkesbury Road, Hawkesbury Heights, at 4pm after reports a hatchback had driven over a cliff and crashed about 50m down an embankment. Continue reading...",
+      "summary": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the latest front in the Iran war. Houthi official media said Saudi Arabia responded with a wave of attacks on Monday, killing two restaurant workers in a dawn air raid on a market in Yemen’s capital Sanaa, while attacks in Taiz, Dhaleh and Ibb provinces left another seven people dead. Saudi Arabia did not immediately comment. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Man charged with domestic violence murder of partner, 23, in Brisbane CBD to remain behind bars",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Queensland police allege Lim Pedro Molita, 22, fled scene before crashing car and injuring a second woman on Sunday morning Get our breaking news email , free app or daily news podcast A 22-year-old man charged with murdering his 23-year-old partner in Brisbane on Sunday will remain behind bars. Lim Pedro Molita allegedly attacked his partner on Margaret Street in the Brisbane CBD shortly before 6.40am on Sunday. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Dezi Freeman suspected of trying to create child abuse material before killing two police officers during raid, coroner hears",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/dezi-freeman-coronial-inquest-suspected-child-abuse-ntwnfb",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Victoria police suspected sovereign citizen sexually abused child when 10 officers sent to execute search warrant in Porepunkah in 2025 Get our breaking news email , free app or daily news podcast Police suspected Dezi Freeman sexually abused a child and was attempting to involve the alleged victim in the production of child abuse material when they raided his Porepunkah home, leading to the deaths of two officers. The Victorian coroner’s court heard on Tuesday that an inquest into the deaths of Det Leading Sen Const Neal Thompson and Sen Const Vadim de Waart-Hottart, who were killed by Freeman in Victoria’s north-east in August 2025, would not refer to the sovereign citizen by name. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -164,21 +173,12 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Burnham’s first-time buyers scheme ‘will mostly benefit those already able to get on ladder’",
-      "url": "https://www.theguardian.com/money/2026/dec/08/andy-burnham-first-time-buyers-scheme-your-first-home-resolution-foundation",
-      "source": "Guardian World",
+      "title": "White House uses $300m in settlement funds for Trump's DC projects",
+      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "£4.7bn Your first home plan will leave ownership out of reach for millions of private renters, says thinktank Most of those poised to benefit from Andy Burnham’s flagship scheme to help first-time buyers are already able to get on the property ladder, and it could encourage them to spend more on a “pricey” new-build, a leading thinktank has warned. The Resolution Foundation said on Tuesday that the way the government’s Your first home loan scheme for England had been designed meant that “home ownership will remain out of reach to millions of private renters with limited savings and without access to the bank of mum and dad”. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Government failing to protect homes in England from chronic flooding, green groups say",
-      "url": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "New climate-resilience plan criticised as one in four properties projected to be vulnerable to flooding or coastal erosion by 2050 The government is failing to protect households from chronic flooding, green groups have said, as a long-term plan to increase England’s climate resilience was published on Tuesday. More than 6m properties in England are at risk from flooding and coastal erosion. This is projected to rise to 8m by 2050 – or one in four properties – as the climate crisis worsens and extreme weather becomes more frequent. Continue reading...",
+      "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
       "alsoReportedBy": []
     },
     {
@@ -218,8 +218,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -227,8 +227,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Economics be damned",
-      "url": "https://blog.happyfellow.dev/economics-be-damned/",
+      "title": "Document Everything",
+      "url": "https://gracefulliberty.com/articles/document-everything/",
       "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -263,8 +263,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "url": "https://cohere.com/blog/transcribe-2",
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "url": "https://zhoujingyu.com/nedo/",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",

@@ -1,6 +1,71 @@
 {
-  "generated": "2026-12-08T01:41:04.261656Z",
+  "generated": "2026-12-08T03:42:18.400516Z",
   "summaries": [
+    {
+      "summary": "Sky News guest Ryan Williams breached TV code with Islamophobic remarks on a September 2025 episode.",
+      "significance": "Acma's ruling highlights consequences for media guests who make Islamophobic remarks, setting a precedent for future television content.",
+      "url": "https://www.theguardian.com/media/2026/dec/08/islam-rant-by-bacon-wearing-sky-news-guest-ryan-williams-breached-tv-code-acma-ntwnfb",
+      "points": [
+        "Acma found the episode violated television code of practice.",
+        "Williams wore bacon rashers while making inflammatory statements.",
+        "Guest linked Islam to violence against women and children."
+      ]
+    },
+    {
+      "summary": "Texas district attorney to investigate if ICE agent was justified in shooting José Marcos Izaguirre in San Antonio.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/separate-investigation-texas-ice-shooting",
+      "points": [
+        "Bexar county district attorney will work with San Antonio police on the investigation.",
+        "Victim identified as 48-year-old Honduran man, José Marcos Izaguirre.",
+        "Shooting occurred on the city\u2019s north side while the victim was being pursued by ICE."
+      ]
+    },
+    {
+      "summary": "A 22-year-old man charged with murdering his partner in Brisbane will remain in custody.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
+      "points": [
+        "Lim Pedro Molita, 22, charged with the murder of his 23-year-old partner.",
+        "Incident occurred on Margaret Street in Brisbane CBD before 6:40 am on Sunday.",
+        "Molita allegedly fled the scene and later crashed his car, injuring another woman."
+      ]
+    },
+    {
+      "summary": "Police suspected Dezi Freeman of sexually abusing a child and creating child abuse material, leading to a raid where he killed two officers.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/dezi-freeman-coronial-inquest-suspected-child-abuse-ntwnfb",
+      "points": [
+        "Inquest held in Victorian coroner\u2019s court on Tuesday.",
+        "Freeman killed Det Leading Sen Const Neal Thompson and Sen Const Vadim de Waart-Hottart.",
+        "Raid occurred in Porepunkah, Victoria\u2019s north-east, in August 2025."
+      ]
+    },
+    {
+      "summary": "Allstate CEO Tom Wilson stated that the recent widespread tech outage was intentional and necessary, though details were not provided.",
+      "significance": "The story matters because it reveals Allstate's intentional shutdown of its systems for operational resilience, affecting service delivery and transparency with customers and agents.",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "points": [
+        "The outage disrupted operations for over a week and was part of Allstate\u2019s operational resilience plans.",
+        "Agency owners received an average of $2,000 in financial assistance from Allstate.",
+        "Allstate did not disclose the incident in a Form 8-K filing with the SEC, despite public companies being required to do so for material cybersecurity incidents."
+      ]
+    },
+    {
+      "summary": "The article discusses the importance of comprehensive and cohesive documentation in software systems, using OpenBSD as an example of good practice.",
+      "url": "https://gracefulliberty.com/articles/document-everything/",
+      "points": [
+        "OpenBSD's documentation is cohesive and thorough, covering commands, standard-library functions, and configuration files.",
+        "Linux documentation is often scattered across various formats and locations, making it difficult to access and maintain.",
+        "The article advocates for prioritizing documentation to ensure systems remain understandable and maintainable over time."
+      ]
+    },
+    {
+      "summary": "Neural Deformable Optimizer (NeDO) is a learned iterative solver for cloth simulation that achieves robust and penetration-free results across various scenarios.",
+      "url": "https://zhoujingyu.com/nedo/",
+      "points": [
+        "NeDO is trained unsupervised on single-layer garments and generalizes to multi-layer outfits and robotic manipulation tasks.",
+        "It runs faster than real-time on a two-layer outfit with 45K triangles on a single commodity GPU.",
+        "NeDO has only around 110K parameters and converges in less than 2 hours on a single commodity GPU."
+      ]
+    },
     {
       "summary": "Thinktank warns Burnham\u2019s £4.7bn first-time buyers scheme mostly benefits those already likely to buy homes.",
       "significance": "The story highlights that Burnham\u2019s scheme may not effectively assist those most in need of housing support, potentially widening the ownership gap.",
@@ -3687,70 +3752,6 @@
         "Protesters wore bleach-blond wigs and colorful dresses to rally against the legislation.",
         "The bill, house bill 249, targets gender presentation and is being pushed before January.",
         "Democratic governor Amy Acton will take office in January, along with a new legislature."
-      ]
-    },
-    {
-      "summary": "Protesters blockaded Hakeem Jeffries' office to oppose a bill they claim will worsen the climate crisis by easing environmental protections.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/01/hakeem-jeffries-baaja-climate-protest",
-      "points": [
-        "Protesters held signs reading \u201cStop Baaja\u201d and \u201cNo New Data Centers\u201d.",
-        "The targeted bill is the Bipartisan American Affordability and Jobs Act (Baaja).",
-        "Protesters aim to prevent easier approval of new data centers and oil and gas pipelines."
-      ]
-    },
-    {
-      "summary": "Claude and GPT models show significant cost differences due to their prompt cache expiration times, impacting coding bills differently over short breaks.",
-      "significance": "The story highlights the significant cost differences between Claude and GPT models due to varying prompt cache durations, affecting developers' expenses based on break lengths.",
-      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-      "points": [
-        "Claude loses 23.1% of its bill to rebuilding prompt caches on breaks, while GPT loses 9.3%.",
-        "On breaks between 5 and 30 minutes, Claude loses 15.2% of the bill, compared to GPT's 0.8% loss.",
-        "A single 8-minute break can turn a $0.04 cache read into a $1.05 cache write on Claude Opus 5.5."
-      ]
-    },
-    {
-      "summary": "Ty 1.0, a fast Python type checker and language server, is now recommended for production use, showcasing significant performance improvements and adoption growth.",
-      "url": "https://astral.sh/blog/ty-1.0",
-      "points": [
-        "Ty was 1.46x faster than Pyrefly and 3.56x faster than Zuban in benchmarks.",
-        "Ty\u2019s PyPI downloads grew 29x from October 2025 to October 2026.",
-        "In a November audit, 11.6% of the top 25,000 downloaded PyPI packages used ty."
-      ]
-    },
-    {
-      "summary": "Amazon introduces Ergo, a fast, cost-effective, open-weights model for software engineering and agentic workflows.",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "points": [
-        "Ergo ranks first among U.S. open-weights models on seven coding benchmarks.",
-        "Ergo outperforms previous proprietary models like GPT-5.5 and Opus 4.8 on real-world tasks.",
-        "On AI SWE, Ergo averages 14.3 minutes and $1.41 per task, 50% faster and 10% cheaper than Kimi K3.1 Pro."
-      ]
-    },
-    {
-      "summary": "Sir Michael Caine, a British cinema icon, died at 93, leaving behind a legacy of over 100 films and multiple Oscar nominations.",
-      "url": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Born on 14 March 1933 in Rotherhithe, south London, Caine had a career spanning nearly 70 years.",
-        "Shared record with Jack Nicholson for Oscar nominations in every decade from the 1960s to the 2000s.",
-        "Known for roles in films like \"Zulu,\" \"Alfie,\" and \"Hannah and Her Sisters,\" winning an Oscar for the latter in 1986."
-      ]
-    },
-    {
-      "summary": "on Tehran market impacts as Iran\u2019s currency hits a record low against the US dollar.",
-      "significance": "The story highlights the severe economic crisis in Iran, impacting citizens' ability to afford essentials due to record-low currency value.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/al-jazeera-visits-tehran-market-as-currency-hits-record-low?traffic_source=rss",
-      "points": [
-        "Iran\u2019s currency hit a record low of 3 million against the US dollar.",
-        "Soaring inflation, sanctions, and US naval blockade exacerbate economic crisis."
-      ]
-    },
-    {
-      "summary": "French female protesters report abnormal gynecological symptoms, including miscarriages, after teargas exposure.",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/01/evidence-teargas-women-health-protests-france",
-      "points": [
-        "94% of over 9,200 women reported abnormal gynecological symptoms post-teargas exposure.",
-        "15 out of 47 pregnant respondents exposed to teargas experienced miscarriages.",
-        "Activists argue against dismissing symptoms as merely stress-induced, suggesting potential biological impacts."
       ]
     }
   ]
