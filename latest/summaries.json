@@ -1,6 +1,62 @@
 {
-  "generated": "2026-12-08T19:43:11.321534Z",
+  "generated": "2026-12-08T21:41:44.012962Z",
   "summaries": [
+    {
+      "summary": "Steven Cheung, White House communications director and Trump ally, is stepping down to focus on private sector and outside projects.",
+      "significance": "Cheung's departure affects Trump's inner circle, potentially altering communication strategies within the White House.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration",
+      "points": [
+        "Cheung has been in Trump's orbit since the 2016 presidential run.",
+        "He also served as communications director for Trump\u2019s 2024 campaign.",
+        "Cheung was a White House staffer during Trump\u2019s presidency."
+      ]
+    },
+    {
+      "summary": "MPs vote to start restoring the Palace of Westminster after years of safety issues.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/08/fires-leaks-power-cuts-mice-westminster-awaits-revamp",
+      "points": [
+        "MPs voted 324 to 112 to begin the restoration.",
+        "In 1828, architect John Soane warned of fire risks and poor conditions.",
+        "A major fire in 1834 destroyed much of the medieval complex."
+      ]
+    },
+    {
+      "summary": "Parliamentary inquiry finds joint enterprise law in England and Wales leads to unfair prosecutions and lengthy sentences for minor involvement.",
+      "url": "https://www.theguardian.com/law/2026/dec/08/joint-enterprise-law-catalyst-for-injustice",
+      "points": [
+        "Law allows accessories to be tried as principal offenders in crimes like murder.",
+        "Commission states the law amplifies racist and other prejudices during prosecutions.",
+        "Individuals face long sentences for no or minor involvement in serious crimes."
+      ]
+    },
+    {
+      "summary": "Official review led by Louise Casey criticizes PM's plan for care overhaul in England as insufficient to fix the system.",
+      "url": "https://www.theguardian.com/society/2026/dec/08/pms-plan-for-care-overhaul-in-england-will-not-fix-system-official-review-to-say",
+      "points": [
+        "Review states current care system fails, forcing many to use life savings for care.",
+        "Andy Burnham\u2019s plan for free personal care deemed not radical enough.",
+        "Louise Casey-led review to be published next week, prioritizing families."
+      ]
+    },
+    {
+      "summary": "Louise Casey's report on adult social care in England calls for urgent reform, prioritizing users' needs over funding decisions.",
+      "url": "https://www.theguardian.com/society/2026/dec/08/louise-casey-report-adult-social-care-england-families-first",
+      "points": [
+        "Report criticizes current system as dysfunctional, chaotic, and unjust.",
+        "Casey began her review nine months ago, highlighting the system's mess.",
+        "PM\u2019s plan for care overhaul is deemed insufficient by the official review."
+      ]
+    },
+    {
+      "summary": "Vega, a new foundation model for physical AI, offers precise vision-based positioning and 3D reconstruction across various environments and data sources.",
+      "significance": "Vega introduces a foundation model for physical AI, enabling precise real-world positioning and reconstruction faster than previous methods, impacting robotics, inspections, and autonomous systems.",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "points": [
+        "Vega reconstructs sites at metric scale and localizes machines faster than previous methods, using a single GPU to map a large underwater site in 2 minutes 47 seconds.",
+        "The model can reconstruct a city with street-level detail more than 500 times faster than before, completing a 15-billion-Gaussian splat of San Francisco in a weekend.",
+        "Vega supports various spatial data inputs, from phone video to LiDAR and satellite imagery, creating precise 3D reconstructions up to 15 times faster than previous pipelines."
+      ]
+    },
     {
       "summary": "Syrians mark two years since the fall of the Assad regime with celebrations amid ongoing economic and security challenges.",
       "significance": "This story marks a significant shift in Syria's political landscape, celebrating the ouster of the Assad regime and the challenges of rebuilding post-conflict.",
@@ -3691,61 +3747,6 @@
         "George had his toe removed in 1999 due to a painful genetic deformity.",
         "The 80-year-old darts player is selling the toe to support Macmillan Cancer Support.",
         "The toe has been preserved in vodka and kept behind his home bar."
-      ]
-    },
-    {
-      "summary": "Lav Diaz's film explores Ferdinand Magellan's brutal and visionary expeditions through Gael García Bernal's portrayal.",
-      "url": "https://www.theguardian.com/film/2026/dec/02/magellan-review-gael-garcia-bernal-is-the-brutal-explorer-in-brilliant-and-austerely-beautiful-chronicle-of-cruelty",
-      "points": [
-        "Gael García Bernal stars as Ferdinand Magellan, the explorer who discovered the Strait of Magellan.",
-        "The film uses fixed camera positions to create a series of theatrical and disturbingly beautiful tableaux.",
-        "Diaz's work highlights the cruelty and visionary idealism behind Magellan's world-changing voyages."
-      ]
-    },
-    {
-      "summary": "Lawmaker accuses Nvidia CEO Jensen Huang of wilful blindness over chips diverted to China.",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
-      "points": [
-        "House members claim Huang failed to answer key questions about chip diversion.",
-        "Epstein Files Transparency Act II advanced in House, aims to release more Epstein records.",
-        "Bill co-sponsors, Rep. Thomas Massie and Rep. Ro Khanna, to hold press conference at US Capitol."
-      ]
-    },
-    {
-      "summary": "Rubio supports Poland's stance on shooting down Russian missiles over Ukraine, highlighting the growing risk of the conflict spreading.",
-      "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
-      "points": [
-        "Rubio acknowledges any country under attack has the right to defend itself.",
-        "Poland wants to shoot down Russian missiles flying towards NATO airspace over Ukraine.",
-        "The risk of the Ukraine war spreading to other countries has grown alarmingly."
-      ]
-    },
-    {
-      "summary": "Electricity disconnections in Australia have surged by 65%, costing the country over $200m annually due to rising power bills and cost-of-living pressures.",
-      "significance": "The surge in electricity disconnections highlights the significant financial strain on Australian households due to rising living costs, costing the country over $200m annually.",
-      "url": "https://www.theguardian.com/environment/2026/dec/03/electricity-disconnections-surge-australia-cost-of-living",
-      "points": [
-        "Governments, financial counsellors, and charities spent $114m supporting affected households.",
-        "Households incurred approximately $80m in costs due to disconnections.",
-        "Energy companies bore the lowest share of costs at $13m despite controlling disconnection decisions."
-      ]
-    },
-    {
-      "summary": "UK announces sanctions against Russia\u2019s Rassvet satellite system, aiming to disrupt military communications and drone operations.",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
-      "points": [
-        "UK becomes first NATO country to sanction Russia\u2019s Rassvet satellite system.",
-        "Sanctions target five companies developing Rassvet, aimed at enhancing Russian military communications.",
-        "Rassvet could improve Russia\u2019s drone operations by making them harder to jam and enhancing real-time intelligence sharing."
-      ]
-    },
-    {
-      "summary": "The UK's universal credit online platform is operational again after a six-day AI-enabled hack, but other services remain offline.",
-      "url": "https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack",
-      "points": [
-        "Universal credit platform restored six days post-hack.",
-        "AI-enabled cyber-attack affected millions of vulnerable users.",
-        "Pensions and personal independence payments services still offline."
       ]
     }
   ]
