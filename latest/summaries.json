@@ -1,6 +1,64 @@
 {
-  "generated": "2026-12-08T21:41:44.012962Z",
+  "generated": "2026-12-08T23:41:57.304320Z",
   "summaries": [
+    {
+      "summary": "Far-right AfD's Ulrich Siegmund elected as premier in Saxony-Anhalt, marking first since WWII.",
+      "significance": "The election of a far-right leader marks a significant political shift in Germany, challenging post-WWII efforts to prevent far-right influence.",
+      "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+      "points": [
+        "Friedrich Merz calls it a \"profound turning point\" for Germany.",
+        "Election represents political earthquake in post-WWII Germany.",
+        "Merz had previously promised to reduce AfD's support level."
+      ]
+    },
+    {
+      "summary": "Anthropic prohibits using its chatbot Claude for encryption cracking research amid growing global security concerns.",
+      "significance": "Anthropic's ban follows growing governmental and industry concerns over AI's potential to compromise critical encryption systems.",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+      "points": [
+        "Anthropic updated Claude\u2019s usage policy on Tuesday to ban encryption cracking research.",
+        "US NSA reportedly considering restrictions on AI-assisted cryptography research.",
+        "Global governments and tech industry worried AI could compromise critical encryption systems."
+      ]
+    },
+    {
+      "summary": "Woolworths experiences a second cyber-attack this month, leading to website downtime and refunds for online orders.",
+      "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
+      "points": [
+        "Woolworths' website and apps are offline following the cyber-attack.",
+        "Customers are being refunded for online orders due to the breach.",
+        "All stores remain open, and in-person shopping is unaffected."
+      ]
+    },
+    {
+      "summary": "The OCaml compiler is written in OCaml, creating a chicken-and-egg problem solved by a bootstrap compiler.",
+      "significance": "The story matters as it details the verification process of the OCaml bootstrap compiler, increasing confidence in the safety and integrity of its compilation process.",
+      "url": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
+      "points": [
+        "OCaml's bootstrap process has been in use for over 30 years.",
+        "The bootstrap compiler only needs to understand a subset of the language.",
+        "A compromised binary compiler can insert backdoors undetectable by source code inspection."
+      ]
+    },
+    {
+      "summary": "Restrictions on using large language models for cryptography research are causing concern among academics and researchers.",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "points": [
+        "US government called for transition to post-quantum cryptography due to AI-assisted discoveries.",
+        "Anthropic announced new restrictions on using their LLMs for cryptography research.",
+        "Restrictions could impede academic and public cryptographic research, potentially giving NSA control over the field."
+      ]
+    },
+    {
+      "summary": "Developer Robert Wittams shrunk a speech-to-text model to run in browsers, achieving real-time transcription on mobile devices.",
+      "significance": "Earshot enables real-time speech-to-text transcription directly on devices, making it accessible via browsers and mobile devices.",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "points": [
+        "Robert Wittams reduced the model size from 933MB to ~290MB.",
+        "The model now runs real-time transcription in Mobile Safari on iPhone.",
+        "Wittams used Opus 5.5 to port the model to ONNX and quantize it to 4 bits."
+      ]
+    },
     {
       "summary": "Steven Cheung, White House communications director and Trump ally, is stepping down to focus on private sector and outside projects.",
       "significance": "Cheung's departure affects Trump's inner circle, potentially altering communication strategies within the White House.",
@@ -3690,63 +3748,6 @@
         "50 million people, or one in every 160 globally, suffer from modern slavery.",
         "Practices include forced labour, debt bondage, forced marriage, and cyber-scam coercion.",
         "In Cambodia and Myanmar, cyber-scam compounds trap hundreds of thousands under threat of violence."
-      ]
-    },
-    {
-      "summary": "An infant in Wisconsin died from congenital measles, the state\u2019s fourth measles-related death this year.",
-      "significance": "The story highlights the resurgence of measles in Wisconsin, leading to the first reported congenital measles fatality in decades, affecting infant health significantly.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/measles-death-wisconsin-baby",
-      "points": [
-        "Wisconsin is experiencing its largest measles outbreak in over 35 years.",
-        "This is the state\u2019s first reported congenital measles fatality in decades.",
-        "The deceased infant was a resident of Grant county."
-      ]
-    },
-    {
-      "summary": "A second person in Oregon tests positive for H5N1 bird flu, part of a growing outbreak in the region.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/bird-flu-h5n1-oregon-washington",
-      "points": [
-        "Second case involves a dairy worker exposed to sick cows.",
-        "It is the fifth case in Oregon and Washington's current outbreak.",
-        "Despite funding cuts, Oregon officials prioritize prevention, visiting farms directly."
-      ]
-    },
-    {
-      "summary": "GameMaker adopts Godot's AI policy to maintain human oversight in development while allowing AI for repetitive tasks.",
-      "significance": "GameMaker adopts Godot's AI policy to maintain human oversight in development, ensuring consistency and quality in game creation.",
-      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "points": [
-        "GameMaker will not remove editors or replace them with chatbots.",
-        "Contributions over 15 lines of code will be individually assessed for stability and maintainability.",
-        "Developers must personally review and understand their AI-generated contributions."
-      ]
-    },
-    {
-      "summary": "Continuwuity v26.11.0 release introduces significant updates including new features, bug fixes, and performance improvements for the Matrix chat server.",
-      "url": "https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0",
-      "points": [
-        "Unauthenticated media fully removed, enhancing security.",
-        "Added support for QR code login, improving user experience.",
-        "Enhanced database performance and added support for custom DNS servers."
-      ]
-    },
-    {
-      "summary": "A computer science graduate outlines personal objections to Large Language Models (LLMs), focusing on ethical, environmental, and social impacts.",
-      "url": "https://eugenrochko.com/robots",
-      "points": [
-        "LLMs are trained on stolen creative works, leading to less open sharing and more paywalls.",
-        "LLMs consume excessive energy, contributing to climate change, and produce unreliable results.",
-        "LLMs shift economic and political power to a few billionaires, causing skill atrophy among users."
-      ]
-    },
-    {
-      "summary": "Darts legend Bobby George is auctioning his amputated toe preserved in vodka for charity.",
-      "significance": "Darts legend Bobby George's auction of his amputated toe preserved in vodka raises funds for Macmillan Cancer Support.",
-      "url": "https://www.theguardian.com/sport/2026/dec/02/darts-legend-bobby-george-auctions-amputated-toe-preserved-in-vodka-for-charity",
-      "points": [
-        "George had his toe removed in 1999 due to a painful genetic deformity.",
-        "The 80-year-old darts player is selling the toe to support Macmillan Cancer Support.",
-        "The toe has been preserved in vodka and kept behind his home bar."
       ]
     }
   ]
