@@ -1,6 +1,70 @@
 {
-  "generated": "2026-12-08T13:42:34.635981Z",
+  "generated": "2026-12-08T15:42:14.642299Z",
   "summaries": [
+    {
+      "summary": "Lauren Laverne will step down as the host of Desert Island Discs after eight years.",
+      "significance": "Lauren Laverne's departure from Desert Island Discs after eight years affects the show's continuity and impacts its listeners, following her significant contribution to the program's history.",
+      "url": "https://www.bbc.co.uk/news/articles/cq0742k85kz9o?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Her final episode will air on December 20 with actress Sigourney Weaver.",
+        "Laverne, 48, has faced personal challenges including caring for her parents and two cancer diagnoses."
+      ]
+    },
+    {
+      "summary": "Award-winning boxing writer Donald McRae answers questions about the highly anticipated Fury v Joshua fight.",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/07/fury-v-joshua-put-your-questions-to-award-winning-boxing-writer-donald-mcrae",
+      "points": [
+        "McRae addresses concerns over hyperbole in boxing journalism and its causes.",
+        "Discussion on whether boxing has adapted to the 24-hour news cycle and social media.",
+        "The fight between Fury and Joshua, after years of delays, is finally happening."
+      ]
+    },
+    {
+      "summary": "Supreme Court considers allowing states to remove suspected non-citizens from voter rolls.",
+      "significance": "Case could enable states to remove suspected non-citizens from voter rolls, impacting electoral processes and voter eligibility standards.",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
+      "points": [
+        "Federal law bans purges of \"ineligible voters\" within 90 days of an election.",
+        "RNC argues non-citizens are always ineligible, exempting them from the ban.",
+        "Debate centers on interpretation of who qualifies as an \"ineligible voter."
+      ]
+    },
+    {
+      "summary": "New York Times sues Elon Musk\u2019s AI company, SpaceXSI, for copyright infringement over Grok chatbot.",
+      "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+      "points": [
+        "Lawsuit filed in San Francisco\u2019s federal court on Monday.",
+        "Claims Grok chatbot 'recites Times content verbatim'.",
+        "Seeks billions of dollars in damages for copyright infringement and web traffic diversion."
+      ]
+    },
+    {
+      "summary": "Retirees face difficulties as their superannuation fails to keep up with rising rents.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/09/renting-superannuation-super-rent-hikes-retirement-housing",
+      "points": [
+        "Retired renters require nearly four times the superannuation compared to homeowners.",
+        "Sharon Dyson, a single mum and former casual teacher, depleted her super for rent and family aid.",
+        "Problem may escalate due to declining home ownership rates among retirees."
+      ]
+    },
+    {
+      "summary": "Donald Knuth, renowned computer scientist, discusses his work on TAOCP and his interactions with AI systems.",
+      "significance": "The growing number of bug reports for Knuth's books highlights the shifting landscape of computer science, affecting his ability to continue his work.",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "points": [
+        "Knuth has been working on TAOCP since 1962, with volumes five, six, and seven still unfinished.",
+        "In 2025, Knuth received a surge in bug reports for his books, with some emails containing over 200 errors."
+      ]
+    },
+    {
+      "summary": "R2 storage pricing increases to $0.0185 per GB-month starting January 1, 2027, with existing users transitioning by March 15, 2027.",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+      "points": [
+        "New subscriptions on or after January 1, 2027, pay $0.0185 per GB-month.",
+        "Existing users pay $0.015 per GB-month until March 15, 2027, then $0.0185.",
+        "High-bandwidth options available in increments of 100 Gbps for dedicated network links."
+      ]
+    },
     {
       "summary": "Fishing in Cape Verde faces threats from industrial fleets, climate change, and shark population growth, endangering a traditional livelihood.",
       "significance": "Industrial fleets, climate change, and shark population growth threaten Cape Verde's traditional fishing communities, jeopardizing a centuries-old way of life.",
@@ -3683,72 +3747,6 @@
         "£768m spent by councils in 2025-26 on temporary accommodation through intermediary companies.",
         "237 intermediary companies involved in the \"rent-to-rent\" market for housing the homeless.",
         "Research highlights transformation of public funds into private wealth through this market."
-      ]
-    },
-    {
-      "summary": "Gamers helped researchers identify bacteria linked to inflammatory bowel disease through a mini-game in Borderlands 3.",
-      "significance": "The story identifies new bacterial links to inflammatory bowel disease through citizen science, highlighting the potential of video games in biomedical research.",
-      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-      "points": [
-        "Researchers identified Alistipes and Pseudoruminococcus bacteria as linked to inflammatory bowel disease.",
-        "Over 20,000 Borderlands 3 players contributed to the study by playing a science-based minigame.",
-        "The study highlights the potential of video games as a tool for citizen science in biomedical research."
-      ]
-    },
-    {
-      "summary": "Biologist Michael Levin proposes the \"Platonic space hypothesis\" to explain emergent behavior in biological and artificial systems.",
-      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-      "points": [
-        "Levin suggests behaviors and forms emerge from a nonphysical \"Platonic space.\"",
-        "His hypothesis has garnered both enthusiasm and skepticism from the scientific community.",
-        "Levin's experiments include creating \"anthrobots\" and altering the anatomy of planaria and salamanders."
-      ]
-    },
-    {
-      "summary": "Amazon released Ergo 1.1T-A55B, a new open-weights model leading in US benchmarks, surpassing Thinky.",
-      "significance": "Amazon's new model, Ergo 1.1T-A55B, challenges existing AI leaders in reasoning and efficiency, potentially shifting the landscape of open-weight models in the US.",
-      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
-      "points": [
-        "Ergo 1.1T-A55B uses 55B parameters per token and supports up to 1M tokens of context.",
-        "The model ranks just behind GPT-6.1 Terra in medium reasoning on the overall index.",
-        "AWS offers Ergo at $1 per million input tokens and $3 per million output tokens, with over 400 output tokens per second on Trainium3."
-      ]
-    },
-    {
-      "summary": "Datasette, an open-source project, introduces a new feature for importing large CSV files in its advent calendar series.",
-      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
-      "points": [
-        "Datasette 1.0a46 allows importing CSV or TSV files of any size via a browser upload tool.",
-        "The feature was demonstrated by importing 26,000 rows of iNaturalist observation data.",
-        "New UI features include faceting for data analysis and column selection/reordering."
-      ]
-    },
-    {
-      "summary": "Datasette 1.0a46 introduces large CSV imports and updates row pages to list incoming foreign key rows.",
-      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
-      "points": [
-        "New feature allows large CSV imports, showcased in an advent calendar video series.",
-        "Row pages now display incoming many-to-one foreign key rows, similar to the many-to-many feature.",
-        "Example of updated row page format on the legislators database page for Alexandria Ocasio-Cortez."
-      ]
-    },
-    {
-      "summary": "Attorneys for Tyrie Howse's family released a FaceTime audio of the aftermath, challenging police's account of the shooting.",
-      "significance": "The release of the audio call challenges police officials' account of Tyrie Howse's shooting, potentially influencing the investigation and public perception of the incident.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/01/georgia-teen-killed-police-audio",
-      "points": [
-        "Released audio captures officers' conversation right after shooting Tyrie Howse, a 16-year-old.",
-        "Police claim Howse was shot after he ran with a gun passed to him from a 17-year-old.",
-        "Incident occurred on 3 November at a Krispy Kreme donut shop parking lot."
-      ]
-    },
-    {
-      "summary": "A powerful storm in southern California led to flash floods, rescues, and one person missing.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
-      "points": [
-        "Over 9 inches of rain fell in Thousand Oaks, submerging cars.",
-        "A 72-year-old man is missing in Lake Sherwood after debris flow.",
-        "Firefighters shifted from search-and-rescue to recovery efforts."
       ]
     }
   ]
