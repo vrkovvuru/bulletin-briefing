@@ -1,6 +1,35 @@
 {
-  "generated": "2026-12-07T23:42:08.196233Z",
+  "generated": "2026-12-08T01:41:04.261656Z",
   "summaries": [
+    {
+      "summary": "Thinktank warns Burnham\u2019s £4.7bn first-time buyers scheme mostly benefits those already likely to buy homes.",
+      "significance": "The story highlights that Burnham\u2019s scheme may not effectively assist those most in need of housing support, potentially widening the ownership gap.",
+      "url": "https://www.theguardian.com/money/2026/dec/08/andy-burnham-first-time-buyers-scheme-your-first-home-resolution-foundation",
+      "points": [
+        "Resolution Foundation states scheme could encourage spending more on pricey new-builds.",
+        "Home ownership remains out of reach for millions of private renters with limited savings.",
+        "Scheme lacks support for those without access to family financial assistance."
+      ]
+    },
+    {
+      "summary": "Green groups criticize the government's new climate-resilience plan, stating it fails to protect homes from chronic flooding in England.",
+      "url": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
+      "points": [
+        "More than 6m properties currently at risk from flooding and coastal erosion in England.",
+        "Projected 8m properties, or one in four, will be at risk by 2050 due to worsening climate crisis.",
+        "New climate-resilience plan was published on Tuesday to address increasing climate resilience."
+      ]
+    },
+    {
+      "summary": "The article discusses new features in the LLM CLI tool, including reasoning support and integration with OpenAI endpoints, showcased in a Datasette Advent Day video.",
+      "significance": "The story matters because it showcases new features in LLM CLI tool, including reasoning support and OpenAI endpoint integration, enhancing Datasette ecosystem capabilities.",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "points": [
+        "LLM 0.32 introduced reasoning support, displaying reasoning tokens as grey text on standard error in August.",
+        "The llm openai endpoint command allows running prompts against any OpenAI-compatible API endpoint.",
+        "The video demonstrates Qwen 4 35B-A3B describing a photo of pelicans using the llm openai endpoint command."
+      ]
+    },
     {
       "summary": "An unusually old wolf, nicknamed Guy Fieri, challenges perceptions about the lifespan and aging of wolves.",
       "significance": "Guy Fieri the wolf's longevity challenges existing knowledge about typical wolf lifespans and could alter understanding of animal elders.",
@@ -3722,34 +3751,6 @@
         "94% of over 9,200 women reported abnormal gynecological symptoms post-teargas exposure.",
         "15 out of 47 pregnant respondents exposed to teargas experienced miscarriages.",
         "Activists argue against dismissing symptoms as merely stress-induced, suggesting potential biological impacts."
-      ]
-    },
-    {
-      "summary": "São Paulo's mayor ordered the removal of Christmas decorations after they sparked a public outcry and an investigation by prosecutors.",
-      "significance": "The story highlights public dissatisfaction with municipal decisions, leading to the removal of controversial decorations and a prosecutors' investigation in São Paulo.",
-      "url": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
-      "points": [
-        "Public prosecutors launched an investigation into the unsightly decorations.",
-        "Mayor ordered the removal of decorations that residents found unappealing.",
-        "The decorations were placed on Paulista Avenue and parts of the historic centre."
-      ]
-    },
-    {
-      "summary": "Thames Water creditors propose a final £10bn rescue package to prevent government takeover.",
-      "url": "https://www.theguardian.com/business/2026/dec/01/thames-water-creditors-final-rescue-offer",
-      "points": [
-        "Creditors offer to write off £6.4bn, which is about 40% of their debt.",
-        "The rescue includes a £3.5bn equity investment and over £6.5bn in new debt.",
-        "Proposal aims to avoid government taking Thames Water under public control."
-      ]
-    },
-    {
-      "summary": "UK PM states British ambassador\u2019s residence in Kyiv was damaged by Russian missile attacks.",
-      "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-      "points": [
-        "Russian attacks reportedly damage UK ambassador\u2019s residence in Kyiv.",
-        "Dutch PM claims Russia is losing about 50,000 soldiers monthly.",
-        "NATO shifts from air policing to air defense in response to Russian threats."
       ]
     }
   ]
