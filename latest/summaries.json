@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-09T01:41:26.770139Z",
+  "generated": "2026-12-09T03:41:46.063478Z",
   "summaries": [
+    {
+      "summary": "An Australian man accused of murdering a Thai teenager appeared confused and argued with his lawyers during his trial.",
+      "significance": "The chaotic court proceedings highlight the accused's confusion and conflict with his legal team, potentially impacting the trial's outcome.",
+      "url": "https://www.theguardian.com/world/2026/dec/09/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb",
+      "points": [
+        "Simon Peter Carman, from Perth, is accused of killing Tunchanok Donhomla, 17.",
+        "Carman asked a translator to alter parts of his statement in court.",
+        "The trial took place in Pattaya provincial court and lasted three days."
+      ]
+    },
+    {
+      "summary": "New White House press secretary Michael Waltz previously urged Republican voters to oppose Trump in 2016.",
+      "significance": "The story highlights a shift in Waltz's stance from opposing Trump in 2016 to serving in his administration, impacting perceptions of political loyalty and principle.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/michael-waltz-urged-republicans-stop-trump",
+      "points": [
+        "Waltz condemned Trump's military service record and comments on POWs.",
+        "He introduced himself as Lt Col, highlighting his multiple tours in Afghanistan.",
+        "The ad was produced by anti-Trump conservatives during the 2016 primary campaign."
+      ]
+    },
+    {
+      "summary": "Nancy Pelosi, in her farewell speech, urged fellow Democrats to take transformative action for Americans, marking the end of her nearly 40-year congressional career.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/nancy-pelosi-farewell-speech",
+      "points": [
+        "Pelosi, the first and only female House speaker, will retire in January.",
+        "She encouraged colleagues to \"know your why\" and fight for it.",
+        "Pelosi's career spans nearly 40 years in Congress."
+      ]
+    },
+    {
+      "summary": "Tasmanian salmon farms receive emergency permit for antibiotic florfenicol to manage disease.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/09/tasmanian-salmon-farms-antibiotic-florfenicol-emergency-permit",
+      "points": [
+        "Permit valid for seven months to use florfenicol in south-east Tasmania.",
+        "Australian Pesticides and Veterinary Medicines Authority granted the permit.",
+        "Conservation groups, fishers, and Greens voice concerns over antibiotic use."
+      ]
+    },
+    {
+      "summary": "Fighting in Yemen has endangered refugees like Daniel, an Ethiopian who walked hundreds of miles to Aden, finding no work and harsh conditions.",
+      "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+      "points": [
+        "Daniel and three relatives walked hundreds of miles from Shabwah to Aden.",
+        "Upon reaching Aden, Daniel found no work and his friends were sleeping on the streets.",
+        "Mid-August departure from Ethiopia, journey via Somalia and Yemen's Shabwah governorate."
+      ]
+    },
+    {
+      "summary": "The Rust compiler's debug builds have become 15% faster since early 2024, with TPDE showing significant potential but facing challenges in real-world performance.",
+      "significance": "TPDE aims to significantly speed up unoptimized debug builds in the Rust compiler, potentially reducing compile times, though actual improvements vary.",
+      "url": "https://technop.org/blog/tpde/",
+      "points": [
+        "Debug builds of the Rust compiler have improved by 15% since the start of 2024.",
+        "TPDE, a new codegen backend, compiles 10-20x faster than LLVM for unoptimized debug builds.",
+        "Despite TPDE's speed, compile times showed only a 1.5% difference in wall times compared to LLVM, highlighting frontend bottlenecks."
+      ]
+    },
     {
       "summary": "High E.coli levels in the River Thames question the effectiveness of the £4.6bn super sewer in cleaning the river.",
       "significance": "The story questions the effectiveness of the £4.6bn Thames Tideway Tunnel in cleaning the River Thames, as high E.coli levels persist.",
@@ -3691,63 +3748,6 @@
         "Moab's CI time is under 1 minute, despite millions of lines of code and more tests.",
         "Initial CI run on GitHub Actions timed out after 3 hours.",
         "CI improvements include parallelism, caching, hardware optimization, and test elimination."
-      ]
-    },
-    {
-      "summary": "Zig programming language updates its float parser/formatter with a new implementation called fp, offering improved performance and compatibility.",
-      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
-      "points": [
-        "New fp implementation is ~2x faster than ryu for formatting and 10-20% faster than eisel-lemire.",
-        "Supports arbitrary float types, including faster parsing for floats larger than f64.",
-        "Uses two backing engines: 64-bit for floats ≤ 64-bits and 128-bit for larger floats."
-      ]
-    },
-    {
-      "summary": "Russian drone attacks hit Kyiv, damaging the German embassy and causing multiple casualties.",
-      "significance": "Russian attacks near German embassy in Kyiv escalate threat to Western diplomats in Ukraine.",
-      "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
-      "points": [
-        "Russian drones damaged the German embassy in Kyiv, following Moscow's call for western diplomats to leave.",
-        "At least eight people were killed and 34 injured in the wave of Russian attacks across Kyiv and its region.",
-        "Six people were killed in a separate strike on a bus station in Kharkiv."
-      ]
-    },
-    {
-      "summary": "Multi-buy deals from Coles and Woolworths often result in higher costs for shoppers compared to buying items individually on special.",
-      "significance": "The story reveals that multi-buy deals from Coles and Woolworths may not save shoppers money, potentially exploiting consumers by raising prices before offering discounts.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/how-coles-woolworths-multi-buy-special-deals-prices-can-leave-shoppers-worse-off",
-      "points": [
-        "Analysis shows supermarkets raise prices before multi-buy promotions, making items more expensive per unit.",
-        "Australian shoppers may spend more with multi-buy offers than buying groceries at earlier special prices.",
-        "Expert claims multi-buy deals give an 'illusion of saving' while potentially exploiting consumers."
-      ]
-    },
-    {
-      "summary": "Kemi Badenoch's purity test for Tory MPs faces opposition from party elders on issues like Brexit and climate change.",
-      "url": "https://www.theguardian.com/politics/2026/dec/02/kemi-badenoch-pmqs-tory-purity-test-andy-burnham",
-      "points": [
-        "Ken Clarke, Michael Heseltine, and John Major unlikely to support Badenoch's demands.",
-        "Proposal to extend the covenant to Tory peers met with potential non-compliance.",
-        "Horsham Tory association rejected former hard-right MP Simon Clarke despite his alignment with Badenoch's views."
-      ]
-    },
-    {
-      "summary": "Judges in England and Wales will legally have to warn juries about rape myths in sexual offence trials.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/02/rape-myths-new-bill-uk-judges-warn-juries",
-      "points": [
-        "Victims\u2019 commissioner for England and Wales supports the new plans.",
-        "The change follows the Russell Brand trial where jurors were misled by rape myths.",
-        "Jurors were told Brand's complainants \u201chad not resisted,\u201d highlighting the need for myth-busting."
-      ]
-    },
-    {
-      "summary": "The article discusses preparations for potential AI-driven disruptions and suggests practical steps for safeguarding digital identities.",
-      "significance": "The story matters as it highlights preventative measures for potential AI-driven disruptions, focusing on securing digital identities and using privacy-centric services.",
-      "url": "https://anil.recoil.org/notes/ai-prepping",
-      "points": [
-        "Advised to open a second bank account in the UK for potential cyber shutdowns.",
-        "Emphasizes securing primary digital identity, particularly email, to prevent control loss.",
-        "Recommends using privacy-centric email providers for better control and security."
       ]
     }
   ]
