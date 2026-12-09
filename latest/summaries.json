@@ -1,6 +1,52 @@
 {
-  "generated": "2026-12-09T19:43:11.818478Z",
+  "generated": "2026-12-09T21:41:23.096170Z",
   "summaries": [
+    {
+      "summary": "Arsenal scores early against Real Madrid in the Champions League with Mbappe's goal.",
+      "url": "https://www.theguardian.com/football/live/2026/dec/09/arsenal-v-real-madrid-champions-league-live",
+      "points": [
+        "Declan Rice signs new contract with Arsenal, extending to 2031.",
+        "Mbappe scores for Arsenal after 87 seconds, curling shot into top right.",
+        "Match kicks off at 8pm GMT with a fine atmosphere in north London."
+      ]
+    },
+    {
+      "summary": "Elizabeth Warren proposes jail time for AI executives causing harm.",
+      "significance": "Senator Elizabeth Warren proposes jail time for AI executives causing harm, warning against self-regulation by tech companies.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
+      "points": [
+        "Warren suggests jail time if AI causes injury.",
+        "She targets tech companies self-regulating.",
+        "Warren is set to lead the Senate banking committee."
+      ]
+    },
+    {
+      "summary": "Pediatricians recommend an early measles vaccine dose for infants amid national outbreaks.",
+      "url": "https://www.theguardian.com/society/2026/dec/09/infant-measles-vaccine-recommendation",
+      "points": [
+        "American Academy of Pediatrics advises \"dose zero\" for infants in outbreak areas.",
+        "Recommendation follows US losing measles-free status in 48 states.",
+        "Guidance issued as families prepare for winter holiday gatherings."
+      ]
+    },
+    {
+      "summary": "Four of five men arrested near RAF Fairford in September cleared of criminal wrongdoing.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/09/four-men-arrested-near-raf-fairford-cleared-of-criminal-wrongdoing",
+      "points": [
+        "Five men arrested near RAF Fairford early hours of 27 September.",
+        "US withdrew bombers from RAF Fairford shortly after the incident.",
+        "Counter-terrorism detectives cleared four men of criminal wrongdoing."
+      ]
+    },
+    {
+      "summary": "The article discusses the water and electricity usage of AI in answering queries, providing specific data for ChatGPT and Codex in July 2026.",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "points": [
+        "Median query uses 0.15 grams of CO\u2082 equivalent, similar to a car driving two feet.",
+        "155 million median queries use the same amount of water as an average American's daily home water use.",
+        "Average electricity per query fell 27% from March to July, while average water use at data centers fell 49%."
+      ]
+    },
     {
       "summary": "Far-right Alternative for Germany (AfD) wins power in Saxony-Anhalt, marking a turning point in German politics.",
       "significance": "The far-right Alternative for Germany party's victory marks a political shift, forming a government in Saxony-Anhalt and signaling a turning point for the country.",
@@ -3701,53 +3747,6 @@
         "Specialisations allow for switching configurations like VPN settings without editing Nix config every time.",
         "Variants inherit the parent configuration and can be activated from the boot menu or on a running machine.",
         "Services can have persistent state directories to keep data across configuration switches."
-      ]
-    },
-    {
-      "summary": "Bennett's party members defect, leaving him isolated and complicating Eisenkot's efforts to form a government.",
-      "significance": "Bennett's isolation impacts Israel's government formation, complicating coalition negotiations and Eisenkot's path to leadership.",
-      "url": "https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks?traffic_source=rss",
-      "points": [
-        "Six legislators from Bennett's party broke ranks, leaving him alone in the Knesset.",
-        "Eisenkot's coalition needs Arab party support to reach a majority but faces opposition from Bennett.",
-        "Netanyahu's coalition has 46 seats and opposes Eisenkot's government plans."
-      ]
-    },
-    {
-      "summary": "Europe's far-right parties, inspired by Trump's playbook, are gaining ground, threatening the continent's social welfare systems.",
-      "url": "https://www.theguardian.com/business/2026/dec/03/europe-far-right-analysis",
-      "points": [
-        "Germany\u2019s AfD could become the largest party in the Bundestag.",
-        "Spain\u2019s far-right Vox party is getting a chance to participate in government.",
-        "Far-right gains in Europe are fueled by hostility towards immigrants and a desire for ethnic purity."
-      ]
-    },
-    {
-      "summary": "Trump continues his maximalist agenda despite midterm losses, previewing a tumultuous final two years.",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/03/worst-of-trump-years-still-to-come",
-      "points": [
-        "Trump's response to midterm losses includes denial and generating conflict.",
-        "He is compared to the House of Bourbon, resistant to change post-revolution.",
-        "His approach is likened to racing from one disaster to another."
-      ]
-    },
-    {
-      "summary": "UK minister acknowledges cyber threat as US tech giants urge swift adoption of advanced encryption.",
-      "significance": "The story highlights the urgent need for organizations to adopt advanced encryption methods to protect against future decryption threats, as advised by tech giants and US agencies.",
-      "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
-      "points": [
-        "US tech giants including Anthropic, Microsoft, and OpenAI urge immediate advanced encryption implementation.",
-        "NSA advises national security systems to accelerate transition to post-quantum cryptography.",
-        "Adversaries are collecting encrypted data now to decrypt later once quantum capabilities exist."
-      ]
-    },
-    {
-      "summary": "Reform UK received the majority of private political donations, prompting claims about potential EU migration impacts.",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
-      "points": [
-        "Reform UK received £72m in donations, 89% of all private political donations in the last quarter.",
-        "Farage and Yusuf warn rejoining EU could lead to two million \"small boat migrants\" to Britain.",
-        "Analysis predicts 9m out of 10.6m European residents from small boat crossing nations could attain EU citizenship by 2036."
       ]
     }
   ]
