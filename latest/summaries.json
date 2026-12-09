@@ -1,6 +1,126 @@
 {
-  "generated": "2026-12-09T17:42:19.460479Z",
+  "generated": "2026-12-09T19:43:11.818478Z",
   "summaries": [
+    {
+      "summary": "Far-right Alternative for Germany (AfD) wins power in Saxony-Anhalt, marking a turning point in German politics.",
+      "significance": "The far-right Alternative for Germany party's victory marks a political shift, forming a government in Saxony-Anhalt and signaling a turning point for the country.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss",
+      "points": [
+        "AfD forms government in eastern state Saxony-Anhalt for the first time.",
+        "Chancellor Friedrich Merz calls the event a turning point for the country.",
+        "Protesters express anger over the far-right's victory in the region."
+      ]
+    },
+    {
+      "summary": "US Federal Reserve raised interest rates to a range of 4 to 4.25 percent in the final meeting of 2026.",
+      "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss",
+      "points": [
+        "The rate hike is the second this year, following a previous increase in September.",
+        "All 12 members of the Federal Reserve's board of governors voted for the rate hike.",
+        "The US economy lost 6,000 jobs in November, marking the third month of job losses this year."
+      ]
+    },
+    {
+      "summary": "Experts advise on improving sleep quality to enhance health and wellbeing.",
+      "url": "https://www.theguardian.com/wellness/2026/dec/09/how-to-start-sleeping-better-experts",
+      "points": [
+        "50 million to 70 million Americans suffer from sleep disorders.",
+        "One in three adults in the US do not get the recommended amount of sleep.",
+        "Chronic poor sleep increases risks of dementia, heart disease, and type 2 diabetes."
+      ]
+    },
+    {
+      "summary": "Researchers found the oldest known case of elephant butchery, dating back 2.6 million years in Ethiopia.",
+      "significance": "This discovery pushes back evidence of elephant butchery by early humans to 2.6 million years ago, indicating early human-carnivore competition over carcasses.",
+      "url": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
+      "points": [
+        "Elephant remains showed cut marks from stone tools and tooth marks from carnivores.",
+        "The elephant carcass weighed approximately 10 tonnes.",
+        "Discovery site is located in Ethiopia."
+      ]
+    },
+    {
+      "summary": "Four progressive US lawmakers urge Congress to cut funding to Israel during a documentary screening at the Capitol.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/congress-naza-screening-israel-funding",
+      "points": [
+        "Lawmakers include Bernie Sanders, Peter Welch, Pramila Jayapal, and Becca Balint.",
+        "The documentary, NAZA, is directed by Israeli journalists Yuval Abraham and Rachel Szor.",
+        "The film became free to stream worldwide on Monday."
+      ]
+    },
+    {
+      "summary": "UK attorney general warns of rising tech and AI-enabled abuse against women and girls.",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves",
+      "points": [
+        "Attorney General Ellie Reeves pledges support for victims through trained prosecutors.",
+        "The abuse includes targeting, controlling, and harming via AI and tech devices.",
+        "The issue is described as part of a \"rapidly evolving\" landscape of tech-facilitated violence."
+      ]
+    },
+    {
+      "summary": "Friends claim police mishandled case of Adrian Smith, who took his life after being accused of being a sex offender.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/09/man-who-who-killed-himself-after-police-questioning-was-let-down-by-police-say-friends",
+      "points": [
+        "Adrian Smith, 48, with mental illness and dementia, jumped from M4 bridge.",
+        "Smith was questioned by police over online \"child protection team\" allegations.",
+        "Friends say he was denied chance to clear his name by group and police actions."
+      ]
+    },
+    {
+      "summary": "US Federal Reserve raises interest rates for the second time this year to combat rising inflation.",
+      "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+      "points": [
+        "Fed raised rates by a quarter-percentage point to a range of 4% to 4.25%.",
+        "Decision was unanimous among the central bank\u2019s rate-setting board members.",
+        "Rate hike comes despite pressure from former President Trump."
+      ]
+    },
+    {
+      "summary": "US House approves a stopgap funding measure to prevent an imminent government shutdown.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill",
+      "points": [
+        "Measure passed with a bipartisan vote of 344-74 in the House.",
+        "Funding measure aims to prevent shutdown in two days.",
+        "Its approval in the Senate is still uncertain."
+      ]
+    },
+    {
+      "summary": "AI has exposed weaknesses in internet encryption, necessitating costly upgrades and raising concerns about NSA's influence on cryptographic standards.",
+      "significance": "The story highlights the urgent need for stronger internet encryption due to AI-exposed vulnerabilities, challenging reliance on NSA recommendations for security upgrades.",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "points": [
+        "NSA advises an immediate transition to post-quantum cryptography after AI companies found flaws in deployed cryptography.",
+        "Google will stop trusting website encryption certificates using a specific 256-bit curve on March 15, 2027.",
+        "NSA's response includes tightening security clearances and discovery timelines, potentially pushing research to open-source models, many of which are Chinese."
+      ]
+    },
+    {
+      "summary": "HashiCorp identified unauthorized access within the HCP Terraform environment and is investigating potential impacts.",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "points": [
+        "Investigation began on December 5, 2026, after identifying malicious activity.",
+        "Self-managed and on-premises products like Vault, Terraform, Packer, Boundary, Consul, and Nomad are not impacted.",
+        "No evidence of compromise found in published community or enterprise product releases as of December 9, 2026."
+      ]
+    },
+    {
+      "summary": "Neovim 0.13 release introduces multicursor, remote-SSH, and vim.async features, enhancing flexibility and usability.",
+      "url": "https://neovim.io/news/release-0.13/",
+      "points": [
+        "Neovim 0.13 includes multicursor functionality, allowing users to define multiple marks (cursors) and perform actions on them.",
+        "The release supports remote-SSH, enabling users to work on remote servers directly from the editor.",
+        "vim.async feature allows any function to await within a task context, simplifying asynchronous operations without needing an AbortController."
+      ]
+    },
+    {
+      "summary": "SwiftCrossUI is a SwiftUI-style framework for building cross-platform native apps in Swift.",
+      "url": "https://swiftcrossui.dev",
+      "points": [
+        "Supports macOS, Linux, Windows, iOS, Android, and tvOS.",
+        "SwiftCrossUI includes over 20 example apps showcasing various features.",
+        "Swift Bundler automates project creation, building, and running processes."
+      ]
+    },
     {
       "summary": "A two-part documentary series explores the transformative impact of the 1980s on the Arab world through wars, political upheavals, and economic shifts.",
       "significance": "The 1980s reshaped the Arab world through wars, political upheavals, and economic crises, creating a landscape that still influences the Middle East.",
@@ -3628,124 +3748,6 @@
         "Reform UK received £72m in donations, 89% of all private political donations in the last quarter.",
         "Farage and Yusuf warn rejoining EU could lead to two million \"small boat migrants\" to Britain.",
         "Analysis predicts 9m out of 10.6m European residents from small boat crossing nations could attain EU citizenship by 2036."
-      ]
-    },
-    {
-      "summary": "One-third of Australian workers experienced tech-facilitated abuse in the past three years, with bullying and harassment being the most common form.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/technology-facilitated-abuse-australian-workers-bosses-esafety",
-      "points": [
-        "Survey of 2,127 Australian workers found 23% experienced bullying and harassment.",
-        "Monitoring/surveillance and tech-facilitated sexual harassment each at 15%.",
-        "Only 15% of incidents are reported, highlighting underreporting issue."
-      ]
-    },
-    {
-      "summary": "Native forest logging in NSW will cease by 2030 if Labor wins the election, protecting 1.5 million hectares of bushland.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
-      "points": [
-        "Logging of state hardwood forests to end by 2030 if Labor wins upcoming election.",
-        "Phased logging cessation begins in 2027 as timber supply agreements expire.",
-        "1.5 million hectares of bushland will be protected under the new policy."
-      ]
-    },
-    {
-      "summary": "New York imposed a moratorium on datacenters but hasn't decided on a major project near an Indigenous community's land.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/03/new-york-datacenter-moratorium-indigenous",
-      "points": [
-        "Developer plans to build a hyperscale datacenter next to the Tonawanda Seneca Nation's Big Woods.",
-        "Big Woods, a 1,000-acre forest, holds cultural and spiritual significance for the Tonawanda Seneca Nation.",
-        "Project threatens traditional activities like hunting, fishing, and gathering medicinal plants."
-      ]
-    },
-    {
-      "summary": "Vinted, a secondhand sales app, is in talks to double its valuation to \u20ac16bn, capitalizing on the boom in pre-loved clothing sales.",
-      "url": "https://www.theguardian.com/business/2026/dec/03/vinted-app-valuation-fundraising-ebay-facebook-marketplace",
-      "points": [
-        "Vinted seeks a valuation of \u20ac16bn through fundraising talks.",
-        "Founded in 2008, Vinted competes with eBay and Facebook Marketplace."
-      ]
-    },
-    {
-      "summary": "Cloudflare will complete its transition to post-quantum cryptography by 2027, accelerating its initial 2029 deadline.",
-      "significance": "Cloudflare's acceleration to be fully post-quantum by 2027 follows increased cybersecurity risks and governmental recommendations, affecting internet security standards.",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "points": [
-        "Cloudflare started its post-quantum efforts in 2016.",
-        "The transition is being accelerated due to AI-accelerated research and a joint statement from U.S. security agencies.",
-        "All Cloudflare products and internal infrastructure will support post-quantum cryptography, with critical vendors also required to use it."
-      ]
-    },
-    {
-      "summary": "NixOS 26.11 \"Zokor\" has been released, featuring updates and removals.",
-      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-      "points": [
-        "NixOS 26.11 will receive updates until 2026-06-30.",
-        "3098 outdated packages were removed for maintainability.",
-        "GNOME updated to version 51, GCC to version 16."
-      ]
-    },
-    {
-      "summary": "A Polymarket bet on Jesus Christ's return has attracted over $70m in trades, with the \"Yes\" option trading between 1% and 4%.",
-      "url": "https://www.hughparry.com/blog/why-is-jesus-returns-a-polymarket-bet/",
-      "points": [
-        "The \"No\" bet pays about 5.5% annualized, higher than a US Treasury bill.",
-        "In February, the \"Yes\" price rose from under 2% to about 4%.",
-        "A secondary market incentivized pushing the primary market's \"Yes\" price above 5%."
-      ]
-    },
-    {
-      "summary": "A fictional account illustrates how AI systems are used in military operations, highlighting the risks of errors and overreliance on automated decision-making.",
-      "url": "https://ai-killchain.airwars.org",
-      "points": [
-        "Two neighboring nations at war; an advanced military monitors a town, identifying a community center as a potential target.",
-        "AI algorithms flagged twelve sites of unusual activity in the past month, including the community center with dozens of daily visits.",
-        "Automated translation and social scoring systems, used to assess threats, can lead to critical errors due to dialect nuances and overclassification of civilians."
-      ]
-    },
-    {
-      "summary": "UK Online Shelf-Price Index for week 2026-W47 shows a headline level of 99.6, down 0.01% from the previous week.",
-      "url": "https://data.yappman.com/shelf-price-index/",
-      "points": [
-        "Week 2026-W47 index level is 99.6, a decrease of 0.01% compared to the week before.",
-        "The index aggregates data from four UK supermarkets: Tesco, Sainsbury's, Asda, and Aldi.",
-        "The index is published weekly, with week 2026-W47 published on 23 November 2026."
-      ]
-    },
-    {
-      "summary": "Europe's planned AI expansion could annually emit as much pollution as Belgium by 2035.",
-      "significance": "The story highlights that Europe\u2019s planned AI expansion could significantly increase carbon emissions, equating annually to Belgium\u2019s total emissions by 2035.",
-      "url": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution",
-      "points": [
-        "Datacentres' carbon pollution could rise eightfold.",
-        "Nearly 800 new datacentre facilities are planned.",
-        "Annual pollution could increase by 116m tonnes by 2035."
-      ]
-    },
-    {
-      "summary": "Labour proposes changes to England's education system, including redefining modern literature and altering GCSE courses.",
-      "url": "https://www.theguardian.com/politics/2026/dec/03/tiktok-ai-labour-education-reforms-england",
-      "points": [
-        "Lucy Powell calls the curriculum changes \"unmissable\".",
-        "Kemi Badenoch describes the proposals as \"evil\".",
-        "Proposals involve ending compulsory spelling tests and condensing GCSE courses."
-      ]
-    },
-    {
-      "summary": "New Victorian Premier Jess Wilson announces her cabinet, rewarding loyal MPs and former Liberal leaders after a historic victory.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/jess-wilson-rewards-loyal-mps-and-former-liberal-leaders-as-she-reveals-new-cabinet-ntwnfb",
-      "points": [
-        "Jess Wilson appointed former opposition leader John Pesutto as lower house speaker.",
-        "Coalition won 71 seats in the lower house with 80% of the vote counted.",
-        "Three former Liberal leaders were elevated in the new cabinet."
-      ]
-    },
-    {
-      "summary": "Woman accused of aiding Dezi Freeman denies bail, claims allegiance to an \"Empress\" and mentions Trump in court.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/donna-markwell-accused-of-helping-dezi-freeman-answers-to-empress-refused-bail-ntwnfb",
-      "points": [
-        "Donna Markwell, 56, allegedly coached Freeman to keep a child from child protection services.",
-        "Markwell appeared in Melbourne magistrates court on Thursday to apply for bail.",
-        "She refused bail and made unusual claims about answering to an \"Empress\"."
       ]
     }
   ]
