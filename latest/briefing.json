@@ -1,211 +1,217 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "stories": [
     {
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "title": "Man charged with spying on UK Foreign Office staff for Iran",
+      "url": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-      "alsoReportedBy": []
+      "summary": "It is alleged the taxi driver carried out surveillance on Foreign Office staff for Iran.",
+      "alsoReportedBy": [
+        "The Guardian"
+      ]
     },
     {
-      "title": "Nancy Pelosi bids farewell to the House",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/nancy-pelosi-bids-farewell-to-the-house?traffic_source=rss",
+      "title": "Man City were denied late penalty against Arsenal: Premier League panel",
+      "url": "https://www.aljazeera.com/sports/2026/12/9/man-city-were-denied-late-penalty-against-arsenal-premier-league-panel?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Nancy Pelosi has delivered her farewell address after spending nearly 40 years in Congress.",
-      "alsoReportedBy": []
+      "summary": "Premier League panel rules by 5-0 vote that the referee made a clear and obvious error after Gyokeres handled the ball.",
+      "alsoReportedBy": [
+        "BBC News"
+      ]
     },
     {
-      "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
-      "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+      "title": "Hezbollah supporters block roads in latest protest",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-supporters-block-roads-in-latest-protest?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "The Houthis warned people to evacuate Kingdom Tower, calling it a &#039;legitimate target&#039; ahead of Riyadh strike.",
-      "alsoReportedBy": ["The Guardian"]
-    },
-    {
-      "title": "EU set to unveil ‘kill switch’ in case of trade war with China",
-      "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Brussels readies faster import bans and supply chain rules to cut reliance on China.",
+      "summary": "Pro-Hezbollah supporters have staged protests in Beirut as a political standoff with Lebanon\u2019s government continues.",
       "alsoReportedBy": []
     },
     {
-      "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
+      "title": "Hacks on water facilities more widespread than previously thought, new research finds",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
       "source": "NPR",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Despite internal warnings, the company failed to alert the authorities to the shooter's plans, according to new court filings that quote chats between the chatbot and the alleged shooter.",
+      "summary": "Cybersecurity experts say that hackers who compromised hundreds of water treatment facilities across the U.S. over the summer hit thousands of industrial devices in more than two dozen countries.",
       "alsoReportedBy": []
     },
     {
-      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
       "alsoReportedBy": []
     },
     {
-      "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
-      "url": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
+      "title": "Iran \u2018highly likely\u2019 behind cyberattack hitting industrial devices, UK says",
+      "url": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Security minister warns states &#039;increasingly willing&#039; to wield cyberattacks outside conflict.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+      "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
       "source": "NPR",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.",
+      "summary": "The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China.",
       "alsoReportedBy": []
     },
     {
-      "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
+      "title": "The best games of 2026, picked by NPR's staff",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "NPR staff round up their favorite games from a year defined by Grand Theft Auto 6's titanic release.",
+      "alsoReportedBy": [
+        "The Guardian"
+      ]
+    },
+    {
+      "title": "Three charged with murder of woman hit by brick on bus",
+      "url": "https://www.bbc.co.uk/news/articles/cw24e2gelnpqo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Water pollution tests carried out along the Thames show E.coli spikes over the last year.",
+      "summary": "Three teenagers are charged with murder after a woman was killed by a brick thrown at a bus.",
       "alsoReportedBy": []
     },
     {
-      "title": "Supreme Court heads toward possibly dismantling another federal voting law",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "The Supreme Court heard a case that could allow states to make it harder for people to register to vote — and easier to purge their voter rolls close to Election Day.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Australia v New Zealand: first men’s Test, day one – live",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/09/australia-v-new-zealand-first-test-day-one-cricket-optus-stadium-perth-live-updates",
+      "title": "Houthis hit Saudi Arabia\u2019s landmark Kingdom Tower in latest attack on Riyadh",
+      "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
       "source": "The Guardian",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Updates from the opening match of the series at Optus Stadium Any thoughts? Get in touch with an email Australia: Matthew Renshaw, Travis Head, Jack Clayton, Steve Smith, Cameron Green, Josh Inglis, Alex Carey (wk), Pat Cummins (capt), Mitchell Starc, Corey Rocchiccioli, Scott Boland. Australia revealed their XI the day before the game with Jack Clayton and Corey Rocchiccioli in for a debut among three quicks including Scott Boland. Josh Inglis leapfrogs Alex Carey while playing as a specialist batter at No 6 while Cameron Green is ready to bowl again after overcoming some long-running injury concerns. It’s about trying to focus on what got to us to this point over the last 12 to 18 months. So another great opportunity to play in some slightly different conditions. The guys are ready to go. It’s about trying to adapt to any surface. Continue reading...",
-      "alsoReportedBy": []
+      "summary": "Thirteen people were injured in the attack, which is the third strike on a major skyscraper in the Saudi capital in a week Saudi Arabia\u2019s Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Houthi attack in yet another strike by the Iran-aligned \u2060group on a Saudi landmark. Thirteen people \u2060were injured when a \u200bprojectile launched by Yemen\u2019s Houthis struck the tower in Riyadh, Saudi Arabia\u2019s civil defence authority said in the early hours of Wednesday. Continue reading...",
+      "alsoReportedBy": [
+        "Al Jazeera"
+      ]
     },
     {
-      "title": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
+      "title": "Far right takes power in German state for first time since World War Two",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "alsoReportedBy": [
+        "Guardian World",
+        "NPR World"
+      ]
+    },
+    {
+      "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
       "source": "NPR World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Before this year, Russians attacked at night with drones that were easier to intercept. Now, they are using fast-moving, jet-powered drones and missiles, hitting Kyiv day and night.",
+      "summary": "The House Intelligence Committee said Tuesday that U.S. intelligence officials dismissed findings of medical experts on brain injuries and mocked victims of the mysterious ailment.",
+      "alsoReportedBy": [
+        "Guardian World"
+      ]
+    },
+    {
+      "title": "UK \u2018robber baron\u2019 takeover firm Melrose receives its own \u00a38.8bn buyout bid",
+      "url": "https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Company behind GKN Aerospace receives offer from Advent and Bain that could mean another loss for FTSE 100 Business live \u2013 latest updates An industrial takeover specialist once accused of \u201crobber baron capitalism\u201d during a hostile takeover of a British engineering stalwart has itself received a near-\u00a39bn takeover bid. Melrose Industries, the company behind GKN Aerospace, said a \u00a38.8bn offer had been made, in a deal that could mark yet another loss for the FTSE 100. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "title": "Fed expected to raise interest rates despite Trump pressure \u2013 US politics live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "President posts on Truth Social complaining current rates are too high amid reports his aide has written to Fed officials urging a cut Trump aide \u2018emailed Fed officials urging them to cut interest rates\u2019 Sign up to the Breaking News US email Donald Trump will be in Washington today. As of now he\u2019ll spend the day in closed door meetings, but we\u2019ll let you know if anything changes or opens up. We\u2019ll be monitoring the president\u2019s reaction when the Federal Reserve announces its interest rate decision at 2pm ET. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Utah supreme court to weigh reviving Gabby Petito wrongful death lawsuit",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/gabby-petito-utah-court-death",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Petito\u2019s parents allege officers could\u2019ve prevented her death and failed to see she was in a life-threatening situation The Utah supreme court on Wednesday will consider reviving a wrongful death case that Gabby Petito\u2019s parents filed against police, alleging officers could have prevented her death if they had responded differently to a domestic violence report weeks earlier. Petito, a 22-year-old blogger, was traveling the country in a camper van with her fiance, Brian Laundrie, 23, when they were stopped by police outside Arches national -ark on 12 August 2021. Someone had called 911 to say they saw a man hitting a woman before they drove off together. Officers interviewed the couple, determined Petito was the aggressor and had the couple spend a night apart. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Supreme court to hear challenge to Trump\u2019s \u2018third country\u2019 deportation policy | First Thing",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/first-thing-supreme-court-challenge-trump-deportation",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Advocates claim the policy of deporting people from the US to places where they have no ties puts people at risk. Plus the search for a deadly tiger in India \u2013 using elephants Don\u2019t already get First Thing in your inbox? Sign up here Good morning. The supreme court will hear oral arguments on one of Donald Trump\u2019s most controversial immigration policies today, as his administration continues to defend deporting migrants to third countries. The administration has deported tens of thousands of migrants, refugees and asylum seekers to a country other than their own without providing them with an opportunity to object since January 2025. Lawyers for migrants and immigrant advocacy groups have challenged the policy, claiming immigrants sent to countries they have no ties to have faced persecution, physical abuse and kidnappings. So far, the conservative majority of the court has given the administration the temporary go-ahead to continue. The Trump administration has told Congress it does not track people it deports to third countries . What are the latest developments in Iran? Tehran has ordered the temporary closure of government offices and businesses , in a glaring admission that a shortage of energy supplies due to the war and continued sanctions require emergency measures to conserve fuel. The one-day nationwide shutdown is likely to be the first of many emergency measures this winter. What has happened in Saudi Arabia? Saudi Arabia\u2019s Kingdom Tower was damaged in a Houthi attack in another strike by the Iran-aligned group on a Saudi landmark. Thirteen people \u2060were injured when a \u200bprojectile struck the tower in Riyadh. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Selling price of builder Berkeley\u2019s London homes falls by almost \u00a3100,000",
+      "url": "https://www.theguardian.com/business/2026/dec/09/selling-price-builder-berkeley-london-homes-slumps",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Firm\u2019s average price in capital and south-east was \u00a3473,000 in six months to 31 October as market slowdown continues A leading London housebuilder has said the average selling price of its homes has slumped by almost \u00a3100,000, as a slowdown in the capital\u2019s property market deepens . Berkeley said its average selling price in London and south-east England was \u00a3473,000 during the six months to 31 October, down from \u00a3570,000 for the same period last year. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
+      "url": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "summary": "The two journalists initially faced 12 charges, including criminal defamation and conspiracy but prosecutors dropped seven after the defence challenged them.",
       "alsoReportedBy": []
     },
     {
-      "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
-      "url": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
+      "title": "JCB boss faces questioning by MPs over Russian war equipment claims",
+      "url": "https://www.theguardian.com/business/2026/dec/09/jcb-boss-faces-questioning-mps-russian-war-equipment-claims",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Firehiwot, 20, found dead at home in Addis Ababa is latest in string of murders involving east African female runners The Ethiopian athlete Firehiwot Gesese has been found dead at her home and her husband has been named as a suspect in the case. Firehiwot, a 20-year-old steeplechaser, was found at her house in the capital, Addis Ababa, on Sunday. Her husband, Getahun Eshetu, had taken his own life and was a suspect in her death, a senior police official told Reuters. Reuters contributed to this report Continue reading...",
+      "summary": "Chief executive called to give evidence after allegations Moscow distributor continued to receive products JCB\u2019s chief executive has been called to parliament to answer questions about the alleged shipping of its diggers to Russia to help Moscow\u2019s war effort against Ukraine. Liam Byrne, the MP who chairs the business committee, has written to Graeme Macdonald requesting he appear on 12 January 2027 \u201cin relation to the serious allegations raised by Channel 4 News\u201d. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "Alan Jones’s graphic texts about alleged victim’s genitals were not ‘just meaningless banter’, prosecutor says",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/09/alan-jones-trial-graphic-texts-genitals-ntwnfb",
+      "title": "\u2018Highly likely\u2019 Iran was behind cyber-attack on UK firm, says security minister",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Crown tells trial messages from veteran broadcaster appear to be ‘implicit invitation to sexual activity’ Listen to the podcast Alan Jones on Trial Sign up for Guardian Australia’s free weekly media newsletter here Alan Jones’s graphic texts about the genitals of a man he allegedly indecently assaulted are not banter but a sign of sexual attraction, prosecutors have argued. The former top-rating radio host, 85, is accused of acting on sexual interest in men significantly younger than himself by kissing and groping them without invitation or consent. Continue reading...",
+      "summary": "Dan Jarvis says state actors probably carried out global campaign in July that reportedly hit British power plant UK politics live \u2013 latest updates Iran was probably behind a cyber-attack that hit a UK company in July as part of an international hacking campaign against \u201cindustrial devices\u201d, the British government has confirmed. Dan Jarvis, the UK security minister, said it was \u201chighly likely\u201d that the Iranian state carried out attacks against the equipment and that a British business was affected. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "New White House press secretary urged Republican voters in 2016 to ‘stop Trump now’",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/michael-waltz-urged-republicans-stop-trump",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Michael Waltz appeared in a campaign ad condemning Trump’s record on military service and his comments about prisoners of war Early in 2016, a decade before Donald Trump would choose him as his White House press secretary, Michael Waltz recorded a television ad in which he described himself as a combat veteran disgusted by Trump’s failure to serve in Vietnam and his disrespectful comments about prisoners of war. In the ad, produced during the 2016 Republican presidential primary campaign by anti-Trump conservatives, Waltz introduced himself with his military rank, Lt Col, and said: “I’ve served multiple tours in Afghanistan as a special forces commander, and I’m here to tell you the truth about Donald Trump. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Nancy Pelosi delivers ‘clarion call’ for fellow Democrats in farewell speech",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/nancy-pelosi-farewell-speech",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "The first, and to date, only female House speaker will retire in January after a nearly 40-year congressional career Nancy Pelosi, closing the curtain on a nearly 40-year congressional career, on Tuesday challenged her colleagues to pursue “transformational” action to lift the lives of the Americans they represent in an emotional farewell speech delivered from the House chamber she once led. The retiring California Democrat is widely regarded as one of the most consequential congressional leaders in modern history and was the first – and to this day only – female to serve as speaker of the House. Standing before her family and colleagues past and present, Pelosi encouraged them to “know your why” and then fight for it so that when their time in public service comes to an end, “they too can be proud of their wounds”. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Tasmanian salmon farms granted emergency permit for florfenicol to manage disease",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/09/tasmanian-salmon-farms-antibiotic-florfenicol-emergency-permit",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Conservation groups, fishers and the Greens express concerns about use of antibiotic under permit valid for seven months Get our breaking news email , free app or daily news podcast Australia’s veterinary medicines regulator has granted an emergency permit allowing the use of the antibiotic florfenicol in farmed salmon in Tasmania , amid concerns from conservation groups, fishers and the Greens. The Australian Pesticides and Veterinary Medicines Authority (APVMA) on Wednesday said it had granted the permit for use in the state’s south-east “following a rigorous scientific assessment”. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
-      "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought them to the Shabwah governorate and told them to get out. They would have to walk the rest of the way. It took Daniel, 25, and his relatives a week to reach Aden after walking hundreds of miles, their only rest given by the occasional lorry driver who would pick up hitchhikers. Once in Aden Daniel was surprised to find there was no work for him – and the friends he knew from Ethiopia were sleeping in the streets. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
-      "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Minister for cybersecurity says it used to take years for bad actors to find and exploit vulnerabilities but now it can be done in just 31 minutes Get our breaking news email , free app or daily news podcast Tony Burke has warned that cyber-attackers have access to tools that were previously “unheard of” as Woolworths’ website and apps remain offline after a second cyber-attack in less than a week. Woolworths on Wednesday assured customers they could still make purchases in-person as all stores remained open and its Everyday Rewards service was still operational after the breach, which it first reported on Tuesday. Sign up for the Breaking News Australia email Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
       "url": "https://github.com/google/anneal",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
-      "alsoReportedBy": ["Lobsters"]
+      "alsoReportedBy": [
+        "Lobsters"
+      ]
     },
     {
-      "title": "Zig, C, Rust and Go: Which One for Which Job",
-      "url": "https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/",
+      "title": "Goldilocks and Elliptic Curve Cryptography",
+      "url": "https://www.johndcook.com/blog/2026/12/06/ed448/",
       "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "What’s a “software factory” anyway?",
-      "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
-      "source": "Pragmatic Engineer",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "The term &#8220;software factory&#8221; is getting very popular &#8211; even though nobody&#8217;s building fully autonomous &#8220;factories&#8221;. Software factories were tried decades before: will things be different this time?",
       "alsoReportedBy": []
     },
     {
@@ -218,8 +224,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Nano Banana 3",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -227,18 +233,27 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "source": "Hacker News",
+      "title": "What\u2019s a \u201csoftware factory\u201d anyway?",
+      "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+      "source": "Pragmatic Engineer",
       "category": "engineering",
       "categoryLabel": "Engineering",
-      "summary": "",
+      "summary": "The term &#8220;software factory&#8221; is getting very popular &#8211; even though nobody&#8217;s building fully autonomous &#8220;factories&#8221;. Software factories were tried decades before: will things be different this time?",
       "alsoReportedBy": []
     },
     {
-      "title": "Who compiled the compiler? Verifying the OCaml bootstrap",
-      "url": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
+      "title": "What is your personal infosec setup?",
+      "url": "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup",
       "source": "Lobsters",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "With all the recent breaches and lots more to come, what are you all doing for your personal security?",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
@@ -263,12 +278,21 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Formatting code blocks in HTML",
-      "url": "https://ratfactor.com/cards/html-code-blocks",
-      "source": "Lobsters",
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "datasette 1.0a48",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "categoryLabel": "AI & Agents",
+      "summary": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in yesterday's advent calendar video. Users with the trust-query permission can now created trusted stored queries through the web UI. Previously these could only be created in a static configuration file. Trusted queries are queries that anyone can execute even if they don't have permission to interact with the underlying tables. Users can now drag and drop one or more CSV/TSV/JSON files directly onto the database page to kick off a data import, or drop a single file onto a table in order to insert more data. Video in PR . You can now configure Datasette to allow CORS requests from a specific list of domains. Tags: cors , datasette , annotated-release-notes",
       "alsoReportedBy": []
     },
     {
@@ -281,7 +305,7 @@
       "alsoReportedBy": []
     },
     {
-      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "title": "\u26a1\ufe0f The State of Agentic Commerce \u2014 Jan \u010curn, CEO of Apify",
       "url": "https://latent.space/p/apify/",
       "source": "Latent Space",
       "category": "ai",
@@ -296,25 +320,9 @@
       "category": "ai",
       "categoryLabel": "AI & Agents",
       "summary": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions. Tags: json , youtube , datasette",
-      "alsoReportedBy": ["Simon Willison"]
-    },
-    {
-      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
-      "url": "https://latent.space/p/time-travel/",
-      "source": "Latent Space",
-      "category": "ai",
-      "categoryLabel": "AI & Agents",
-      "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Earshot: speech to text that stays on your device",
-      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "categoryLabel": "AI & Agents",
-      "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to ~290 MB. They he got it working in a browser - here's the Hugging Face Spaces demo , which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone! Via @rjwittams Tags: ai , webassembly , generative-ai , llms , claude , cohere , coding-agents , speech-to-text",
-      "alsoReportedBy": []
+      "alsoReportedBy": [
+        "Simon Willison"
+      ]
     },
     {
       "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
@@ -326,13 +334,13 @@
       "alsoReportedBy": []
     },
     {
-      "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
-      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "url": "https://latent.space/p/time-travel/",
       "source": "Latent Space",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
-      "alsoReportedBy": ["Latent Space"]
+      "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+      "alsoReportedBy": []
     },
     {
       "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
@@ -353,13 +361,24 @@
       "alsoReportedBy": []
     },
     {
+      "title": "Earshot: speech to text that stays on your device",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "categoryLabel": "AI & Agents",
+      "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to ~290 MB. They he got it working in a browser - here's the Hugging Face Spaces demo , which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone! Via @rjwittams Tags: ai , webassembly , generative-ai , llms , claude , cohere , coding-agents , speech-to-text",
+      "alsoReportedBy": []
+    },
+    {
       "title": "Quoting Anthropic",
       "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
       "source": "Simon Willison",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography",
+      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. \u2014 Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography",
       "alsoReportedBy": []
     }
-  ]
+  ],
+  "durationSeconds": 199.3,
+  "voice": "af_heart"
 }

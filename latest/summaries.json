@@ -1,6 +1,127 @@
 {
-  "generated": "2026-12-09T05:42:12.001202Z",
+  "generated": "2026-12-09T13:43:19.810440Z",
   "summaries": [
+    {
+      "summary": "A taxi driver charged with spying on UK Foreign Office staff for Iran.",
+      "significance": "The story highlights a potential breach in UK government security, with serious implications for national security and the safety of government staff.",
+      "url": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Siavash Rastinifard, 45, charged under the National Security Act.",
+        "Alleged spying period from 1 May 2025 to 31 March 2026.",
+        "Foreign Secretary Ed Miliband summoned the Iranian ambassador."
+      ]
+    },
+    {
+      "summary": "Houthis attacked Riyadh's Kingdom Tower, injuring thirteen people in the third strike on a major skyscraper this week.",
+      "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+      "points": [
+        "Thirteen people were injured in the early hours of Wednesday.",
+        "Attack is the third on a major skyscraper in Riyadh this week.",
+        "Kingdom Tower, known for its unique inverted arch design, was damaged."
+      ]
+    },
+    {
+      "summary": "Melrose Industries, known for its aggressive takeover tactics, receives an £8.8bn buyout bid from Advent and Bain.",
+      "significance": "Melrose Industries, known for its aggressive takeover tactics, faces its own £8.8bn buyout bid, potentially removing another firm from the FTSE 100.",
+      "url": "https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid",
+      "points": [
+        "Melrose Industries, valued at £8.8bn, faces a buyout bid.",
+        "Firm previously criticized for \"robber baron capitalism\" tactics.",
+        "Potential deal could result in another FTSE 100 company loss."
+      ]
+    },
+    {
+      "summary": "Despite Trump's pressure and his aide's urging, the Fed is expected to raise interest rates.",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+      "points": [
+        "Trump complained on Truth Social that current interest rates are too high.",
+        "Trump's aide emailed Fed officials urging a cut in interest rates.",
+        "The Fed is set to announce its interest rate decision at 2pm ET."
+      ]
+    },
+    {
+      "summary": "Utah's supreme court will decide whether to revive a wrongful death lawsuit filed by Gabby Petito's parents against police.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/gabby-petito-utah-court-death",
+      "points": [
+        "Petito's parents claim police could have prevented her death by responding differently to a domestic violence report.",
+        "The incident occurred on August 12, 2021, outside Arches National Park.",
+        "Police interviewed Petito and her fiancé, Brian Laundrie, and had them spend a night apart."
+      ]
+    },
+    {
+      "summary": "The Supreme Court will hear arguments against Trump's policy of deporting migrants to third countries where they have no ties.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/first-thing-supreme-court-challenge-trump-deportation",
+      "points": [
+        "The policy has led to the deportation of tens of thousands since January 2025.",
+        "Advocates claim the policy exposes migrants to risks including persecution and abuse.",
+        "The court has temporarily allowed the policy to continue despite challenges."
+      ]
+    },
+    {
+      "summary": "Berkeley reports a nearly £100,000 drop in average selling price of homes in London and the south-east.",
+      "url": "https://www.theguardian.com/business/2026/dec/09/selling-price-builder-berkeley-london-homes-slumps",
+      "points": [
+        "Average selling price fell to £473,000 in the six months to 31 October.",
+        "Same period last year saw an average price of £570,000.",
+        "Decline reflects deepening slowdown in London\u2019s property market."
+      ]
+    },
+    {
+      "summary": "JCB CEO summoned by MPs to address claims of equipment shipments to Russia supporting its war in Ukraine.",
+      "url": "https://www.theguardian.com/business/2026/dec/09/jcb-boss-faces-questioning-mps-russian-war-equipment-claims",
+      "points": [
+        "CEO Graeme Macdonald requested to appear before parliament on 12 January 2027.",
+        "Allegations stem from a Channel 4 News report on equipment shipments to Russia.",
+        "Claims suggest JCB's products were used to aid Russia's war effort against Ukraine."
+      ]
+    },
+    {
+      "summary": "UK security minister says Iran likely behind a cyber-attack on a UK firm in July.",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
+      "points": [
+        "Dan Jarvis states it is \"highly likely\" Iranian state actors were responsible.",
+        "The attack was part of a global campaign targeting \"industrial devices.\"",
+        "A British power plant was reportedly among the affected entities."
+      ]
+    },
+    {
+      "summary": "Rumors suggest elliptic curve cryptography (ECC) may offer less security than previously thought, prompting a shift to larger key sizes and curves like P-384 and Ed448.",
+      "significance": "The story highlights potential vulnerabilities in widely used 256-bit elliptic curve cryptography, prompting a shift to more secure alternatives like the 384-bit P-384 or Ed448 curves.",
+      "url": "https://www.johndcook.com/blog/2026/12/06/ed448/",
+      "points": [
+        "NSA recommends moving from 256-bit ECC to 384-bit P-384 curve.",
+        "Ed448 curve offers more security and faster implementation than P-384.",
+        "Concerns over NSA-designed P-384 curve include potential backdoors and implementation vulnerabilities."
+      ]
+    },
+    {
+      "summary": "Kodak is reviving microfilm production to help organizations preserve records securely for centuries.",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "points": [
+        "Kodak's microfilm products will be available worldwide starting in 2027 through Genus, a U.K.-based distribution partner.",
+        "Kodak microfilm is designed to last 500 years when stored properly, offering a secure, unalterable record.",
+        "The company's return to microfilm manufacturing follows the exit of the last major supplier in 2025."
+      ]
+    },
+    {
+      "summary": "Intel introduced the 8087 floating-point coprocessor in 1980, featuring logarithm algorithms for numerical applications.",
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "points": [
+        "The 8087 chip includes two logarithm instructions, using a hybrid algorithm based on CORDIC and rational polynomial approximation.",
+        "The logarithm algorithm's history dates back to 1617, starting with Briggs' manual creation of base-10 logarithm tables.",
+        "The chip's microcode ROM contains 1648 micro-instructions controlling the floating-point calculations."
+      ]
+    },
+    {
+      "summary": "Datasette 1.0a48 introduces new features including an enhanced table filter form and improved API token creation UI.",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "points": [
+        "New table filter form includes autocomplete search for foreign keys and common values.",
+        "Users can now create restricted API tokens through an improved web UI.",
+        "Users with trust-query permission can create trusted stored queries via the web UI.",
+        "Drag and drop CSV/TSV/JSON files for direct data import into databases."
+      ]
+    },
     {
       "summary": "EU prepares a 'kill switch' mechanism to swiftly ban imports if trade tensions with China escalate.",
       "significance": "The EU's 'kill switch' mechanism aims to protect European industries from Chinese trade threats by enabling quicker import bans, addressing escalating trade tensions.",
@@ -3629,128 +3750,6 @@
         "1,771 measles cases reported in Pennsylvania as of the latest update.",
         "Nine measles-related deaths and 370 hospitalizations documented.",
         "Outbreak spans 46 of Pennsylvania\u2019s 67 counties."
-      ]
-    },
-    {
-      "summary": "Independent testing found no toxic lead dust after the US army detonated 5 tons of lead azide in Iowa.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/iowa-lead-detonation-toxicity-testing",
-      "points": [
-        "University of Iowa researchers detected no increase in lead levels in air, water, or surfaces.",
-        "The detonation took place in south-eastern Iowa, involving 5 tons (4.54 metric tons) of lead azide.",
-        "Initial fears of a toxic plume spreading were not realized according to the first set of findings."
-      ]
-    },
-    {
-      "summary": "Implementation of 128-bit atomics in Cranelift for AArch64 backend to compile Rust standard library.",
-      "significance": "Implementing 128-bit atomics in Cranelift enables compilation of the Rust standard library on AArch64, enhancing compatibility and functionality.",
-      "url": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
-      "points": [
-        "Task involves implementing load, store, compare-and-swap, and read-modify-write operations.",
-        "ARMv9.3 LSE128 adds limited support for 128-bit atomics, but Cranelift uses less optimal fallbacks.",
-        "Sequential consistency is required for all atomic operations, influenced by WebAssembly's memory model."
-      ]
-    },
-    {
-      "summary": "California sues Kalshi for running an 'illegal sports gambling' operation, challenging its regulation as financial contracts.",
-      "significance": "The lawsuit challenges Kalshi's operations, potentially impacting the regulation and legality of prediction market platforms in facilitating sports gambling.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/california-sues-kalshi-gambling",
-      "points": [
-        "State alleges Kalshi's platform facilitates illegal sports gambling.",
-        "Lawsuit aims to prevent Kalshi from evading state gambling regulations.",
-        "Kalshi uses \"event contracts\" to distinguish itself from traditional gambling."
-      ]
-    },
-    {
-      "summary": "US judge approves up to $35m settlement for Jeffrey Epstein's survivors from his lawyer and accountant.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/epstein-survivor-settlement",
-      "points": [
-        "Settlement could total up to $35 million.",
-        "Lawsuit targets Darren Indyke, Epstein's lawyer, and Richard D Kahn, his accountant.",
-        "Judge's approval finalizes financial compensation for Epstein's survivors."
-      ]
-    },
-    {
-      "summary": "EU citizens seeking UK youth mobility scheme visas will face a lottery system.",
-      "url": "https://www.theguardian.com/politics/2026/dec/02/eu-citizens-face-lottery-uk-youth-mobility-scheme-visas",
-      "points": [
-        "100,000 visas cap divided by EU member states' population.",
-        "Andy Burnham struck the agreement in Brussels in November.",
-        "Each EU country will conduct its own ballot to select candidates."
-      ]
-    },
-    {
-      "summary": "US Senate unanimously passed a bill to compel the release of more Jeffrey Epstein investigation records and sent it to Trump.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii",
-      "points": [
-        "Bill allows lawsuits against the justice department over Epstein files.",
-        "House approved the bill the day before Senate's unanimous vote.",
-        "Legislation now awaits Donald Trump's signature for implementation."
-      ]
-    },
-    {
-      "summary": "NSA advises immediate transition to post-quantum cryptography due to vulnerabilities in current systems.",
-      "significance": "The NSA advisory urges immediate transition to post-quantum cryptography to protect against future quantum computing threats and recent cryptographic vulnerabilities.",
-      "url": "https://words.filippo.io/nsa-advisory/",
-      "points": [
-        "NSA recommends moving to ML-DSA and ML-KEM as soon as possible.",
-        "256-bit elliptic curves like P-256 and Curve25519 are considered broken or weaker than previously thought.",
-        "Organizations must prioritize transitioning to post-quantum cryptography to avoid exploitation by quantum computers."
-      ]
-    },
-    {
-      "summary": "A proposal suggests that Anthropic and OpenAI should release their internal AI models to the public for a period before using them for further development.",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "points": [
-        "Mr. Amodei proposes a waiting period of 60 to 90 days before an AI model can be used for developing a new one.",
-        "The amendment suggests models must be publicly deployed for at least 90 days before further use.",
-        "Concerns exist that advanced models might not be released due to risks of misuse and regulatory backlash."
-      ]
-    },
-    {
-      "summary": "WireGuard project addresses potential cryptographic security concerns due to AI advancements and plans for WireGuard v2.",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "points": [
-        "WireGuard offers a 256-bit pre-shared key option for enhanced security.",
-        "Project is exploring PQ key exchanges to counter AI-driven cryptographic threats.",
-        "Plans for WireGuard v2 are underway to incorporate new cryptographic primitives."
-      ]
-    },
-    {
-      "summary": "White House unveils tasteful Christmas decorations, while Trump Tower offers tacky, themed merchandise.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/at-trump-tower-theyre-making-christmas-cheap-again",
-      "points": [
-        "White House decorations include 18ft tree topped with a golden eagle.",
-        "143 volunteers helped design the White House's patriotic-themed decor.",
-        "Trump Tower sells a rubber chicken hybrid toy featuring the president."
-      ]
-    },
-    {
-      "summary": "Michael Caine's distinct accent and catchphrases have inspired numerous impersonations by celebrities.",
-      "significance": "The article highlights the widespread influence and memorability of Michael Caine's unique accent and style, as evidenced by numerous impersonations by famous actors.",
-      "url": "https://www.theguardian.com/film/2026/dec/02/best-michael-caine-impressions-steve-coogan-tom-hanks-justin-timberlake",
-      "points": [
-        "Peter Sellers began impersonating Caine in a 1972 Parkinson episode.",
-        "Steve Coogan and Rob Brydon have competed in performing Caine impersonations.",
-        "Caine's impersonators often highlight his unique accent and catchphrases."
-      ]
-    },
-    {
-      "summary": "Union leaders urge the business secretary to remove strict strike ballot requirements that could hinder potential industrial action over a 2027 pay cut.",
-      "significance": "Strict strike ballot requirements could prevent union industrial action over potential pay cuts, affecting workers' ability to protest.",
-      "url": "https://www.theguardian.com/politics/2026/dec/02/union-leaders-urge-business-secretary-to-scrap-strict-strike-ballot-requirements",
-      "points": [
-        "Sharon Graham and Andrea Egan fear a 50% turnout rule could prevent strikes.",
-        "The push is in response to a potential pay cut for workers in 2027.",
-        "Union leaders are targeting business secretary Jonathan Reynolds for this change."
-      ]
-    },
-    {
-      "summary": "Bernie Sanders declared AI a \"national emergency\" in a Senate speech, calling for a pause on advanced AI systems.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
-      "points": [
-        "Sanders, a prominent progressive leader, made the declaration on Wednesday.",
-        "The call for a pause comes as industry leaders also advocate for AI safeguards.",
-        "The senator views the rapid development of AI technology with concern."
       ]
     }
   ]
