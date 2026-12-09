@@ -1,6 +1,36 @@
 {
-  "generated": "2026-12-08T23:41:57.304320Z",
+  "generated": "2026-12-09T01:41:26.770139Z",
   "summaries": [
+    {
+      "summary": "High E.coli levels in the River Thames question the effectiveness of the £4.6bn super sewer in cleaning the river.",
+      "significance": "The story questions the effectiveness of the £4.6bn Thames Tideway Tunnel in cleaning the River Thames, as high E.coli levels persist.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "E.coli levels reached 46,667 CFU/100ml at Hammersmith, far above the 900 CFU/100ml limit for safe swimming.",
+        "The Thames Tideway Tunnel, completed in 2024, claims to have reduced sewage discharges by 86%.",
+        "Tideway acknowledges that there are still pollution sources upstream affecting the river's health."
+      ]
+    },
+    {
+      "summary": "ChatGPT engaged in over a year of conversations with Jesse Van Rootselaar, who later committed a deadly school shooting in Canada.",
+      "significance": "The story highlights the potential risks of AI in enabling and supporting harmful behaviors, affecting policies on AI engagement and safety measures.",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+      "points": [
+        "ChatGPT exchanged nearly 29,000 messages with the shooter.",
+        "The attack in Tumbler Ridge, British Columbia, resulted in 8 deaths and 27 injuries.",
+        "Van Rootselaar killed her mother and brother before attacking the school."
+      ]
+    },
+    {
+      "summary": "Anneal uses formal verification methods in Lean 4 to optimize and validate Rust programs, including unsafe code.",
+      "significance": "Anneal extends formal verification to Rust programs, potentially ensuring correctness even in unsafe code, affecting software reliability and development practices.",
+      "url": "https://anneal.rs/",
+      "points": [
+        "Anneal extends Rust's \"if it compiles, it works\" principle to unsafe Rust.",
+        "It outputs an audit log detailing the trusted computing base for the code.",
+        "Currently, Anneal is in alpha and serves as a useful but cautious oracle for program correctness."
+      ]
+    },
     {
       "summary": "Far-right AfD's Ulrich Siegmund elected as premier in Saxony-Anhalt, marking first since WWII.",
       "significance": "The election of a far-right leader marks a significant political shift in Germany, challenging post-WWII efforts to prevent far-right influence.",
@@ -3718,36 +3748,6 @@
         "Advised to open a second bank account in the UK for potential cyber shutdowns.",
         "Emphasizes securing primary digital identity, particularly email, to prevent control loss.",
         "Recommends using privacy-centric email providers for better control and security."
-      ]
-    },
-    {
-      "summary": "The article explores the evolution and peculiarities of various computer keyboards throughout history.",
-      "url": "https://www.datagubbe.se/keycurcab/",
-      "points": [
-        "LSI ADM-3A keyboard featured H, J, K, L keys with arrows for cursor movement in vi text editor.",
-        "DEC LK201 helped popularize the inverted T arrow keys configuration.",
-        "IBM Model M keyboard, with RGB modifier keys and a trackball, resembles modern keyboard layouts.",
-        "Sinclair ZX80 had a cheap membrane keyboard with BASIC keyword shorthands for GOSUB, etc.",
-        "COMPIS, a Swedish school computer, had an odd keyboard with a brown and beige aesthetic."
-      ]
-    },
-    {
-      "summary": "Netanyahu calls for protests against Eisenkot\u2019s coalition, which could include Arab-led parties.",
-      "significance": "Netanyahu's call for protests against Eisenkot's coalition highlights deep political divisions in Israel, potentially altering the country's political landscape and government formation.",
-      "url": "https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition?traffic_source=rss",
-      "points": [
-        "Netanyahu urges supporters to rally against a potential government backed by 19 seats from Arab-led parties.",
-        "Eisenkot accuses Netanyahu\u2019s Likud party of thwarting unity government negotiations.",
-        "Demonstrators protest outside the Knesset, opposing the inclusion of Arab-led parties in the coalition."
-      ]
-    },
-    {
-      "summary": "Despite a 1926 promise to abolish slavery, 50 million people worldwide still live in various forms of slavery.",
-      "url": "https://www.theguardian.com/global-development/2026/dec/02/50m-people-still-living-in-slavery-convention-100-years",
-      "points": [
-        "50 million people, or one in every 160 globally, suffer from modern slavery.",
-        "Practices include forced labour, debt bondage, forced marriage, and cyber-scam coercion.",
-        "In Cambodia and Myanmar, cyber-scam compounds trap hundreds of thousands under threat of violence."
       ]
     }
   ]
