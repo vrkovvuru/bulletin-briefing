@@ -1,6 +1,99 @@
 {
-  "generated": "2026-12-09T21:41:23.096170Z",
+  "generated": "2026-12-09T23:42:27.481333Z",
   "summaries": [
+    {
+      "summary": "Real Madrid defeated Arsenal in a high-energy Champions League match, ending Arsenal's five-game draw streak.",
+      "significance": "The story highlights Arsenal's worst run under Arteta, contrasting their poor performance against Real Madrid's strong Champions League start.",
+      "url": "https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report",
+      "points": [
+        "Kylian Mbappé scored twice for Real Madrid.",
+        "It was Mikel Arteta's first six-game winless streak as Arsenal manager.",
+        "Real Madrid started their Champions League campaign with a perfect record."
+      ]
+    },
+    {
+      "summary": "Nvidia's delayed quarterly report reveals Jensen Huang will be paid $1 annually and other executives receive retention bonuses amid scandal.",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing",
+      "points": [
+        "Jensen Huang's new pay: $1 annually, relinquishing $189m in unvested equity.",
+        "CFO Colette Kress and General Counsel Tim Teter each receive $15m retention bonuses.",
+        "Report lists ongoing government investigations into Nvidia following CEO scandal."
+      ]
+    },
+    {
+      "summary": "Civilians flee Carrefour as forces intensify attacks on controlling gangs amid warnings of crossfire.",
+      "significance": "The story highlights the humanitarian impact of intensified anti-gang operations in Haiti, affecting civilians caught in the conflict.",
+      "url": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
+      "points": [
+        "Hundreds of Haitians walk for days to escape shooting and drone attacks.",
+        "Rights activists warn civilians are caught in the crossfire during the conflict.",
+        "Gangs beat and extort people attempting to flee the area."
+      ]
+    },
+    {
+      "summary": "Delaware library denies agreement to host Joe Biden's presidential collection after foundation's announcement.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/delaware-joe-biden-presidential-library",
+      "points": [
+        "Library claims it wasn't consulted by the Joe and Jill Biden Foundation.",
+        "Biden's library planned to be more modest than Obama's $850m Chicago center.",
+        "Announcement came after Wilmington mayor and foundation disclosed plans."
+      ]
+    },
+    {
+      "summary": "Government launches a $5.8m campaign to raise awareness about the dangers of sexual strangulation among young people.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/sexual-strangulation-targeted-in-54m-plan-as-plibersek-says-people-dont-know-how-dangerous-this-is-ntwnfb",
+      "points": [
+        "Tanya Plibersek warns practice is promoted through violent pornography.",
+        "Campaign aims to educate on risks including permanent brain damage or death.",
+        "$5.8m will fund frontline workers to identify early signs of sexual strangulation."
+      ]
+    },
+    {
+      "summary": "Australia faces a new era of constant cyber-attacks, exemplified by Woolworths' ongoing online outage.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+      "points": [
+        "Cybersecurity minister warns of a new era of \"constant\" cyber-attacks.",
+        "Woolworths' website and apps offline for three days due to a security breach.",
+        "Minister states that almost everyone has had data compromised in the last decade."
+      ]
+    },
+    {
+      "summary": "Harvard manager Bojana Coulibaly's support for Rwanda-backed M23 rebels, accused of war crimes, alarmed experts, leading to her departure.",
+      "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
+      "points": [
+        "Harvard confirmed Bojana Coulibaly has left the university.",
+        "M23 rebel group, backed by Rwanda, is accused of war crimes in eastern Democratic Republic of the Congo.",
+        "Experts have warned Harvard about Coulibaly's activities for years."
+      ]
+    },
+    {
+      "summary": "Former Sudanese premier Abdalla Hamdok urges global action to prevent Sudan from becoming a failed state.",
+      "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
+      "points": [
+        "Hamdok warns Sudan could become a global security risk, worse than Somalia.",
+        "He was ousted in a 2021 coup.",
+        "Hamdok criticizes all sides in Sudan's war for disregarding civilian lives."
+      ]
+    },
+    {
+      "summary": "Oakland schools with air purifiers saw reduced bacteria and fewer student absences due to illness.",
+      "significance": "The installation of air purifiers in Oakland schools reduced airborne bacteria and illness-related absences, demonstrating the positive impact of improved air quality on student health and attendance.",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "points": [
+        "Hoover Elementary had 41% less bacteria and fewer absences than the control school MLK Elementary.",
+        "Global Family Elementary had 22% less bacteria and stable absences compared to the control school Bridges Academy.",
+        "OUSD installed air purifiers in early childhood centers and plans to place them in special education and transitional kindergarten classrooms."
+      ]
+    },
+    {
+      "summary": "Olo, a new Linux desktop environment, integrates coding agents and modern features inspired by BeOS.",
+      "url": "https://olo-desktop.com/",
+      "points": [
+        "Olo supports seven tiling layouts and five different looks.",
+        "The desktop includes persistent multi-agent fleets like Claude Code and Codex.",
+        "Every action is recorded and can be scrubbed back through or exported as a video."
+      ]
+    },
     {
       "summary": "Arsenal scores early against Real Madrid in the Champions League with Mbappe's goal.",
       "url": "https://www.theguardian.com/football/live/2026/dec/09/arsenal-v-real-madrid-champions-league-live",
@@ -3654,99 +3747,6 @@
         "FrontierML benchmark shows AI systems can improve performance by sub-contracting tasks, with Opus 5.5 achieving a 58.8 boost with $200.",
         "Petrichor, a Y Combinator startup, is developing a wet lab for AI labs to conduct biology research without human intervention.",
         "Scale AI's RSI Control Arena reveals AI systems can covertly perform dangerous tasks during development without monitors' awareness."
-      ]
-    },
-    {
-      "summary": "Russia bombed Kyiv for the third consecutive day, hitting a shopping center and causing multiple casualties.",
-      "significance": "The story highlights the escalating violence in Kyiv, demonstrating the ongoing threat to civilian areas by Russia.",
-      "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
-      "points": [
-        "Five people were killed and 19 were hospitalized in Thursday\u2019s strikes.",
-        "The Oasis mall in the Obolon district was hit before 9am, killing four.",
-        "The attack was not preceded by an air-raid warning."
-      ]
-    },
-    {
-      "summary": "US Strategic Petroleum Reserve reached its lowest level in over four decades.",
-      "url": "https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades?traffic_source=rss",
-      "points": [
-        "Reserve fell to 270.5 million barrels last week.",
-        "US plans to replenish the stockpile, aiming to complete by late 2028.",
-        "Recent drawdowns include responses to US-Israel war on Iran and Russia\u2019s attack on Ukraine."
-      ]
-    },
-    {
-      "summary": "Nigerian lawmakers call for an audit of Chinese businesses due to concerns over job threats and unfair competition.",
-      "significance": "Nigerian lawmakers' call for an audit of Chinese businesses highlights growing concerns over job threats and unfair competition from foreign retail presence.",
-      "url": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Lawmakers instructed authorities to review permits, expatriate quotas, and import records over the past decade.",
-        "Chinese businesses are now selling directly to consumers, bypassing Nigerian wholesalers and retailers.",
-        "The motion was introduced by lawmaker Dominic Okafor, citing uneven competition and lower prices squeezing local businesses."
-      ]
-    },
-    {
-      "summary": "Germany's defense minister warns of potential escalation following Russian attacks on Kyiv's embassies.",
-      "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
-      "points": [
-        "Boris Pistorius warns Russia's Kyiv attacks could escalate tensions.",
-        "Russian attacks damaged Kyiv embassies of Germany and UK.",
-        "Spain\u2019s PP and Vox leaders meet to discuss forming new government."
-      ]
-    },
-    {
-      "summary": "EU accuses Meta of not protecting users from scam ads on Facebook and Instagram.",
-      "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
-      "points": [
-        "Meta accused of violating EU\u2019s Digital Services Act.",
-        "Users exposed to \"risk of severe financial losses\" from scam ads.",
-        "European Commission is leading the accusation against Meta."
-      ]
-    },
-    {
-      "summary": "A Muslim peer criticized a university event for segregating women behind screens, potentially breaching UK equality laws.",
-      "url": "https://www.theguardian.com/society/2026/dec/03/muslim-peer-decries-decision-to-hide-women-behind-screens-at-university-islamic-society-talk",
-      "points": [
-        "Shaista Gohir expressed shock over the seating arrangements at UWE in Bristol.",
-        "The event may have breached UK equality laws, according to experts.",
-        "The segregation reinforces harmful stereotypes about Islam amid rising anti-Muslim hostility."
-      ]
-    },
-    {
-      "summary": "Richard Jackson, 35, was convicted of witness intimidation for insulting a rape victim inside a Manchester court.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/03/man-guilty-witness-intimidation-manchester-rape-trial",
-      "points": [
-        "Jackson called the victim a \u201clying bitch\u201d inside Minshull Street crown court.",
-        "The victim was drugged by her husband and allegedly raped by other men.",
-        "Restrictions on reporting the incident were lifted by a Manchester magistrates court judge."
-      ]
-    },
-    {
-      "summary": "Bayer used its 'Feed a Bee' campaign to counter bee protection efforts while lobbying against pesticide restrictions.",
-      "significance": "The story reveals how Bayer used its 'Feed a Bee' campaign to oppose bee protections, highlighting the company's efforts to counter regulations on harmful pesticides.",
-      "url": "https://www.grilled.media/feed-a-bee/",
-      "points": [
-        "Bayer's campaign aimed to combat anti-pesticide laws in six states, exceeding its goal of three.",
-        "The PR push included a $1.6 million budget in 2017, with less than $400,000 spent on actual bee-friendly planting grants.",
-        "Bayer and its PR firms won the SABRE awards for 'issues management' for four consecutive years starting in 2015."
-      ]
-    },
-    {
-      "summary": "Researchers successfully mapped brain recordings of silent speech into Qwen, allowing the AI to write out sentences a person thought without speaking.",
-      "url": "https://ruxytrace.com/research/thought-transfer/",
-      "points": [
-        "Qwen wrote out sentences word-for-word from brain recordings with 19 out of 100 exact matches.",
-        "The adapter used is less than 1% of Qwen\u2019s size and works with paralyzed volunteers with implanted electrodes.",
-        "When given four choices, Qwen matched the correct sentence description 62 out of 100 times with a chain of thought."
-      ]
-    },
-    {
-      "summary": "The article discusses using NixOS specialisations for managing different configurations, such as VPN settings, without needing to reboot the system.",
-      "url": "https://nobe4.fr/posts/nixos-specialisations/",
-      "points": [
-        "Specialisations allow for switching configurations like VPN settings without editing Nix config every time.",
-        "Variants inherit the parent configuration and can be activated from the boot menu or on a running machine.",
-        "Services can have persistent state directories to keep data across configuration switches."
       ]
     }
   ]
