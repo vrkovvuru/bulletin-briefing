@@ -1,6 +1,55 @@
 {
-  "generated": "2026-12-09T03:41:46.063478Z",
+  "generated": "2026-12-09T05:42:12.001202Z",
   "summaries": [
+    {
+      "summary": "EU prepares a 'kill switch' mechanism to swiftly ban imports if trade tensions with China escalate.",
+      "significance": "The EU's 'kill switch' mechanism aims to protect European industries from Chinese trade threats by enabling quicker import bans, addressing escalating trade tensions.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
+      "points": [
+        "EU's trade deficit with China reached roughly one billion euros daily last year.",
+        "An October deal capped Chinese hybrid vehicle imports at 350,000 annually.",
+        "EU industry commissioner Stephane Sejourne aims to act proactively to protect European companies."
+      ]
+    },
+    {
+      "summary": "Australia and New Zealand begin their men\u2019s Test series with Australia revealing their lineup the day before the game at Optus Stadium.",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/09/australia-v-new-zealand-first-test-day-one-cricket-optus-stadium-perth-live-updates",
+      "points": [
+        "Jack Clayton and Corey Rocchiccioli debut among three quick bowlers.",
+        "Josh Inglis plays as a specialist batter at No 6, ahead of Alex Carey.",
+        "Cameron Green, recovering from injury, is set to bowl again."
+      ]
+    },
+    {
+      "summary": "Prosecutor argues Alan Jones's graphic texts about alleged victim's genitals indicate sexual interest, not banter.",
+      "significance": "Prosecutor argues Alan Jones's graphic texts indicate sexual intent, not banter, signaling potential legal acknowledgment of non-verbal sexual coercion.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/09/alan-jones-trial-graphic-texts-genitals-ntwnfb",
+      "points": [
+        "Prosecutors claim Jones's messages imply sexual invitation.",
+        "Jones, 85, faces charges of indecently assaulting younger men.",
+        "The trial centers on allegations of kissing and groping without consent."
+      ]
+    },
+    {
+      "summary": "Anneal is a formal verification tool for Rust programs in Lean 4, extending safety guarantees beyond memory safety to include developer-defined contracts.",
+      "significance": "Anneal extends formal verification from safe Rust to unsafe Rust and beyond memory safety, impacting software reliability in security-critical domains.",
+      "url": "https://github.com/google/anneal",
+      "points": [
+        "Anneal is currently in alpha and focuses on verifying Rust code beyond memory safety.",
+        "It uses Lean 4 to validate Rust code specifications, ensuring verified code is free from undefined behavior.",
+        "The tool employs strict isolation and continuous testing to prevent false theorems and surface bugs quickly."
+      ]
+    },
+    {
+      "summary": "dbshare.town, by Alex Garcia, allows users to share SQLite databases via Bluesky's AT Protocol.",
+      "significance": "dbshare.town enables sharing SQLite databases via Bluesky's AT Protocol, expanding the protocol's use beyond typical social media content to include structured data, benefiting data sharing and storage applications.",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "points": [
+        "Public and private SQLite databases can be stored directly on users' PDS, with private databases supported via Spaces since December 1st.",
+        "The platform enables direct access to files hosted on PDS through CORS-enabled APIs, exemplified by the NYC squirrel census database.",
+        "Users sign in with their AT Protocol handle, granting dbshare.town access to specific collections and file types on their PDS."
+      ]
+    },
     {
       "summary": "An Australian man accused of murdering a Thai teenager appeared confused and argued with his lawyers during his trial.",
       "significance": "The chaotic court proceedings highlight the accused's confusion and conflict with his legal team, potentially impacting the trial's outcome.",
@@ -3702,52 +3751,6 @@
         "Sanders, a prominent progressive leader, made the declaration on Wednesday.",
         "The call for a pause comes as industry leaders also advocate for AI safeguards.",
         "The senator views the rapid development of AI technology with concern."
-      ]
-    },
-    {
-      "summary": "EPA plans a roundtable on paraquat, a Parkinson\u2019s-linked herbicide, without public announcement.",
-      "url": "https://www.theguardian.com/environment/2026/dec/02/trump-epa-roundtable-rfk-jr-paraquat-herbicide-parkinsons-disease",
-      "points": [
-        "Roundtable scheduled for Thursday at 11am ET at EPA headquarters in Washington DC.",
-        "Paraquat, linked to Parkinson\u2019s disease, is widely used by farmers.",
-        "EPA has not publicly announced the event despite promising \"radical transparency."
-      ]
-    },
-    {
-      "summary": "Decision on the Rosebank oilfield approval will likely be postponed until 2027.",
-      "url": "https://www.theguardian.com/politics/2026/dec/02/rosebank-oilfield-decision-likely-postponed-2027",
-      "points": [
-        "Energy secretary Miatta Fahnbulleh has not yet informed regulators of her decision.",
-        "The delay contradicts government sources who previously stated a decision before Christmas.",
-        "The project has caused significant division within the Labour party."
-      ]
-    },
-    {
-      "summary": "A freelance web developer is shutting down their business due to the impact of cheap LLM tokens on the industry.",
-      "significance": "The story highlights the transformative impact of LLMs on freelance web development, rendering traditional services unsustainable and necessitating career pivots.",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-      "points": [
-        "Freelance web development has become unsustainable due to the low cost of LLM tokens.",
-        "The developer now manages coding agents, which involves extensive code review to ensure accuracy.",
-        "Using LLMs, the developer has created a Japanese-French dictionary for macOS in a fraction of the usual time."
-      ]
-    },
-    {
-      "summary": "Amber Eye, a neural network engine for Slay the Spire, won 90 out of 100 games, showcasing advanced gameplay.",
-      "url": "https://8e9f.github.io/amber_eye/",
-      "points": [
-        "Amber Eye was trained on a desktop for a month, playing 13.8 million games.",
-        "It won 90 out of 100 games, including a streak of 19 wins.",
-        "The engine employs unique strategies, such as using Unceasing Top and looping with Reckless Charges."
-      ]
-    },
-    {
-      "summary": "Company Moab achieved subminute CI time for their ERP system despite a large codebase and increased test count.",
-      "url": "https://engineering.moab.com/posts/subminute-ci/",
-      "points": [
-        "Moab's CI time is under 1 minute, despite millions of lines of code and more tests.",
-        "Initial CI run on GitHub Actions timed out after 3 hours.",
-        "CI improvements include parallelism, caching, hardware optimization, and test elimination."
       ]
     }
   ]
