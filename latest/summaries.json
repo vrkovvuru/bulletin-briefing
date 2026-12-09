@@ -1,6 +1,71 @@
 {
-  "generated": "2026-12-09T15:42:27.215515Z",
+  "generated": "2026-12-09T17:42:19.460479Z",
   "summaries": [
+    {
+      "summary": "A two-part documentary series explores the transformative impact of the 1980s on the Arab world through wars, political upheavals, and economic shifts.",
+      "significance": "The 1980s reshaped the Arab world through wars, political upheavals, and economic crises, creating a landscape that still influences the Middle East.",
+      "url": "https://www.aljazeera.com/video/al-jazeera-world/2026/12/9/the-1980s-in-the-arab-world-politics-economy-and-society?traffic_source=rss",
+      "points": [
+        "The series covers key events like the Iran-Iraq War and Israel\u2019s 1982 invasion of Lebanon.",
+        "Episode One examines the Camp David Accords and the 1979 Iranian Revolution's impact on Arab politics.",
+        "Episode Two focuses on the Gulf oil boom and subsequent price collapse, and their effects on economies and societies."
+      ]
+    },
+    {
+      "summary": "Merz denies CDU members helped the far-right AfD seize power in Saxony-Anhalt.",
+      "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt",
+      "points": [
+        "Merz claims no evidence CDU members voted for AfD's Siegmund as premier.",
+        "Siegmund became the first far-right state leader in Germany since the Nazi era.",
+        "Chancellor threatens expulsion for CDU members found aiding AfD's power grab."
+      ]
+    },
+    {
+      "summary": "Dow will fund water tests in Louisiana following an investigation that uncovered the release of a potentially carcinogenic toxin.",
+      "significance": "The story matters because it follows an investigation that exposed a chemical release, leading Dow to pay for water tests, affecting Louisiana residents' health concerns.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/dow-louisiana-test-tap-water-toxin",
+      "points": [
+        "Dow's facility released 40 tons of a likely carcinogenic chemical in 2024.",
+        "The company will pay for new water tests in St Charles parish."
+      ]
+    },
+    {
+      "summary": "Supreme Court hears arguments on Trump's policy of deporting migrants to third countries.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/supreme-court-trump-third-country-deportations",
+      "points": [
+        "Over 29,000 immigrants deported to at least 31 countries.",
+        "Policy denies migrants chance to object to deportation decisions.",
+        "Trump administration resumed this policy upon returning to office in January 2025."
+      ]
+    },
+    {
+      "summary": "Farage argues for engagement with Germany\u2019s far-right AfD party, now in power in Saxony-Anhalt.",
+      "url": "https://www.theguardian.com/politics/2026/dec/09/nigel-farage-germany-far-right-afd-andy-burnham",
+      "points": [
+        "Farage claims AfD attracts voters feeling they are \u201cnot allowed to have their own German identity\u201d.",
+        "AfD leader became premier of Saxony-Anhalt, marking the first time far-right controls a regional government since Nazis.",
+        "Farage believes Andy Burnham should also consider speaking to AfD."
+      ]
+    },
+    {
+      "summary": "The article questions why AI executives are advocating for regulation and explores whether their concerns about AI's dangers are genuine or strategic.",
+      "significance": "The story matters because it questions the motives behind AI executives' calls for regulation, suggesting a mix of genuine concern, regulatory capture, and marketing strategy.",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "points": [
+        "AI executives claim AI is dangerous and needs regulation.",
+        "Possible motivations include regulatory capture, marketing, and genuine concern.",
+        "The article suggests executives' fears are likely genuine, given AI's potential to cause significant harm."
+      ]
+    },
+    {
+      "summary": "A guide to installing NetBSD 11.1 on a HP Jornada 680 in 2026 highlights manual installation requirements and outdated documentation.",
+      "url": "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/",
+      "points": [
+        "Manual installation required due to sysinst issues",
+        "Requires a CF card with at least 2GB capacity",
+        "Documentation is outdated, with the NetBSD.org wiki guide being 14 years old"
+      ]
+    },
     {
       "summary": "Denmark's Christian Eriksen retires from professional football at 34, five years after a cardiac arrest.",
       "significance": "Eriksen's retirement marks the end of a career impacted by his life-threatening cardiac arrest during Euro 2020.",
@@ -3681,74 +3746,6 @@
         "Donna Markwell, 56, allegedly coached Freeman to keep a child from child protection services.",
         "Markwell appeared in Melbourne magistrates court on Thursday to apply for bail.",
         "She refused bail and made unusual claims about answering to an \"Empress\"."
-      ]
-    },
-    {
-      "summary": "Northern Territory coroner considers public inquest into the death of five-year-old Kumanjayi Little Baby.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/coroner-may-hold-public-inquest-into-death-of-kumanjayi-little-baby-ntwnfb",
-      "points": [
-        "Kumanjayi's body found 5km south of Alice Springs on April 30.",
-        "Jefferson Lewis, 47, charged with her murder, plea not entered.",
-        "Death already prompted review of NT\u2019s child protection system."
-      ]
-    },
-    {
-      "summary": "New research explores using eBPF for safer and more efficient agent-driven code execution in complex tasks.",
-      "significance": "The story matters because it introduces eBPF as a solution for creating safe, extensible, and self-improving agent harnesses, enhancing both safety and performance in complex task execution.",
-      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-      "points": [
-        "eBPF offers a safer, extensible model for agent harnesses, verified by SMT (Z3) to ensure policy compliance.",
-        "Early tests show improved performance and safety, with Opus solving tasks 1.19× faster and within budget.",
-        "Traditional harnesses use fixed heuristics, leading to suboptimal decisions for specific workloads."
-      ]
-    },
-    {
-      "summary": "Tech leaders urge urgent transition to post-quantum cryptography standards.",
-      "significance": "The story matters because it signals urgency from major tech companies in transitioning to post-quantum cryptography standards for encrypted systems.",
-      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-      "points": [
-        "Matthew Prince, Cloudflare CEO, emphasizes urgency of encrypted systems upgrade.",
-        "Joint statement issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle.",
-        "Transition is described as a big deal, though full details are not yet disclosed."
-      ]
-    },
-    {
-      "summary": "Dashcam footage shows a missile hitting central Kyiv during a Russian attack.",
-      "significance": "The footage provides direct visual evidence of the ongoing conflict's impact on Kyiv, highlighting the war's continued intensity.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
-      "points": [
-        "Dashcam footage captured the missile strike in the capital.",
-        "Ukrainian authorities reported strikes occurring across Kyiv.",
-        "The attack is part of the ongoing Russia-Ukraine conflict."
-      ]
-    },
-    {
-      "summary": "At least 17 people were killed in Papua, Indonesia, during violence linked to independence anniversary protests.",
-      "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
-      "points": [
-        "Six people, including a police officer, died in fires set by unidentified attackers in Jayapura.",
-        "Violence involved burning homes, shops, and vehicles across several cities in Papua.",
-        "The unrest is connected to the anniversary of Papua\u2019s 1961 declaration of independence."
-      ]
-    },
-    {
-      "summary": "Ghanaian artist Ibrahim Mahama retains top spot on ArtReview's annual art power list for the second consecutive year.",
-      "significance": "Ibrahim Mahama's consecutive top ranking marks a historic first for an artist in ArtReview's 25-year power list history.",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
-      "points": [
-        "Mahama is the first artist to top the list two years in a row in its 25-year history.",
-        "He is the first African person to lead the influential art world ranking.",
-        "His work frequently incorporates found materials like textile remnants."
-      ]
-    },
-    {
-      "summary": "Nvidia and SpaceX are collaborating to launch space-based datacenters, starting with the Kyber Galaxy system.",
-      "significance": "This partnership could alleviate terrestrial datacenter constraints by leveraging space's resources, impacting AI infrastructure expansion and efficiency.",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "points": [
-        "Nvidia's Kyber Galaxy, a smaller version of its Vera Rubin rack system, will launch into orbit next year with SpaceX.",
-        "The system will use 72 Rubin GPUs and 32 Vera CPUs, interconnected via NVLink and NVSwitch technology.",
-        "The partnership aims to address growing demand for datacenter space and resources, with space-based solutions offering unlimited solar power and scalability."
       ]
     }
   ]
