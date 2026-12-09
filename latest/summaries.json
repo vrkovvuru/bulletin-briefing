@@ -1,6 +1,88 @@
 {
-  "generated": "2026-12-09T13:43:19.810440Z",
+  "generated": "2026-12-09T15:42:27.215515Z",
   "summaries": [
+    {
+      "summary": "Denmark's Christian Eriksen retires from professional football at 34, five years after a cardiac arrest.",
+      "significance": "Eriksen's retirement marks the end of a career impacted by his life-threatening cardiac arrest during Euro 2020.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-christian-eriksen-retires-professional-football?traffic_source=rss",
+      "points": [
+        "Eriksen suffered a cardiac arrest during Euro 2020.",
+        "He made 151 appearances for Denmark's national team.",
+        "Throughout his career with the national team, he scored 46 goals."
+      ]
+    },
+    {
+      "summary": "Merz denies CDU members helped AfD win in Saxony-Anhalt, while Ukraine and US teams plan talks on ending the war.",
+      "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
+      "points": [
+        "Merz states there is 'no evidence' CDU members supported AfD in Saxony-Anhalt.",
+        "Ukraine's top negotiator, Kyrylo Budanov, announced talks with US and Europeans.",
+        "The war-ending talks are scheduled for later that day."
+      ]
+    },
+    {
+      "summary": "A cannabis company sued claiming the city manager was bribed with drugs, sex, and cash by a competitor to eliminate competition.",
+      "significance": "The lawsuit alleges a city manager was involved in bribery and blackmail, potentially impacting local cannabis business regulations and public trust in Adelanto's governance.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/suit-bribes-adelanto-california-cannabis-business",
+      "points": [
+        "Jessie Flores, Adelanto city manager, accused of accepting bribes.",
+        "David Separzadeh, real estate developer, allegedly used cash, drugs, and prostitutes.",
+        "Separzadeh referred to Flores as his \"puppet\" in the lawsuit."
+      ]
+    },
+    {
+      "summary": "Judge overturns murder conviction of Douglas Stewart Carter, who spent 41 years on Utah's death row.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/douglas-carter-utah-murder-conviction-overturned",
+      "points": [
+        "Douglas Stewart Carter, 71, freed on bail in September.",
+        "DNA testing proved Carter was unconnected to 1985 killing.",
+        "Eva Olesen, the victim, was the aunt of Provo's former police chief."
+      ]
+    },
+    {
+      "summary": "PM Burnham to announce plans for BBC funding next week amid Brexit policy debates.",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
+      "points": [
+        "Nigel Farage outlines 10 \"golden rules\" for Reform UK candidates, focusing on hard Brexit.",
+        "21 of 30 prospective Reform UK candidates support policies contrary to the party\u2019s stance."
+      ]
+    },
+    {
+      "summary": "European Commission unveils Diversify EU plan with rapid-action measures, including a \"kill switch,\" to protect against trade wars.",
+      "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
+      "points": [
+        "Plan includes imposing tariffs and quotas on foreign goods.",
+        "Measures aim to restrict foreign investment and bidding for EU contracts.",
+        "Announced on Wednesday, proposes acting in advance to prevent trade dependencies."
+      ]
+    },
+    {
+      "summary": "Netflix's My Brilliant Career and films Tenzing and Leviticus lead 2027 Aacta award nominations.",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
+      "points": [
+        "My Brilliant Career receives 16 nominations, leading all television categories.",
+        "Tenzing, directed by Jennifer Peedom, gets 16 film category nominations.",
+        "Horror movie Leviticus secures 14 nominations in the film categories."
+      ]
+    },
+    {
+      "summary": "Ohio mother allegedly shoots dead two girls, aged 12 and 14, involved in a fistfight with her daughter outside an elementary school.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/ohio-mother-shoots-dead-two-girls",
+      "points": [
+        "Incident occurred on Tuesday afternoon in Columbus, Ohio.",
+        "The girls were engaged in a fistfight with the mother's daughter.",
+        "The fight took place outside an elementary school the students did not attend."
+      ]
+    },
+    {
+      "summary": "Theta, a new foundation model, is the first to train on neural network weights directly, offering a new paradigm for AI training and inference.",
+      "significance": "Theta introduces a new paradigm for AI training and inference by treating neural network weights as a data modality, potentially revolutionizing how models are stored, retrieved, and optimized.",
+      "url": "https://weightspacelabs.ai/theta/",
+      "points": [
+        "Theta is trained on 50,000 open-weight models from over 3.2M Hugging Face models.",
+        "It compresses models 2×, with a reconstructed ImageNet ResNet-50 achieving 60.4% top-1 accuracy."
+      ]
+    },
     {
       "summary": "A taxi driver charged with spying on UK Foreign Office staff for Iran.",
       "significance": "The story highlights a potential breach in UK government security, with serious implications for national security and the safety of government staff.",
@@ -3667,89 +3749,6 @@
         "Nvidia's Kyber Galaxy, a smaller version of its Vera Rubin rack system, will launch into orbit next year with SpaceX.",
         "The system will use 72 Rubin GPUs and 32 Vera CPUs, interconnected via NVLink and NVSwitch technology.",
         "The partnership aims to address growing demand for datacenter space and resources, with space-based solutions offering unlimited solar power and scalability."
-      ]
-    },
-    {
-      "summary": "Australians advised to minimize outdoor activities as severe heatwave hits all mainland states with temperatures forecast to exceed 40C.",
-      "significance": "The story matters as it highlights the immediate health risks and necessary precautions due to extreme heat affecting millions across multiple Australian states.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/australia-extreme-weather-warning-summer-heatwave-wa-sa-nt-qld-nsw",
-      "points": [
-        "Millions urged to stay hydrated and monitor vulnerable individuals.",
-        "Heatwave affects northern and inland Western Australia, northern South Australia, Northern Territory, western Queensland, and eastern New South Wales.",
-        "Bureau of Meteorology predicts maximum temperatures in the 40s across affected regions."
-      ]
-    },
-    {
-      "summary": "Victorian MP Ryan Batchelor, seen as a future Labor leader, blames policy errors for the party's severe election loss in an email to supporters.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/ryan-batchelor-email-to-supporters-victorian-labor-election-defeat",
-      "points": [
-        "Batchelor describes the election result as Labor\u2019s \u201cdarkest hour\u201d in an email.",
-        "Labor secured only two lower house seats and six upper house seats with 80% of votes counted.",
-        "The Greens have surpassed Labor to become the main opposition party in Victoria."
-      ]
-    },
-    {
-      "summary": "ICE training deemed ineffective after rapid hiring and significant training cuts.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/ice-watchdog-training-hiring",
-      "points": [
-        "ICE officers received up to 45% less in-person basic training.",
-        "DHS hired 12,000 ICE officers to meet Trump's expansion targets.",
-        "Report released amid growing ICE scrutiny over recent citizen deaths."
-      ]
-    },
-    {
-      "summary": "David Hore received the Victoria Cross for helping a soldier under enemy fire in Afghanistan in 2010.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/david-hore-awarded-victoria-cross-afghanistan-soldier",
-      "points": [
-        "Only six people have received the Victoria Cross since its creation in 1991.",
-        "Hore's act of bravery occurred during an enemy ambush in Afghanistan.",
-        "The award ceremony took place at the Australian War Memorial in Canberra."
-      ]
-    },
-    {
-      "summary": "Refugee Council warns Shabana Mahmood\u2019s asylum overhaul will cause chaos, misery, and cost nearly £1bn over ten years.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/03/shabana-mahmood-uk-asylum-chaos-misery-refugee-charity",
-      "points": [
-        "The new system will require successful applicants to undergo status checks every 30 months.",
-        "Estimated 1.4m additional reviews will be created over the next decade.",
-        "Cost to taxpayers is projected to be £992m over ten years."
-      ]
-    },
-    {
-      "summary": "Datasette 1.0a47 introduces features for reordering table columns and customizing related row labels.",
-      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
-      "points": [
-        "Users can now mix relationship columns with regular table content.",
-        "Column order is saved in localStorage and reflected in the URL.",
-        "Custom label templates, like {first_name} {last_name}, can be set through the UI."
-      ]
-    },
-    {
-      "summary": "Parents of Nolan Wells and lawmakers demand federal investigation into his death, after a Mississippi grand jury declined to charge anyone.",
-      "significance": "The story matters as it highlights the persistent call for a federal investigation into Nolan Wells' death, supported by lawmakers and parents, following a grand jury's decision not to bring charges.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/nolan-wells-death-mississippi",
-      "points": [
-        "Nolan Wells was found dead in July on Horn Island, Mississippi.",
-        "Mississippi grand jury declined to charge anyone in September.",
-        "Elmore Wonsley, Nolan's father, held a press conference in Washington DC."
-      ]
-    },
-    {
-      "summary": "Flock Safety, a surveillance tech firm, lays off 350 employees amid public backlash over privacy concerns.",
-      "url": "https://www.theguardian.com/technology/2026/dec/02/flock-job-cuts-surveillance-backlash",
-      "points": [
-        "Flock Safety lays off 350 employees, representing 28% of its workforce.",
-        "The company faced a year of intense public backlash over privacy infringement.",
-        "Flock had 1,500 employees before announcing voluntary buyouts in September."
-      ]
-    },
-    {
-      "summary": "Pennsylvania reports 1,771 measles cases, including nine deaths and 370 hospitalizations, in the worst US outbreak in decades.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/pennsylvania-measles-outbreak",
-      "points": [
-        "1,771 measles cases reported in Pennsylvania as of the latest update.",
-        "Nine measles-related deaths and 370 hospitalizations documented.",
-        "Outbreak spans 46 of Pennsylvania\u2019s 67 counties."
       ]
     }
   ]

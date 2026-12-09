@@ -2,34 +2,66 @@
   "date": "2026-12-09",
   "stories": [
     {
-      "title": "Man charged with spying on UK Foreign Office staff for Iran",
-      "url": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss",
+      "title": "The best games of 2026, picked by NPR's staff",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "NPR staff round up their favorite games from a year defined by Grand Theft Auto 6's titanic release.",
+      "alsoReportedBy": ["The Guardian"]
+    },
+    {
+      "title": "Denmark’s Christian Eriksen retires from professional football at 34",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-christian-eriksen-retires-professional-football?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Denmark midfielder Christian Eriksen announces his retirement from professional football.",
+      "alsoReportedBy": ["Al Jazeera"]
+    },
+    {
+      "title": "Andrew Tate charged in UK with sexual offences against girl of 15",
+      "url": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "It is alleged the taxi driver carried out surveillance on Foreign Office staff for Iran.",
-      "alsoReportedBy": [
-        "The Guardian"
-      ]
+      "summary": "Andrew Tate is charged with four offences of sexual activity with a 15-year-old girl in 2012.",
+      "alsoReportedBy": []
     },
     {
-      "title": "Man City were denied late penalty against Arsenal: Premier League panel",
-      "url": "https://www.aljazeera.com/sports/2026/12/9/man-city-were-denied-late-penalty-against-arsenal-premier-league-panel?traffic_source=rss",
+      "title": "Activist disrupts defence contractors forum over ‘US war machine’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/activist-disrupts-defence-contractors-forum-over-us-war?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Premier League panel rules by 5-0 vote that the referee made a clear and obvious error after Gyokeres handled the ball.",
-      "alsoReportedBy": [
-        "BBC News"
-      ]
+      "summary": "A protester from the anti-war organisation CODEPINK questioned a panel of US officials and arms industry experts.",
+      "alsoReportedBy": []
     },
     {
-      "title": "Hezbollah supporters block roads in latest protest",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-supporters-block-roads-in-latest-protest?traffic_source=rss",
+      "title": "Mother of Henry Nowak's killer refused bail",
+      "url": "https://www.bbc.co.uk/news/articles/ck7v299nvee0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Kiran Kaur was detained under immigration powers after she was released early from a jail sentence.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Dani Alves’s rape conviction reversal confirmed by Spanish Supreme Court",
+      "url": "https://www.aljazeera.com/sports/2026/12/9/dani-alvess-rape-conviction-reversal-confirmed-by-spanish-supreme-court?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Pro-Hezbollah supporters have staged protests in Beirut as a political standoff with Lebanon\u2019s government continues.",
+      "summary": "Spain&#039;s top court reversed the decision on the basis of &#039;sufficient evidence to convict&#039; the Brazilian footballer.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
       "alsoReportedBy": []
     },
     {
@@ -42,24 +74,6 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Iran in public shutdown over flu outbreak and gas shortages",
-      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Iran \u2018highly likely\u2019 behind cyberattack hitting industrial devices, UK says",
-      "url": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Security minister warns states &#039;increasingly willing&#039; to wield cyberattacks outside conflict.",
-      "alsoReportedBy": []
-    },
-    {
       "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
       "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
       "source": "NPR",
@@ -69,47 +83,13 @@
       "alsoReportedBy": []
     },
     {
-      "title": "The best games of 2026, picked by NPR's staff",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "NPR staff round up their favorite games from a year defined by Grand Theft Auto 6's titanic release.",
-      "alsoReportedBy": [
-        "The Guardian"
-      ]
-    },
-    {
-      "title": "Three charged with murder of woman hit by brick on bus",
-      "url": "https://www.bbc.co.uk/news/articles/cw24e2gelnpqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Three teenagers are charged with murder after a woman was killed by a brick thrown at a bus.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Houthis hit Saudi Arabia\u2019s landmark Kingdom Tower in latest attack on Riyadh",
-      "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+      "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – Europe live",
+      "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
       "source": "The Guardian",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Thirteen people were injured in the attack, which is the third strike on a major skyscraper in the Saudi capital in a week Saudi Arabia\u2019s Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Houthi attack in yet another strike by the Iran-aligned \u2060group on a Saudi landmark. Thirteen people \u2060were injured when a \u200bprojectile launched by Yemen\u2019s Houthis struck the tower in Riyadh, Saudi Arabia\u2019s civil defence authority said in the early hours of Wednesday. Continue reading...",
-      "alsoReportedBy": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "title": "Far right takes power in German state for first time since World War Two",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-      "alsoReportedBy": [
-        "Guardian World",
-        "NPR World"
-      ]
+      "summary": "Chancellor says there is ‘no evidence’ that CDU members supported Ulrich Siegmund in vote that will see far-right party lead Saxony-Anhalt We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which will also include Europeans. Kyiv’s ‌top negotiator Kyrylo ​Budanov ⁠told ​that to Ukraine’s Suspilne public ​broadcaster, Reuters reported. Continue reading...",
+      "alsoReportedBy": []
     },
     {
       "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
@@ -118,92 +98,88 @@
       "category": "world",
       "categoryLabel": "World",
       "summary": "The House Intelligence Committee said Tuesday that U.S. intelligence officials dismissed findings of medical experts on brain injuries and mocked victims of the mysterious ailment.",
-      "alsoReportedBy": [
-        "Guardian World"
-      ]
+      "alsoReportedBy": ["Guardian World"]
     },
     {
-      "title": "UK \u2018robber baron\u2019 takeover firm Melrose receives its own \u00a38.8bn buyout bid",
-      "url": "https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid",
-      "source": "Guardian World",
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Company behind GKN Aerospace receives offer from Advent and Bain that could mean another loss for FTSE 100 Business live \u2013 latest updates An industrial takeover specialist once accused of \u201crobber baron capitalism\u201d during a hostile takeover of a British engineering stalwart has itself received a near-\u00a39bn takeover bid. Melrose Industries, the company behind GKN Aerospace, said a \u00a38.8bn offer had been made, in a deal that could mark yet another loss for the FTSE 100. Continue reading...",
+      "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
       "alsoReportedBy": []
     },
     {
-      "title": "Fed expected to raise interest rates despite Trump pressure \u2013 US politics live",
+      "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "President posts on Truth Social complaining current rates are too high amid reports his aide has written to Fed officials urging a cut Trump aide \u2018emailed Fed officials urging them to cut interest rates\u2019 Sign up to the Breaking News US email Donald Trump will be in Washington today. As of now he\u2019ll spend the day in closed door meetings, but we\u2019ll let you know if anything changes or opens up. We\u2019ll be monitoring the president\u2019s reaction when the Federal Reserve announces its interest rate decision at 2pm ET. Continue reading...",
+      "summary": "President posts on Truth Social complaining current rates are too high amid reports his aide has written to Fed officials urging a cut Trump aide ‘emailed Fed officials urging them to cut interest rates’ Sign up to the Breaking News US email At 10am ET we’ll bring you the latest from the supreme court, when oral arguments begin in a case that will determine the legality of the Trump administration’s so called “third country” deportations. The justices will now consider whether the lower court judges who initially halted the administration’s deportation flights had the authority to do so, and if the policy itself violated the constitution. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "Utah supreme court to weigh reviving Gabby Petito wrongful death lawsuit",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/gabby-petito-utah-court-death",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Petito\u2019s parents allege officers could\u2019ve prevented her death and failed to see she was in a life-threatening situation The Utah supreme court on Wednesday will consider reviving a wrongful death case that Gabby Petito\u2019s parents filed against police, alleging officers could have prevented her death if they had responded differently to a domestic violence report weeks earlier. Petito, a 22-year-old blogger, was traveling the country in a camper van with her fiance, Brian Laundrie, 23, when they were stopped by police outside Arches national -ark on 12 August 2021. Someone had called 911 to say they saw a man hitting a woman before they drove off together. Officers interviewed the couple, determined Petito was the aggressor and had the couple spend a night apart. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Supreme court to hear challenge to Trump\u2019s \u2018third country\u2019 deportation policy | First Thing",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/first-thing-supreme-court-challenge-trump-deportation",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Advocates claim the policy of deporting people from the US to places where they have no ties puts people at risk. Plus the search for a deadly tiger in India \u2013 using elephants Don\u2019t already get First Thing in your inbox? Sign up here Good morning. The supreme court will hear oral arguments on one of Donald Trump\u2019s most controversial immigration policies today, as his administration continues to defend deporting migrants to third countries. The administration has deported tens of thousands of migrants, refugees and asylum seekers to a country other than their own without providing them with an opportunity to object since January 2025. Lawyers for migrants and immigrant advocacy groups have challenged the policy, claiming immigrants sent to countries they have no ties to have faced persecution, physical abuse and kidnappings. So far, the conservative majority of the court has given the administration the temporary go-ahead to continue. The Trump administration has told Congress it does not track people it deports to third countries . What are the latest developments in Iran? Tehran has ordered the temporary closure of government offices and businesses , in a glaring admission that a shortage of energy supplies due to the war and continued sanctions require emergency measures to conserve fuel. The one-day nationwide shutdown is likely to be the first of many emergency measures this winter. What has happened in Saudi Arabia? Saudi Arabia\u2019s Kingdom Tower was damaged in a Houthi attack in another strike by the Iran-aligned group on a Saudi landmark. Thirteen people \u2060were injured when a \u200bprojectile struck the tower in Riyadh. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Selling price of builder Berkeley\u2019s London homes falls by almost \u00a3100,000",
-      "url": "https://www.theguardian.com/business/2026/dec/09/selling-price-builder-berkeley-london-homes-slumps",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Firm\u2019s average price in capital and south-east was \u00a3473,000 in six months to 31 October as market slowdown continues A leading London housebuilder has said the average selling price of its homes has slumped by almost \u00a3100,000, as a slowdown in the capital\u2019s property market deepens . Berkeley said its average selling price in London and south-east England was \u00a3473,000 during the six months to 31 October, down from \u00a3570,000 for the same period last year. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
-      "url": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss",
+      "title": "TikTok first company to be fined under Australia's social media ban",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "The two journalists initially faced 12 charges, including criminal defamation and conspiracy but prosecutors dropped seven after the defence challenged them.",
+      "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
       "alsoReportedBy": []
     },
     {
-      "title": "JCB boss faces questioning by MPs over Russian war equipment claims",
-      "url": "https://www.theguardian.com/business/2026/dec/09/jcb-boss-faces-questioning-mps-russian-war-equipment-claims",
+      "title": "California city official accused of taking drug and sex bribes in lawsuit over cannabis competition",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/suit-bribes-adelanto-california-cannabis-business",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Chief executive called to give evidence after allegations Moscow distributor continued to receive products JCB\u2019s chief executive has been called to parliament to answer questions about the alleged shipping of its diggers to Russia to help Moscow\u2019s war effort against Ukraine. Liam Byrne, the MP who chairs the business committee, has written to Graeme Macdonald requesting he appear on 12 January 2027 \u201cin relation to the serious allegations raised by Channel 4 News\u201d. Continue reading...",
+      "summary": "Cannabis company claimed David Separzadeh bribed Adelanto city manager Jessie Flores and called him his ‘puppet’ A southern California city manager was bribed with cash and illegal narcotics, plied with prostitutes, and then blackmailed by a cannabis business owner seeking to eliminate his competition, a recent lawsuit alleges. Jessie Flores, the city manager of Adelanto in San Bernardino county, was “simultaneously bribed and blackmailed” by David Separzadeh, a real estate developer who boasted that he owned the city official and referred to him as his “puppet”, the lawsuit claimed. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "\u2018Highly likely\u2019 Iran was behind cyber-attack on UK firm, says security minister",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
+      "title": "Man who spent 41 years on death row in Utah has murder conviction thrown out",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/douglas-carter-utah-murder-conviction-overturned",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Dan Jarvis says state actors probably carried out global campaign in July that reportedly hit British power plant UK politics live \u2013 latest updates Iran was probably behind a cyber-attack that hit a UK company in July as part of an international hacking campaign against \u201cindustrial devices\u201d, the British government has confirmed. Dan Jarvis, the UK security minister, said it was \u201chighly likely\u201d that the Iranian state carried out attacks against the equipment and that a British business was affected. Continue reading...",
+      "summary": "Douglas Stewart Carter, 71, a Black man imprisoned for 1985 killing of a white woman, was freed on bail in September A murder charge against a Black man who spent decades on death row in Utah after a wrongful conviction for killing a white woman was thrown out by a judge on Tuesday. Douglas Stewart Carter, 71, was released on bail in September after belated DNA testing proved he was unconnected to the 1985 death of Eva Olesen, the aunt of the former police chief of Provo. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
-      "url": "https://github.com/google/anneal",
-      "source": "Hacker News",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "",
-      "alsoReportedBy": [
-        "Lobsters"
-      ]
+      "title": "PM says he wants ‘affordable’ licence fee as Badenoch accuses him of planning ‘BBC poll tax’ – UK politics live",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Andy Burnham says plans for funding of public broadcaster will be announced next week At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse. They are all about enforcing a hard Brexit (going beyond the hard Brexit negotiated by Boris Johnson that is being partially eased by Andy Burnham). The Conservatives also want to preserve a hard version of Brexit, but in some respects (such as the treatment of EU nationals with settled status, or on fishing policy) these rules go beyond Tory policy. For the record, they are: 1) The UK must not rejoin the European Union; its single market or its customs union. 2) The UK must regain and retain control over its own laws. There is no place in the UK for EU law or the jurisdiction of the European courts, including the EU’s ECJ and the ECHR. If you support an independent UK that respects the Brexit vote and all the promises made, but crucially wants to forge ahead with the 21st-century industries without which we will fall into deeper and deeper poverty compared to the growing parts of the world, there is only one party you can trust. It’s called Reform UK. Its previous name was the Brexit party. This, of course, follows on from the farce of the Kemi covenant , which has totally collapsed given that 21 of the first 30 adopted parliamentary prospective candidates have been advocates of net zero, of support for the European convention on human rights, for remaining in the European Union, or in some cases for all three. It’s quite noticeable also that a number of our own current MPs didn’t seem overly keen to sign it, let alone the House of Lords, because she can’t really sack any of them, can she? Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’",
+      "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Diversify EU proposals will restrict access to markets if necessary and ‘act in advance’ to stop trade dependencies Business live – latest updates The European Commission has revealed a set of rapid-action measures to protect the bloc in a trade war, including a “kill switch” to restrict access to European markets and counter aggressive moves from rivals. The sweeping Diversify EU plan announced on Wednesday proposes a range of tools to protect EU industries such as imposing tariffs and quotas on foreign goods, restricting foreign investment and blocking foreign companies from bidding for European contracts. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "My Brilliant Career and Tenzing lead 2027 Aacta award nominations",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Netflix miniseries based on Miles Franklin classic lands 16 nominations, while Tom Hiddleston drama and horror movie Leviticus dominate film categories Get our weekend culture and lifestyle email Netflix’s adaptation of Miles Franklin’s My Brilliant Career has picked up 16 nominations at the 2027 Australian Academy of Cinema and Television Arts (Aacta) awards, scoring the most nods across all the television categories this year. Mountaineering biopic Tenzing , directed by Australian Jennifer Peedom, and horror flick Leviticus , have dominated the film categories with 16 and 14 nominations each respectively. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Ohio mother allegedly shoots dead two girls in altercation with her daughter",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/ohio-mother-shoots-dead-two-girls",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Woman allegedly admits firing gun at girls aged 12 and 14 involved in fistfight outside elementary school in Columbus A mother shot dead two girls, aged 12 and 14, who were engaged in an after-school fistfight with her daughter, authorities in Columbus, Ohio, said. The incident took place on Tuesday afternoon outside an elementary school in the city that the students did not attend, James Fuqua, a Columbus police sergeant, told reporters. Continue reading...",
+      "alsoReportedBy": []
     },
     {
       "title": "Goldilocks and Elliptic Curve Cryptography",
@@ -215,12 +191,21 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Making rustc faster with TPDE",
-      "url": "https://technop.org/blog/tpde/",
-      "source": "Lobsters",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
+      "alsoReportedBy": ["Lobsters"]
+    },
+    {
+      "title": "What’s a “software factory” anyway?",
+      "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+      "source": "Pragmatic Engineer",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "The term &#8220;software factory&#8221; is getting very popular &#8211; even though nobody&#8217;s building fully autonomous &#8220;factories&#8221;. Software factories were tried decades before: will things be different this time?",
       "alsoReportedBy": []
     },
     {
@@ -233,12 +218,12 @@
       "alsoReportedBy": []
     },
     {
-      "title": "What\u2019s a \u201csoftware factory\u201d anyway?",
-      "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
-      "source": "Pragmatic Engineer",
+      "title": "Why are we taking AI executives seriously?",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
-      "summary": "The term &#8220;software factory&#8221; is getting very popular &#8211; even though nobody&#8217;s building fully autonomous &#8220;factories&#8221;. Software factories were tried decades before: will things be different this time?",
+      "summary": "",
       "alsoReportedBy": []
     },
     {
@@ -251,9 +236,9 @@
       "alsoReportedBy": []
     },
     {
-      "title": "The Intel 8087 chip: logarithm algorithms",
-      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-      "source": "Hacker News",
+      "title": "Making rustc faster with TPDE",
+      "url": "https://technop.org/blog/tpde/",
+      "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
@@ -278,8 +263,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Nano Banana 3",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "title": "Theta. The first foundation model of neural networks",
+      "url": "https://weightspacelabs.ai/theta/",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -305,7 +290,7 @@
       "alsoReportedBy": []
     },
     {
-      "title": "\u26a1\ufe0f The State of Agentic Commerce \u2014 Jan \u010curn, CEO of Apify",
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
       "url": "https://latent.space/p/apify/",
       "source": "Latent Space",
       "category": "ai",
@@ -320,9 +305,7 @@
       "category": "ai",
       "categoryLabel": "AI & Agents",
       "summary": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions. Tags: json , youtube , datasette",
-      "alsoReportedBy": [
-        "Simon Willison"
-      ]
+      "alsoReportedBy": ["Simon Willison"]
     },
     {
       "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
@@ -366,7 +349,7 @@
       "source": "Simon Willison",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to ~290 MB. They he got it working in a browser - here's the Hugging Face Spaces demo , which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone! Via @rjwittams Tags: ai , webassembly , generative-ai , llms , claude , cohere , coding-agents , speech-to-text",
+      "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantize it to 4 bits, reducing it in size to ~290 MB. Then he got it working in a browser - here's the Hugging Face Spaces demo , which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone! Via @rjwittams Tags: ai , webassembly , generative-ai , llms , claude , cohere , coding-agents , speech-to-text",
       "alsoReportedBy": []
     },
     {
@@ -375,10 +358,8 @@
       "source": "Simon Willison",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. \u2014 Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography",
+      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography",
       "alsoReportedBy": []
     }
-  ],
-  "durationSeconds": 199.3,
-  "voice": "af_heart"
+  ]
 }
