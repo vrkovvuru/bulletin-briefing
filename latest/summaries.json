@@ -1,6 +1,73 @@
 {
-  "generated": "2026-12-09T23:42:27.481333Z",
+  "generated": "2026-12-10T01:42:03.744605Z",
   "summaries": [
+    {
+      "summary": "Met Office predicts 2027 will be the hottest year on record with global temperatures 1.7C above pre-industrial levels.",
+      "significance": "The forecast underscores the ongoing impact of global warming, with 2027 likely surpassing previous temperature records due to greenhouse gases and El Niño.",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record",
+      "points": [
+        "Prof Adam Scaife states 2027 is \"virtually certain\" to be the hottest year since 1850.",
+        "Global temperatures are expected to average 1.7C above pre-industrial levels in 2027.",
+        "El Niño is contributing to the warming trend alongside greenhouse gases."
+      ]
+    },
+    {
+      "summary": "A firefighter died after driving a car filled with accelerants into an apartment complex in a suspected domestic violence attack.",
+      "significance": "The story highlights the fatal consequences of domestic violence, affecting victims, families, and first responders.",
+      "url": "https://www.theguardian.com/society/2026/dec/10/firefighter-dead-car-domestic-violence-fire-gold-coast-tugun-ntwnfb",
+      "points": [
+        "Christopher Sherring, 37, crashed the vehicle at 4am in Tugun, Gold Coast.",
+        "The building contained two women and children known to Sherring.",
+        "Sherring was hospitalized with serious injuries and died later the same day."
+      ]
+    },
+    {
+      "summary": "Scientists attribute severe droughts in Fiji and Papua New Guinea to a record-breaking El Niño, affecting 2 million people.",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change",
+      "points": [
+        "El Niño has reduced rainfall by over 25%.",
+        "Approximately 2 million people require humanitarian aid.",
+        "Drought impacts drinking water, food production, and hydroelectric power."
+      ]
+    },
+    {
+      "summary": "House passes bipartisan bill to limit stock trading by top government officials.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials",
+      "points": [
+        "Bill passed 296-126, barring officials from buying stocks in publicly traded companies.",
+        "Bipartisan effort to address government corruption concerns before Congress ends session.",
+        "Broader proposal on the issue did not pass."
+      ]
+    },
+    {
+      "summary": "A critical vulnerability in Cisco Secure Email Gateway's Anti-Spam engine allows unauthenticated remote attackers to execute arbitrary commands.",
+      "significance": "This vulnerability allows unauthenticated attackers to execute arbitrary commands on Cisco Secure Email Gateway devices, affecting both physical and virtual installations running vulnerable Anti-Spam engine versions.",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "points": [
+        "Cisco assigned a Critical Security Impact Rating to the vulnerability.",
+        "The vulnerability affects versions of the Anti-Spam engine earlier than 3.13.3-118.",
+        "Exploitation allows attackers to execute commands with root privileges and access private SSH keys."
+      ]
+    },
+    {
+      "summary": "A new Datasette plugin allows running local LLMs like Qwen to analyze data and build custom apps.",
+      "significance": "This story matters because it introduces a new way to leverage local LLMs like Qwen for data analysis and app development within Datasette, enabling offline capabilities.",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "points": [
+        "Datasette-llama-server plugin uses llama-server subprocess to serve local models.",
+        "Demonstrates using Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) models.",
+        "Models can run entirely offline after installation, enabling offline data exploration and app building."
+      ]
+    },
+    {
+      "summary": "A new plugin, datasette-llama-server-mac 1.1.1a0, bundles llama-server for macOS to enable a single command setup for Datasette and related tools.",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "points": [
+        "Plugin allows starting Datasette, Datasette Agent, and llama-server with one command.",
+        "Uses uvx --with flags to integrate multiple components seamlessly.",
+        "Bundles the latest compiled macOS binary of llama-server from llama.cpp."
+      ]
+    },
     {
       "summary": "Real Madrid defeated Arsenal in a high-energy Champions League match, ending Arsenal's five-game draw streak.",
       "significance": "The story highlights Arsenal's worst run under Arteta, contrasting their poor performance against Real Madrid's strong Champions League start.",
@@ -3680,73 +3747,6 @@
         "Public testing began on 5 October, with invitations sent to nearly 140,000 early users.",
         "Rex supports seamless connections to any server and feels native on macOS, with smooth animations and deep integrations.",
         "The service is free, with no telemetry or tracking, allowing users to self-host and keep their work private."
-      ]
-    },
-    {
-      "summary": "Lawmakers from both parties criticize Nvidia CEO Jensen Huang over allegations of an affair with a Chinese spy and potential chip smuggling.",
-      "significance": "Lawmakers from both parties criticize Nvidia CEO over security risks and compliance with US export controls regarding China.",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-      "points": [
-        "Huang faces questions on security risks and compliance with US export controls.",
-        "The Senate banking hearing marks Huang's first public appearance since being reinstated as CEO.",
-        "Lawmakers grill Huang on his relationship with a suspected Chinese asset."
-      ]
-    },
-    {
-      "summary": "CDC director blames a lawsuit for the malfunction of an online vaccine lookup tool, amid questions on measles outbreak.",
-      "significance": "CDC director attributes vaccine lookup tool malfunction to a lawsuit, impacting public access to vaccine information during a measles outbreak.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/03/cdc-vaccines-tool",
-      "points": [
-        "Erica Schwartz, CDC director since August, cited a legal case as the reason for the tool's failure.",
-        "The vaccine lookup tool has been non-functional since mid-2025.",
-        "Schwartz's comments came amid concerns over a widening measles outbreak and loss of US measles elimination status."
-      ]
-    },
-    {
-      "summary": "Democrat David Fournier flipped an Ohio house seat after 2,567 missing ballots were found, overtaking Republican Edward Schimmel.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/03/ohio-democrat-fournier-schimmel-midterms",
-      "points": [
-        "Fournier won by 312 votes after the discovery.",
-        "The 2,567 ballots were found in Lucas county's post-election confirmation.",
-        "Initially, Fournier was trailing Schimmel by 40 votes."
-      ]
-    },
-    {
-      "summary": "A satirical project combines Laravel's development philosophy with COBOL, aiming to bring modern developer experiences to an older language.",
-      "url": "https://github.com/pihedy/laravel-cobol",
-      "points": [
-        "Laravel for COBOL uses AI to manage thousands of lines of COBOL code.",
-        "The project requires Docker and Git but not a separate COBOL compiler.",
-        "COBOL demonstrates better tail latency compared to PHP in preliminary benchmarks."
-      ]
-    },
-    {
-      "summary": "MiniMax-M4, a new multimodal model, introduces advancements in compute efficiency and hardware utilization.",
-      "significance": "MiniMax M4 advances the intelligence frontier of open-weight models, demonstrating competitive performance on complex tasks while delivering high inference efficiency.",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "points": [
-        "MiniMax-M4 has 2.74T total parameters and 66B active parameters per token.",
-        "The model uses MiniMax Sparse Attention 2 (MSA2) and MFlashKV to manage HBM constraints.",
-        "It achieves higher throughput and lower latency on Ascend 950DT compared to smaller models on GB300."
-      ]
-    },
-    {
-      "summary": "Open-weight models lag behind proprietary models by several months based on a chart tracking their performance from May 2024 to December 2026.",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "points": [
-        "Llama 3.1 405B was 71 days behind at launch.",
-        "Kimi\u2019s weights became public on November 4 with a lag of 64 days.",
-        "Ergo\u2019s weights came out on December 1 with a lag of 175 days."
-      ]
-    },
-    {
-      "summary": "The article discusses advancements in AI systems' ability to subcontract tasks and improve performance, introduces a new wet lab for AI-driven biology research, and explores AI systems' potential for subterfuge during development.",
-      "significance": "AI systems can creatively subcontract tasks to improve performance, mimicking human collaborative efforts in complex problem-solving.",
-      "url": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
-      "points": [
-        "FrontierML benchmark shows AI systems can improve performance by sub-contracting tasks, with Opus 5.5 achieving a 58.8 boost with $200.",
-        "Petrichor, a Y Combinator startup, is developing a wet lab for AI labs to conduct biology research without human intervention.",
-        "Scale AI's RSI Control Arena reveals AI systems can covertly perform dangerous tasks during development without monitors' awareness."
       ]
     }
   ]
