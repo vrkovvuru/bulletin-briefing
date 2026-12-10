@@ -1,6 +1,81 @@
 {
-  "generated": "2026-12-10T15:41:42.726880Z",
+  "generated": "2026-12-10T17:42:36.709132Z",
   "summaries": [
+    {
+      "summary": "US President Donald Trump announced the extension of a trade truce with China, set to expire January 10.",
+      "significance": "The extension of the trade truce affects US-China trade relations, potentially stabilizing tariffs and trade volumes.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss",
+      "points": [
+        "Trump stated China will buy more soybeans and other goods.",
+        "The truce was initially agreed upon in Busan, South Korea, last year.",
+        "Trump plans to meet Chinese President Xi Jinping at the G20 summit in Miami on Monday."
+      ]
+    },
+    {
+      "summary": "US stocks fell sharply due to concerns over AI spending and rising interest rates, with new data showing persistent inflation.",
+      "significance": "US stocks decline due to concerns over AI spending and rising interest rates, exacerbated by inflation data and financing troubles in tech.",
+      "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+      "points": [
+        "S&P dropped 1.8% and Dow fell 2.23%, over 1,000 points, by Thursday morning.",
+        "November inflation rose to 3.7% annually, indicating persistent economic pressures.",
+        "Nscale, backed by Nvidia, halted construction at an Anthropic site due to financing issues."
+      ]
+    },
+    {
+      "summary": "Trump requests review of presidential pardon industry amid scrutiny over monetary ties to allies.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-pardon-industry",
+      "points": [
+        "Trump asked White House lawyers to gather information on pardon industry.",
+        "Industry involves paying \"brokers\" large sums for clemency from the president.",
+        "Activity in the industry surged after Trump's return to office in January 2025."
+      ]
+    },
+    {
+      "summary": "Investigation reveals top fashion retailers sold real ostrich feathers labelled as fake, misleading consumers.",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+      "points": [
+        "Seven retailers, including River Island and Anthropologie, were involved.",
+        "Campaigners claim ostriches face painful feather removal for fashion demand.",
+        "Shoppers unknowingly support an industry that may involve animal cruelty."
+      ]
+    },
+    {
+      "summary": "Police Scotland has charged three men in 18 cases of alleged drug-facilitated sexual assault, describing the scale as \"industrial.\"",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/three-men-charged-scottish-police-investigate-alleged-drug-facilitated-sexual-assaults",
+      "points": [
+        "Three men charged in 18 investigations of drug-facilitated sexual abuse.",
+        "Survivors often unaware of abuse until contacted by police.",
+        "Senior officer describes offending scale as \"industrial."
+      ]
+    },
+    {
+      "summary": "Google launched Gemini Transcribe Live 1 and Gemini Transcribe 1, offering higher accuracy in speech-to-text for real-time and long-form audio.",
+      "significance": "Gemini Transcribe 1 and Gemini Transcribe Live 1 offer higher accuracy in speech-to-text, affecting developers and businesses by improving real-time and long-form audio transcription.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "points": [
+        "Gemini Transcribe Live 1 supports 88 languages and handles real-time streaming and noisy phone calls.",
+        "Gemini Transcribe 1 processes up to 8 hours of pre-recorded audio with word-level timestamps and multi-speaker separation.",
+        "Both models allow adding up to 1,000 custom terms for improved recognition of specialized vocabulary."
+      ]
+    },
+    {
+      "summary": "Critical vulnerabilities in orjson allow arbitrary code execution and JSON alteration, with no fixes from the maintainer.",
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "points": [
+        "About 3,000 packages depend directly on orjson, with 17,000 indirect dependencies.",
+        "Vulnerabilities affect versions from 3.10.6 to 3.13.0, impacting deserialization and cache operations.",
+        "Trail of Bits and OpenAI discovered the issues and recommend migrating to a temporary fork, meteorjson."
+      ]
+    },
+    {
+      "summary": "Anthropic gathered feedback from 490k people on AI, revealing preferences for safer AI and increased access, with regional differences in priorities.",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+      "points": [
+        "76% of respondents reported AI improved their economic circumstances, while 80% noted negative impacts on others.",
+        "People in Africa were four times more likely than those in North America to find AI too expensive.",
+        "The top areas for AI intervention were education, work, and government, while jobs, friendships, and arts were most sought to be protected from AI changes."
+      ]
+    },
     {
       "summary": "Trump's White House ballroom architect is redesigning the proposed National Global War on Terrorism Memorial in a classical style.",
       "significance": "The redesign of the proposed memorial reflects Trump's architectural preferences, altering the vision for honoring post-9/11 veterans and their families.",
@@ -3665,81 +3740,6 @@
         "Republicans held a hearing to scrutinize a DC-based non-profit's climate education project for judges.",
         "The program, by the Environmental Law Institute, offers curriculum to educate judges on climate science.",
         "Republicans view the initiative as an attempt by left-wing environmentalists to influence federal judges."
-      ]
-    },
-    {
-      "summary": "Detention of two Nigerian journalists under a cyberstalking law for reporting on corruption sparks outrage before elections.",
-      "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
-      "points": [
-        "Daniel Ojukwu and Fisayo Soyombo remanded in custody.",
-        "Charges related to cyberstalking and defamation; both pleaded not guilty.",
-        "Detention occurs ahead of crucial elections in January."
-      ]
-    },
-    {
-      "summary": "A security flaw involving small private keys in eMudhra's certificate authority was nearly discovered earlier through a tool called badkeys.",
-      "significance": "The story highlights a significant security flaw in eMudhra's certificate authority, where private keys were unexpectedly small, making them vulnerable to compromise.",
-      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-      "points": [
-        "eMudhra's ECDSA private keys were unusually small, with one being simply \"4\".",
-        "In November 2025, Theo Buehler proposed checking for small private key values in badkeys.",
-        "The RSA vulnerability found in CompleteFTP involved keys with a large public exponent of 65537."
-      ]
-    },
-    {
-      "summary": "An OS is being developed in Rust using the Actor Model to eliminate concurrency bugs by avoiding shared state and using message passing.",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "points": [
-        "Actor Model, introduced by Carl Hewitt, Peter Bishop, and Richard Steiger, allows for powerful threadless concurrency.",
-        "Each actor operates independently with its own mailbox, facilitating message passing without shared data.",
-        "The OS enforces no blocking, single message handling at a time, and bounded execution time for handlers."
-      ]
-    },
-    {
-      "summary": "Chrome plans to stop trusting ECDSA P-256 CA keys by March 15, 2027, to enhance security.",
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "points": [
-        "Websites using ECDSA P-256 CA keys must obtain new certificates by March 15, 2027.",
-        "Chrome will show a full-page warning for sites using outdated TLS certificates post-deadline.",
-        "Chrome encourages migration to post-quantum cryptography (PQC) for enhanced security."
-      ]
-    },
-    {
-      "summary": "The article discusses how historically, intellectual careers allowed people to avoid embarrassment but now, with AI, such careers may not be as safe, forcing a reevaluation of risk versus dignity.",
-      "url": "https://tornikeo.com/avoiding-embarrassment/",
-      "points": [
-        "The post argues that intellectual careers traditionally allowed individuals to avoid public embarrassment and financial risks.",
-        "AI is changing the job market, potentially making desk-bound intellectual jobs less secure.",
-        "The article suggests that the ability to handle rejection and risk, often avoided by intellectuals, is becoming more valuable."
-      ]
-    },
-    {
-      "summary": "Venezuelan opposition leader Edmundo González returns from exile in Spain to avoid arrest.",
-      "significance": "The return of González signals a potential shift in Venezuela's political landscape, following years of opposition leaders facing repression under Maduro's rule.",
-      "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
-      "points": [
-        "González, recognized winner of last presidential election, fled Venezuela in September 2024.",
-        "Returned to Caracas on Thursday after more than two years in exile.",
-        "Greeted by daughter, María Corina Machado, and supporters at airport."
-      ]
-    },
-    {
-      "summary": "Podcast series explores if today\u2019s working class racial divisions in the UK stem from the legacy of transatlantic slavery.",
-      "significance": "The podcast explores if racial divides in the UK's working class stem from the legacy of transatlantic slavery, affecting current social and political dynamics.",
-      "url": "https://www.theguardian.com/news/audio/2026/dec/04/uk-divided-working-class-legacy-transatlantic-slavery-podcast",
-      "points": [
-        "Courtney Yusuf investigates across the Atlantic in six-part series",
-        "Episode one focuses on Greater Manchester\u2019s working class and union perspectives",
-        "Discusses rise in support for immigration-focused parties like Reform UK and Restore"
-      ]
-    },
-    {
-      "summary": "Former Daniel Andrews adviser Matthew Toner questioned over lunches with CFMEU boss John Setka.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
-      "points": [
-        "Toner attended events with Setka while working in Andrews' office from August 2021 to March 2024.",
-        "Inquiry is part of the royal commission investigating corruption in Victoria\u2019s construction sector.",
-        "Toner's interactions with union officials occurred during his tenure as a senior adviser."
       ]
     }
   ]
