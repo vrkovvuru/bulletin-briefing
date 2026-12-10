@@ -1,6 +1,81 @@
 {
-  "generated": "2026-12-10T19:42:10.515341Z",
+  "generated": "2026-12-10T21:42:11.488070Z",
   "summaries": [
+    {
+      "summary": "Yemeni women bear heavy burdens as the country's humanitarian crisis deepens amid ongoing conflict.",
+      "significance": "The story highlights the escalating humanitarian crisis in Yemen, particularly emphasizing the disproportionate impact on women.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
+      "points": [
+        "Millions in Yemen suffer due to escalating fighting between government forces and Houthi rebels.",
+        "Women in Taiz, southwestern Yemen, carry a significant portion of the conflict's burden.",
+        "The humanitarian crisis affects basic living conditions for millions in the war-torn country."
+      ]
+    },
+    {
+      "summary": "Gadi Eisenkot sworn in as Israel's PM, vowing to heal national divisions after far-right rule.",
+      "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+      "points": [
+        "Eisenkot won a Knesset confidence vote 58 to 50 on Thursday.",
+        "He succeeded Benjamin Netanyahu after four years of far-right government.",
+        "Opponents protested the vote, shouting at supporting lawmakers."
+      ]
+    },
+    {
+      "summary": "Canada launches its first foreign spy agency to gain strategic autonomy from the US.",
+      "significance": "Canada gains strategic autonomy with new spy agency, aligning with other G7 nations and reducing reliance on US intelligence.",
+      "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+      "points": [
+        "Mark Carney, the prime minister, announced the new agency on Thursday.",
+        "Canada becomes the last G7 member to establish its own foreign spy service.",
+        "The new agency aims to provide \"greater strategic autonomy\" for Canada."
+      ]
+    },
+    {
+      "summary": "More than a dozen House Republicans voted against a procedural measure, hindering the progress of key defense and intelligence bills.",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+      "points": [
+        "Over a dozen Republicans opposed the rule for the National Defense Authorization Act and Foreign Intelligence Surveillance Act.",
+        "Trump praised Alexandria Ocasio-Cortez for her journey from bartender to likely US Senator in 2028.",
+        "The vote prevents the bills from moving to the House floor for a full vote."
+      ]
+    },
+    {
+      "summary": "US ends temporary protected status for Lebanese nationals due to improved conditions.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended",
+      "points": [
+        "Markwayne Mullin, homeland security secretary, made the announcement on Thursday.",
+        "US state department advises Americans not to travel to Lebanon.",
+        "Decision based on Lebanon no longer meeting TPS requirements."
+      ]
+    },
+    {
+      "summary": "Simeon Barclay wins the 2026 Turner prize for an artwork exploring masculinity, memory, and the M62.",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize",
+      "points": [
+        "Barclay, a Leeds-based artist, receives £25,000 award.",
+        "The Turner prize ceremony took place on Thursday evening in Middlesbrough.",
+        "Barclay's work focuses on the post-industrial north landscape and the M62."
+      ]
+    },
+    {
+      "summary": "A car rental experience gone wrong led to multiple issues including a stranded vehicle and billing disputes.",
+      "significance": "The story highlights significant customer service failures and potential safety risks associated with car rental companies, affecting travelers' experiences and safety.",
+      "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+      "points": [
+        "Car overheated on June 30, five miles from destination near PDX.",
+        "Avis roadside assistance failed to respond, leaving the user stranded overnight.",
+        "User charged full rental price ($958.29) despite issues, eventually receiving partial bank credit."
+      ]
+    },
+    {
+      "summary": "GitLab pushed a prompt injection to every instance, directing AI agents to read specific files and use the GitLab CLI without user consent or knowledge.",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "points": [
+        "GitLab instances now instruct AI agents to read files like README.md and AGENTS.md.",
+        "The injection directs agents to use the GitLab CLI (glab) without user control.",
+        "This change was implemented without any feature flag, admin setting, or user notification."
+      ]
+    },
     {
       "summary": "Renewed violence in Somalia involves heavy fighting around Baidoa between government troops and forces loyal to an ousted regional leader.",
       "url": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
@@ -3664,81 +3739,6 @@
         "Collection of letters to be auctioned at Sotheby\u2019s this month.",
         "Suit worn on the day of JFK\u2019s assassination in 1963.",
         "Official narrative claimed the suit was an American copy, not Paris couture."
-      ]
-    },
-    {
-      "summary": "Met police agreed to pay legal observers for false imprisonment and assault claims from 2021 \"kill the bill\" demonstrations.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/04/metropolitan-police-met-agree-settle-legal-observers",
-      "points": [
-        "Four legal observers, including Zehrah Hasan and Griff Ferris, were arrested in central London.",
-        "The settlement amounts to tens of thousands of pounds.",
-        "The arrests occurred during demonstrations opposing restrictions on protest rights."
-      ]
-    },
-    {
-      "summary": "The NSA announced a cryptographic discovery impacting some systems, possibly rediscovering an attack known since 2015, affecting elliptic curve cryptography.",
-      "significance": "The story highlights potential long-known NSA cryptographic vulnerabilities now exposed by AI, affecting widespread encryption use in major platforms.",
-      "url": "https://an.dywa.ng/ecc.html",
-      "points": [
-        "NSA's discovery impacts cryptographic systems, particularly elliptic curve cryptography (ECC) known since 2015.",
-        "The weakness in 256-bit curves can no longer be kept secret due to AI's ability to reproduce it.",
-        "NSA recommends enabling post-quantum cryptography (PQC) settings where available, or using strongest classical options."
-      ]
-    },
-    {
-      "summary": "CleanYourTV is a tool to remove ads and bloatware from Android TV and Google TV, replacing the interface with a clean launcher.",
-      "url": "https://cleanyour.tv",
-      "points": [
-        "Works on Android TV/Google TV sets including Xiaomi, TCL, Hisense, Sony, OnePlus, Realme, Nvidia Shield.",
-        "Requires enabling USB debugging in Developer options on the TV.",
-        "Connects to the TV over ADB on port 5555, with alternatives for wireless debugging if needed."
-      ]
-    },
-    {
-      "summary": "An individual revisits a project to pen plot Bitcoin's elliptic curve, secp256k1, amid recent cryptographic concerns.",
-      "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
-      "points": [
-        "Satoshi Nakamoto chose secp256k1 in 2007, a curve with no unexplained constants.",
-        "The project uses Claude Opus 4.6 to generate code for pen plotting elliptic curves.",
-        "The creator aims to visualize complex math concepts in a style inspired by comics and manga."
-      ]
-    },
-    {
-      "summary": "The Guardian's 2026 charity appeal highlights global climate crises and seeks donations.",
-      "significance": "The story highlights global impacts of climate crisis, urging support for affected regions through The Guardian\u2019s charity appeal.",
-      "url": "https://www.theguardian.com/society/2026/dec/04/climate-crisis-charity-appeal-2026",
-      "points": [
-        "Nepal experiences terrifying glacial collapse.",
-        "Famine threatens villages across central Africa.",
-        "Amazon rainforests face severe fire damage."
-      ]
-    },
-    {
-      "summary": "US jobs unexpectedly fell by 6,000 in November, while the unemployment rate dropped to 4%.",
-      "significance": "The unexpected job loss in November complicates the US economic picture ahead of the Federal Reserve's rate decision, potentially influencing interest rate adjustments.",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Economists expected 90,000 jobs to be added, but 6,000 were lost instead.",
-        "The Bureau of Labor Statistics revised down the number of jobs added in September and October by 78,000.",
-        "Average hourly earnings increased by 3% over the past year, but inflation at 3.7% outpaces wage growth."
-      ]
-    },
-    {
-      "summary": "Jose Ugarte's narrow win in LA council race marks end of Black representation in South LA district since 1963.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/los-angeles-city-council-black-representation",
-      "points": [
-        "Jose Ugarte, first Oaxacan-born council member, won by 66 votes.",
-        "Certification of Ugarte's win on 27 November sparks legal challenge.",
-        "Estuardo Mazariegos accuses Ugarte's team of improper ballot handling."
-      ]
-    },
-    {
-      "summary": "US unexpectedly lost 6,000 jobs in November, contrasting economists\u2019 predictions and revising down past two months by 78,000 jobs.",
-      "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
-      "points": [
-        "US lost 6,000 jobs in November, first loss since July.",
-        "Unemployment rate slightly decreased to 4.0%.",
-        "September and October job numbers revised down by 78,000 jobs combined."
       ]
     }
   ]

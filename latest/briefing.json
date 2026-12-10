@@ -2,7 +2,16 @@
   "date": "2026-12-10",
   "stories": [
     {
-      "title": "TV presenter Eamonn Holmes dies aged 67",
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+      "alsoReportedBy": ["Al Jazeera"]
+    },
+    {
+      "title": "Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67",
       "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "top",
@@ -11,12 +20,48 @@
       "alsoReportedBy": ["The Guardian"]
     },
     {
-      "title": "How an expired surveillance law became a defining fight in US Congress",
-      "url": "https://www.aljazeera.com/news/2026/12/10/how-an-expired-surveillance-law-became-a-defining-fight-in-us-congress?traffic_source=rss",
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+      "alsoReportedBy": ["The Guardian"]
+    },
+    {
+      "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "US spy chief Jay Clayton is urging Congress to renew Section 702 by year’s end as lawmakers press for reform.",
+      "summary": "Trump administration ends Temporary Protected Status that allowed Lebanese citizens to remain in US amid war.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+      "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy.",
+      "alsoReportedBy": ["Al Jazeera"]
+    },
+    {
+      "title": "Jensen Huang tells lawmakers Nvidia will overhaul chip sales outside the U.S.",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "The chipmaking giant said it was making a \"significant change\" in how it does business overseas, amid mounting scrutiny of its security and compliance with U.S. export laws.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Sindarov beats Gukesh to become world chess champion",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Uzbek grandmaster Javokhir Sindarov has defeated India&#039;s Gukesh Dommaraju to become world chess champion.",
       "alsoReportedBy": []
     },
     {
@@ -29,66 +74,30 @@
       "alsoReportedBy": []
     },
     {
-      "title": "What’s the impact of renewed violence in Somalia?",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
+      "title": "Women in Yemen face growing hardship as war rages on",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Fighting is centred around Baidoa, where many displaced people have fled.",
+      "summary": "Millions of people in Yemen are enduring a humanitarian crisis as fighting escalates.",
       "alsoReportedBy": []
     },
     {
-      "title": "Hundreds of Papuans protest in Indonesia, call for independence referendum",
-      "url": "https://www.aljazeera.com/news/2026/12/10/hundreds-of-papuans-protest-in-indonesia-call-for-independence-referendum?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Students and activists call for new referendum to determine Papua&#039;s future amid escalating tensions.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
-      "url": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Trump officials proposed banning a census question on sexual orientation because of its \"sensitive nature.\" Newly released research shows it may not be harder to answer than common survey questions.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "England told to stay vigilant after armed robbery near hotel",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "England players are reminded to remain vigilant on their tour of South Africa following an armed robbery close to their team hotel.",
-      "alsoReportedBy": ["The Guardian"]
-    },
-    {
-      "title": "Eritrean nationals blocked from visiting UK after row over migrant returns",
-      "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "This is the first time the UK has used a blanket visa suspension against an entire country - the Home Office says it is in response to the Eritrean government’s refusal to \"take back criminals and failed asylum seekers\".",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "The once-unthinkable idea gaining traction in college sports: collective bargaining",
-      "url": "https://www.npr.org/2026/12/10/nx-s1-6071661/collective-bargaining-college-sports-ncaa",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "The idea of unionizing college athletes has long been dismissed as impractical. But as Congress debates a reform bill, one men's basketball team has put collective bargaining in the spotlight.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live",
-      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+      "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+      "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
       "source": "The Guardian",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Netanyahu, who faces being replaced as PM, says a government run by Eisenkot will collapse ‘sooner than you think’ About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli parliament. He is on course to pull off a narrow victory in a confidence vote for a new minority government. in Jerusalem Continue reading...",
+      "summary": "New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government Gadi Eisenkot has been sworn in as Israel’s prime minister, promising to heal “national rupture and division” and restore his country’s international standing, after four years of far-right rule. On Thursday the former military chief won a confidence vote on his new government in the Knesset by a vote of 58 to 50. Eisenkot’s opponents shouted at lawmakers who voted in favour. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+      "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to use its new powers “to determine its own destiny”. Announcing the plan on Thursday, Mark Carney, the prime minister, said Canada was the only member of the G7 group of industrialised democracies without its own foreign spy service. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -110,39 +119,48 @@
       "alsoReportedBy": ["BBC World"]
     },
     {
-      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Foreign prison officers in England and Wales to keep jobs as government steps in",
-      "url": "https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs",
+      "title": "More than a dozen House Republicans sink key procedural vote on defense policy bill – US politics live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Source confirms immigration paperwork will be issued to hundreds of prison staff by 31 December deadline UK politics live – latest updates Hundreds of overseas prison officers who believed they would have to leave their jobs at the end of the year have been offered an opportunity to stay by ministers amid concerns over staffing levels. The Prison Officers’ Association (POA) had been inundated with requests for help from foreign staff waiting to receive the necessary documentation from HM Prison and Probation Service before 31 December. Continue reading...",
+      "summary": "Lawmakers voted against the rule that would send the National Defense Authorization Act and the Foreign Intelligence Surveillance Act to the House floor for a full vote Sign up for the Breaking News US email Trump also gave faint and rare praise to Alexandria Ocasio-Cortez, the progressive congresswoman who announced she would run for US Senate in 2028. “I give her a lot of credit, she came from a different place in life, she was a bartender, we all know a lot of bartenders, and now she’ll be a senator most likely, so I give her a lot of credit,” Trump said. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "FBI names Trump an ‘honorary special agent’ despite his 34 felony convictions",
-      "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-fbi-honorary-special-agent",
+      "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+      "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Kash Patel ignores agency’s own eligibility requirements to honor ‘greatest president’ at graduation ceremony The FBI director, Kash Patel, welcomed a new special agent to the bureau’s ranks on Thursday, a recruit with 34 felony convictions that did not appear to be a bar to his hiring. “I am here to certify that the 45th and 47th president of the United States has met all course requirements to graduate,” Patel told a class of newly qualified agents at a ceremony at FBI headquarters in Quantico, Virginia, as he welcomed “special agent President Donald J Trump ” to the stage. Continue reading...",
+      "summary": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Benjamin Netanyahu has been ousted as Israel’s prime minister, but no one acquainted with his long career is writing his political obituary just yet – let alone declaring the end of the Netanyahu era. He has dominated Israeli politics for three decades, but has spent more than 10 of those years out of government. He has been ousted from the prime minister’s office twice before, in 1999 and 2021 – and after the first of those defeats left politics altogether – but he made comebacks both times. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-      "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+      "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
+      "summary": "Three students have been rescued since Tuesday's attack, police say, while at least 23 remain in captivity.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "US ends temporary protected status for eligible Lebanese people",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Announcement comes as US state department warns American citizens: ‘Do not travel to Lebanon for any reason’ The US is terminating temporary protected status (TPS) for Lebanon, ending protections for eligible Lebanese nationals living in the United States. On Thursday, Markwayne Mullin, homeland security secretary, announced the decision, saying: “After reviewing conditions in the country and consulting with appropriate US government agencies, I have determined that Lebanon no longer continues to meet the law’s requirements to be designated for Temporary Protected Status.” Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Simeon Barclay wins Turner prize with exploration of masculinity, memory and M62",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "West Yorkshire-based artist’s video installation capturing landscape of post-industrial north picks up £25,000 award An artwork exploring masculinity, memory and the lesser-known joys of the M62 has earned Simeon Barclay the 2026 Turner prize. The Huddersfield-born, Leeds-based artist was crowned winner of Britain’s most important contemporary art prize at a ceremony on Thursday evening in Middlesbrough. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -155,36 +173,27 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Why Princess Diana's beloved revenge dress sold for $7.2 million",
-      "url": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys",
-      "source": "NPR World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Princess Diana's revenge dress set a world auction record at Sotheby's in New York. The little black dress that once stole the headlines is making them again.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
-      "url": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
+      "title": "Foreign prison officers in England and Wales to keep jobs as government steps in",
+      "url": "https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Chancellor says he is confident of beating growth forecasts but there will be no more money for Whitehall departments John Healey has refused to guarantee that the government can afford pay rises for millions of public sector workers in line with inflation next year, saying departments will have to make tough choices about what to prioritise. The chancellor said he was confident of beating growth forecasts but also confirmed the Treasury would not be providing any more money to departments before next year’s spending review. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Louisiana governor’s office thwarts use of John Lewis bus to get seniors to polls",
-      "url": "https://www.theguardian.com/us-news/2026/dec/10/john-lewis-voting-buses-louisiana",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "ACLU threatens legal action after voting rights group denied use of bus with civil rights giant’s photo Officials in the Louisiana governor’s office prevented voting rights groups from transporting senior citizens to the polls over concerns the groups planned to use a bus with a picture of the civil rights icon John Lewis , the state chapter of the ACLU said in a letter on Tuesday threatening legal action. Earlier this month, organizers with the Transformative Justice Coalition (TJC), a voting rights group, asked the East Baton Rouge Council on Aging (EBRCOA) for permission to conduct events at two senior centers in the area, according to correspondence seen by the Guardian. The group planned to roll out its “John Lewis’ Make Good Trouble’ Vote!” bus to take seniors and other voters to the polls amid Louisiana’s runoff elections, which end on 12 December. The group wanted to provide a food truck for seniors and also planned to have “gen Z ambassadors” on the bus to help seniors vote if needed. Continue reading...",
+      "summary": "Ministers agree to extend temporary skilled worker visa arrangements for prison staff to July 2028 Hundreds of overseas prison officers in England and Wales who believed they would have to leave their jobs at the end of the year have been offered an opportunity to stay by ministers amid concerns over staffing levels. The Prison Officers’ Association (POA) had been inundated with requests for help from foreign staff waiting to receive the necessary documentation from HM Prison and Probation Service before 31 December. Continue reading...",
       "alsoReportedBy": []
     },
     {
       "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
       "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
       "source": "Lobsters",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Worst. Car Rental. Ever.",
+      "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+      "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
@@ -200,27 +209,9 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "title": "GitLab Pushes a Prompt Injection to Every Instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
       "source": "Hacker News",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-      "source": "Hacker News",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
-      "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
@@ -236,9 +227,18 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
       "source": "Hacker News",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
@@ -263,9 +263,9 @@
       "alsoReportedBy": []
     },
     {
-      "title": "The x86-64 levels do not match the hardware",
-      "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
-      "source": "Lobsters",
+      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+      "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
@@ -317,15 +317,6 @@
       "alsoReportedBy": ["Simon Willison"]
     },
     {
-      "title": "[AINews] Nano Banana 3: Editability is All You Need",
-      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
-      "source": "Latent Space",
-      "category": "ai",
-      "categoryLabel": "AI & Agents",
-      "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
-      "alsoReportedBy": []
-    },
-    {
       "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
       "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
       "source": "Import AI",
@@ -360,6 +351,15 @@
       "categoryLabel": "AI & Agents",
       "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination with a single command: uvx --with datasette-llama-server-mac \\ --with datasette-apps --with datasette-agent \\ datasette --root --internal internal.db Running that command on a Mac should bring up a Datasette server that runs the bundled llama-server binary and provides a UI for installing and running local models. Tags: llama-cpp , datasette , uv",
       "alsoReportedBy": ["Simon Willison"]
+    },
+    {
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "url": "https://latent.space/p/apify/",
+      "source": "Latent Space",
+      "category": "ai",
+      "categoryLabel": "AI & Agents",
+      "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+      "alsoReportedBy": []
     }
   ]
 }
