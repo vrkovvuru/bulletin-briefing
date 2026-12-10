@@ -1,6 +1,43 @@
 {
-  "generated": "2026-12-10T03:41:47.646368Z",
+  "generated": "2026-12-10T05:41:02.583323Z",
   "summaries": [
+    {
+      "summary": "Travelers arrive at their destination to find their Airbnb booking is a non-existent property, leading to a terrifying experience.",
+      "significance": "The story highlights the risks of booking non-existent accommodations online, affecting travelers and underscoring the need for better verification processes.",
+      "url": "https://www.theguardian.com/travel/2026/dec/10/hoax-hotel-travel-scam-holiday-travel-scam",
+      "points": [
+        "Dina Jugurnauth and friends found an abandoned building in Bucharest, Romania, instead of their booked accommodation.",
+        "Airbnb advised them to knock on the door despite no response from the host, suggesting self-sourced accommodation if unsuccessful.",
+        "The booking promised a recently renovated, ultra-central apartment with balconies overlooking Magheru Boulevard and Piața Romană."
+      ]
+    },
+    {
+      "summary": "Andreas Noe, known as the Trash Traveller, spent seven years cleaning Portugal\u2019s coastline to raise awareness about ocean protection.",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/walked-portugal-coastline-plastic-andreas-noe-trash-traveller",
+      "points": [
+        "Andreas Noe, 38, walked and cycled along Portugal\u2019s coastline for seven years.",
+        "His mission involved working with communities to clean up beach rubbish.",
+        "Encountering mostly plastic bottles, Noe shifted focus to changing ocean protection practices."
+      ]
+    },
+    {
+      "summary": "A Ukrainian artist reflects on aging and survival amid the war's constant threat.",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/10/i-look-at-the-changes-in-my-face-and-i-wonder-has-time-done-this-or-four-winters-of-war",
+      "points": [
+        "Russian attacks target Kyiv daily, including residential areas.",
+        "Her dermatologist was mobilized as a military medic.",
+        "Faces daily threats while noticing signs of aging in the mirror."
+      ]
+    },
+    {
+      "summary": "Python Software Foundation launches a 2026 fundraiser campaign with a tool to create personalized snake images.",
+      "url": "https://simonwillison.net/2026/Dec/10/donate/",
+      "points": [
+        "Tool allows users to make their own snake images.",
+        "Campaign aims to support Python and its ecosystem.",
+        "Created by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin."
+      ]
+    },
     {
       "summary": "China displays advanced military technology including drones and robot soldiers at its biennial airshow in Zhuhai.",
       "significance": "The showcase indicates China's technological military advancements, narrowing the gap with the US despite lower spending.",
@@ -3710,43 +3747,6 @@
         "About 87 million Americans skipped medical care in the last three months due to affordability.",
         "130 million Americans are cutting back on food and other essentials to afford healthcare.",
         "The findings come from a new West Health-Gallup poll."
-      ]
-    },
-    {
-      "summary": "Trump signed the Baaja bill into law, speeding up energy and infrastructure project permitting despite environmental concerns.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law",
-      "points": [
-        "The bill passed with 46 Democrats joining 202 Republicans and one independent.",
-        "It was approved by the Senate with a vote of 62-33.",
-        "Critics argue the law undermines environmental protections and tribal sovereignty."
-      ]
-    },
-    {
-      "summary": "Detained immigrants are on mass hunger strike at six ICE facilities across the US to protest poor treatment and conditions.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/03/detained-immigrants-mass-hunger-strike-ice-facilities",
-      "points": [
-        "Over 200 people are participating in hunger strikes across facilities in New Jersey, Louisiana, Texas, and Virginia.",
-        "The Delaney Hall facility in Newark, New Jersey, saw at least 80 participants in a hunger strike on Thursday.",
-        "ICE denied the existence of active hunger strikes in multiple facilities despite reports from advocates and family members."
-      ]
-    },
-    {
-      "summary": "Tailscale v1.106 implements a hybrid handshake for post-quantum cryptography to protect user traffic.",
-      "significance": "Tailscale v1.106 implements post-quantum key exchange, protecting users' traffic against future cryptographic attacks as advised by the NSA.",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "points": [
-        "NSA advised on Dec. 2, 2026, to transition to post-quantum cryptography due to recent discoveries.",
-        "Tailscale's v1.106 uses a hybrid handshake combining WireGuard and ML-KEM-768 for enhanced security.",
-        "Devices running v1.106 or later automatically use the hybrid handshake for better protection against future attacks."
-      ]
-    },
-    {
-      "summary": "A user considers Mitos as a potential successor to the editor Helix, which has been inactive for a year and a half.",
-      "url": "https://ergaster.org/thoughts/mitos-helix-successor/",
-      "points": [
-        "Helix hasn't had a release in about a year and a half despite merged improvements.",
-        "Mitos aims to build on Helix\u2019s foundation with faster development and new features.",
-        "Mitos offers less stability but more experimentation in its early stages."
       ]
     }
   ]
