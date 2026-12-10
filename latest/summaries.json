@@ -1,6 +1,64 @@
 {
-  "generated": "2026-12-10T21:42:11.488070Z",
+  "generated": "2026-12-10T23:42:21.240953Z",
   "summaries": [
+    {
+      "summary": "UK bars Eritreans from obtaining visitor visas due to Eritrea's refusal to accept deportees.",
+      "significance": "The UK's visa ban on Eritreans affects travel and family visits, responding to Eritrea's refusal to accept deportees, setting a precedent for immigration enforcement.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss",
+      "points": [
+        "Home Secretary Shabana Mahmood issued a warning in October, threatening visa restrictions if Eritrea did not cooperate.",
+        "Visa ban includes family visits, vacations, and business trips until Eritrea accepts deportees.",
+        "Eritreans account for nearly one in six small-boat arrivals in the UK."
+      ]
+    },
+    {
+      "summary": "Gadi Eisenkot elected as Israeli prime minister, ousting Netanyahu, with international leaders extending congratulations.",
+      "significance": "The story marks a significant political transition in Israel, with international recognition, potentially ending Netanyahu's long tenure.",
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+      "points": [
+        "US, France, UK, EU, and Ukraine among countries congratulating Eisenkot.",
+        "Eisenkot appeared emotional during his swearing-in at the Knesset.",
+        "Netanyahu ousted about an hour after arriving at the Knesset for the vote."
+      ]
+    },
+    {
+      "summary": "Jim Chalmers announces $13.2bn in budget cuts over four years, targeting infrastructure, NDIS, and home battery programs to fight inflation.",
+      "url": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
+      "points": [
+        "$9.3bn saved by cancelling 22 major projects and delaying infrastructure plans.",
+        "$3.8bn saved by freezing NDIS price caps and introducing differentiated pricing.",
+        "$3.2bn saved from stricter rules in the cheaper home batteries program."
+      ]
+    },
+    {
+      "summary": "The article discusses the decline of focused human attention due to technological advancements, particularly the smartphone.",
+      "significance": "The story highlights the decline in focused attention due to smartphone usage, changing how people process information and make decisions.",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "points": [
+        "In 2000, cell phones were rare; now, the average American receives 80 notifications daily.",
+        "The smartphone is compared to both Orwell's telescreen and Huxley's soma, controlling and entertaining simultaneously.",
+        "The article contrasts modern productivity with historical examples, like James Madison's preparation for the Constitutional Convention, highlighting the loss of deep, focused work."
+      ]
+    },
+    {
+      "summary": "The author advocates for a resurgence of netbooks, small laptops with proper keyboards, for basic computing tasks.",
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "points": [
+        "Netbooks in the early 2010s were designed for internet access with small screens and proper keyboards.",
+        "The author prefers a small laptop for writing, criticizing the iPad's keyboard as mushy and hard to use.",
+        "Modern alternatives like Chromebooks and 13-inch MacBooks are mentioned but deemed unsuitable for the desired use case."
+      ]
+    },
+    {
+      "summary": "sqlite-utils now includes CLI commands for creating and managing database migrations.",
+      "significance": "The story matters as it introduces CLI commands for creating and managing database schema changes in sqlite-utils, enhancing version control for SQLite databases.",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "points": [
+        "CLI commands for creating new migrations added in version 4.3.",
+        "Migrations recorded in a migrations.py file for applying changes.",
+        "Feature introduced in version 4 in July."
+      ]
+    },
     {
       "summary": "Yemeni women bear heavy burdens as the country's humanitarian crisis deepens amid ongoing conflict.",
       "significance": "The story highlights the escalating humanitarian crisis in Yemen, particularly emphasizing the disproportionate impact on women.",
@@ -3684,61 +3742,6 @@
         "Tech CEOs from 8 companies, including Amazon, Apple, and Microsoft, called for new, tougher AI security standards.",
         "The US NSA warned that AI advances could threaten encryption systems that protect online activities.",
         "King Charles convened a Buckingham Palace summit on AI, highlighting leaders' perceived powerlessness over the tech."
-      ]
-    },
-    {
-      "summary": "Beirut protests by Hezbollah supporters enter fourth day over weapons case referral to court.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/beirut-protests-intensify-as-hezbollah-weapons-case-referred-to-court?traffic_source=rss",
-      "points": [
-        "Hezbollah vowed to keep weapons despite case referral.",
-        "Security forces used tear gas to disperse protesters.",
-        "Protests have lasted four consecutive days."
-      ]
-    },
-    {
-      "summary": "Kenya's Ol Pejeta conservancy CEO Justin Heath arrested over alleged possession of illegal wildlife trophies and firearms.",
-      "significance": "The arrest of a wildlife reserve head over alleged possession of illegal wildlife trophies sparks debate over conservation practices in Kenya.",
-      "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
-      "points": [
-        "Justin Heath detained following discovery of unregistered guns, elephant tusks, and lion skin.",
-        "Arrest follows audit of Ol Pejeta after 17 black rhinos died at the conservation site this year.",
-        "Heath has not been formally charged and has not commented on the allegations."
-      ]
-    },
-    {
-      "summary": "Government rushes to add AI policies to Burnham\u2019s 10-year plan amid warnings of a global AI safety tipping point.",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
-      "points": [
-        "King Charles called for 'real, responsible urgency' at a palace event with tech leaders.",
-        "Prime minister warned the world is at a 'tipping point' on AI safety.",
-        "Officials are making last-minute changes to boost UK's domestic AI capability."
-      ]
-    },
-    {
-      "summary": "Louise Haigh, now the first secretary of state, outlines plans to reshape the British state and tackle major issues.",
-      "url": "https://www.theguardian.com/politics/2026/dec/04/louise-haigh-outlines-plans-to-reshape-british-state-interview",
-      "points": [
-        "Haigh calls for closer ties with the EU despite internal debates.",
-        "Haigh went from a political outcast to the most powerful woman in Britain in 12 months.",
-        "She is working under Andy Burnham as his right-hand person."
-      ]
-    },
-    {
-      "summary": "US VP JD Vance helped Nvidia board ease concerns over CEO Jensen Huang being a security risk.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/vance-jensen-huang-nvidia-senate",
-      "points": [
-        "Vance contacted Huang to address board's national security fears.",
-        "Huang's extramarital affair with a woman suspected of being a Chinese spy sparked concerns.",
-        "Key details emerged during a Senate hearing, leading to scrutiny over Vance's role."
-      ]
-    },
-    {
-      "summary": "Letters up for auction suggest Jackie Kennedy's iconic pink suit from 1963 was actually a real Chanel piece, not an American copy as previously thought.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/jackie-kennedy-pink-suit-chanel-letters-auction",
-      "points": [
-        "Collection of letters to be auctioned at Sotheby\u2019s this month.",
-        "Suit worn on the day of JFK\u2019s assassination in 1963.",
-        "Official narrative claimed the suit was an American copy, not Paris couture."
       ]
     }
   ]
