@@ -1,6 +1,71 @@
 {
-  "generated": "2026-12-10T13:44:49.359522Z",
+  "generated": "2026-12-10T15:41:42.726880Z",
   "summaries": [
+    {
+      "summary": "Trump's White House ballroom architect is redesigning the proposed National Global War on Terrorism Memorial in a classical style.",
+      "significance": "The redesign of the proposed memorial reflects Trump's architectural preferences, altering the vision for honoring post-9/11 veterans and their families.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/washington-dc-terrorism-war-memorial-trump-redesign",
+      "points": [
+        "James McCrery, Trump's chosen architect for the White House ballroom, is working on the memorial.",
+        "The memorial aims to honor veterans and families involved in post-9/11 wars.",
+        "The design shift emphasizes classical architecture favored by Donald Trump."
+      ]
+    },
+    {
+      "summary": "A fried bologna sandwich was chosen as the grand marshal of Leiper\u2019s Fork\u2019s annual Christmas parade.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/tennessee-parade-fried-bologna-sandwich",
+      "points": [
+        "The sandwich, a southern culinary staple, is typically served with lettuce and melted cheese.",
+        "Leiper\u2019s Fork, known for celebrating the sandwich, is located about an hour south of Nashville.",
+        "The unique choice has sparked conversation in the small Tennessee town."
+      ]
+    },
+    {
+      "summary": "UK firm Nscale halts work on Anthropic datacentre in West Virginia due to financing issues.",
+      "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
+      "points": [
+        "Nscale, backed by Nvidia, pauses construction at West Virginia site.",
+        "Anthropic planned to spend up to $45bn on the site for AI models.",
+        "Pause raises concerns about funding for global AI infrastructure buildout."
+      ]
+    },
+    {
+      "summary": "Putin holds annual televised news conference amid the sentencing of investigative journalist Oleg Roldugin.",
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+      "points": [
+        "Putin discusses international figures including Xi, Macron, and Burnham during conference.",
+        "Journalist Oleg Roldugin sentenced to 5 years and 10 months in prison for alleged misuse of personal data.",
+        "Roldugin detained following a search of his home and a raid on Novaya Gazeta offices by masked security agents."
+      ]
+    },
+    {
+      "summary": "Gatwick plans £7bn expansion including a second runway to double passenger numbers by 2041.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/london-gatwick-airport-plans-expand-terminals-second-runway",
+      "points": [
+        "£7bn total cost for redevelopment, up from £2.2bn previously.",
+        "£3.6bn allocated to make emergency runway operational by 2035.",
+        "Expansion aims to double passenger numbers by 2041, adding 100,000 flights annually."
+      ]
+    },
+    {
+      "summary": "libexpat warns against Sorona.xyz's bounty program for Open Source projects.",
+      "significance": "The story highlights risks associated with Sorona.xyz's bounty program for Open Source projects, potentially harming upstream projects like libexpat.",
+      "url": "https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/",
+      "points": [
+        "Sorona.xyz runs a bounty program for Open Source projects, including libexpat.",
+        "No guarantee that libexpat is informed in-time or ever of the issues found.",
+        "Participants may inadvertently support the black market instead of helping society."
+      ]
+    },
+    {
+      "summary": "A Google Translate engineer resigned due to concerns over the company's AI development pace and its breach of a promise not to develop AI for autonomous weapons.",
+      "url": "https://whyileftgoogle.ai/",
+      "points": [
+        "The engineer worked at Google for 14 years, mostly on the Google Translate team.",
+        "Google broke a promise not to work on AI for weapons, causing the engineer to lose trust in the company's responsible AI development.",
+        "The engineer is concerned about AI's potential to enable engineered pandemics and its rapid pace of recursive self-improvement."
+      ]
+    },
     {
       "summary": "Heavy rain and strong winds in Gaza caused building collapses, resulting in at least four deaths and 16 injuries.",
       "significance": "Heavy rain and strong winds exacerbate Gaza's existing infrastructure vulnerabilities, causing building collapses and casualties.",
@@ -3675,73 +3740,6 @@
         "Toner attended events with Setka while working in Andrews' office from August 2021 to March 2024.",
         "Inquiry is part of the royal commission investigating corruption in Victoria\u2019s construction sector.",
         "Toner's interactions with union officials occurred during his tenure as a senior adviser."
-      ]
-    },
-    {
-      "summary": "Memtest86+ v9.10 introduces NUMA support for multi-socket servers and enhances ECC support on AMD CPUs.",
-      "significance": "Memtest86 v9.10's NUMA support enhancement improves memory testing efficiency on multi-socket servers, up to 2x faster.",
-      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-      "points": [
-        "NUMA support boosts performance up to 2x on multi-socket servers.",
-        "SMT Threads are disabled by default in the new version.",
-        "Extended Validation (EV) Authenticode signature added to Windows Installer Executable."
-      ]
-    },
-    {
-      "summary": "Venezuelan opposition leader Edmundo Gonzalez returns home after two years in exile.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
-      "points": [
-        "Edmundo Gonzalez, 77, returned to Caracas after two years.",
-        "Gonzalez arrived at Simon Bolivar airport draped in the national flag.",
-        "Supporters sang the national anthem upon his arrival."
-      ]
-    },
-    {
-      "summary": "Australia faces a severe heatwave with temperatures exceeding 40C, causing various disruptions.",
-      "significance": "The heatwave causes widespread disruption in Australia, including train delays and public health advisories.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
-      "points": [
-        "Jervis Bay broke its December heat record.",
-        "Temperatures reached 41C in Sydney and 42C in Birdsville.",
-        "Heatwave warning issued for all mainland states except Victoria."
-      ]
-    },
-    {
-      "summary": "The Gambia uses a unique voting system involving marbles dropped into drums, dating back to its colonial era.",
-      "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
-      "points": [
-        "System dates from 1960, first election with universal suffrage.",
-        "Used in nine presidential elections since 1965.",
-        "Addresses low literacy rates of about 5-10%."
-      ]
-    },
-    {
-      "summary": "A former big tech employee quit to build an AI-powered engineering calculator, finding that AI excels at repetitive tasks but struggles with core logic decisions.",
-      "significance": "The story highlights the real-world capabilities and limitations of AI in software development, challenging both pessimistic and overly optimistic views.",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "points": [
-        "The developer spent 5 months writing over 300,000 lines of code to create DrawSolve.",
-        "AI agents excel at repetitive tasks but often overlook basic questions in core logic.",
-        "The project revealed that AI makes hard decisions the only part left, requiring rigid constraints and documentation systems."
-      ]
-    },
-    {
-      "summary": "Qwen4-35B-A3B, a new AI model, offers efficient long-sequence inference with a 1,000,000-token context window and is designed for cost-effective, long-term task delivery.",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "points": [
-        "Number of Parameters: 35B with 3B activated, plus 20B n-gram embedding and 2B MTP.",
-        "Architecture: Hybrid of linear and sparse attention, enabling faster inference and reduced cache footprint.",
-        "Performance: Stronger in coding and creative tasks like frontend development and 3D modeling."
-      ]
-    },
-    {
-      "summary": "Community in Bondi creates thousands of clay pots to commemorate victims of the 2025 terrorist attack.",
-      "significance": "The story matters as it shows a community's collective effort in healing and纪念Bondi海滩恐怖袭击的受害者，通过手工制作陶罐来带来光明和慰藉。",
-      "url": "https://www.theguardian.com/culture/2026/dec/04/we-needed-to-do-something-with-our-hands-with-our-grief-thousands-work-together-to-bring-light-back-to-bondi-ntwnfb",
-      "points": [
-        "Over 6,000 people participated in making clay pots as a form of healing.",
-        "Project took place over three months, involving survivors, families, and first responders.",
-        "Terrorist attack on December 14, 2025, was the deadliest in Australian history."
       ]
     }
   ]
