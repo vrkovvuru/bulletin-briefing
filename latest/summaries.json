@@ -1,6 +1,81 @@
 {
-  "generated": "2026-12-10T01:42:03.744605Z",
+  "generated": "2026-12-10T03:41:47.646368Z",
   "summaries": [
+    {
+      "summary": "China displays advanced military technology including drones and robot soldiers at its biennial airshow in Zhuhai.",
+      "significance": "The showcase indicates China's technological military advancements, narrowing the gap with the US despite lower spending.",
+      "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
+      "points": [
+        "Showcase highlights PLA's technological advances despite lower spending compared to the US.",
+        "Event features uncrewed stealth fighters, submarine-hunting helicopters, and combat humanoid robots.",
+        "Airshow held biennially in Zhuhai, emphasizing national pride and military strength."
+      ]
+    },
+    {
+      "summary": "Major cyber-attacks hit Woolworths and NAB, with federal crisis management group to meet in response.",
+      "significance": "The story matters as it highlights widespread cyber-attacks affecting major Australian services, prompting a federal response.",
+      "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
+      "points": [
+        "Woolworths\u2019 website and apps remain offline following a security breach.",
+        "NAB experienced an online banking outage but services have since returned.",
+        "National Coordination Mechanism to meet again today to address the cyber-attacks."
+      ]
+    },
+    {
+      "summary": "Health minister Mark Butler reverses decision, ensuring government insurance for all midwives attending homebirths.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/midwives-attending-homebirths-win-fight-over-insurance-after-government-backdown",
+      "points": [
+        "Mark Butler scrapped plans that would limit insurance to only about 5% of registered midwives.",
+        "All private midwives attending homebirths will now be covered by government insurance.",
+        "The controversial plans, set to begin in 2027, required midwives to meet higher professional standards."
+      ]
+    },
+    {
+      "summary": "Media mogul Antony Catalano admits to falsely imprisoning his wife in a plea deal.",
+      "url": "https://www.theguardian.com/media/2026/dec/10/media-mogul-antony-catalano-pleads-guilty-falsely-imprisoning-wife-ntwnfb",
+      "points": [
+        "Catalano, 59, pleaded guilty to false imprisonment in Melbourne magistrates court.",
+        "Serious assault charges against Catalano were dropped as part of the deal.",
+        "Catalano is the former chief executive of property portal Domain."
+      ]
+    },
+    {
+      "summary": "AI attacks hit at least 17 US states' unemployment systems, causing seven to go offline.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+      "points": [
+        "At least seven states took their unemployment portals offline.",
+        "The attacks involved spikes in claims by deceased individuals.",
+        "The US Department of Labor was informed about the attacks in a Wednesday meeting."
+      ]
+    },
+    {
+      "summary": "American seismologist Youlin Chen had a secret trial in China, his wife revealed, ahead of a G20 meeting where Trump plans to discuss his case.",
+      "url": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting",
+      "points": [
+        "Youlin Chen's \"one-day secret trial\" occurred on 20 October.",
+        "Chen's research focuses on detecting underground nuclear tests via seismological data.",
+        "Trump and Xi Jinping have discussed Chen's case twice this year."
+      ]
+    },
+    {
+      "summary": "Fortinet confirms an authentication bypass vulnerability in FortiManager and FortiAnalyzer was exploited.",
+      "significance": "The story matters because it reveals a critical exploited vulnerability in FortiManager, affecting cybersecurity and necessitating immediate action to restrict unauthorized access.",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "points": [
+        "Vulnerability allows unauthenticated attackers to execute unauthorized commands via HTTP/HTTPS requests.",
+        "Exploitation detected with command: \"diagnose system filesystem list tmp\".",
+        "Theo Leleu of Fortinet's Product Security team internally discovered and reported the issue."
+      ]
+    },
+    {
+      "summary": "Meta has developed a Universal Brain Model capable of processing brain signals from five different devices using a single encoder.",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "points": [
+        "The model processes data from EEG, MEG, iEEG, fMRI, and fNIRS devices.",
+        "It was trained on 113,000 hours of data and can perform 74 tasks grouped by domain.",
+        "The model's performance scales with its size and the amount of computational power used."
+      ]
+    },
     {
       "summary": "Met Office predicts 2027 will be the hottest year on record with global temperatures 1.7C above pre-industrial levels.",
       "significance": "The forecast underscores the ongoing impact of global warming, with 2027 likely surpassing previous temperature records due to greenhouse gases and El Niño.",
@@ -3672,81 +3747,6 @@
         "Helix hasn't had a release in about a year and a half despite merged improvements.",
         "Mitos aims to build on Helix\u2019s foundation with faster development and new features.",
         "Mitos offers less stability but more experimentation in its early stages."
-      ]
-    },
-    {
-      "summary": "Hotels and homes are adopting systems that recover up to 60% of a shower's waste heat to reduce heating bills.",
-      "url": "https://www.theguardian.com/environment/2026/dec/03/how-shower-heat-recovery-belfast-switzerland",
-      "points": [
-        "Showersave's system uses a two-layer pipe to recover heat that would otherwise be lost.",
-        "The technology can be installed in various settings, including Belfast\u2019s Europa hotel.",
-        "Users can recoup up to 60% of the heat from shower water, lowering energy costs."
-      ]
-    },
-    {
-      "summary": "Former players believe Mauricio Pochettino can succeed at Manchester United if the squad adopts his methods.",
-      "significance": "Former players suggest Pochettino can succeed at Manchester United if the squad adopts his methods, despite current struggles.",
-      "url": "https://www.theguardian.com/football/2026/dec/03/mauricio-pochettino-personality-former-players-manchester-united",
-      "points": [
-        "Pochettino's teams previously transformed with his strict approach and emphasis on hard work.",
-        "Manchester United has suffered three consecutive Premier League defeats, conceding 10 goals.",
-        "United faces Coventry, who have a seven-point advantage in the relegation battle."
-      ]
-    },
-    {
-      "summary": "Energy sector chaos includes a top official's resignation and concerns over Britain's power system reliability.",
-      "significance": "The resignation highlights ongoing chaos and lack of transparency in Britain\u2019s energy sector, affecting ministers' credibility and public trust.",
-      "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/03/blackout-fears-bad-price-signals-and-a-resignation-too-much-chaos-in-energy-land",
-      "points": [
-        "Fintan Slye, earning £770,000 annually, resigned from his position at the National Energy System Operator.",
-        "Eversheds identified \"cultural and governance\" issues at the National Energy System Operator in October.",
-        "Concerns arise over the transparency of Britain\u2019s power system reliability and investment levels."
-      ]
-    },
-    {
-      "summary": "Nvidia CEO Jensen Huang faced accusations of compromising US national security during a Senate hearing.",
-      "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
-      "points": [
-        "Lawmakers claim Huang lied and endangered US national security.",
-        "Huang resigned over extramarital affairs but was reinstated last week.",
-        "The scandal involves an alleged Chinese spy and two company employees."
-      ]
-    },
-    {
-      "summary": "Scotland plans to freeze higher tax thresholds and implement other tax increases to address a spending gap.",
-      "url": "https://www.theguardian.com/politics/2026/dec/03/scotland-budget-freeze-higher-tax-thresholds-private-jets-spending-gap",
-      "points": [
-        "Jenny Gilruth's budget aims to raise £1.4bn through taxes and job cuts.",
-        "Income tax thresholds for middle and higher earners will be frozen, raising £1.3bn.",
-        "Property investors face an additional 6% tax on their income."
-      ]
-    },
-    {
-      "summary": "Buckinghamshire New University lost its license to sponsor international students, affecting hundreds of students.",
-      "url": "https://www.theguardian.com/education/2026/dec/03/home-office-buckinghamshire-new-university-licence-international-students",
-      "points": [
-        "Home Office revoked the university\u2019s license on Thursday.",
-        "Affected students include nurses training for NHS work.",
-        "University claims the decision is \u2018unjustified\u2019."
-      ]
-    },
-    {
-      "summary": "OpenEuroLLM consortium releases Prelude 9B, an open-source language model trained on European supercomputer Leonardo.",
-      "significance": "Prelude 9B introduces a significant European open-source language model, offering extensive multilingual capabilities and resources for further research and development.",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "points": [
-        "Trained on 1,024 GPUs with approximately 10 trillion tokens across 35 languages.",
-        "Model includes pre-anneal and post-anneal checkpoints, training data, and code under Apache 2.0 license.",
-        "Not instruction-tuned, aligned, or safety-filtered, with a knowledge cutoff of end-2025."
-      ]
-    },
-    {
-      "summary": "Rex, a powerful terminal multiplexer, is now available to everyone without an invite or waitlist.",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "points": [
-        "Public testing began on 5 October, with invitations sent to nearly 140,000 early users.",
-        "Rex supports seamless connections to any server and feels native on macOS, with smooth animations and deep integrations.",
-        "The service is free, with no telemetry or tracking, allowing users to self-host and keep their work private."
       ]
     }
   ]
