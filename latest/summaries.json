@@ -1,6 +1,71 @@
 {
-  "generated": "2026-12-10T17:42:36.709132Z",
+  "generated": "2026-12-10T19:42:10.515341Z",
   "summaries": [
+    {
+      "summary": "Renewed violence in Somalia involves heavy fighting around Baidoa between government troops and forces loyal to an ousted regional leader.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
+      "points": [
+        "Fighting centers on Baidoa, a city hosting many displaced individuals.",
+        "Experts including Samira Gaid, Faisal Roble, and Matt Bryden analyze the conflict.",
+        "The conflict stems from tensions with an ousted regional leader opposing government forces."
+      ]
+    },
+    {
+      "summary": "Foreign prison officers in England and Wales will retain their jobs as the government issues immigration paperwork by year-end.",
+      "significance": "Government action ensures hundreds of foreign prison officers can retain their jobs, addressing staffing shortages in UK prisons.",
+      "url": "https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs",
+      "points": [
+        "HM Prison and Probation Service to issue paperwork by 31 December deadline.",
+        "Prison Officers\u2019 Association received numerous requests for assistance from foreign staff.",
+        "Decision aims to address concerns over prison staffing levels."
+      ]
+    },
+    {
+      "summary": "FBI director Kash Patel honored Donald Trump as an \"honorary special agent\" despite his 34 felony convictions.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-fbi-honorary-special-agent",
+      "points": [
+        "Kash Patel named Donald Trump an \"honorary special agent\" at FBI graduation.",
+        "Trump has 34 felony convictions but was still honored at the ceremony.",
+        "The ceremony took place at FBI headquarters in Quantico, Virginia."
+      ]
+    },
+    {
+      "summary": "Chancellor John Healey refuses to guarantee public sector pay rises in line with inflation next year.",
+      "url": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
+      "points": [
+        "Chancellor confident of beating growth forecasts.",
+        "No additional funding for Whitehall departments before next year\u2019s spending review.",
+        "Departments must prioritize spending due to lack of extra funds."
+      ]
+    },
+    {
+      "summary": "Louisiana governor\u2019s office blocked use of a John Lewis-themed bus for transporting seniors to polls, prompting ACLU to threaten legal action.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/john-lewis-voting-buses-louisiana",
+      "points": [
+        "ACLU threatened legal action over denial of bus use featuring John Lewis's photo.",
+        "The bus was planned for use during Louisiana\u2019s runoff elections ending on 12 December.",
+        "Voting rights group also planned to offer a food truck and \"gen Z ambassadors\" at senior centers."
+      ]
+    },
+    {
+      "summary": "DeepSeek, a Chinese AI company, reportedly aims for a $250 billion valuation in a Shanghai IPO.",
+      "significance": "DeepSeek's reported $250 billion IPO valuation in Shanghai signifies a significant increase from its previous funding rounds, reflecting growing investor confidence in AI companies post-R1 model impact.",
+      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+      "points": [
+        "DeepSeek plans to file its IPO application by February 6, 2027, targeting a mid-2027 debut.",
+        "The $250 billion valuation is nearly three times the company's October 2026 valuation of $90 billion.",
+        "DeepSeek expects revenue growth from price hikes and increased institutional adoption of its models."
+      ]
+    },
+    {
+      "summary": "The x86-64 levels do not accurately reflect the hardware capabilities of processors.",
+      "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
+      "points": [
+        "Red Hat Enterprise Linux 10 requires v3, which incorrectly describes Haswell processors.",
+        "v4 level includes early AVX-512 processors with known performance issues.",
+        "Proposed v4+ level targets Ice Lake and later Intel processors, and AMD Zen 4 and Zen 5."
+      ]
+    },
     {
       "summary": "US President Donald Trump announced the extension of a trade truce with China, set to expire January 10.",
       "significance": "The extension of the trade truce affects US-China trade relations, potentially stabilizing tariffs and trade volumes.",
@@ -3674,72 +3739,6 @@
         "US lost 6,000 jobs in November, first loss since July.",
         "Unemployment rate slightly decreased to 4.0%.",
         "September and October job numbers revised down by 78,000 jobs combined."
-      ]
-    },
-    {
-      "summary": "Wax, a Rust-like syntax for WebAssembly, is introduced to simplify the creation and manipulation of WebAssembly code.",
-      "significance": "Wax introduces a user-friendly syntax for WebAssembly, making it easier for developers to write and read WebAssembly code without altering its compiled instructions.",
-      "url": "https://tarides.com/blog/2026-11-26-wax/",
-      "points": [
-        "Wax compiles OCaml code into WebAssembly with a toolchain that converts between Wax and WebAssembly formats.",
-        "The syntax simplifies WebAssembly instructions, making it easier to write and read compared to traditional WebAssembly text format.",
-        "Wax includes a type checker, formatter, and lints to help catch errors and improve code quality."
-      ]
-    },
-    {
-      "summary": "Caribbean nations, notably Trinidad and Tobago, fail to unite against US policies, highlighting regional political divisions.",
-      "significance": "The story highlights Caribbean nations' diplomatic alignment with the US, despite regional friendship and optimism, affecting their unity and independence.",
-      "url": "https://www.theguardian.com/global-development/2026/dec/04/caribbean-trinidad-and-tobago-us-cuba-embargo",
-      "points": [
-        "Trinidad and Tobago supported the US embargo on Cuba in a UN vote.",
-        "Other Caribbean countries abstained from voting on the US embargo.",
-        "Caribbean people are known for their friendliness and generosity, contrasting with political actions."
-      ]
-    },
-    {
-      "summary": "Nvidia CEO Jensen Huang faced intense questioning in a Congressional hearing about a scandal involving espionage and personal affairs.",
-      "significance": "The scandal and congressional scrutiny could lead to further action against Nvidia and its CEO, affecting the company's operations and reputation.",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
-      "points": [
-        "Senators grilled Huang for over three hours about chip smuggling to China.",
-        "Huang involved in an affair with an alleged Chinese spy named Alice Huang.",
-        "Lawmakers indicated the inquiry into Nvidia and Huang is just beginning."
-      ]
-    },
-    {
-      "summary": "Nvidia's CEO faced Senate scrutiny over chip affairs and smuggling, with Democrats hinting at Trump-era oversight lapses.",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-      "points": [
-        "Nvidia CEO warned of \"further investigation\" needed by Senate.",
-        "Democrats imply Trump administration overlooked certain issues.",
-        "Trump scheduled to attend TSMC plant groundbreaking in Arizona."
-      ]
-    },
-    {
-      "summary": "States are taking the lead in AI regulation as Trump administration opposes federal oversight.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
-      "points": [
-        "Trump administration vetoed the firing of Nvidia CEO despite security concerns.",
-        "No federal legislation passed by Congress to mitigate AI risks.",
-        "AI safety researchers warn of existential threats from unrestricted AI development."
-      ]
-    },
-    {
-      "summary": "Top US retailers are backing away from commitments to reduce plastic and toxic chemical use, according to a new analysis.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/retailers-abandon-commitments-plastic-toxic-chemical-use",
-      "points": [
-        "44% of leading US retailers had plans to cut plastic and toxic chemical use in 2024.",
-        "By 2026, only 10% of retailers maintained such commitments.",
-        "The analysis was conducted by the non-profit Toxic Free Future."
-      ]
-    },
-    {
-      "summary": "Republicans criticize a program educating judges on climate science, linking fossil fuels to climate disasters.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/republicans-attack-climate-science-us-courts-fossil-fuels",
-      "points": [
-        "Republicans held a hearing to scrutinize a DC-based non-profit's climate education project for judges.",
-        "The program, by the Environmental Law Institute, offers curriculum to educate judges on climate science.",
-        "Republicans view the initiative as an attempt by left-wing environmentalists to influence federal judges."
       ]
     }
   ]
