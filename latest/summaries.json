@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-11T15:42:14.458646Z",
+  "generated": "2026-12-11T17:41:55.567450Z",
   "summaries": [
+    {
+      "summary": "Israel's new PM, Gadi Eisenkot, replaces Netanyahu, offering hope for change and rehabilitation of the nation\u2019s reputation.",
+      "significance": "The story matters as it signals a potential shift from Netanyahu's extreme policies, offering hope for Israel's international relations and internal policies.",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/11/gadi-eisenkot-rare-commodities-middle-east-hope-israel-benjamin-netanyahu",
+      "points": [
+        "Benjamin Netanyahu, Israel\u2019s longest-serving prime minister, was removed from power.",
+        "The new government excludes extremist figures like Itamar Ben-Gvir and Bezalel Smotrich.",
+        "Skeptics argue Eisenkot\u2019s background and appointments indicate continuity rather than change."
+      ]
+    },
+    {
+      "summary": "Russian Foreign Minister Sergey Lavrov criticizes the West's stance on Ukraine, calling it hypocritical.",
+      "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/11/russias-lavrov-west-has-been-absolutely-hypocritical-on-ukraine?traffic_source=rss",
+      "points": [
+        "Lavrov appreciates Trump's understanding of Ukraine conflict roots despite Biden-era sanctions.",
+        "Lavrov claims frequent US elections negatively impact global stability.",
+        "Lavrov contrasts Russia's world domination accusations with US dominance in oil and gas."
+      ]
+    },
+    {
+      "summary": "Palestinians in Gaza doubt new PM Eisenkot will alter Israel\u2019s policies towards them.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss",
+      "points": [
+        "Gadi Eisenkot succeeded Benjamin Netanyahu as Israel\u2019s prime minister.",
+        "Palestinians cite Eisenkot\u2019s military background as reason for doubt.",
+        "Skepticism rooted in Eisenkot\u2019s opposition to Palestinian statehood."
+      ]
+    },
+    {
+      "summary": "New Snap program restrictions and increased state funding requirements lead to millions losing aid, increasing reliance on food banks.",
+      "significance": "States face increased financial burden as stricter Snap program rules lead to reduced federal support and increased reliance on food banks.",
+      "url": "https://www.theguardian.com/environment/2026/dec/11/states-lose-snap-food-stamp-assistance",
+      "points": [
+        "Arizona food banks will feed more residents than Snap for the first time in at least a decade.",
+        "States must pay a larger share of food aid due to new restrictions and work mandates.",
+        "Millions of Americans are being removed from the Snap program, increasing food bank reliance."
+      ]
+    },
+    {
+      "summary": "UK bans all Eritreans from visiting in response to Eritrea's refusal to take back criminals and rejected asylum seekers.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+      "points": [
+        "Home Office claims it's the first time visas were suspended for an entire country.",
+        "Eritrean government refused to repatriate criminals and rejected asylum seekers.",
+        "Refugee and human rights organizations express concern over the ban."
+      ]
+    },
+    {
+      "summary": "An AI agent built a fully functional Kubernetes cluster with NGINX Gateway Fabric upon request.",
+      "significance": "This story demonstrates how AI agents can now efficiently build complex Kubernetes clusters with minimal input, significantly speeding up setup processes for tech professionals.",
+      "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+      "points": [
+        "The agent created a status page served by three replicas across worker nodes.",
+        "The setup included one control plane node, two workers, and automatic DNS/IPAM entries.",
+        "The agent performed a final check by curling the page from outside the cluster and took a screenshot."
+      ]
+    },
     {
       "summary": "Supermarkets have reduced the price of the traditional Christmas dinner to £1 per person, leading to criticism of a \"race to the bottom.\"",
       "significance": "Supermarkets' price cuts on Christmas dinner ingredients below production cost dismay food producers, highlighting a competitive \"race to the bottom.",
@@ -3685,62 +3742,6 @@
         "Attack occurred as people posed for photos with Ukrainian flags in front of a 20-meter tall Christmas tree.",
         "Five people were injured, including two children.",
         "Described as a \"vile, brutal and completely cynical\" attack on civilians."
-      ]
-    },
-    {
-      "summary": "A second-hand 5G router purchased in late November 2026 was found to have a Tailscale backdoor named after the buyer.",
-      "significance": "This story highlights the security risks of purchasing second-hand routers, as it reveals a pre-existing backdoor and unauthorized access.",
-      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
-      "points": [
-        "The router was bought on Bazoš, a Czech classifieds site, for \u20ac160 plus additional fees.",
-        "The Tailscale backdoor was created on 25 November 2026, the same day the buyer contacted the seller.",
-        "The router offered an exit node and a subnet route to the buyer's home network, allowing unauthorized access."
-      ]
-    },
-    {
-      "summary": "OpenSSH changes default key type to ECDSA NISTP384 for generated keys.",
-      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "points": [
-        "Change approved by OpenSSH for key generation defaults.",
-        "New default key type is ECDSA NISTP384.",
-        "Copyright originally held by Tatu Ylonen, Finland."
-      ]
-    },
-    {
-      "summary": "Iran's influenza outbreak, exacerbated by US sanctions, has led to school closures and vaccine shortages, potentially making the winter more deadly.",
-      "significance": "The US siege restricts Iran's access to vaccines and medicine, potentially worsening the influenza outbreak's deadliness this winter.",
-      "url": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss",
-      "points": [
-        "At least 10 people have died from influenza B, which has closed schools in 27 of Iran\u2019s 32 provinces.",
-        "Influenza cases rose by 30 percent in the last week of November compared to the previous week.",
-        "The Ministry of Health distributed only 700,000 vaccine doses, with half allocated to hospitals and half to pharmacies, far short of the country's needs."
-      ]
-    },
-    {
-      "summary": "An 11-year-old Turkish girl died while attempting to cross the English Channel.",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "The girl was traveling with her mother and younger sibling.",
-        "303 people crossed the Channel in four small boats on the day of the incident.",
-        "Between January and November 2026, 23,983 people crossed the Channel by small boat, a 39% decrease from the previous year."
-      ]
-    },
-    {
-      "summary": "Setsuko Thurlow, a Hiroshima survivor, continues to advocate for a nuclear-free world 81 years after the bombing.",
-      "url": "https://www.theguardian.com/world/2026/dec/05/hiroshima-atomic-bomb-survivor-setsuko-thurlow-still-dreams-of-a-nuclear-free-world",
-      "points": [
-        "Setsuko Thurlow was 13 when the atomic bomb hit Hiroshima on 6 August 1945.",
-        "Thurlow recalls her sister's painful death, transformed into \"charred, blackened and swollen chunks of flesh.\"",
-        "Despite world leaders' support for disarmament, nuclear-free world remains a distant hope."
-      ]
-    },
-    {
-      "summary": "Journalist Huw Edwards discusses his complicity in child exploitation through viewing abusive images.",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/05/men-huw-edwards-sexual-images-children-exploitation-trade-abuse",
-      "points": [
-        "Huw Edwards acknowledges viewing images makes him complicit in exploitation.",
-        "Margaret Simons raises questions about the backgrounds of exploited children.",
-        "Simons is an honorary fellow at the Centre for Advancing Journalism."
       ]
     }
   ]
