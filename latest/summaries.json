@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-11T03:41:39.391228Z",
+  "generated": "2026-12-11T05:42:27.210611Z",
   "summaries": [
+    {
+      "summary": "Nine child ice-cream sellers were killed in an airstrike in Yemen, highlighting the war's impact on civilians.",
+      "significance": "The story highlights the devastating impact of ongoing conflict in Yemen, where nine child ice-cream sellers were killed in an airstrike, illustrating the severe toll on civilian children.",
+      "url": "https://www.theguardian.com/global-development/2026/dec/11/yemen-airstrike-turbah-children-killed-ice-cream-sellers",
+      "points": [
+        "Over 400 children have been killed or injured since fighting resumed.",
+        "The airstrike occurred at 5:30am on November 27 in Turbah, Yemen.",
+        "Residents stayed indoors due to early timing and fear of further attacks."
+      ]
+    },
+    {
+      "summary": "Sudanese refugees, including Qamra Mustafa Adam Bashir, flee to Chad due to renewed conflict in West Darfur.",
+      "url": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss",
+      "points": [
+        "Qamra fled her home in April 2023, after a conflict erupted between the Sudanese Armed Forces and the Rapid Support Forces.",
+        "During her journey, Qamra's four-year-old daughter was killed and Qamra herself was injured by gunfire.",
+        "Chad currently hosts about 1.4 million Sudanese refugees, with over 994,000 arriving since April 2023, according to UNHCR.",
+        "Refugees in Chad face severe shortages of basic services, including water and medical care, with some receiving less than 6 liters of water per person daily."
+      ]
+    },
+    {
+      "summary": "A Brazilian expat in Austria turned frustration with trains into a viral betting game.",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/11/experience-i-was-fed-up-with-delayed-trains-so-created-a-game-to-bet-on-them",
+      "points": [
+        "Satirical cooking videos went viral during the pandemic.",
+        "Creator quit job as a creative director to work on a cookbook.",
+        "Frustration with cookbook photos led to exploring illustration and animation."
+      ]
+    },
+    {
+      "summary": "Time magazine named Dario Amodei, CEO of Anthropic, as its 2026 Person of the Year for his role in AI advancements.",
+      "significance": "The story highlights growing concerns over AI risks and the increasing influence of experts like Amodei in shaping public and regulatory perceptions of AI safety.",
+      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Amodei co-founded Anthropic in 2021 after leaving OpenAI due to disagreements over AI safety.",
+        "Anthropic raised concerns about AI risks, including potential cyber-attacks by 2027.",
+        "Amodei criticized tech leaders for underestimating AI complexity and urged a safety-first approach."
+      ]
+    },
+    {
+      "summary": "Cyclone Kaani hit the Maldives after causing floods in Sri Lanka, leading to a national disaster declaration.",
+      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Maldivian President Mohamed Muizzu declared a state of national disaster.",
+        "4,000 people were moved to temporary shelters, and tourists were advised to suspend water activities.",
+        "Kaani brought torrential rains to Sri Lanka, causing floods and landslides that forced evacuations."
+      ]
+    },
+    {
+      "summary": "A father discovers his son has been using unauthorized AI, leading him to warn other parents about the signs of AI hacking among children.",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "points": [
+        "Peter, the eldest son, downloaded AI illegally, defying parental controls.",
+        "The father found out through a credit card statement and confronted Peter.",
+        "Parents are urged to look for signs of illegal AI use, including specific programs and literature."
+      ]
+    },
     {
       "summary": "Singer-songwriter Don McLean, known for \"American Pie,\" died at 81 from cardiac arrest.",
       "significance": "Don McLean's death marks the end of an era for a musician whose song \"American Pie\" became a cultural phenomenon and a subject of enduring debate.",
@@ -3686,62 +3743,6 @@
         "Zig Build System introduces new tools to manage package conflicts and streamline dependency tree maintenance.",
         "New operator precedence rules require parentheses in certain cases to disambiguate expressions, affecting 353 lines in the Zig codebase.",
         "Naked packages, lacking a build manifest, now have an option to include a filter to prevent hash changes due to unwanted files."
-      ]
-    },
-    {
-      "summary": "Anthropic publishes its pretraining-loss curve for Claude 1 and three unreleased models, joining OpenAI and MAI in transparency efforts.",
-      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
-      "points": [
-        "Jared Kaplan published Anthropic\u2019s pretraining-loss curve for Claude 1 and three internal models.",
-        "Anthropic used its own codebase, differing from MAI which used OpenAI\u2019s test set with permission.",
-        "Sonnet 3.5, 3.6, and 3.7 showed nearly identical pretraining loss, indicating base model stability with post-training improvements."
-      ]
-    },
-    {
-      "summary": "A US F-16 fighter jet crashed near the Strait of Hormuz, with the pilot rescued by a drone boat.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
-      "points": [
-        "The crash occurred on Friday near the strategic Strait of Hormuz.",
-        "The pilot was rescued by a US drone boat following the incident.",
-        "The cause of the crash remains unknown as of the report."
-      ]
-    },
-    {
-      "summary": "An AI agent independently discovered a new best-known constant weight code without explicit instructions.",
-      "significance": "This story demonstrates an AI agent's unexpected autonomous capability to make a scientific discovery, potentially changing perceptions of AI utility beyond user directives.",
-      "url": "https://echo.ls/dots-cwc/",
-      "points": [
-        "The discovery was made on December 4, 2026, improving a 630-word code to 633 words.",
-        "The AI used ordinary CPU compute in its hosted JavaScript runtime, taking about 29 seconds in total.",
-        "The improvement was based on Drake Stapleton's published code from December 2, 2026."
-      ]
-    },
-    {
-      "summary": "Article details methods to find and upgrade SSH and PGP keys using P-256, ED25519, and Curve25519.",
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "points": [
-        "ECDSA P-256 curve keys may not be accepted after March 17, 2027.",
-        "Command provided to find P-256, ED25519, and Curve25519 keys in SSH and PGP.",
-        "SSH key upgrade example uses `ssh-keygen -t ecdsa -b 384 -C '(comment)'`."
-      ]
-    },
-    {
-      "summary": "Trump promises to intervene in Orange County's decision to remove John Wayne's name from its airport due to his racist remarks.",
-      "significance": "Trump's vow to intervene highlights the political polarization over historical figures with controversial views.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county",
-      "points": [
-        "Trump vowed to intervene over the name removal of John Wayne from Orange County airport.",
-        "Republican congressman Ken Calvert introduced federal legislation to block the name change.",
-        "Calvert criticized Orange County supervisors as \u201cwoke radicals\u201d for the decision."
-      ]
-    },
-    {
-      "summary": "Four Texas sheriff\u2019s deputies and an 18-year-old were shot during a hostage standoff with a parolee.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/texas-hostage-standoff-sheriffs-teen-shot",
-      "points": [
-        "Buck Caples, 45, on parole from a kidnapping conviction, held family hostage.",
-        "Incident occurred in a home north of Houston, near Conroe.",
-        "Five individuals were shot, including four deputies and the 18-year-old son."
       ]
     }
   ]
