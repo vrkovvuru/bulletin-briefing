@@ -1,6 +1,80 @@
 {
-  "generated": "2026-12-11T13:42:47.393685Z",
+  "generated": "2026-12-11T15:42:14.458646Z",
   "summaries": [
+    {
+      "summary": "Supermarkets have reduced the price of the traditional Christmas dinner to £1 per person, leading to criticism of a \"race to the bottom.\"",
+      "significance": "Supermarkets' price cuts on Christmas dinner ingredients below production cost dismay food producers, highlighting a competitive \"race to the bottom.",
+      "url": "https://www.theguardian.com/business/2026/dec/11/uk-supermarket-christmas-dinner-price-cost-turkey-aldi",
+      "points": [
+        "Food producers are concerned as some ingredients are sold below production cost.",
+        "Despite rising food bills, the price of key ingredients like turkey is lower than last year.",
+        "Major UK grocers are engaged in aggressive discounting, sparking criticism."
+      ]
+    },
+    {
+      "summary": "Police warn of \"romance fraud\" after a woman married an elderly man to cheat him, then passed him to her sister.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/11/police-romance-fraud-warning-sisters-cheat-elderly-man",
+      "points": [
+        "Woman Marie Larkin married 96-year-old man to cheat him out of money and property.",
+        "Larkin \"passed on\" the man to her sister Caroline Herne after months.",
+        "Warning issued by police and a charity working with older people."
+      ]
+    },
+    {
+      "summary": "John Bolton may serve his prison sentence in a high-security unit due to threats from Iran.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/john-bolton-prison-iran-threat",
+      "points": [
+        "Bolton faces credible threats to his safety from Iran, according to the FBI.",
+        "He is set to serve a six-month prison sentence.",
+        "His placement in a higher-security unit is due to safety concerns, not his sentence."
+      ]
+    },
+    {
+      "summary": "Websites of B&Q, Wickes, and Travis Perkins, major UK DIY retailers, were shut down in a suspected coordinated cyber-attack.",
+      "url": "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
+      "points": [
+        "Attack affected three major UK DIY retailers' websites, making them inaccessible.",
+        "Cyber-attack suspected to be carried out by a group focused on data theft and ransom demands.",
+        "Incident occurred on Friday, impacting browsing and transactions on the affected sites."
+      ]
+    },
+    {
+      "summary": "Thomas Meaney leaves Granta after three and a half years as editor to focus on his own writing.",
+      "url": "https://www.theguardian.com/books/2026/dec/11/thomas-meaney-leaves-granta-after-three-and-a-half-years-as-editor",
+      "points": [
+        "Meaney's departure marks another period of uncertainty for the literary magazine.",
+        "Granta praised Meaney\u2019s \u201cexcellent editions\u201d and his unique introductions.",
+        "Sigrid Rausing publishes Granta, the literary magazine Meaney has left."
+      ]
+    },
+    {
+      "summary": "Radius, an extension of Pi, offers curated language, image, and decision models for a monthly fee ranging from $15 to $195.",
+      "significance": "Radius extends Pi with optional paid services, enhancing user experience and efficiency, and offering financial incentives for sustained usage.",
+      "url": "https://earendil.com/posts/radius/",
+      "points": [
+        "Radius members receive $1 of free usage for every $5 spent.",
+        "Radius Inference, the first product, integrates with Pi to offer a curated list of models.",
+        "Radius supports both individual and organizational use, allowing for customizable budgets and virtual models."
+      ]
+    },
+    {
+      "summary": "Servo 0.9.0 release includes popovers, improved forms, and performance enhancements.",
+      "url": "https://servo.org/blog/2026/12/11/servo-0.9.0-release/",
+      "points": [
+        "Popovers feature light dismiss and a new pseudo-element for styling.",
+        "Forms now support smarter features like text input mode selection.",
+        "Performance improvements: speed increased by 55%, memory use reduced to 1,063 MB from 2,833 MB."
+      ]
+    },
+    {
+      "summary": "OpenFace is an open-source archive for AI models and datasets, distributed via BitTorrent v2 swarms and HTTP WebSeeds.",
+      "url": "https://openface.co/",
+      "points": [
+        "Uses BitTorrent v2 swarms and HTTP WebSeeds for distribution.",
+        "Volunteer nodes automatically replicate models with few active copies.",
+        "Cryptographically verifies every 16 KiB block against upstream commits."
+      ]
+    },
     {
       "summary": "Alexandria Ocasio-Cortez will not run for president as she plans to run for New York's Senate seat.",
       "significance": "The story highlights the shift in political strategy for Alexandria Ocasio-Cortez, focusing on Senate rather than presidential ambitions, impacting the field of potential female presidential candidates.",
@@ -3667,80 +3741,6 @@
         "Huw Edwards acknowledges viewing images makes him complicit in exploitation.",
         "Margaret Simons raises questions about the backgrounds of exploited children.",
         "Simons is an honorary fellow at the Centre for Advancing Journalism."
-      ]
-    },
-    {
-      "summary": "Dorset council warns ministers of potential oil spill from a seized Russian tanker anchored off the Jurassic Coast.",
-      "significance": "Dorset council warns ministers of potential oil spill from seized Russian tanker, threatening England\u2019s only Unesco natural world heritage site.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
-      "points": [
-        "Nick Ireland, Dorset council leader, expressed concern over the tanker.",
-        "The tanker has been anchored for six months near England\u2019s only Unesco natural world heritage site.",
-        "Winter storms or a retaliatory strike by Moscow pose risks of oil spill."
-      ]
-    },
-    {
-      "summary": "Small US retailers are struggling with increased costs due to Trump's tariffs, impacting the holiday season.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
-      "points": [
-        "Tariffs imposed by Trump administration have forced retailers to increase prices for shoppers.",
-        "Lynn Potyen, owner of The GameBoard in Sheboygan, Wisconsin, describes the past 18 months as \"a huge struggle\".",
-        "Tariffs have been in effect since April 2025, affecting retailers reliant on imported goods."
-      ]
-    },
-    {
-      "summary": "A Welsh TV drama highlights a near 1,000-day strike by 86 sacked workers, one of the UK's longest industrial disputes.",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/05/welsh-tv-drama-y-streic-fawr-great-strike",
-      "points": [
-        "86 workers picketed a car parts factory near Caernarfon for almost 1,000 days.",
-        "The strike, which occurred a quarter of a century ago, is featured in a new three-part S4C drama.",
-        "Makers of the drama worked with surviving workers to ensure accuracy."
-      ]
-    },
-    {
-      "summary": "Chinese electric vehicle makers, including Geely, are expected to bring intense price competition to the UK market.",
-      "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
-      "points": [
-        "Michael Yang, Geely Auto UK managing director, predicts more price competition.",
-        "UK is seen as attractive due to being one of the wealthiest car markets.",
-        "No steep tariffs on Chinese imports have been imposed by the UK."
-      ]
-    },
-    {
-      "summary": "MI6 chief warns about the risks of AI and Russian cognitive warfare, stressing the closing gap between warfare and civilian life.",
-      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-      "points": [
-        "Blaise Metreweli highlights \"potentially catastrophic risks\" of AI.",
-        "War spreading into new dimensions, including space and underground.",
-        "Cognitive warfare aims to divide societies and disrupt democracies."
-      ]
-    },
-    {
-      "summary": "Companies pay substantial sums to marketing agencies to artificially boost visibility on social media platforms like X.",
-      "significance": "The story reveals the high costs behind viral social media launches, showing that significant online visibility often requires substantial financial investment rather than organic growth.",
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
-      "points": [
-        "TypeSafe AI paid at least $100K for \"organic\" buzz for their $870M raise announcement.",
-        "Doomers AI charges a minimum of $200,000 to organize a launch, including seeding posts.",
-        "Technical creators on X charge $40 to $50 per thousand views, with prices scaling based on follower count."
-      ]
-    },
-    {
-      "summary": "Discussion on the feasibility of rewriting ESLint in Rust highlights challenges and benefits.",
-      "url": "https://github.com/eslint/eslint/discussions/21626",
-      "points": [
-        "ESLint team consists of volunteers with limited time, typically working 10 hours a week.",
-        "Switching to Rust would alienate the existing team and contributor base familiar with JavaScript.",
-        "Rewriting ESLint in Rust would complicate the interaction with the existing JavaScript-based ecosystem."
-      ]
-    },
-    {
-      "summary": "The article discusses the potential of software designed specifically for the Nix package manager, highlighting inefficiencies in current software that relies on mutable filesystems.",
-      "url": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
-      "points": [
-        "Nix's immutability allows for faster startup times and simpler code by skipping compatibility layers.",
-        "A Python script in Nixpkgs performs 8,167 redundant file lookups before printing its version.",
-        "Software built for Nix can leverage precomputed dependency knowledge, avoiding unnecessary runtime checks and I/O overhead."
       ]
     }
   ]
