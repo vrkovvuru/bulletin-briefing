@@ -1,6 +1,99 @@
 {
-  "generated": "2026-12-11T05:42:27.210611Z",
+  "generated": "2026-12-11T13:42:47.393685Z",
   "summaries": [
+    {
+      "summary": "Alexandria Ocasio-Cortez will not run for president as she plans to run for New York's Senate seat.",
+      "significance": "The story highlights the shift in political strategy for Alexandria Ocasio-Cortez, focusing on Senate rather than presidential ambitions, impacting the field of potential female presidential candidates.",
+      "url": "https://www.theguardian.com/politics/video/2026/dec/11/with-aoc-out-will-any-women-run-in-2028-politics-weekly-america",
+      "points": [
+        "Ocasio-Cortez announced her Senate run after Chuck Schumer's re-election announcement.",
+        "The decision rules AOC out as a presidential candidate.",
+        "Ankita Rao discusses with Jonathan Freedland the scarcity of women running for the White House."
+      ]
+    },
+    {
+      "summary": "Senate races to pass funding bill to avoid government shutdown as Trump schedules meetings and Christmas events.",
+      "significance": "The Senate's rush to pass a funding bill aims to prevent a government shutdown, following Republican leaders' decision to abandon plans for a broader spending package.",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+      "points": [
+        "Republican leaders abandoned plans for a broader spending package, boosting hopes of avoiding shutdown.",
+        "Trump has a busy schedule including two closed Christmas receptions at the White House.",
+        "Trump plans a 23-day trip to Florida, his longest absence in both presidencies, starting tomorrow."
+      ]
+    },
+    {
+      "summary": "A suspected car bombing in central Kyiv killed four and injured one during ongoing Russian airstrikes.",
+      "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+      "points": [
+        "Explosion occurred in Shevchenkivskyi district near a business centre.",
+        "The blast was strong enough to throw a vehicle dozens of metres.",
+        "Incident happened amid intense Russian airstrikes across Ukraine."
+      ]
+    },
+    {
+      "summary": "Bolton council's Reform UK leader called a disabled resident a \"scrounger\" during a byelection campaign.",
+      "url": "https://www.theguardian.com/politics/2026/dec/11/reforms-leader-on-bolton-council-calls-disabled-resident-a-scrounger",
+      "points": [
+        "Trevor Jones questioned the man's disability while driving a battlebus.",
+        "The incident occurred in Westhoughton, Bolton, Greater Manchester.",
+        "The byelection took place on Thursday."
+      ]
+    },
+    {
+      "summary": "Texas firefighter Mayura Saranga Don Dissanayaka, honored for life-saving actions, was detained by ICE at California airport.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/texas-firefighter-ice-detention",
+      "points": [
+        "Detained on 5 November at Long Beach airport by ICE.",
+        "Has worked for Katy city fire department since 2018 with valid work authorization.",
+        "Won a life-saving award from the city of Katy."
+      ]
+    },
+    {
+      "summary": "Far-right podcaster James English sentenced to 220 hours of community work for attacking his pregnant former partner.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/11/podcaster-james-english-convicted-attacking-pregnant-ex-partner-domestic-abuse",
+      "points": [
+        "James English, 43, convicted of abusing a woman between July 2022 and November 2023.",
+        "Sentence includes a five-year ban on contacting the victim.",
+        "English, a father of three, is associated with the manosphere and far-right groups."
+      ]
+    },
+    {
+      "summary": "The article discusses Microsoft's cyclical pattern of producing good products that eventually fail to meet user expectations, using Exchange and GitHub as examples.",
+      "significance": "The story highlights the recurring pattern of Microsoft creating valuable products and then mismanaging them, affecting long-term customer trust and product reliance.",
+      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "points": [
+        "Exchange 2010 improved email uptime significantly but was followed by the problematic Exchange 2013.",
+        "GitHub's reliability issues under Microsoft's management have led to production freezes and discussions about alternatives.",
+        "The increased load on GitHub from LLMs and mismanagement has highlighted the risks of relying solely on GitHub for critical operations."
+      ]
+    },
+    {
+      "summary": "Anthropic CEO Dario Amodei supports the TRACE Act, aiming to regulate open-source language models, particularly those from China.",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "points": [
+        "TRACE Act announced on December 9 by Representatives Josh Gottheimer and John Moolenaar.",
+        "Act targets platforms like Hugging Face and GitHub, requiring user registration for covered models.",
+        "Anthropic contributed $40 million to Public First Action, an advocacy group supporting the lawmakers behind TRACE Act."
+      ]
+    },
+    {
+      "summary": "A new cheap.xyz domain option is available for less than a dollar a year.",
+      "url": "https://gowtham.dev/blog/1-111-class.html",
+      "points": [
+        "Registered.xyz domain for 0.85 USD at Namecheap.",
+        "Registry aims to keep prices around a dollar annually.",
+        "Low cost may attract malicious actors, noted on Wikipedia."
+      ]
+    },
+    {
+      "summary": "The article criticizes the misuse and overhype of formal methods in software verification, likening it to \"formal methods theater.\"",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "points": [
+        "People are using tools like TLA+ and Lean without considering if they are the right fit for the job.",
+        "Some proofs are essentially re-implementations of the system in formal methods, lacking meaningful verification.",
+        "There is a risk of relying on AI-generated specifications without human oversight, leading to potential mistranslations and misinterpretations."
+      ]
+    },
     {
       "summary": "Nine child ice-cream sellers were killed in an airstrike in Yemen, highlighting the war's impact on civilians.",
       "significance": "The story highlights the devastating impact of ongoing conflict in Yemen, where nine child ice-cream sellers were killed in an airstrike, illustrating the severe toll on civilian children.",
@@ -3648,101 +3741,6 @@
         "Nix's immutability allows for faster startup times and simpler code by skipping compatibility layers.",
         "A Python script in Nixpkgs performs 8,167 redundant file lookups before printing its version.",
         "Software built for Nix can leverage precomputed dependency knowledge, avoiding unnecessary runtime checks and I/O overhead."
-      ]
-    },
-    {
-      "summary": "Google's Play Integrity API excludes alternative operating systems, impacting app functionality on non-Google certified devices.",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "points": [
-        "Volkswagen's official app no longer supports custom ROMs like GrapheneOS and LineageOS.",
-        "European Union's Digital Identity Wallet requires Play Integrity, excluding older and custom devices.",
-        "GrapheneOS argues the exclusion is a business decision, not a security necessity, and opposes Google's business interests."
-      ]
-    },
-    {
-      "summary": "Lawrence Lessig argues for consistency in how society views the use of assistance by powerful figures versus ordinary people using AI.",
-      "significance": "Lessig argues for consistent standards in attributing authorship between powerful figures and ordinary people regarding the use of assistance in creating content.",
-      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-      "points": [
-        "Lessig questions why ordinary people are shamed for using AI when powerful figures use staff without consequence.",
-        "He suggests adapting the same leniency towards AI use by ordinary people as is given to powerful figures using assistants.",
-        "The argument centers on cultural attitudes towards AI ethics and assistance in professional settings."
-      ]
-    },
-    {
-      "summary": "Separatist militants attacked a mining camp in Pakistan, taking at least 30 hostages, including at least two Australians.",
-      "significance": "The attack highlights ongoing security risks for foreign workers in Pakistan\u2019s Balochistan province.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
-      "points": [
-        "At least two Australians among 30 hostages in the attack.",
-        "Attack occurred at Barrick Mining\u2019s Reko Diq copper-gold project.",
-        "Incident took place in Pakistan\u2019s Balochistan province."
-      ]
-    },
-    {
-      "summary": "Albanese to visit Mar-a-Lago for the first time as Trump relocates G20 dinner there.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
-      "points": [
-        "Trump invited up to 15 leaders from important countries to Mar-a-Lago.",
-        "G20 summit dinner moved from Miami to Trump\u2019s Palm Beach resort.",
-        "Event scheduled for December 14, 2023, at Mar-a-Lago."
-      ]
-    },
-    {
-      "summary": "Trump defends Iran war decision despite Republican losses in midterms.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
-      "points": [
-        "Trump stated he confronted threats unlike other presidents at Reagan library.",
-        "Republicans suffered losses in midterms, highlighting voter frustration over war.",
-        "Event took place at the Reagan National Defense Forum in Simi Valley, California."
-      ]
-    },
-    {
-      "summary": "The article discusses optimizing ASCII validation using SIMD techniques in Dart, achieving speeds from 2.5 to 114 GB/s.",
-      "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
-      "points": [
-        "ASCII validation is optimized from a scalar loop to a vectorized one using SIMD.",
-        "The fastest method uses SIMD within a register, achieving up to 114 GB/s.",
-        "The optimization process includes steps like branchless scalar and SWAR (SIMD Within A Register) techniques."
-      ]
-    },
-    {
-      "summary": "A benchmark called MMM-Bench tests AI models by having them start businesses with $1,000 each, but none made a profit.",
-      "significance": "MMM-Bench highlights the current limitations and varied strategies of AI models in real-world business applications, showing none made a profit despite different approaches to risk and execution.",
-      "url": "https://andonlabs.com/evals/mmm-bench",
-      "points": [
-        "Claude Fable 5.2 led in sales with 11 sales and $698 in revenue.",
-        "GPT-6.2 Astra lost the least by doing nothing, making no sales.",
-        "Businesses were launched in five sectors, including Software and Services, on November 30."
-      ]
-    },
-    {
-      "summary": "Donald Trump posthumously pardoned Billie Holiday for her 1947 drug charges along with dozens of others.",
-      "significance": "The pardon addresses historical injustices, affecting Holiday's legacy and how her contributions to music and civil rights are perceived.",
-      "url": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
-      "points": [
-        "Trump pardoned Holiday for drug charges she pleaded guilty to in 1947.",
-        "Holiday is known for her protest anthem \"Strange Fruit\" from 1939.",
-        "The pardon was part of a batch given to dozens of individuals this week."
-      ]
-    },
-    {
-      "summary": "Health experts warn that children's smartwatches with calorie counters may lead to eating disorders.",
-      "significance": "Health experts warn children's smartwatches with calorie counters may lead to obsessive behavior and eating disorders.",
-      "url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
-      "points": [
-        "Experts advise children should not track calories.",
-        "Lauren's six-year-old daughter wanted a Barbie-themed smartwatch for Christmas.",
-        "The smartwatch was found on Amazon, described as pink with multicoloured stars."
-      ]
-    },
-    {
-      "summary": "Zig project updates its build system and operator precedence rules to improve package conflict management and reduce ambiguity in code.",
-      "url": "https://ziglang.org/devlog/2026/#2026-12-04",
-      "points": [
-        "Zig Build System introduces new tools to manage package conflicts and streamline dependency tree maintenance.",
-        "New operator precedence rules require parentheses in certain cases to disambiguate expressions, affecting 353 lines in the Zig codebase.",
-        "Naked packages, lacking a build manifest, now have an option to include a filter to prevent hash changes due to unwanted files."
       ]
     }
   ]
