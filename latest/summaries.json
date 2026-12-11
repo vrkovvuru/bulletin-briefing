@@ -1,6 +1,107 @@
 {
-  "generated": "2026-12-11T17:41:55.567450Z",
+  "generated": "2026-12-11T19:43:02.640189Z",
   "summaries": [
+    {
+      "summary": "Fashion museum in Santiago, Chile, bought Princess Diana's \"revenge dress\" for $5.8m.",
+      "significance": "The acquisition by a Chilean fashion museum highlights global interest in Princess Diana's fashion legacy and its cultural significance.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
+      "points": [
+        "Museo de la Moda in Santiago, Chile, acquired the dress.",
+        "Purchase price was $5.8m (£4.4m).",
+        "Dress will be part of a collaboration with Paris's Musée des Arts Décoratifs."
+      ]
+    },
+    {
+      "summary": "Downing Street releases dossier detailing 54 events of Burnham's interactions with Manchester City during his tenure as mayor.",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
+      "points": [
+        "Dossier handed to No 10 on November 11 after Burnham ordered a \"manual trawl\".",
+        "Publication delayed due to No 10 ordering further searches, uncovering more events.",
+        "Prime minister stresses transparency to avoid interference in Premier League process."
+      ]
+    },
+    {
+      "summary": "Fraudster Terence Kelly jailed over 10 years for using false identities to dodge £2.9m in payments.",
+      "url": "https://www.theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors",
+      "points": [
+        "Kelly used six fake identities to run four companies operating about 50 pubs.",
+        "He invented having cancer to avoid creditors,被判超过10年监禁。",
+        "从2012年到2019年，他故意不支付商业税、市政税、公用事业账单和税款，总额近£2.9m。",
+        "判处超过10年监禁，因使用虚假身份逃避支付近£2.9m。"
+      ]
+    },
+    {
+      "summary": "Florida's largest modern dengue outbreak in the continental U.S. may be ending after over 700 cases.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/florida-dengue-outbreak",
+      "points": [
+        "Over 700 locally acquired dengue cases reported in Florida this year.",
+        "One elderly woman in Tampa died from the disease.",
+        "Outbreak is the largest in the continental U.S. since at least the 1940s."
+      ]
+    },
+    {
+      "summary": "Burnham outlines a 10-year plan to support struggling families and reset EU relations.",
+      "url": "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan",
+      "points": [
+        "Burnham promises tangible benefits for families before the next election.",
+        "Formal process for closer UK-EU ties to be revealed next week, excluding rightwing populists like AfD."
+      ]
+    },
+    {
+      "summary": "Federal ban on hemp-derived THC products took effect, impacting edibles and beverage industries.",
+      "url": "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products",
+      "points": [
+        "Ban outlaws sale of hemp-derived products like gummies and THC-infused beverages.",
+        "Legal action on Thursday failed to block the loophole closure in the 2018 Farm Act.",
+        "Manufacturers and retailers in THC drinks and edibles industries oppose new restrictions."
+      ]
+    },
+    {
+      "summary": "The programming project jank will be renamed to ClojureNative, becoming part of the Clojure family.",
+      "significance": "The renaming of jank to ClojureNative unifies the Clojure community under a single brand, affecting code, packages, and social platforms.",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "points": [
+        "Rich Hickey offered the Clojure name to jank at Clojure Conj 2026.",
+        "The renaming process will affect code, GitHub organization, and published packages.",
+        "The project will transition prior to the upcoming beta release, aiming to strengthen its association with Clojure."
+      ]
+    },
+    {
+      "summary": "GPT-6.3 Astra, a new AI model, offers enhanced capabilities in coding, visual design, and professional work, outperforming previous models in efficiency and cost.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "points": [
+        "GPT-6.3 Astra scores higher than Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1.",
+        "Usage for ChatGPT Plus, Pro, and Business users increased by 3x compared to GPT-6.2 Astra.",
+        "Astra can perceive motion and sound directly, improving its ability to understand complex media."
+      ]
+    },
+    {
+      "summary": "UK police are using phone-extraction technology to download data from activists' phones, including deleted messages.",
+      "url": "https://zeteo.uk/p/revealed-how-uk-police-use-phone",
+      "points": [
+        "Greater Manchester Police used Cellebrite technology to extract Signal messages from activist Lena\u2019s devices.",
+        "Activist Nara was charged with four counts of conspiracy to commit criminal damage after police raids.",
+        "Cellebrite\u2019s technology can retrieve messages, photos, contacts, and location data from devices."
+      ]
+    },
+    {
+      "summary": "MSNightmare, a researcher who disclosed 14 Windows zero-day vulnerabilities, has reportedly died.",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "points": [
+        "Police raided MSNightmare's home before his death, seizing all equipment and passwords.",
+        "Any online activity from MSNightmare in the past 24 hours is not genuine.",
+        "Admonition against messaging any of MSNightmare's accounts on various platforms."
+      ]
+    },
+    {
+      "summary": "Swiss Re's study shows Waymo's autonomous vehicles have significantly fewer liability claims over 220 million miles driven in five U.S. cities.",
+      "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+      "points": [
+        "Waymo's vehicles had 93.7% fewer property damage claims and 95.2% fewer bodily injury claims compared to human drivers.",
+        "The study analyzed data from 220.7 million fully autonomous miles driven in Atlanta, Austin, Los Angeles, Phoenix, and San Francisco Bay Area.",
+        "Waymo's safety advantage remained above 90% even when compared to newer vehicles with advanced driver assistance systems."
+      ]
+    },
     {
       "summary": "Israel's new PM, Gadi Eisenkot, replaces Netanyahu, offering hope for change and rehabilitation of the nation\u2019s reputation.",
       "significance": "The story matters as it signals a potential shift from Netanyahu's extreme policies, offering hope for Israel's international relations and internal policies.",
@@ -3638,110 +3739,6 @@
         "Treaty's economic benefit is 2.5 times its cost over 10 years.",
         "Analysis by Mandala supports treaty's economic, health, and incarceration benefits.",
         "Coalition government is considering scrapping the landmark agreement."
-      ]
-    },
-    {
-      "summary": "Australian insurance costs have surged, with one man's premiums increasing by 533% since 2010.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation",
-      "points": [
-        "Bob Russell's insurance premium in Brisbane rose 533% since 2010.",
-        "Russell switched insurers four times but saw premiums almost double from 2020 to 2024.",
-        "The insurance industry cites extreme weather and climate crisis for major payouts."
-      ]
-    },
-    {
-      "summary": "Anthropic and OpenAI discovered mathematical weaknesses in internet cryptography and reported them to the US government.",
-      "significance": "The story matters as it highlights vulnerabilities in current cryptography, prompting a faster transition to post-quantum standards and increased security measures in AI labs.",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "points": [
-        "The weaknesses do not affect NIST\u2019s post-quantum standards and are not an immediate public threat.",
-        "Both companies are moving their systems to post-quantum cryptography by the first half of 2027.",
-        "They have restricted access to their findings and tightened security around their models."
-      ]
-    },
-    {
-      "summary": "A security flaw in OpenSSL led to predictable DKIM keys, affecting many domains even today.",
-      "url": "https://dreamstation.systems/personal/dkimdebian.html",
-      "points": [
-        "OpenSSL flaw from 2006-2008 limited key generation to 32,768 possible keys.",
-        "96 domains in the Tranco top million still use vulnerable DKIM keys.",
-        "Affected entities include a major standards organization and government departments."
-      ]
-    },
-    {
-      "summary": "Polls close in The Gambia's presidential election where incumbent Adama Barrow seeks a third term amid economic and democratic concerns.",
-      "significance": "The election affects Gambians' hopes for addressing economic issues and democratic reforms, following the end of Jammeh's long rule.",
-      "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
-      "points": [
-        "Over 1.14 million voters chose between Barrow and six challengers.",
-        "Unemployment among young Gambians aged 15 to 35 reached 11.5 percent.",
-        "Barrow aims to transform The Gambia into a middle-income country by 2031."
-      ]
-    },
-    {
-      "summary": "Plans to cut payments to English farmers for nature restoration could lead to rural unrest.",
-      "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
-      "points": [
-        "Treasury requested demonstration of value for money for the £738m SFI budget in 2025-26.",
-        "Only farmers with ambitious, integrated plans for nature restoration may receive payments.",
-        "Proposed changes aim to reduce pollution and habitat destruction through stricter regulation."
-      ]
-    },
-    {
-      "summary": "UN Secretary General suggests Iran-US conflict resolution through Hormuz reopening and US acknowledgment of Iran's nuclear rights.",
-      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
-      "points": [
-        "António Guterres calls for defending UN charter by his successor.",
-        "Iran's right to enrich uranium domestically is tied to its NPT status.",
-        "Reopening the Strait of Hormuz is proposed as a condition for dialogue."
-      ]
-    },
-    {
-      "summary": "ICE officer shot a man in Texas on Friday, amid increased scrutiny over immigration enforcement.",
-      "significance": "Shooting highlights escalating tensions and scrutiny surrounding ICE actions under Trump's presidency.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-shooting-texas",
-      "points": [
-        "Shooting occurred in San Antonio, announced by local police and mayor.",
-        "Incident follows series of similar events since Trump's return to office.",
-        "Occurred during a period of aggressive anti-immigrant policies."
-      ]
-    },
-    {
-      "summary": "Texas Democrat Ericka Lomick, elected to state house, declared ineligible due to past felony convictions.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/texas-democrat-declared-ineligible-state-house",
-      "points": [
-        "Secretary of state Robert S Howden made the decision.",
-        "State supreme court ruled Howden could determine Lomick's eligibility.",
-        "Lomick won during the 3 November midterm elections."
-      ]
-    },
-    {
-      "summary": "OpenEMR, an EHR platform used by 100,000 providers, faced rapid exploitation of newly disclosed vulnerabilities, leading to credential theft and persistent backdoors.",
-      "significance": "The story highlights the rapid exploitation of newly disclosed OpenEMR vulnerabilities, affecting over 100,000 medical providers and potentially compromising data for over 200 million patients.",
-      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
-      "points": [
-        "Attackers exploited five OpenEMR vulnerabilities within 24 hours of their CVE assignments on November 8, 2026.",
-        "Over 1,053 OpenEMR-specific attacks were captured between November 9 and November 27, 2026.",
-        "One attacker, using an IP from Switzerland, executed 594 SQLi attacks across multiple countries, extracting MySQL and OpenEMR credentials."
-      ]
-    },
-    {
-      "summary": "Podcast episode discusses Python 3.15 and the transition to using Python 3.11.",
-      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
-      "points": [
-        "Python 3.15 release allows adoption of Python 3.11.",
-        "Discussion includes Datasette Lite and Datasette Agent projects.",
-        "PyCon US 2027 Call for Proposals deadline is December 19th."
-      ]
-    },
-    {
-      "summary": "Russian drones attacked a group of people, including children, near a Christmas tree in Zaporizhzhia, injuring five.",
-      "significance": "Attack highlights escalation of civilian targeting in Ukraine conflict.",
-      "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
-      "points": [
-        "Attack occurred as people posed for photos with Ukrainian flags in front of a 20-meter tall Christmas tree.",
-        "Five people were injured, including two children.",
-        "Described as a \"vile, brutal and completely cynical\" attack on civilians."
       ]
     }
   ]
