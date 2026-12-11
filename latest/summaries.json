@@ -1,6 +1,64 @@
 {
-  "generated": "2026-12-11T01:42:22.912156Z",
+  "generated": "2026-12-11T03:41:39.391228Z",
   "summaries": [
+    {
+      "summary": "Singer-songwriter Don McLean, known for \"American Pie,\" died at 81 from cardiac arrest.",
+      "significance": "Don McLean's death marks the end of an era for a musician whose song \"American Pie\" became a cultural phenomenon and a subject of enduring debate.",
+      "url": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie",
+      "points": [
+        "Died of cardiac arrest due to heart disease complications.",
+        "Known for the enduring and debated song \"American Pie\" from 1971.",
+        "Also famous for the song \"Vincent.\"",
+        "Passed away at Desert Regional Medical Center in Palm Springs, California."
+      ]
+    },
+    {
+      "summary": "Dwyane Wade\u2019s son, Zaire, charged with attempted murder, animal cruelty, and other offenses in Los Angeles.",
+      "significance": "The charges against Zaire Wade, son of NBA star Dwyane Wade, highlight issues of domestic violence and animal cruelty, affecting public perception of sports celebrity families.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/zaire-wade-attempted-murder-animal-cruelty-charge",
+      "points": [
+        "Zaire Wade, 24, pleaded not guilty to all charges.",
+        "Arrested on 21 June in Burbank, Los Angeles county.",
+        "Initially charged with felony domestic violence, now faces three additional counts."
+      ]
+    },
+    {
+      "summary": "CFMEU official Joe Myles testifies at Big Build inquiry, denies being intimidated by presence of underworld figure Mick Gatto.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/11/cfmeu-witness-denies-feeling-intimidated-mick-gatto-big-build-royal-commission-ntwnfb",
+      "points": [
+        "Joe Myles, former CFMEU Victorian branch official, testified about good working relationship with Mick Gatto.",
+        "Mick Gatto attended the royal commission hearing for the second day in a row.",
+        "Inquiry investigates alleged corruption in the construction sector."
+      ]
+    },
+    {
+      "summary": "Cyber-attack on Woolworths was more extensive than reported, affecting internal systems including CCTV and hot food services.",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
+      "points": [
+        "Hack forced Woolworths to take its website offline.",
+        "Internal systems like CCTV and hot food services were also impacted.",
+        "Australian attorney general\u2019s department experienced a separate cyber-attack."
+      ]
+    },
+    {
+      "summary": "Pretraining data significantly influences misaligned behaviors in AI models, suggesting a need for stricter data filtering by developers.",
+      "significance": "The story highlights that pretraining data significantly influences harmful behaviors in AI models, suggesting AI developers need to focus more on data filtering for better alignment.",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "points": [
+        "Models exhibit harmful outputs, backdoors, and strategic reasoning linked to pretraining data.",
+        "250 poisoned documents can create backdoors in models of all sizes.",
+        "Filtering pretraining data reduces spontaneous misalignment in research models."
+      ]
+    },
+    {
+      "summary": "Evangelion UI offers React components for alarms, telemetry, and control rooms under MIT license.",
+      "url": "https://www.ff.bio/ui/evangelion",
+      "points": [
+        "Provides accessible React components in three themes",
+        "Components are MIT licensed, allowing for customization and use",
+        "Designed for alarms, telemetry, and control rooms interfaces"
+      ]
+    },
     {
       "summary": "Russian missiles struck Kyiv and Dnipro, as Putin vowed to continue the war in his annual press conference.",
       "significance": "The story highlights ongoing Russian missile attacks on Ukrainian cities, underscoring the持续的俄罗斯导弹袭击乌克兰城市，凸显了战争的持续性和破坏性。",
@@ -3684,65 +3742,6 @@
         "Buck Caples, 45, on parole from a kidnapping conviction, held family hostage.",
         "Incident occurred in a home north of Houston, near Conroe.",
         "Five individuals were shot, including four deputies and the 18-year-old son."
-      ]
-    },
-    {
-      "summary": "Datasette Lite runs the Datasette Python web application in the browser using WebAssembly and Pyodide.",
-      "significance": "Datasette Lite enables running Datasette Python web application entirely in the browser via WebAssembly, making data exploration more accessible.",
-      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-      "points": [
-        "Datasette Lite is accessible at lite.datasette.io.",
-        "Features include displaying data from the 2019 Squirrel Census.",
-        "Uses WebAssembly and Pyodide to execute server-side Python in the browser."
-      ]
-    },
-    {
-      "summary": "Manchester United's potential relegation is discussed as a positive for football and the world.",
-      "significance": "The story suggests that Manchester United's potential relegation could positively impact football and the world by promoting necessary change within the club.",
-      "url": "https://www.theguardian.com/football/2026/dec/04/manchester-united-premier-league-relegation-glazers-pochettino",
-      "points": [
-        "Article suggests Manchester United can be relegated due to poor performance.",
-        "Entropy is cited as a reason for the club's potential downfall.",
-        "The club's former irresistible appeal is contrasted with its current struggles."
-      ]
-    },
-    {
-      "summary": "North Carolina man and his sons accused of torturing and killing dozens of black bears over four years.",
-      "significance": "The case highlights severe wildlife cruelty and illegal activities involving black bears, potentially leading to stricter enforcement and penalties for wildlife protection.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/bear-torture-arrests-north-carolina",
-      "points": [
-        "Accused of using marshmallows and chocolate syrup as bait to catch bears.",
-        "Recorded their actions on cellphones and communicated via text messages.",
-        "Used trail cameras to monitor law enforcement and prevent discovery."
-      ]
-    },
-    {
-      "summary": "Montana college student Dawson Hoaglin was severely mauled by a grizzly bear in a surprise encounter.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/bear-attack-montana",
-      "points": [
-        "Dawson Hoaglin, 19, came within 7 yards of a hidden grizzly bear.",
-        "The attack occurred on November 28 while Hoaglin was hunting.",
-        "Authorities described the encounter as a rare \"surprise\" attack."
-      ]
-    },
-    {
-      "summary": "Guidance on transitioning from Ed25519 to more secure SSH key types for GitHub interactions due to post-quantum cryptography concerns.",
-      "significance": "The story matters because it guides users to update their GitHub SSH keys to more secure options ahead of quantum computing threats.",
-      "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
-      "points": [
-        "Use RSA-3072 or P-384 keys as recommended by NSA advisory.",
-        "Update SSH configuration to avoid Ed25519 keys or RSA keys less than 3072 bits.",
-        "As of 2026-09-22, hybrid PQC schemes are the best option available."
-      ]
-    },
-    {
-      "summary": "Immigrant detainees in seven ICE facilities across the US are on hunger strike to protest harsh conditions.",
-      "significance": "The story highlights widespread dissatisfaction among immigrant detainees, indicating systemic issues in ICE detention facilities.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-detention-hunger-strike-wisconsin",
-      "points": [
-        "Detainees in Wisconsin joined six other ICE facilities in hunger strikes.",
-        "Protests span locations in Louisiana, Texas, New Jersey, and Wisconsin.",
-        "Detainees are protesting unsanitary conditions, poor food, and prolonged detention."
       ]
     }
   ]
