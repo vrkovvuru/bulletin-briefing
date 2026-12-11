@@ -1,6 +1,54 @@
 {
-  "generated": "2026-12-11T19:43:02.640189Z",
+  "generated": "2026-12-11T21:42:01.549985Z",
   "summaries": [
+    {
+      "summary": "Police responded to a shooting at the Milwaukee Islamic Dawah Center, resulting in multiple victims.",
+      "significance": "The shooting at the Milwaukee Islamic center highlights escalating threats against mosques nationwide, affecting Muslim communities and raising security concerns.",
+      "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+      "points": [
+        "Two people were killed, including the shooter.",
+        "The FBI and Milwaukee police are investigating the critical incident.",
+        "Advocacy groups have warned of a surge in threats against mosques nationwide."
+      ]
+    },
+    {
+      "summary": "England\u2019s exams watchdog suggests incorporating more multiple-choice questions into A-level and GCSE exams.",
+      "significance": "Ofqual endorses use of multiple-choice questions in A-level and GCSE exams, potentially changing assessment formats despite parental concerns.",
+      "url": "https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions",
+      "points": [
+        "Ofqual, the exams regulator, supports the use of selected-response questions.",
+        "The proposal aims to mix multiple-choice questions with traditional essay-type questions.",
+        "Parents generally view the multiple-choice format as less challenging for students."
+      ]
+    },
+    {
+      "summary": "UK's Africa minister condemns the use of hunger as a weapon in Sudan's conflict.",
+      "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+      "points": [
+        "Kirsty McNeill calls it an \"affront to humanity\".",
+        "Centre for Information Resilience report accuses Sudanese Armed Forces of exploiting food shortages.",
+        "Report finds Rapid Support Forces more culpable in weaponizing hunger."
+      ]
+    },
+    {
+      "summary": "Crush, a terminal-based coding agent, reaches version 1.0.0 with enhanced interactive terminal support and improved session management.",
+      "significance": "Crush v1.0.0 introduces interactive terminal capabilities and smarter session management, significantly enhancing its functionality for users across multiple operating systems.",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "points": [
+        "Crush now supports interactive terminal sessions, allowing users to run full-screen TUI applications.",
+        "Session compaction retains the most recent part of the conversation word for word, summarizing older content.",
+        "Crush's documentation is now available on its own website, accessible via the repository for community contributions."
+      ]
+    },
+    {
+      "summary": "Interviews with 23 tech bloggers reveal insights into why they write engineering blog posts.",
+      "url": "https://writethatblog.substack.com/p/why-write-engineering-blog-posts",
+      "points": [
+        "Gergely Orosz began blogging in 2010 to learn cloud computing concepts and retain knowledge.",
+        "Charity Majors found blogging useful for sharing knowledge and getting feedback from a wide audience.",
+        "Jeff Atwood was inspired by early bloggers like Tom Kyte and Jonathan Lewis to start his own blog in 2007."
+      ]
+    },
     {
       "summary": "Fashion museum in Santiago, Chile, bought Princess Diana's \"revenge dress\" for $5.8m.",
       "significance": "The acquisition by a Chilean fashion museum highlights global interest in Princess Diana's fashion legacy and its cultural significance.",
@@ -3691,54 +3739,6 @@
         "Three foreign nationals, including one Australian, were confirmed dead.",
         "The attack occurred at Barrick Mining\u2019s Reko Diq copper-gold project.",
         "Two South Africans and five Pakistani nationals were also killed."
-      ]
-    },
-    {
-      "summary": "Anthropic is criticized for not aligning its actions with its stated ideals regarding the risks of AI development.",
-      "significance": "The story highlights inconsistencies between Anthropic's stated ideals regarding AI safety and their actual actions, potentially affecting public trust in AI development.",
-      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "points": [
-        "Anthropic leaders downplay the risk of AI destroying humanity, despite previously acknowledging the danger.",
-        "The article contrasts this with a hypothetical, more transparent response from Anthropic's leadership.",
-        "Suggestions include publicly stating conditions for halting AI R&D and creating a transparent communications team."
-      ]
-    },
-    {
-      "summary": "Anthropic and OpenAI are accelerating AI safeguards to protect internet cryptography.",
-      "significance": "The story matters because it indicates leading AI companies are rapidly implementing safeguards in response to discovered vulnerabilities that could compromise internet security.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
-      "points": [
-        "Companies discovered weaknesses in the cryptography that secures internet data.",
-        "Measures are being sped up for both commercially available and internal AI models.",
-        "Announcement was made on Saturday to prevent potential attacks on internet security."
-      ]
-    },
-    {
-      "summary": "Defense Secretary Pete Hegseth oversaw the execution of Nidal Hasan by firing squad.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
-      "points": [
-        "Hasan executed by firing squad after legal battles.",
-        "Hegseth pursued execution despite constitutional rights debates.",
-        "Original plan included livestreaming the execution globally."
-      ]
-    },
-    {
-      "summary": "A Chicago man allegedly shattered government building windows and activated a sprinkler system on a Coast Guard boat in Michigan.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/chicago-man-arrested-michigan-coast-guard-boat",
-      "points": [
-        "27-year-old man from Chicago involved in the incidents.",
-        "Man shattered windows of a government building in St Ignace, Michigan.",
-        "Sprinkler system on a 140ft US Coast Guard boat was activated by the suspect."
-      ]
-    },
-    {
-      "summary": "Report claims Victorian treaty with Indigenous people could add $2.3bn to economy over a decade, contradicting government's push to scrap it.",
-      "significance": "The report challenges the Coalition government's push to scrap the treaty by showing potential economic benefits outweighing costs.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
-      "points": [
-        "Treaty's economic benefit is 2.5 times its cost over 10 years.",
-        "Analysis by Mandala supports treaty's economic, health, and incarceration benefits.",
-        "Coalition government is considering scrapping the landmark agreement."
       ]
     }
   ]
