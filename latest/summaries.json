@@ -1,6 +1,34 @@
 {
-  "generated": "2026-12-11T21:42:01.549985Z",
+  "generated": "2026-12-11T23:41:15.236666Z",
   "summaries": [
+    {
+      "summary": "A targeted shooting at a Milwaukee mosque left one dead and another injured.",
+      "significance": "The shooting highlights ongoing targeted violence against the Muslim community in the United States.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+      "points": [
+        "Police identified the attacker as a 19-year-old man wearing ballistic armor with a swastika.",
+        "The shooting occurred at 1:15 PM after Friday afternoon prayers at the Islamic Da\u2019wa Center.",
+        "Authorities described the incident as a \"targeted attack on the Muslim community."
+      ]
+    },
+    {
+      "summary": "A new file format,.pmd, combines Markdown content with styling and images into a single, universally accessible file.",
+      "significance": "Portable Markdown (.pmd) offers a self-contained, universally editable alternative to PDF, ensuring consistent document appearance across different devices and editors.",
+      "url": "https://portablemarkdown.com",
+      "points": [
+        "Content changes in.pmd files automatically update the document's layout without needing external tools.",
+        "The format supports form fields and notes as separate layers, which do not alter the document's layout when modified."
+      ]
+    },
+    {
+      "summary": "Sony's Alpha 7 IV camera has security vulnerabilities including a common authentication code for the bootrom backdoor and lack of secure boot chain.",
+      "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
+      "points": [
+        "The camera lacks IOMMU, allowing peripherals to access the CPU's physical address space.",
+        "Bootrom has a serial bootloader backdoor with an authentication code common across models.",
+        "Secure boot chain is absent, and encryption key for eMMC contents is the same across models."
+      ]
+    },
     {
       "summary": "Police responded to a shooting at the Milwaukee Islamic Dawah Center, resulting in multiple victims.",
       "significance": "The shooting at the Milwaukee Islamic center highlights escalating threats against mosques nationwide, affecting Muslim communities and raising security concerns.",
@@ -3711,34 +3739,6 @@
         "OpenBridge has been evolving since 2017, funded by The Norwegian Research Council and EU.",
         "The system includes a dedicated icon set optimized for industrial and maritime use.",
         "It reduces training and development costs while improving operator efficiency and reducing errors."
-      ]
-    },
-    {
-      "summary": "HTML DOM addEventListener only adds a new listener if it doesn't already exist with the same type, callback, and capture mode.",
-      "url": "https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/",
-      "points": [
-        "addEventListener discards duplicates based on type, callback, and capture mode.",
-        "removeEventListener can now take an AbortSignal to simplify cleanup.",
-        "Recent DOM changes allow forgetting handler references when removing listeners."
-      ]
-    },
-    {
-      "summary": "RSS technology remains relevant with various readers offering advanced features like AI assistance, social layers, and newsletter conversion.",
-      "url": "https://toolbox.rss.here.now/",
-      "points": [
-        "RSS readers now support AI assistance, keyword alerts, and newsletter-to-RSS conversion.",
-        "Some readers offer a free tier supporting up to 150 sources, with paid options for more features.",
-        "New sync services (Aug 2026) ensure compatibility with previous systems like Google Reader."
-      ]
-    },
-    {
-      "summary": "An Australian hostage was among eight killed in a militant attack on a Canadian mining project in Pakistan.",
-      "significance": "The attack highlights ongoing militant threats to foreign workers in Pakistan, affecting international mining operations and diplomatic relations.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-      "points": [
-        "Three foreign nationals, including one Australian, were confirmed dead.",
-        "The attack occurred at Barrick Mining\u2019s Reko Diq copper-gold project.",
-        "Two South Africans and five Pakistani nationals were also killed."
       ]
     }
   ]

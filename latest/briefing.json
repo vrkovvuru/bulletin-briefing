@@ -2,13 +2,40 @@
   "date": "2026-12-11",
   "stories": [
     {
-      "title": "Police respond to Milwaukee shooting, mayor's office says possibly 'multiple victims'",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
+      "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
       "source": "NPR",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Police were responding Friday to a shooting at the Islamic Dawa Center in Milwaukee, where there were possibly \"multiple victims,\" according to the mayor's office.",
-      "alsoReportedBy": ["The Guardian"]
+      "summary": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.",
+      "alsoReportedBy": ["The Guardian", "Al Jazeera"]
+    },
+    {
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+      "alsoReportedBy": ["Al Jazeera"]
+    },
+    {
+      "title": "At least one killed in shooting at Milwaukee Islamic centre",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "At least one person has been killed in a shooting at the Islamic Dawah Center in Milwaukee, Wisconsin.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
+      "alsoReportedBy": []
     },
     {
       "title": "Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
@@ -20,84 +47,48 @@
       "alsoReportedBy": ["BBC News", "The Guardian"]
     },
     {
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "title": "Ryanair reports data breach, affecting half a million passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-      "alsoReportedBy": []
+      "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+      "alsoReportedBy": ["The Guardian"]
     },
     {
-      "title": "Why India’s Modi visit to Canada is dividing the diaspora",
-      "url": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "As India&#039;s prime minister arrives in Canada, some communities have embraced his visit while others have objected.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+      "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+      "summary": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
       "alsoReportedBy": []
     },
     {
-      "title": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
-      "url": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss",
+      "title": "Outside Modi rally in Canada, Sikh protesters demand accountability",
+      "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Netflix is paying| FIFA between $3.5-$4bn for the World Cup broadcast rights, according to sources cited by US media.",
+      "summary": "As the Indian leader&#039;s supporters welcome renewed ties, Sikh activists claim Canada is prioritising trade over safety.",
       "alsoReportedBy": []
     },
     {
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Police responding to shooting at Milwaukee Islamic centre in US",
-      "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+      "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Associated press reports two dead in attack at Islamic Dawa Center in Wisconsin.",
+      "summary": "US President Trump says temporary ceasefires to be held over the New Year and Orthodox Christmas holidays.",
       "alsoReportedBy": []
     },
     {
-      "title": "Sports romance is scoring big right now — and real-life teams are trying to cash in",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Move over free bobbleheads and t-shirts! Teams across men's sports are tapping into fiction — mostly romance and fantasy — in the hopes of earning new fans and revenue.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Gadi Eisenkot brings with him the rarest of Middle East commodities: hope | Jonathan Freedland",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/11/gadi-eisenkot-rare-commodities-middle-east-hope-israel-benjamin-netanyahu",
+      "title": "One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
       "source": "The Guardian",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Israel’s new PM represents a clean break from Netanyahu’s extreme government, but he has work to do to rehabilitate the nation’s reputation Forget oil or water, the commodity in truly short supply in the Middle East is good news – so when some comes, it’s best to seize it with both hands. Late on Thursday came just such a moment, with the removal from power of Israel’s longest-serving prime minister, Benjamin Netanyahu, and the termination of the deadliest, most extreme government in the country’s history. The racist bigots Itamar Ben-Gvir and Bezalel Smotrich and the rest are out, their hands wrested at last from the levers of power. No wonder even some of Israel’s most seasoned observers felt moved to utter a blessing of thanks. In some quarters, the sophisticated response is deemed to be a world-weary shrug, along with a declaration that Netanyahu’s replacement by Gadi Eisenkot is not that big a deal and won’t make much difference. This view draws on Eisenkot’s record as a former chief of staff of the Israeli military, the appointment of a hardliner as his defence minister and the fact that he has not promised a full and immediate Israeli withdrawal from the West Bank and Gaza, before concluding that the new boss is the same as the old boss. Jonathan Freedland is a Guardian columnist Do you have an opinion on the issues raised in this article? If you would like to submit a response of up to 300 words by email to be considered for publication in our letters section, please click here . Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Trump set to meet Xi for the fourth time this year at G20 summit",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit",
-      "source": "NPR World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Leaders from the world's biggest economies gather in Florida next week. A fourth in-person meeting between President Trump and China's Xi Jinping is one of the most consequential events expected.",
+      "summary": "Videos circulating online show a man wearing tactical gear lying still on the ground as people surround him One person was killed and another wounded after being shot on Friday by an attacker at the Islamic Da’wa Center in Milwaukee, Wisconsin, in what police said appears to be a “targeted attack on the Muslim community”. Police said that a 19-year-old man wearing ballistic armor with a swastika on it carried out the attack at about 1.15pm after the mosque’s weekly Friday afternoon prayers. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -108,15 +99,6 @@
       "categoryLabel": "World",
       "summary": "‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment The buyer of the $5.8m (£4.4m) “ revenge dress ” worn by Diana, Princess of Wales, has been revealed as a fashion museum in Santiago, Chile. The Museo de la Moda confirmed to the Guardian that they acquired the garment on Wednesday, after Page Six reported that they did so for two reasons: to include it in their permanent collection and also as part of a collaboration with the Musée des Arts Décoratifs in Paris on its upcoming “Diana: The Power of Fashion” exhibition. Continue reading...",
       "alsoReportedBy": ["BBC World", "NPR World"]
-    },
-    {
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-      "alsoReportedBy": []
     },
     {
       "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
@@ -137,30 +119,30 @@
       "alsoReportedBy": []
     },
     {
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "A-level and GCSE exams could feature more multiple choice questions",
+      "url": "https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "England’s exams watchdog says assessments could benefit, but many parents view format as less demanding A-level and GCSE exams could make greater use of multiple choice and true-or-false questions in future after being given a thumbs up in research by England’s exams watchdog. Research and analysis by Ofqual, which regulates school and college qualifications, concluded that high-stakes exams such as GCSEs could benefit from a mix of “selected response” questions, including multiple choice, alongside “constructed response” questions such as essays. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
       "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
       "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
       "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "A-level and GCSE exams could feature more multiple-choice questions",
-      "url": "https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "England’s exams watchdog says assessments could benefit, but many parents view format as less demanding A-level and GCSE exams could make greater use of multiple-choice and true-or-false questions in future after being given the thumbs up by England’s exams watchdog. Research and analysis by Ofqual, which regulates school and college qualifications, concluded that high-stakes exams such as GCSEs could benefit from a mix of “selected-response” questions, including multiple choice, alongside “constructed-response” questions such as essays. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
-      "url": "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Hacks, which also hit New Look, may have been by group specialising in data theft with aim of extorting ransom The websites of three of Britain’s biggest DIY retailers have been shut down after what appears to be a coordinated cyber-attack. On Friday, the B&Q, Wickes and Travis Perkins websites were inaccessible for browsing or transactions, showing only holding messages. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -173,12 +155,30 @@
       "alsoReportedBy": []
     },
     {
+      "title": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
+      "url": "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Hacks, which also hit New Look, may have been by group specialising in data theft with aim of extorting ransom The websites of three of Britain’s biggest DIY retailers have been shut down after what appears to be a coordinated cyber-attack. On Friday, the B&Q, Wickes and Travis Perkins websites were inaccessible for browsing or transactions, showing only holding messages. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
       "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
       "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
       "summary": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’ The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a report on the conflict. The investigation by the Centre for Information Resilience (CIR) blames the government’s Sudanese Armed Forces for exploiting food shortages. But it says their paramilitary enemies – the Rapid Support Forces – are even more guilty. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation has found. Campaigners said shoppers seeking to avoid animal cruelty were unwittingly supporting an industry in which the birds are farmed and can be subjected to painful feather removal to satisfy growing demand from the fashion industry. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -193,6 +193,15 @@
     {
       "title": "GPT-6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "Hacker News",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Portable Markdown – A PDF Alternative",
+      "url": "https://portablemarkdown.com",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -236,15 +245,6 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Crush v1.0.0",
-      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-      "source": "Hacker News",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "",
-      "alsoReportedBy": []
-    },
-    {
       "title": "Building a bare-metal cloud provider with 48 people: Railway",
       "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
       "source": "Pragmatic Engineer",
@@ -263,8 +263,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Why write engineering blog posts?",
-      "url": "https://writethatblog.substack.com/p/why-write-engineering-blog-posts",
+      "title": "Sony's Camera BootROM Backdoor",
+      "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
       "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
