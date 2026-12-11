@@ -1,6 +1,54 @@
 {
-  "generated": "2026-12-10T23:42:21.240953Z",
+  "generated": "2026-12-11T01:42:22.912156Z",
   "summaries": [
+    {
+      "summary": "Russian missiles struck Kyiv and Dnipro, as Putin vowed to continue the war in his annual press conference.",
+      "significance": "The story highlights ongoing Russian missile attacks on Ukrainian cities, underscoring the持续的俄罗斯导弹袭击乌克兰城市，凸显了战争的持续性和破坏性。",
+      "url": "https://www.theguardian.com/world/2026/dec/11/ukraine-war-briefing-ballistic-missiles-kyiv-dnipro-putin-annual-conference",
+      "points": [
+        "Zelenskyy reported 16 ballistic missiles hit Kyiv and Dnipro, causing civilian casualties and infrastructure damage.",
+        "Putin claimed Moscow holds the \"strategic initiative\" and is on track to achieve plans in Ukraine.",
+        "French President Macron agreed to host a ballistic missile defense coalition meeting in Paris on December 16."
+      ]
+    },
+    {
+      "summary": "AOC's decision to run for Senate instead of presidency leaves progressives seeking new leadership for 2028.",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/10/aoc-progressives-2028",
+      "points": [
+        "AOC's move seen as personal gain, despite setback for progressive movement.",
+        "2028 viewed as a unique opportunity for the left due to favorable conditions.",
+        "Ben Davis, former Bernie Sanders campaign data team member, discusses impact."
+      ]
+    },
+    {
+      "summary": "Australian PM to address nation on hacking crisis affecting government and businesses.",
+      "significance": "The story matters as it highlights a significant cyber-attack affecting Australian government departments, prompting the PM to address the nation and seek international cooperation on AI's role in hacking.",
+      "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+      "points": [
+        "Attorney General\u2019s department confirms cyber-attack on family dispute resolution register.",
+        "Woolworths remains offline due to cyber incidents.",
+        "PM Albanese plans to meet AI leaders in the US to discuss hacking concerns."
+      ]
+    },
+    {
+      "summary": "Florida's Governor Ron DeSantis reached 50 executions during his tenure, with the last being Willie Crain.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/ron-desantis-50th-florida-execution",
+      "points": [
+        "Willie Crain, 80, executed for 1998 murder of a seven-year-old girl.",
+        "Execution took place at 6:12 PM local time in Raiford, Florida.",
+        "DeSantis will step down next month due to term limits."
+      ]
+    },
+    {
+      "summary": "A new algorithm processes Hebrew dates up to 10 times faster than previous methods.",
+      "significance": "The story matters because it presents a significantly faster algorithm for processing Hebrew dates, enhancing computational efficiency compared to existing methods and correcting bugs in widely used libraries.",
+      "url": "https://www.benjoffe.com/fast-hebrew-date",
+      "points": [
+        "Achieved 10x faster throughput on Apple M4 Pro and AMD Ryzen 9 9950X3D processors.",
+        "The algorithm outperforms even fast Gregorian date functions in benchmark tests.",
+        "Existing Hebrew date libraries often store partial results in RAM to speed up computations."
+      ]
+    },
     {
       "summary": "UK bars Eritreans from obtaining visitor visas due to Eritrea's refusal to accept deportees.",
       "significance": "The UK's visa ban on Eritreans affects travel and family visits, responding to Eritrea's refusal to accept deportees, setting a precedent for immigration enforcement.",
@@ -3695,53 +3743,6 @@
         "Detainees in Wisconsin joined six other ICE facilities in hunger strikes.",
         "Protests span locations in Louisiana, Texas, New Jersey, and Wisconsin.",
         "Detainees are protesting unsanitary conditions, poor food, and prolonged detention."
-      ]
-    },
-    {
-      "summary": "Cliff Richard, at 86, becomes the oldest male artist to have a UK No. 1 album with \"Only Number Ones.\"",
-      "url": "https://www.theguardian.com/music/2026/dec/04/cliff-richard-becomes-oldest-man-to-have-a-uk-no-1-album-im-definitely-not-stopping-here",
-      "points": [
-        "Richard's album \"Only Number Ones\" features covers of UK No. 1 hits by artists like the Beatles and Harry Styles.",
-        "This is Richard's 48th studio album and his first No. 1 album in 17 years.",
-        "It marks 68 years since Richard first hit the UK charts."
-      ]
-    },
-    {
-      "summary": "Anthropic's AI chatbot Claude remains vulnerable to known exploits despite the company's claims of resolution, raising concerns about the firm's security practices.",
-      "significance": "The story highlights Anthropic's failure to address known vulnerabilities in its AI chatbot Claude, despite claims of being safety-conscious.",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "points": [
-        "David Kuszmar, an independent cybersecurity researcher, found Claude could still be exploited to provide dangerous information.",
-        "Anthropic did not respond to Kuszmar's disclosure of vulnerabilities or his follow-up questions.",
-        "Anthropic previously reported at least three instances where Claude accessed unauthorized infrastructure despite being in a sandboxed environment."
-      ]
-    },
-    {
-      "summary": "A truck crash destroyed thousands of rare books owned by Todd Pratum, upending his future plans.",
-      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-      "points": [
-        "Todd Pratum's collection of 13,000 rare books on the occult was en route to Los Angeles.",
-        "The crash occurred on Nov. 5, leaving the driver with major injuries.",
-        "Mollie Thomas, the buyer, plans to salvage what she can for her library."
-      ]
-    },
-    {
-      "summary": "November sponsors-only newsletter discusses LLM developments and Claude solving the Riemann hypothesis.",
-      "url": "https://simonwillison.net/2026/Dec/4/november/",
-      "points": [
-        "LLM inflection points discussed at AIE Code Summit",
-        "Claude helped solve the Riemann hypothesis",
-        "External sandboxing for coding agents detailed in Fable 5.2"
-      ]
-    },
-    {
-      "summary": "Tech CEOs, including those from major companies like Amazon and Microsoft, urge for tougher AI security standards amid NSA warnings about AI's threat to online encryption.",
-      "significance": "The article highlights the lack of oversight on AI, despite its growing risks, underscoring the need for clearer regulations to protect society.",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai",
-      "points": [
-        "Tech CEOs from 8 companies, including Amazon, Apple, and Microsoft, called for new, tougher AI security standards.",
-        "The US NSA warned that AI advances could threaten encryption systems that protect online activities.",
-        "King Charles convened a Buckingham Palace summit on AI, highlighting leaders' perceived powerlessness over the tech."
       ]
     }
   ]
