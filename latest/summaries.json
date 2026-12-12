@@ -1,6 +1,26 @@
 {
-  "generated": "2026-12-12T03:41:06.863761Z",
+  "generated": "2026-12-12T05:40:42.793572Z",
   "summaries": [
+    {
+      "summary": "US Senate passed a short-term bill to prevent government shutdown, continuing operations until March.",
+      "significance": "The bill prevents immediate government shutdown, deferring spending debates to the new congressional leadership.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
+      "points": [
+        "Bill passed Senate with a bipartisan vote of 82-14.",
+        "Funding will continue until March 19th.",
+        "House approved the bill earlier on Wednesday."
+      ]
+    },
+    {
+      "summary": "Critical vulnerabilities found in orjson by Trail of Bits, with no patched version available.",
+      "significance": "Critical vulnerabilities in orjson affect millions of users and popular software, necessitating immediate action to switch or remove the library.",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "points": [
+        "orjson is the 155th most popular package on PyPI, with 227 million monthly downloads.",
+        "Users should remove orjson or switch to the meteorjson fork if handling JSON from untrusted sources.",
+        "Affected dependents include vLLM, AutoGPT, Streamlit, and DSPy."
+      ]
+    },
     {
       "summary": "New Zealand is leading in the first men\u2019s Test match against Australia on day four at Optus Stadium.",
       "url": "https://www.theguardian.com/sport/live/2026/dec/12/australia-v-new-zealand-first-test-day-four-cricket-optus-stadium-perth-live-updates",
@@ -3721,26 +3741,6 @@
         "Albanese will \"definitely\" contest the 2028 federal election.",
         "Labor suffered a significant loss in Victoria\u2019s state election, ending their 12-year rule.",
         "Inflation reached 4.9% in the year to October, complicating the economic landscape."
-      ]
-    },
-    {
-      "summary": "British businessman Ryan Cornelius, 72, freed after 18 years of \"arbitrary\" imprisonment in Dubai.",
-      "significance": "The release highlights the impact of international pressure on resolving long-term arbitrary detentions.",
-      "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
-      "points": [
-        "Ryan Cornelius detained in 2008, convicted in 2011 for alleged fraud against Dubai Islamic Bank.",
-        "UK government and UN group pressured for his release.",
-        "Imprisoned for 18 years, accused of defrauding with three others, including Charles Ridley."
-      ]
-    },
-    {
-      "summary": "Activists in New York City protested against the city's plan to demolish and rebuild a public housing development in Chelsea.",
-      "significance": "The rally highlights ongoing housing issues and the impact of redevelopment plans on public housing residents in New York City.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-public-housing-rally",
-      "points": [
-        "Protesters rallied outside Gracie Mansion, the mayor's residence.",
-        "The plan involves replacing Fulton and Elliott-Chelsea houses with mixed-income units.",
-        "Some protesters are victims of a Flatbush building collapse needing permanent housing."
       ]
     }
   ]
