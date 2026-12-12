@@ -1,6 +1,35 @@
 {
-  "generated": "2026-12-12T21:41:05.143250Z",
+  "generated": "2026-12-12T23:41:34.251962Z",
   "summaries": [
+    {
+      "summary": "World leaders are arriving in Miami for the G20 summit hosted by Donald Trump, amid issues like trade and conflicts.",
+      "significance": "The G20 summit in Miami, hosted by Donald Trump, discusses global issues but is overshadowed by a lack of concrete trade deals and political uncertainties.",
+      "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+      "points": [
+        "About 35 countries' representatives will discuss global issues including wars and trade.",
+        "Summit activities will take place at Trump National Doral Miami and Mar-a-Lago.",
+        "The summit is overshadowed by a lack of concrete trade deals and potential Democrat-controlled Congress."
+      ]
+    },
+    {
+      "summary": "Image recycling was found in 17 of the top 200 most-cited Alzheimer's research groups, highlighting ongoing issues in the field.",
+      "significance": "The discovery of reused images in leading Alzheimer's research papers raises questions about the reliability of the field's findings and the need for more rigorous verification methods.",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "points": [
+        "17 out of 200 top Alzheimer's research groups showed image recycling.",
+        "NIH spends approximately $124 per second on Alzheimer's research.",
+        "Over the last twenty years, at least eight prominent Alzheimer's researchers have faced retractions or investigations."
+      ]
+    },
+    {
+      "summary": "An OCaml bytecode CPU named ZINC was developed on an FPGA board, running unmodified OCaml 5.5.2 toplevel.",
+      "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "points": [
+        "The Nexys A7-100T FPGA board used has 63,400 LUTs and 128 MiB of DDR2 memory.",
+        "The ZINC CPU ran 4.2 million instructions with 21 collections in 0.32 seconds during a stress test.",
+        "The project used AMD\u2019s Vivado and an alternative toolchain, flow (Yosys, nextpnr), to build the FPGA design."
+      ]
+    },
     {
       "summary": "Miser is a new, economical Common Lisp implementation that produces small executables and uses dynamic memory allocation.",
       "significance": "Miser offers a compact, efficient Common Lisp implementation, addressing the language's bloat issues and making it more suitable for environments requiring small executables and memory efficiency.",
@@ -3714,35 +3743,6 @@
         "The cryptogram is located in an office building near the Höschgasse tram stop in Zürich.",
         "The text is right-justified and appears to be read right-to-left from the outside, left-to-right from inside.",
         "The cryptogram consists of 6 panels with 48 potential symbols, suggesting a simple substitution cipher."
-      ]
-    },
-    {
-      "summary": "Mt. Gox's trustee extends the repayment deadline to October 2027, over 13 years after the exchange froze withdrawals.",
-      "significance": "Mt. Gox's prolonged repayment process highlights the lasting financial impacts on creditors over a decade after the exchange's collapse.",
-      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-      "points": [
-        "The repayment deadline has been extended four times, with the latest set for 31 October 2027.",
-        "The estate still holds about 34,387 BTC, according to Arkham Intelligence.",
-        "About 850,000 BTC was reported missing in February 2014, with about 200,000 BTC found in an old wallet."
-      ]
-    },
-    {
-      "summary": "Forester, a tool for scientific and mathematical hypertexts, saw a 10x performance boost in its latest release.",
-      "url": "https://www.forester-notes.org/K9UX/",
-      "points": [
-        "Full build time reduced from 15.6 seconds to 1.4 seconds.",
-        "Performance improvements include multicore programming and single-threaded optimizations.",
-        "The tool uses OCaml 5, leveraging multicore features for the first time in Forester 6."
-      ]
-    },
-    {
-      "summary": "Researchers from OpenAI and Anthropic discovered mathematical weaknesses in internet cryptography, urging a transition to post-quantum standards.",
-      "significance": "The story highlights vulnerabilities in internet cryptography, supporting the move towards post-quantum standards to ensure future security.",
-      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-      "points": [
-        "Weaknesses found do not affect NIST\u2019s post-quantum standards.",
-        "Findings are not an immediate threat to public internet security.",
-        "Researchers support accelerating the shift to post-quantum cryptography."
       ]
     }
   ]
