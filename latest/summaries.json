@@ -1,6 +1,62 @@
 {
-  "generated": "2026-12-12T15:41:18.843226Z",
+  "generated": "2026-12-12T17:41:19.982972Z",
   "summaries": [
+    {
+      "summary": "Iran closes schools and government offices to conserve energy amid shortages exacerbated by the US-Israel conflict.",
+      "significance": "Iran's shutdown of schools and offices follows energy shortages exacerbated by the US-Israel conflict, aiming to conserve resources during winter.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
+      "points": [
+        "Schools and government offices closed for the second time in a week.",
+        "Closures aim to conserve energy during a harsh winter.",
+        "Energy shortages worsened by the ongoing US-Israel war."
+      ]
+    },
+    {
+      "summary": "Belgium's Prime Minister Bart De Wever resigns due to failed budget negotiations, leading to a caretaker government.",
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "King Philippe accepted De Wever's resignation but asked him to continue as caretaker.",
+        "The coalition impasse was caused by one party refusing to endorse budget plans.",
+        "Belgium may face new elections or attempts to form a new coalition."
+      ]
+    },
+    {
+      "summary": "Explosions at a Serbian explosives factory in Barič left eleven dead and over a thousand injured.",
+      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+      "points": [
+        "Eleven people died and 1,770 were injured in the blasts.",
+        "Authorities are investigating potential sabotage as one of the causes.",
+        "The explosions occurred at an explosives factory located in Barič."
+      ]
+    },
+    {
+      "summary": "Federal court denies Boston Marathon bomber's request to remove two jurors accused of bias.",
+      "significance": "Court's denial upholds Boston Marathon bomber's death sentence by rejecting claims of juror bias.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/boston-marathon-bomber-jurors",
+      "points": [
+        "Dzhokhar Tsarnaev sought to overturn his death sentence by removing jurors.",
+        "Appeals court sent case back in 2024 for investigation of Juror 138 and Juror 286.",
+        "Potential bias alleged due to discrepancies in jury selection and social media posts."
+      ]
+    },
+    {
+      "summary": "UK Prime Minister Andy Burnham heads to Miami for a potentially tense G20 summit at Trump's golf resort.",
+      "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
+      "points": [
+        "Burnham leaves Sunday for three days of meetings.",
+        "Joked about practising golf, could get tips from adviser Jonathan Powell.",
+        "Summit location is a Trump golf course, contrasting with potential tension."
+      ]
+    },
+    {
+      "summary": "A critical bug in Home Assistant allows unauthorized access; remote access via Nabu Casa disabled.",
+      "url": "https://lwn.net/Articles/1113166/",
+      "points": [
+        "Unauthorized access possible due to a critical bug in Home Assistant.",
+        "Remote access through Nabu Casa disabled for unpatched systems.",
+        "Affected systems can temporarily re-enable remote access."
+      ]
+    },
     {
       "summary": "Germany\u2019s far-right claims Tesla is considering an investment in Saxony-Anhalt.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/germanys-far-right-says-tesla-looking-to-invest-in-saxony-anhalt?traffic_source=rss",
@@ -3685,61 +3741,6 @@
         "Velankanni Jesika Nadar must pay over $10,000 to remain in Australia for studies.",
         "Migration Institute chief warns policies may deter genuine talent and research capabilities.",
         "New visa rules aim to curb migration but may overcorrect, experts say."
-      ]
-    },
-    {
-      "summary": "The article discusses common UI design flaws in AI-generated software and provides guidelines to create more functional and restrained interfaces.",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "points": [
-        "AI-generated UIs often include unnecessary visual elements like parallax scrolling and glowing orbs.",
-        "LLMs generate visually noisy UIs due to training on generic design templates and feedback rewarding flashy designs.",
-        "Designers should ensure every UI element serves a purpose in orienting users or communicating state changes."
-      ]
-    },
-    {
-      "summary": "Senate Democratic leader Chuck Schumer announced he will not seek reelection in 2028.",
-      "significance": "Schumer's decision not to seek reelection in 2028 signals a leadership transition for Senate Democrats.",
-      "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
-      "points": [
-        "Schumer, 76, has served five Senate terms since 1974 and is currently the Senate Majority leader.",
-        "He stated it was \"time to pass the torch\" to the next generation.",
-        "His retirement sets up contests for his successor as top Senate Democrat and his NY Senate seat."
-      ]
-    },
-    {
-      "summary": "Two men were arrested after an 11-year-old girl died crossing the English Channel.",
-      "url": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "11-year-old girl from Turkey died after being airlifted to hospital on Friday.",
-        "Two men, aged 23 and 26 from Sierra Leone, arrested on suspicion of manslaughter.",
-        "823 migrants crossed the Channel on 13 small boats on Saturday, highest of 2026."
-      ]
-    },
-    {
-      "summary": "Latin America's conservative political surge, dubbed the \"orange wave,\" is showing signs of weakening despite recent gains.",
-      "url": "https://www.theguardian.com/world/2026/dec/06/latin-america-rightwing-surge-orange-tide-falters-trumpism",
-      "points": [
-        "Donald Trump claimed significant progress for South America's rightwing movement last year.",
-        "The conservative trend, nicknamed after Trump's \"bronzed complexion,\" has started to falter across the continent."
-      ]
-    },
-    {
-      "summary": "A person reflects on reaching the age at which their mother, father, and brother all died, focusing on the recent loss of her brother.",
-      "url": "https://www.theguardian.com/society/2026/dec/06/im-exactly-the-age-my-mother-father-brother-died-is-death-snapping-at-my-heels",
-      "points": [
-        "The brother, Robert, died at 69 after a 10-year battle with Parkinson\u2019s disease.",
-        "Robert transformed from a strapping engineer to a frail man reliant on carers.",
-        "The family drove to Penarth, a Victorian seaside resort and Robert\u2019s favorite spot, after his death."
-      ]
-    },
-    {
-      "summary": "Mariella Frostrup denies racism claims after calling AJ Odudu aggressive on a TV show.",
-      "significance": "Frostrup's stance on using \"aggressive\" in context of AJ Odudu sparks debate over language and racism in media, prompting Ofcom complaints.",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/06/mariella-frostrup-denies-racism-claims-im-a-celebrity-row",
-      "points": [
-        "Frostrup received nearly 900 complaints to Ofcom.",
-        "She would use the word \"aggressive\" again, despite its racist connotations for some.",
-        "The incident occurred during an episode of ITV\u2019s I\u2019m a Celebrity."
       ]
     }
   ]
