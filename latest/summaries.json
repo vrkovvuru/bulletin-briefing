@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-12T17:41:19.982972Z",
+  "generated": "2026-12-12T19:41:58.617397Z",
   "summaries": [
+    {
+      "summary": "US urges countries to repatriate their citizens detained in Syria and Iraq for alleged ISIL ties.",
+      "significance": "The story highlights the dilemma of repatriating and judging ISIL-linked detainees, affecting international policies and human rights considerations.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/12/who-should-be-responsible-for-isil-linked-detainees?traffic_source=rss",
+      "points": [
+        "US demands European countries, including UK, take back their citizens.",
+        "Tens of thousands of suspected ISIL supporters and families in detention without trial.",
+        "Debate over where to hold trials for repatriated individuals."
+      ]
+    },
+    {
+      "summary": "Trump signed a spending bill to prevent a government shutdown.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss",
+      "points": [
+        "Trump signed the bill, extending government funding until March 2027.",
+        "The bill passed with bipartisan support in both chambers of Congress.",
+        "The signing averted a potential partial shutdown of the US government."
+      ]
+    },
+    {
+      "summary": "Belgian Prime Minister Bart De Wever resigns due to failure in agreeing on a cost-cutting budget.",
+      "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+      "points": [
+        "Bart De Wever handed in resignation to King Philippe at the royal palace in Brussels.",
+        "Five-party coalition could not reach a deal on austerity savings.",
+        "Negotiations lasted months, despite an earlier set end-of-year deadline."
+      ]
+    },
+    {
+      "summary": "Adelaide University accuses Joanna Howe of harmful comments against Muslims and transgender people and other misconduct, in response to her legal action.",
+      "significance": "Adelaide University's accusations against Joanna Howe highlight conflicts over academic freedom and harmful speech, impacting her legal battle and the university's response.",
+      "url": "https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb",
+      "points": [
+        "Howe accused of making harmful comments about transgender and Muslim people.",
+        "University claims Howe engaged in distressing conduct towards a federal MP.",
+        "Howe filed legal action in October, alleging breaches of the Fair Work Act."
+      ]
+    },
+    {
+      "summary": "TableTop-Beamer uses a ceiling projector to beam animations onto board games, controlled via phone for real-time effects.",
+      "significance": "TableTop Beamer enhances tabletop board games with dynamic projections triggered in real-time, transforming player experience and interactivity.",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "points": [
+        "Uses a short-throw ceiling projector to display animations like alarms and space backdrops.",
+        "Controlled via phone, with a board camera aligning projections and triggering effects based on game state.",
+        "Supports Nemesis and Nemesis: Lockdown games, with a 24-class detector for various game pieces and tokens."
+      ]
+    },
+    {
+      "summary": "MediaTek's mt_wifi AP driver has multiple security vulnerabilities affecting WPA2/WPA3 authentication and key management.",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "points": [
+        "Vulnerabilities include authentication bypass, key recovery, and unauthenticated frame injection.",
+        "Issues affect routers from GL.iNet, ASUS, Xiaomi, TP-Link, and Cudy, among others.",
+        "Practical fix involves switching to OpenWrt and using the open source mt76 driver."
+      ]
+    },
     {
       "summary": "Iran closes schools and government offices to conserve energy amid shortages exacerbated by the US-Israel conflict.",
       "significance": "Iran's shutdown of schools and offices follows energy shortages exacerbated by the US-Israel conflict, aiming to conserve resources during winter.",
@@ -3687,60 +3744,6 @@
         "The victim, Phillip Davies, was identified by New South Wales Police.",
         "The attack occurred early Sunday morning, with emergency services called at 07:40 local time.",
         "Handkerchief Beach was closed in January following a previous shark attack."
-      ]
-    },
-    {
-      "summary": "Chuck Schumer will retire in 2028, after surviving an attempt to remove him as Senate Democratic leader.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
-      "points": [
-        "Schumer announced he won't seek re-election in 2028.",
-        "His decision comes after facing calls for change post-midterms.",
-        "The New York senator described his move as \"passing the torch."
-      ]
-    },
-    {
-      "summary": "WWF-Australia report highlights Australia's slower electrification compared to major Asian trading partners, risking economic vulnerability.",
-      "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
-      "points": [
-        "Nine key Asian economies increased electricity reliance by 2.5% to 13.9% since 2010.",
-        "Australia's increase in electricity reliance was only 0.7% since 2010.",
-        "Report warns of drying markets for Australian coal and gas exports."
-      ]
-    },
-    {
-      "summary": "A RFK Jr. loyalist, Dr. Sara Brenner, is set to return as acting FDA chief, raising concerns over scientific independence.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/06/fda-sara-brenner-rfk-jr-maha",
-      "points": [
-        "Dr. Sara Brenner previously served as acting FDA director during mass layoffs in spring 2025.",
-        "Brenner has been a close adviser to Health Secretary Robert F Kennedy Jr for the last two years.",
-        "Public health experts view her appointment as a concerning sign of political influence over the FDA."
-      ]
-    },
-    {
-      "summary": "Sydney's property auction clearance rate remains at a six-year low of 44.4%, reflecting the ongoing housing downturn.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting",
-      "points": [
-        "National clearance rate drops to 44.4% as over half of properties fail to sell.",
-        "Sydney's auction results are the worst since pandemic lockdowns, for a second week.",
-        "Reserve Bank expected to maintain interest rates at 18-year highs on Tuesday."
-      ]
-    },
-    {
-      "summary": "Australian environmental regulators warn that the country's pollution monitoring system is inadequate, particularly regarding carcinogenic benzene emissions from gas facilities.",
-      "url": "https://www.theguardian.com/environment/2026/dec/07/toxic-emissions-australias-pollution-monitoring-system-no-longer-fit-for-purpose",
-      "points": [
-        "Northern Territory EPA head warned of likely systemic underreporting of benzene emissions.",
-        "Benzene, a known carcinogen linked to leukaemia, has no safe exposure level, WHO states.",
-        "Documents under freedom of information reveal concerns over tracking industrial pollution."
-      ]
-    },
-    {
-      "summary": "Biotechnology student Velankanni Jesika Nadar faces a steep bill to stay in Australia, highlighting concerns over new visa policies.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/velankanni-faces-a-10000-bill-to-stay-in-australia-while-studying-are-labors-visa-changes-an-overcorrection-ntwnfb",
-      "points": [
-        "Velankanni Jesika Nadar must pay over $10,000 to remain in Australia for studies.",
-        "Migration Institute chief warns policies may deter genuine talent and research capabilities.",
-        "New visa rules aim to curb migration but may overcorrect, experts say."
       ]
     }
   ]
