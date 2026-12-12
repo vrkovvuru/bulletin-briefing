@@ -1,6 +1,46 @@
 {
-  "generated": "2026-12-11T23:41:15.236666Z",
+  "generated": "2026-12-12T01:41:30.372025Z",
   "summaries": [
+    {
+      "summary": "Experts discuss the realities of longevity, debunking myths around supplements and extreme measures.",
+      "significance": "The article matters as it clarifies misconceptions about longevity and highlights the importance of healthy aging over just living longer, affecting those seeking to improve their quality of life.",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/11/secrets-to-living-long-healthy-life",
+      "points": [
+        "Jeanne Calment, a French woman, holds the record for the longest human lifespan at 122 years.",
+        "The US has around 800 longevity clinics, with some charging up to $50,000 per session.",
+        "Sir Muir Gray emphasizes the importance of \"healthy longevity\" over just living longer."
+      ]
+    },
+    {
+      "summary": "A judge ruled a 15-year-old girl accused in the fatal subway attack on Jacky Jie Cai Liang will stay in custody.",
+      "significance": "The judge's decision keeps the 15-year-old accused in custody, impacting the legal process following the fatal subway attack.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack",
+      "points": [
+        "The girl faces charges including jumping a turnstile, menacing, and attempted assault.",
+        "The incident occurred at a Brooklyn subway station last month.",
+        "The judge's decision leaves open the possibility of her returning home before trial."
+      ]
+    },
+    {
+      "summary": "Cosmopolitan v5.0 introduces a POSIX-approved polyglot format for C/C++ that runs natively across multiple operating systems without needing an interpreter.",
+      "significance": "This release of Cosmopolitan v5.0 significantly enhances C/C++ cross-platform compatibility and performance, addressing numerous bugs and improving API conformity across multiple operating systems.",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "points": [
+        "Fixes historical quirks by changing errno values to constants.",
+        "Implements thread-scalable malloc() and realloc() functions using new dlmalloc wrapper.",
+        "Adds support for C11 threads API and reliable fcntl file lock for Windows."
+      ]
+    },
+    {
+      "summary": "Datasette now supports GraphQL through a plugin and includes AI assistance for query construction.",
+      "significance": "The addition of GraphQL support and Datasette Agent to Datasette enhances data querying capabilities, offering AI assistance for constructing GraphQL queries.",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "points": [
+        "Datasette-graphql plugin adds GraphQL endpoint for SQLite data.",
+        "Latest update integrates Datasette Agent for AI-assisted query building.",
+        "Video showcases GPT-6.3 Astra's workaround for incorrectly formatted data."
+      ]
+    },
     {
       "summary": "A targeted shooting at a Milwaukee mosque left one dead and another injured.",
       "significance": "The shooting highlights ongoing targeted violence against the Muslim community in the United States.",
@@ -3700,45 +3740,6 @@
         "Requires 4 MB RAM and 800K floppy drive.",
         "Two floppies needed for full desktop with networking.",
         "Custom ultra-light desktop environment called Nugget Advanced Desktop System (NADS)."
-      ]
-    },
-    {
-      "summary": "Introduction to Datasette Agent, an AI assistant for analyzing SQLite databases, showcased in a video demo.",
-      "significance": "Datasette Agent introduces AI capabilities for analyzing SQLite databases, enhancing data exploration and visualization with annotations.",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-      "points": [
-        "Datasette Agent integrates with Datasette Charts to add annotations explaining data gaps.",
-        "Video demo available on agent.datasette.io, accessible via GitHub sign-in.",
-        "Datasette.io homepage updated to include the advent calendar featuring Datasette Agent."
-      ]
-    },
-    {
-      "summary": "Datasette-llm 0.2a0 release adds a sub-command to Datasette for easier LLM command access.",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-      "points": [
-        "Adds datasette llm sub-command for standard LLM commands",
-        "Allows configuring API keys directly via datasette llm keys set openai",
-        "Previously required direct LLM use, now integrated with Datasette installation methods"
-      ]
-    },
-    {
-      "summary": "A march across the Brooklyn Bridge demands justice for Liang Jie Cai, a chef killed in a subway attack.",
-      "significance": "The march demands justice and highlights the community's call for accountability and better support for immigrants following the fatal subway attack on chef Liang Jie Cai.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
-      "points": [
-        "New York City council member Susan Zhuang organized the event.",
-        "Liang Jie Cai died after being severely beaten on his way home from work.",
-        "Demands include a hate-crime investigation and better services for immigrants."
-      ]
-    },
-    {
-      "summary": "OpenBridge is an open-source design system for creating efficient and safe industrial UIs, especially for maritime use.",
-      "significance": "OpenBridge introduces a standardized, open-source design system for industrial UIs, reducing costs, human error, and improving efficiency across maritime and industrial workplaces.",
-      "url": "https://www.openbridge.no",
-      "points": [
-        "OpenBridge has been evolving since 2017, funded by The Norwegian Research Council and EU.",
-        "The system includes a dedicated icon set optimized for industrial and maritime use.",
-        "It reduces training and development costs while improving operator efficiency and reducing errors."
       ]
     }
   ]
