@@ -1,6 +1,34 @@
 {
-  "generated": "2026-12-12T13:43:09.005194Z",
+  "generated": "2026-12-12T15:41:18.843226Z",
   "summaries": [
+    {
+      "summary": "Germany\u2019s far-right claims Tesla is considering an investment in Saxony-Anhalt.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/germanys-far-right-says-tesla-looking-to-invest-in-saxony-anhalt?traffic_source=rss",
+      "points": [
+        "Ulrich Siegmund, leader of the Alternative for Germany (AfD), made the claim.",
+        "AfD won 44% of the vote in Saxony-Anhalt\u2019s September state election.",
+        "Elon Musk has previously expressed support for the AfD party."
+      ]
+    },
+    {
+      "summary": "Far-right AfD wins in Saxony-Anhalt, threatening the region's green initiatives and energy transition.",
+      "significance": "The AfD's win in Saxony-Anhalt threatens Germany's green agenda, potentially halting the region\u2019s energy transition and impacting support for renewable energy and climate policies.",
+      "url": "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany",
+      "points": [
+        "AfD, first far-right party to govern a German state since 1945, pledges to halt green subsidies and ban new wind turbines.",
+        "\u20ac1.3bn biorefinery opened in October, making plastic from trees, faces potential setbacks under new government.",
+        "Saxony-Anhalt, led by climate deniers, may reverse progress towards sustainable energy sources like wind and green subsidies."
+      ]
+    },
+    {
+      "summary": "Zellij, an open-source terminal, responds to claims made by Rex, a new closed-source terminal from Superlogical, detailing their differences and concerns.",
+      "url": "https://zellij.dev/news/rex-closed-source",
+      "points": [
+        "Zellij adopts Rex's OSC 7501 protocol for user attention but argues Rex offers no fundamental new capabilities.",
+        "Rex is described as a new terminal architecture, but Zellij claims similar features have existed for years.",
+        "Zellij expresses concern over Rex's closed-source nature and lack of transparency regarding its business model."
+      ]
+    },
     {
       "summary": "Nick Frost, known for Shaun of the Dead, lost 90kg, overcame addiction and mental illness, and is now playing Hagrid in HBO\u2019s Harry Potter reboot.",
       "significance": "Nick Frost's transformation and personal struggles highlight his readiness for the significant role of Hagrid, showcasing his journey from addiction and mental illness to a career milestone.",
@@ -3712,33 +3740,6 @@
         "Frostrup received nearly 900 complaints to Ofcom.",
         "She would use the word \"aggressive\" again, despite its racist connotations for some.",
         "The incident occurred during an episode of ITV\u2019s I\u2019m a Celebrity."
-      ]
-    },
-    {
-      "summary": "Ohio towns, including Utica, accept ICE funding despite low immigration populations, upsetting residents.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/06/ice-ohio-towns-immigration-contracts",
-      "points": [
-        "Utica, with a population of about 2,000, has only four police officers.",
-        "Local administrators in Ohio towns accepted ICE funding last summer.",
-        "Residents are upset over towns accepting ICE money, deeming it unnecessary."
-      ]
-    },
-    {
-      "summary": "Accused former Alabama priest now works for a youth-mentoring non-profit, sparking concern from his accuser.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/06/alabama-catholic-priest-sexual-abuse-allegations",
-      "points": [
-        "Heather Jones claims Sullivan paid her to stay silent about their sexual relationship when she was 17.",
-        "Sullivan resigned from the Roman Catholic clergy due to the accusation.",
-        "Jones hopes the non-profit considered the situation \"thoughtfully\" before hiring him."
-      ]
-    },
-    {
-      "summary": "OpenSSH now supports composite ML-DSA 87 / ECDSA p384 cryptographic methods.",
-      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "points": [
-        "Support added through code updates in various files.",
-        "Involves changes in files like poly1305.o, chacha.o, and cipher-chachapoly.o.",
-        "Copyright attributed to Tatu Ylonen from Espoo, Finland."
       ]
     }
   ]
