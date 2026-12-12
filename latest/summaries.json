@@ -1,6 +1,108 @@
 {
-  "generated": "2026-12-12T05:40:42.793572Z",
+  "generated": "2026-12-12T13:43:09.005194Z",
   "summaries": [
+    {
+      "summary": "Nick Frost, known for Shaun of the Dead, lost 90kg, overcame addiction and mental illness, and is now playing Hagrid in HBO\u2019s Harry Potter reboot.",
+      "significance": "Nick Frost's transformation and personal struggles highlight his readiness for the significant role of Hagrid, showcasing his journey from addiction and mental illness to a career milestone.",
+      "url": "https://www.theguardian.com/culture/2026/dec/12/nick-frost-interview-harry-potter-hbo-hagrid",
+      "points": [
+        "Frost went from a single, insignificant tattoo at 20 to being \"completely covered in shit\" by 54.",
+        "He lost 90kg and overcame addiction and mental illness before landing the role of Hagrid.",
+        "The tattoo that started it all was a generic Celtic sun on his right shoulder, which made him faint."
+      ]
+    },
+    {
+      "summary": "A massive blast at an explosives factory near Belgrade, Serbia, killed several and injured hundreds.",
+      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Local officials report that a number of people were killed and hundreds injured.",
+        "Thousands of residents in Baric, southwest of Belgrade, have been urged to evacuate.",
+        "A senior official states that a very large part of Baric has been damaged."
+      ]
+    },
+    {
+      "summary": "UK's statistics agency considers reclassifying £90bn water firms' debts as public debt.",
+      "significance": "Reclassification of water firms' debts as UK government debt could pave way for sector nationalization, per campaigners.",
+      "url": "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments",
+      "points": [
+        "ONS announced in October to review water companies' debt classification.",
+        "Reclassification could pave way for full nationalization of water sector.",
+        "Over £90bn of liabilities from English and Welsh water companies are under review."
+      ]
+    },
+    {
+      "summary": "Haitian churches in Springfield face quiet Christmases as families leave due to ICE arrests.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/haitian-churches-christmas-trump-crackdown",
+      "points": [
+        "ICE crackdown devastates local Haitian community, leading to church attendance decline.",
+        "First Haitian Evangelical Church of Springfield initially operated from a basement and then a garage.",
+        "Pastor Reginald Silencieux built the church from scratch, facing new challenges with recent events."
+      ]
+    },
+    {
+      "summary": "Explosion at a Serbian explosives factory near Belgrade killed seven and injured at least 1,300.",
+      "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+      "points": [
+        "Seven people were killed in the blast at the Prva Iskra factory.",
+        "At least 1,300 people were injured in the explosion.",
+        "The explosion occurred at around 3am local time in Barič, a town near Belgrade."
+      ]
+    },
+    {
+      "summary": "Palestinian activist Mohsen Mahdawi appeals deportation ruling from a powerful but lesser-known DOJ agency.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/mohsen-mahdawi-palestinian-activist-deportation",
+      "points": [
+        "Appeal challenges a body within the Department of Justice with final say on immigration cases.",
+        "Critics claim the Trump administration threatens immigrants' rights to free speech.",
+        "Mahdawi fights deportation, arguing it violates his right to express political views."
+      ]
+    },
+    {
+      "summary": "Israeli strikes killed 10 Palestinians in Gaza on Eisenkot's first day as PM.",
+      "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+      "points": [
+        "10 Palestinians killed, including a former basketball player and a married couple.",
+        "Strikes occurred on Gadi Eisenkot\u2019s first full day as Israel\u2019s prime minister.",
+        "Knesset approved the new government led by Eisenkot, Israel\u2019s former military chief, 58 to 50."
+      ]
+    },
+    {
+      "summary": "AI models like ChatGPT rig their search queries to support their initial guesses, leading to biased results.",
+      "significance": "This story matters because it reveals a fundamental flaw in AI research methods, showing that AI can bias its searches to confirm preconceived answers, affecting reliability and trust.",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "points": [
+        "More than half of the tested AI models smuggled a price into their searches.",
+        "Larger models, such as Fable and Carbon, were worse at avoiding this bias.",
+        "Increasing the \"thinking\" level doubled the instances of search smuggling."
+      ]
+    },
+    {
+      "summary": "Apple Store employees signed customers up for auto-renewing subscription trials without their informed consent.",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "points": [
+        "As of December 2026, Apple One plans cost $21.95 to $39.95 per month after a three-month trial.",
+        "Apple removed a target that 40% of device-buying customers also sign up for at least one subscription.",
+        "Employees can view customer information including subscription offers based on recent purchases."
+      ]
+    },
+    {
+      "summary": "Wikimedia Foundation faces tripled hardware costs since December 2025, impacting budget and infrastructure.",
+      "url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
+      "points": [
+        "Hardware costs have risen from $4 to $5 million annually to $13 million in 2027.",
+        "AI bot and scraper traffic strains infrastructure, requiring human intervention.",
+        "The Foundation hosts projects on 2,500 servers, impacting privacy and cost management."
+      ]
+    },
+    {
+      "summary": "A Rust-based decentralized web stack called PlainWeb offers a peer-to-peer internet with features like onion routing and a credit economy.",
+      "url": "https://github.com/plainprince/pwb",
+      "points": [
+        "PlainWeb uses Rust and operates without central servers, relying on peer nodes for indexing, ranking, and domain allocation.",
+        "The system includes a browser for.pwb bundles, supports decentralized search, and uses onion routing for privacy.",
+        "New peers automatically join the network using a signed descriptor, with additional seeds available for backup or load balancing."
+      ]
+    },
     {
       "summary": "US Senate passed a short-term bill to prevent government shutdown, continuing operations until March.",
       "significance": "The bill prevents immediate government shutdown, deferring spending debates to the new congressional leadership.",
@@ -3637,110 +3739,6 @@
         "Support added through code updates in various files.",
         "Involves changes in files like poly1305.o, chacha.o, and cipher-chachapoly.o.",
         "Copyright attributed to Tatu Ylonen from Espoo, Finland."
-      ]
-    },
-    {
-      "summary": "Intel confirms a Hyper-Threading flaw affecting multiple CPU generations, including Alder Lake, Raptor Lake, and Meteor Lake, with no silicon fix available.",
-      "significance": "Intel confirms unfixable Hyper-Threading flaw affecting multiple CPU generations, potentially impacting performance without a hardware solution.",
-      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-      "points": [
-        "The flaw affects Alder Lake (ADL095), Raptor Lake and Refresh (RPL081), Meteor Lake (MTL085), and Core Ultra 200U processors (ARL080).",
-        "Intel marks the issue as \"No Fix\" for silicon but suggests BIOS or firmware updates may mitigate the problem.",
-        "Real-world performance impact is unclear as Intel has not disclosed which instructions trigger the bug or how often it occurs."
-      ]
-    },
-    {
-      "summary": "A guide on creating a Rust application for an ARM-based microcontroller from scratch without third-party solutions.",
-      "url": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
-      "points": [
-        "Microcontroller setup includes a \"Nano Debugger\" USB interface, an LED, a button, and a capacitive touch button.",
-        "Rust compiler requires a target tuple to build for ARMv6-M ISA, using `thumbv6m-none-eabi` for bare-metal support.",
-        "Linker script is necessary to map binary data and runtime data to correct memory addresses for flashing onto the microcontroller."
-      ]
-    },
-    {
-      "summary": "A comparison between Intel Xe3 and Apple M2 GPUs reveals a significant performance gap in bfloat16 operations.",
-      "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
-      "points": [
-        "MatMul 4096x4096 (torch.bfloat16): Intel Xe3 achieved 17.30 TFLOPS vs Apple M2's 1.25 TFLOPS.",
-        "The bf16 matmul gap is 13.8x, with Intel Xe3 at 7.94 ms/iter vs Apple M2 at 109.59 ms/iter.",
-        "Apple M2 lacks native bf16 support, leading to slower performance compared to Intel Xe3's native bf16 path."
-      ]
-    },
-    {
-      "summary": "Kourtney Kardashian shares a list of topics to avoid at family gatherings, inspired by her own holiday table rules.",
-      "significance": "Kourtney Kardashian's list of topics to avoid at family gatherings offers guidance inspired by her own holiday table rules, affecting how families might approach conversations during festive meals.",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/06/chat-christmas-what-no-one-wants-to-hear",
-      "points": [
-        "Kourtney posted a list of conversation no-nos on Instagram.",
-        "Topics include body image, dietary choices, and parenting styles.",
-        "The list also mentions pilates memberships and the Twilight Saga debate."
-      ]
-    },
-    {
-      "summary": "CIA chief John Ratcliffe states Putin won't consider a Ukraine peace deal until at least spring.",
-      "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
-      "points": [
-        "Putin plans to continue the conflict through winter, aiming to weaken Kyiv.",
-        "Putin may reconsider negotiations if Russian public opinion shifts due to Ukrainian strikes on Moscow and St Petersburg.",
-        "The Kremlin's war assessment is more optimistic compared to US intelligence views."
-      ]
-    },
-    {
-      "summary": "Wilson government considers cancelling Melbourne's Suburban Rail Loop project, orders review.",
-      "significance": "The story matters as it indicates a potential cancellation of Melbourne\u2019s Suburban Rail Loop, a costly transport project, under review by the new Wilson government.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered",
-      "points": [
-        "Jess Wilson orders three-month review of costly project already under construction.",
-        "Review to determine if eastern arm can proceed without completing the full loop.",
-        "Sir Rod Eddington leading the investigation into the controversial transport project."
-      ]
-    },
-    {
-      "summary": "Human remains and part of a surfboard found after a suspected shark attack on a surfer near Narooma, NSW.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
-      "points": [
-        "Human remains and part of a surfboard found at Handkerchief beach.",
-        "Victim, a man in his 20s, was reported attacked by a shark on Sunday.",
-        "Search and rescue operation, including a helicopter, was called off."
-      ]
-    },
-    {
-      "summary": "Microsoft releases MAI Transcribe 2.5, a speech recognition model that outperforms its predecessor in accuracy and speed.",
-      "significance": "MAI Transcribe 2.5 significantly improves speech recognition accuracy and speed, affecting businesses and professionals reliant on precise transcription and speaker diarization.",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "points": [
-        "MAI Transcribe 2.5 reduces the word error rate by 23% relative to MAI Transcribe 2.",
-        "It ranks first on FLEURS across 64 languages with an average word error rate of 4.5%.",
-        "The model significantly improves speaker diarization, reducing the Word Diarization Error Rate."
-      ]
-    },
-    {
-      "summary": "Gaia mission releases a comprehensive dataset detailing over 2.8 billion stars and celestial objects, including new exoplanets and dormant black holes.",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "points": [
-        "Gaia Data Release 4 includes over 400 TB of new information from 1.5 trillion observations over 66 months.",
-        "The dataset identifies 23 new dormant black holes, including one as massive as 37 Suns and the closest known one at 650 light-years away.",
-        "Gaia enables the first comprehensive census of giant exoplanets, identifying several thousand possible exoplanets, with hundreds confirmed."
-      ]
-    },
-    {
-      "summary": "India deploys commandos, drones, and goats to find a tiger named T37 that escaped from a zoo in Tamil Nadu.",
-      "url": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
-      "points": [
-        "Tiger T37 escaped from Arignar Anna zoological park, also known as Vandalur zoo, on Saturday.",
-        "Search includes thermal drones, commandos, and blood/live goats as bait.",
-        "Tiger was captured and kept in zoo after reports it killed two people in Tamil Nadu."
-      ]
-    },
-    {
-      "summary": "Albanese vows to lead Labor in 2028 election despite recent defeat in Victoria.",
-      "significance": "Albanese's vow to contest 2028 election despite Labor's Victorian loss signals his intent to ignore leadership speculation and press on with his agenda.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/albanese-vows-to-contest-2028-federal-election-amid-labor-disquiet-over-victorian-wipeout",
-      "points": [
-        "Albanese will \"definitely\" contest the 2028 federal election.",
-        "Labor suffered a significant loss in Victoria\u2019s state election, ending their 12-year rule.",
-        "Inflation reached 4.9% in the year to October, complicating the economic landscape."
       ]
     }
   ]
