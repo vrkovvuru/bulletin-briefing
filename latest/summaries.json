@@ -1,6 +1,25 @@
 {
-  "generated": "2026-12-12T19:41:58.617397Z",
+  "generated": "2026-12-12T21:41:05.143250Z",
   "summaries": [
+    {
+      "summary": "Miser is a new, economical Common Lisp implementation that produces small executables and uses dynamic memory allocation.",
+      "significance": "Miser offers a compact, efficient Common Lisp implementation, addressing the language's bloat issues and making it more suitable for environments requiring small executables and memory efficiency.",
+      "url": "https://www.stylewarning.com/posts/miser/",
+      "points": [
+        "Miser can compile a 'Hello, World' executable to around 1 MiB.",
+        "It loads complex projects like Coalton in about 3.5 minutes.",
+        "Unlike other implementations, Miser does not have a fixed heap size and uses dynamic memory allocation."
+      ]
+    },
+    {
+      "summary": "sqlite-utils 4.3 release adds CLI features for creating and updating migration files.",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "points": [
+        "New feature allows creation and update of migration files using CLI.",
+        "Command `sqlite-utils create-table` creates tables and records changes to migrations.py.",
+        "Command `sqlite-utils add-column` adds columns and records changes to migrations.py."
+      ]
+    },
     {
       "summary": "US urges countries to repatriate their citizens detained in Syria and Iraq for alleged ISIL ties.",
       "significance": "The story highlights the dilemma of repatriating and judging ISIL-linked detainees, affecting international policies and human rights considerations.",
@@ -3724,26 +3743,6 @@
         "Weaknesses found do not affect NIST\u2019s post-quantum standards.",
         "Findings are not an immediate threat to public internet security.",
         "Researchers support accelerating the shift to post-quantum cryptography."
-      ]
-    },
-    {
-      "summary": "Australians gathered at Bondi Beach to commemorate the victims of the mass shooting that occurred a year ago.",
-      "significance": "Australians commemorate the 16 victims of the country's deadliest mass shooting in decades, marking a year since the Bondi attack.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/australians-honour-bondi-victims-one-year-since-mass-shooting?traffic_source=rss",
-      "points": [
-        "16 people were killed in the attack during a Hanukkah celebration.",
-        "The shooting was carried out by a father and son.",
-        "The event marks Australia\u2019s worst mass shooting in decades."
-      ]
-    },
-    {
-      "summary": "A 22-year-old surfer died after a shark attack at Handkerchief Beach in Narooma, eastern Australia.",
-      "significance": "The story highlights the increasing frequency of shark attacks in Australia, leading to beach closures and warnings for water users to respect safety measures.",
-      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "The victim, Phillip Davies, was identified by New South Wales Police.",
-        "The attack occurred early Sunday morning, with emergency services called at 07:40 local time.",
-        "Handkerchief Beach was closed in January following a previous shark attack."
       ]
     }
   ]
