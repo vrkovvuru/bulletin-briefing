@@ -1,6 +1,35 @@
 {
-  "generated": "2026-12-13T03:41:53.592602Z",
+  "generated": "2026-12-13T05:41:27.413958Z",
   "summaries": [
+    {
+      "summary": "Albanese urges tech leaders to combat cyber-attacks at G20 summit in Florida.",
+      "significance": "Prime minister urges tech leaders to combat cyber-attacks, setting expectations for their role in global cybersecurity solutions.",
+      "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+      "points": [
+        "Albanese tells tech leaders to be cyber-solution, not part of the problem.",
+        "G20 summit hosted by Trump at two of his Florida properties.",
+        "Albanese arrived in Miami for the world\u2019s 20 biggest economies meeting."
+      ]
+    },
+    {
+      "summary": "Researchers demonstrate extracting firmware from a Bosch Smart Home device using Electromagnetic Fault Injection (EM-FI) to unlock the debugging interface.",
+      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "points": [
+        "EM-FI involves inducing faults with a local magnetic field to re-open the debug interface on an EFM32 microcontroller.",
+        "A custom pulse generator and probe were used, with modifications to an EFT pulse generator for precise timing.",
+        "The process requires finding the right probe position and pulse amplitude to induce faults without resetting the device."
+      ]
+    },
+    {
+      "summary": "JXL Art Gallery showcases tiny JPEG XL files used for procedural image generation.",
+      "significance": "JXL art demonstrates innovative use of JPEG XL files to create compact, procedurally generated images, expanding digital art techniques.",
+      "url": "https://jpegxl.info/art/",
+      "points": [
+        "0b5vr's piece won the Inercia Demoparty 2022 JXL art compo at 34 bytes.",
+        "JPEG XL bitstream finalized in January 2021, enabling compact, expressive images.",
+        "August 2021 competition in #jxl-art Discord channel featured works like totocaca's 81-byte entry."
+      ]
+    },
     {
       "summary": "Trump states Putin will join G20 via video call, while Zelenskyy criticizes his absence and Ukraine's lack of invitation.",
       "significance": "The story highlights the diplomatic tensions and the absence of Ukraine from the G20, underscoring the divide in global leadership on the conflict.",
@@ -3718,34 +3747,6 @@
         "Humphreys, 40, was hit by a motorcycle in Riohacha on November 30.",
         "He was flown to Medellín for surgery on his stomach, pelvis, and leg.",
         "The crash happened five days before he was to finish his run across South America."
-      ]
-    },
-    {
-      "summary": "The article discusses error handling patterns in the Rye programming language, focusing on adding context to failures, creating failures, and recovering from them.",
-      "url": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/",
-      "points": [
-        "The article introduces three error handling patterns: adding context to failure and passing it up, creating failure and passing up, and recovering and continuing.",
-        "In Rye, failure objects can be constructed with a string, integer, word, parent failure, or a combination of these.",
-        "The patterns aim to make intent visible across all core mechanisms, improving on the ergonomic loop approach typical in lower-level languages."
-      ]
-    },
-    {
-      "summary": "Secretary of Commerce Howard Lutnick interfered in internal Commerce Department investigations into Nvidia chip exports to China, leading investigators to contact the FBI.",
-      "significance": "The story highlights significant interference by high-ranking officials in crucial export investigations, potentially compromising U.S. national security and leading to FBI involvement.",
-      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "points": [
-        "Lutnick and Undersecretary Jeffrey Kessler held up inquiries into foreign entities suspected of selling Nvidia chips to China.",
-        "Investigators reported that 50 or 60 investigations into Nvidia chip exports were \"macheted down\" after meetings with Nvidia\u2019s leadership.",
-        "Megaspeed, involved in an affair with Nvidia CEO Jensen Huang, bought $13 billion worth of Nvidia servers despite discouragement from Commerce officials."
-      ]
-    },
-    {
-      "summary": "Right-wing parties are gaining more votes across Europe, reflecting a decade-long trend.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss",
-      "points": [
-        "Elections are scheduled for next year in three of the EU\u2019s largest countries.",
-        "The trend towards the political right is evident in Spain and mirrors a broader European shift.",
-        "Experts including Nathalie Tocci, Jacques Reland, and Donnacha O Beachain discuss the implications."
       ]
     }
   ]
