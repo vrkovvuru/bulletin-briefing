@@ -1,6 +1,53 @@
 {
-  "generated": "2026-12-12T23:41:34.251962Z",
+  "generated": "2026-12-13T01:42:07.811130Z",
   "summaries": [
+    {
+      "summary": "Volunteer security guard David Alston killed while protecting Milwaukee mosque from 19-year-old gunman.",
+      "significance": "The story highlights the personal impact and heroic actions of David Alston, a security guard killed while protecting a mosque from an attacker.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-mosque-security-guard-killed",
+      "points": [
+        "David Alston, also known as Dawud, fatally shot outside Milwaukee mosque.",
+        "Milwaukee police praised Alston for preventing shooter from entering mosque.",
+        "Shooter, 19, was dressed in Nazi regalia when he opened fire."
+      ]
+    },
+    {
+      "summary": "OpenAI's proof of the Extended Riemann Hypothesis and related conjectures passes rigorous checks.",
+      "significance": "OpenAI's proof of the Extended Riemann Hypothesis, verified through rigorous lean checks, impacts number theory and related fields by potentially validating long-standing hypotheses.",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "points": [
+        "The proof was verified on a 192-core AWS machine.",
+        "The solution modules include 1,081 modules and 199,784 lines of code.",
+        "The checks confirmed 0 errors and 0 panics in the sandboxed environment."
+      ]
+    },
+    {
+      "summary": "The article discusses the inefficiencies and limitations of the realloc function in C and suggests alternatives for better memory management.",
+      "url": "https://belkadan.com/blog/2026/12/realloc/",
+      "points": [
+        "realloc can lead to wasted work when expanding data structures like hashtables.",
+        "realloc's behavior of potentially moving memory can invalidate pointers, causing issues.",
+        "The article suggests that in-place resizing without invalidating pointers could be more efficient and versatile."
+      ]
+    },
+    {
+      "summary": "Microsoft Edge and other Chromium-based browsers now offer a new Web Install API to make web app installation more intuitive and accessible.",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "points": [
+        "Web Install API allows web apps to present an installation button directly in their user interfaces.",
+        "The feature is available in Edge and Chromium-based browsers version 158 and later.",
+        "Developers can use the HTML <install> element or the navigator.install() API for more control over installation."
+      ]
+    },
+    {
+      "summary": "A new Datasette plugin enables authentication via Bluesky or AT Protocol identifiers.",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "points": [
+        "Plugin allows signing in with Bluesky accounts without additional setup.",
+        "Sign-in process uses URL-like identifiers, similar to OpenAI.",
+        "Unlike OAuth, no configuration is needed in provider dashboards."
+      ]
+    },
     {
       "summary": "World leaders are arriving in Miami for the G20 summit hosted by Donald Trump, amid issues like trade and conflicts.",
       "significance": "The G20 summit in Miami, hosted by Donald Trump, discusses global issues but is overshadowed by a lack of concrete trade deals and political uncertainties.",
@@ -3698,51 +3745,6 @@
         "Schumer aims to create a 'Rooseveltian' era, transforming America into a 'shining city on the hill'.",
         "The 76-year-old senator won his bid to remain as the Senate's Democratic leader, defeating a progressive challenger.",
         "Despite his leadership win, Schumer announced his retirement from his Senate role in 2028."
-      ]
-    },
-    {
-      "summary": "Burnham to decide BBC funding within days, likely cutting licence fees and offering discounts.",
-      "url": "https://www.theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister",
-      "points": [
-        "PM to cut TV licence fee and offer discounts for poorer viewers.",
-        "Decision to be made before Christmas."
-      ]
-    },
-    {
-      "summary": "A daily speedrun tracks the time it takes to break elliptic curves, from a 36-bit browser warm-up to more complex systems like TLS and Bitcoin.",
-      "url": "https://ecdlp.live/",
-      "points": [
-        "Tracks breaking times for elliptic curves ranging from 36-bit to those used in TLS.",
-        "Includes a live canary for real-time monitoring of curve-breaking speeds.",
-        "Covers a spectrum from simple browser warm-ups to complex systems like Bitcoin."
-      ]
-    },
-    {
-      "summary": "The article discusses advancements in AI's ability to perform general-purpose robotics and autonomous scientific experiments, highlighting the limitations and progress in these areas.",
-      "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
-      "points": [
-        "WorldLeague benchmark shows AI systems like Claude Fable 5.2 achieving a success score of 21.67% in robot tasks.",
-        "MatScope tests reveal AI systems such as Fable 5.1 and Astra have success rates between 13.5% to 19% in materials science tasks.",
-        "AI systems show limited improvement in transferring knowledge and updating predictions based on new data in scientific experiments."
-      ]
-    },
-    {
-      "summary": "Report suggests Labour needs \"neighbourhood recovery teams\" to prevent waste in England\u2019s poorest areas.",
-      "significance": "The report suggests targeted support through 'neighbourhood recovery teams' could prevent billions in wasted public spending by addressing deep-seated issues in England's poorest areas.",
-      "url": "https://www.theguardian.com/society/2026/dec/06/targeted-neighbourhood-recovery-teams-in-england-would-stop-billions-of-pounds-being-wasted-says-report",
-      "points": [
-        "Commission recommends 30 to 40 member teams for 258 low-income areas.",
-        "Teams aim to address issues like poor health, crime, and unemployment.",
-        "Report claims the initiative would pay for itself by avoiding billions in waste."
-      ]
-    },
-    {
-      "summary": "A cryptogram in the window of a Zürich law firm was deciphered, revealing the original text and the artist behind it.",
-      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "points": [
-        "The cryptogram is located in an office building near the Höschgasse tram stop in Zürich.",
-        "The text is right-justified and appears to be read right-to-left from the outside, left-to-right from inside.",
-        "The cryptogram consists of 6 panels with 48 potential symbols, suggesting a simple substitution cipher."
       ]
     }
   ]
