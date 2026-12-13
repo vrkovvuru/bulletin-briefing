@@ -1,6 +1,45 @@
 {
-  "generated": "2026-12-13T01:42:07.811130Z",
+  "generated": "2026-12-13T03:41:53.592602Z",
   "summaries": [
+    {
+      "summary": "Trump states Putin will join G20 via video call, while Zelenskyy criticizes his absence and Ukraine's lack of invitation.",
+      "significance": "The story highlights the diplomatic tensions and the absence of Ukraine from the G20, underscoring the divide in global leadership on the conflict.",
+      "url": "https://www.theguardian.com/world/2026/dec/13/ukraine-war-briefing-putin-to-join-g20-via-video-call-trump-says-as-zelenskyy-slams-kyivs-absence",
+      "points": [
+        "Putin will join the G20 summit via Zoom, while Russia will be represented by Foreign Minister Sergei Lavrov.",
+        "Zelenskyy had a 50-minute call with Trump, discussing holiday ceasefires but expressing frustration over not being invited to G20.",
+        "Ukraine's military claims to have struck an electronics plant in Russia\u2019s Novgorod region, producing components for ballistic missiles."
+      ]
+    },
+    {
+      "summary": "JD Vance urges CEOs to improve worker wages to prevent US socialism.",
+      "significance": "JD Vance's warning to CEOs about the link between economic inequality and socialism highlights potential shifts in corporate responsibility and economic policy.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
+      "points": [
+        "Vance spoke to executives from IBM, Anthropic, and JPMorgan Chase.",
+        "The speech occurred before the G20 summit in Doral, Florida.",
+        "Vance warned that economic inequality could lead to socialism in the US."
+      ]
+    },
+    {
+      "summary": "S-Transistors achieved a 99.86% yield for graphene-based superconducting transistors on a 150 mm pilot wafer.",
+      "significance": "The high yield of graphene-based superconducting transistors could advance cryogenic quantum control circuits, impacting quantum computing hardware development.",
+      "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+      "points": [
+        "2,175 out of 2,178 fabricated devices passed room-temperature wafer-probing verification.",
+        "Transistors are designed for integration into cryogenic quantum control architectures.",
+        "S-Transistors will present results in Finland, supported by the Finnish Quantum Flagship."
+      ]
+    },
+    {
+      "summary": "The article discusses advancements in AI systems for robotics and autonomous scientific experiments, highlighting their current capabilities and limitations.",
+      "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+      "points": [
+        "WorldLeague benchmark shows top AI system Claude Fable 5.2 achieving a 21.67% success rate in simulated robot tasks.",
+        "MatScope tests reveal AI systems like Fable 5.1 and Astra have success rates between 13.5% to 19% in materials science tasks.",
+        "AI systems show limited improvement in transferring knowledge and updating predictions based on new experimental data."
+      ]
+    },
     {
       "summary": "Volunteer security guard David Alston killed while protecting Milwaukee mosque from 19-year-old gunman.",
       "significance": "The story highlights the personal impact and heroic actions of David Alston, a security guard killed while protecting a mosque from an attacker.",
@@ -3707,44 +3746,6 @@
         "Elections are scheduled for next year in three of the EU\u2019s largest countries.",
         "The trend towards the political right is evident in Spain and mirrors a broader European shift.",
         "Experts including Nathalie Tocci, Jacques Reland, and Donnacha O Beachain discuss the implications."
-      ]
-    },
-    {
-      "summary": "Gadi Eisenkot, former military leader, is set to become Israel's new PM, replacing Netanyahu and promising change.",
-      "significance": "Eisenkot's ascension signals a potential shift in Israel's leadership and policies, aiming to address internal divisions and international isolation following Netanyahu's tenure.",
-      "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
-      "points": [
-        "Eisenkot formed a broad coalition to unseat Netanyahu.",
-        "Israel faces a multi-front war and deep domestic divisions.",
-        "The country is isolated internationally and accused of genocide in Gaza."
-      ]
-    },
-    {
-      "summary": "Benjamin Netanyahu, Israel's former PM, faces legal troubles but may return if the new government fails.",
-      "significance": "Netanyahu's political resilience suggests potential return despite current ouster and legal challenges, continuing his decades-long influence on Israeli politics.",
-      "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
-      "points": [
-        "Netanyahu has dominated Israeli politics for three decades.",
-        "He has been ousted from the prime minister's office twice before, in 1999 and 2021.",
-        "Despite facing a corruption trial and ICC warrants, he is poised to return if the new government fails."
-      ]
-    },
-    {
-      "summary": "Police advised a pro-Palestine protester to add a full stop to her sign to avoid arrest during a demonstration in Cornwall.",
-      "url": "https://www.theguardian.com/world/2026/dec/06/police-cornwall-pro-palestine-protester-sign-full-stop",
-      "points": [
-        "Protester told to separate \"Palestine\" and \"Action\" with a full stop.",
-        "Incident occurred during a demonstration against the proscription of Palestine Action.",
-        "Footage was shared online by activist group Defend Our Juries."
-      ]
-    },
-    {
-      "summary": "Chuck Schumer plans to push for Democratic dominance in Congress and the presidency over the next two years before retiring in 2028.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-senate-retirement",
-      "points": [
-        "Schumer aims to create a 'Rooseveltian' era, transforming America into a 'shining city on the hill'.",
-        "The 76-year-old senator won his bid to remain as the Senate's Democratic leader, defeating a progressive challenger.",
-        "Despite his leadership win, Schumer announced his retirement from his Senate role in 2028."
       ]
     }
   ]
