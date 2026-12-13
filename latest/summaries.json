@@ -1,6 +1,53 @@
 {
-  "generated": "2026-12-13T13:42:27.281434Z",
+  "generated": "2026-12-13T15:41:46.540255Z",
   "summaries": [
+    {
+      "summary": "Bank of England anticipates raising interest rates for the second consecutive month due to inflation concerns.",
+      "significance": "The story matters as it highlights the Bank of England's efforts to combat rising inflation by increasing interest rates, affecting household finances already strained by rising energy costs.",
+      "url": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
+      "points": [
+        "Expected increase of 0.25 percentage points to 4.25%.",
+        "Decision influenced by inflation fears linked to the Middle East conflict.",
+        "Comes amidst rising household energy bills in the UK."
+      ]
+    },
+    {
+      "summary": "Business lobby urges government to mediate talks between unions and employers on banning zero-hours contracts.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/13/unions-clash-business-lobby-talks-zero-hours-contract-ban",
+      "points": [
+        "CBI chief Rain Newton-Smith calls for a 'workable landing zone'.",
+        "Urgency highlighted by Alan Milburn\u2019s recent report on youth jobs crisis.",
+        "Labour pressured over specifics of 'hours threshold' in proposed ban."
+      ]
+    },
+    {
+      "summary": "A blogger created a 144 km² open world game of his Polish hometown using an old Echo Dot and AI.",
+      "significance": "This story showcases how an individual used affordable technology to create a detailed virtual world of their hometown, engaging the community and drawing local attention.",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "points": [
+        "The game covered 144 km², from a spa park to a Czech village airfield.",
+        "Initial cost was under $100 for a Codex Pro subscription, with $2,791 in AI usage over two weeks.",
+        "Over 1,000 people played the game in the first week, including local residents and press."
+      ]
+    },
+    {
+      "summary": "A guide outlines steps for setting up a new server, emphasizing stability and automation.",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "points": [
+        "One large root filesystem is preferred for its stability and long support window.",
+        "Setting up dotfiles early and using Git for tracking is recommended.",
+        "Certbot automates SSL certificate setup and nginx configuration updates."
+      ]
+    },
+    {
+      "summary": "A programming technique to return multiple values from a function without boxing, using TypeScript as an example, shows potential performance benefits.",
+      "url": "https://jnkr.tech/blog/unboxed-multiple-returns",
+      "points": [
+        "Technique uses higher-order functions and closures to avoid boxing, improving performance on large arrays.",
+        "Method relies on mutable state and function references, reducing garbage collection overhead.",
+        "Benchmarks on Node.js version 26.15.0 show nontrivial speedups, with faster and more predictable runtimes."
+      ]
+    },
     {
       "summary": "A feminist atheist mother struggles with her daughter's conversion to evangelical Christianity.",
       "significance": "The story highlights the personal impact of a daughter's religious conversion on a feminist atheist mother, challenging their relationship dynamics.",
@@ -3699,53 +3746,6 @@
         "Jacinta Nampijinpa Price must pay $150,000 in defamation damages.",
         "Defamation源于2024年7月的一份媒体声明，声称对Lesley Turner有不信任动议。",
         "Lesley Turner是中央土地委员会的首席执行官。"
-      ]
-    },
-    {
-      "summary": "US military killed two people in a strike on a suspected drug-smuggling boat in the Caribbean.",
-      "significance": "The story highlights the escalating death toll in US military strikes against alleged drug smugglers in the Caribbean, underlining the lethal approach of the Trump administration's anti-drug campaign.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
-      "points": [
-        "At least 248 people have been killed in similar strikes since September 2025.",
-        "The Trump administration targets those it labels as \u201cnarcoterrorists\u201d in Latin America.",
-        "The latest strike occurred on Saturday in the Caribbean Sea."
-      ]
-    },
-    {
-      "summary": "NHS plans to name hospitals with worst corridor care and sack failing bosses to address patient overflow issues.",
-      "url": "https://www.theguardian.com/society/2026/dec/06/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-effort-to-tackle-crisis",
-      "points": [
-        "Over 100,000 patients left in overflow areas monthly.",
-        "Corridor care becomes a key performance measure for the first time.",
-        "Failing hospital bosses face the possibility of being sacked."
-      ]
-    },
-    {
-      "summary": "UK influencers risk losing audience trust by mislabeling ads, despite record profits in 2026.",
-      "url": "https://www.theguardian.com/media/2026/dec/06/online-creators-risk-losing-audience-trust-by-flouting-ad-rules-report-warns",
-      "points": [
-        "British creators made millions in 2026 by promoting brands online.",
-        "A quarter of paid Instagram posts by influencers are mislabelled as ads.",
-        "Mislabelling means consumers are unaware they are viewing advertisements."
-      ]
-    },
-    {
-      "summary": "The creator of SQLite, D. Richard Hipp, discusses the challenges of maintaining the widely-used database engine as AI-driven bug reports surge.",
-      "significance": "The story marks the transition from human-led to AI-assisted development in SQLite, reflecting broader industry shifts towards automation.",
-      "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
-      "points": [
-        "SQLite, created by D. Richard Hipp, is used in over a trillion active databases worldwide.",
-        "Hipp received up to forty bug reports per day, a significant increase from the previous three to four per day.",
-        "SQLite version 3.54.1 is the last human-written release, marking a shift due to the influx of AI-generated reports."
-      ]
-    },
-    {
-      "summary": "An in-depth walkthrough of the German Enigma machine, detailing its components and encryption process.",
-      "url": "https://raemond.com/enigma/",
-      "points": [
-        "Enigma machine used between 1932 and the end of WWII for secret communications.",
-        "Machine consists of a battery, bulbs, and rotors with 26 pins and plates connected by wires.",
-        "Encryption process involves pressing a key, advancing rotors, and reflecting current through a fixed reflector."
       ]
     }
   ]
