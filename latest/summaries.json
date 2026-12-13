@@ -1,6 +1,62 @@
 {
-  "generated": "2026-12-13T19:41:47.457810Z",
+  "generated": "2026-12-13T21:42:15.619154Z",
   "summaries": [
+    {
+      "summary": "Hondurans burned a sculpture of a Palestinian girl and Earth during an anti-war protest at the Giant Chimneys Festival.",
+      "significance": "Hondurans use symbolic burning of sculptures to express anti-war sentiments and environmental concerns during a cultural festival.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hondurans-burn-sculpture-of-a-palestinian-girl-in-anti-war-protest?traffic_source=rss",
+      "points": [
+        "Protesters burned a sculpture of a Palestinian girl at the three-day Giant Chimneys Festival.",
+        "Alongside, a sculpture of the Earth was burned to highlight climate change awareness.",
+        "The event was part of an anti-war protest in Honduras."
+      ]
+    },
+    {
+      "summary": "Aston Martin ended its partnership with Israeli drone maker Ondas after staff protests.",
+      "url": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-end-deal-isreali-drone-maker-ondas-backlash-formula-one",
+      "points": [
+        "Several staff members quit Aston Martin's F1 team in protest.",
+        "Ondas has a multimillion-dollar contract to build attack drones for Israel."
+      ]
+    },
+    {
+      "summary": "Burnham disclosed details of a 2023 meeting with Man City executives, discussing an independent football regulator.",
+      "significance": "Burnham provides new details about his 2023 meeting with Man City executives, revealing discussion on an independent football regulator.",
+      "url": "https://www.theguardian.com/football/2026/dec/13/andy-burnham-discussed-football-regulator-manchester-city-executives-2023-meeting",
+      "points": [
+        "Burnham mentioned the meeting for the first time on Sunday.",
+        "There were no minutes taken during the 2023 meeting.",
+        "Burnham revealed he had 54 meetings and engagements linked to Manchester City."
+      ]
+    },
+    {
+      "summary": "Gravity Linux announces Alpha release for M4 Macs and MacBook Neo with Vulkan 1.4 support, imminent M5 Alpha support pending hardware.",
+      "significance": "Gravity Linux's Alpha release for M4 Class Macs expands Linux compatibility, enhancing gaming and desktop environment options on Apple's hardware.",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "points": [
+        "Alpha release supports all M4 Macs and MacBook Neo with Vulkan 1.4, but some features like fingerprint reader are WIP.",
+        "M5 Alpha support for MacBook Air imminent after macOS 27.3 release, expected in under a week.",
+        "Project seeks $10,000 to test and support all M5 class Macs within 1-2 weeks with available hardware."
+      ]
+    },
+    {
+      "summary": "Various individuals share their ongoing projects and innovations on a tech forum.",
+      "url": "https://news.ycombinator.com/item?id=50880426",
+      "points": [
+        "A new running tracker app focuses on customizable audio announcements and avoids forced account sign-ups.",
+        "A WebGL-based AdamW trainer uses a simple macro assembler for browser-based machine learning.",
+        "An individual mapped festive homes using a 360 camera and post-processing software, covering over 12k homes in 13 hours."
+      ]
+    },
+    {
+      "summary": "The Rust programming language project struggles with slow decision-making and stagnation, despite its success.",
+      "url": "https://jyn.dev/rust-needs-to-decentralize/",
+      "points": [
+        "Rust is slower than other languages in deciding on RFCs, with nearly half of lang RFCs opened in 2023 waiting over 3 years.",
+        "The project faces issues with the same 10 people handling multiple roles, leading to bottlenecks.",
+        "Rust's success is partly due to its unique combination of memory safety and performance, but underlying governance issues remain unaddressed."
+      ]
+    },
     {
       "summary": "Sydney commemorates the Bondi beach attack that killed 15 people last Hanukkah.",
       "significance": "The story matters as it highlights the ongoing impact and commemoration of the Bondi massacre, affecting the local community and nation's healing process.",
@@ -3689,62 +3745,6 @@
         "Taylor Finley compiled a list of these issues in a Gist.",
         "Issues include \"Monospace 'Eyebrows'\" and \"Context Leakage in Copy & Headers.\"",
         "The Gist can be used to audit UI designs for these problems."
-      ]
-    },
-    {
-      "summary": "News on AI advancements includes Huawei's AscendGYM benchmark for chip optimization, Lawrence Livermore's SciResearch-Eval for AI-driven scientific judgment, and a mention of a new AI startup from Stanford professors.",
-      "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-      "points": [
-        "Chinese researchers release AscendGYM, a benchmark for optimizing Huawei's Ascend NPUs, with Opus 5 performing best in tests.",
-        "Lawrence Livermore National Laboratory introduces SciResearch-Eval, testing AI's ability to handle uncertainty in scientific experiments, with GPT-6 Astra and Claude Fable 5.2 showing reliability.",
-        "Stanford professors are launching a new AI startup aimed at defining the future of AI models."
-      ]
-    },
-    {
-      "summary": "Malaysia repatriates over 1,400 Myanmar nationals despite rights groups' concerns.",
-      "significance": "Malaysia's repatriation of Myanmar nationals follows UN court's genocide ruling, raising concerns over refugees' safety upon return.",
-      "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss",
-      "points": [
-        "1,450 Myanmar nationals due to be sent back from Malaysia's immigration depots.",
-        "Repatriation occurs at Lumut naval base, western Malaysia.",
-        "UN barred from accessing Malaysia\u2019s immigration depots since 2019."
-      ]
-    },
-    {
-      "summary": "Humza Yousaf, former first minister of Scotland, discusses the challenges of his role, including a family crisis during the October 2023 Gaza attacks.",
-      "url": "https://www.theguardian.com/politics/2026/dec/07/i-have-a-responsibility-to-keep-being-a-loudmouth-humza-yousaf-on-politics-regrets-and-getting-his-family-out-of-gaza",
-      "points": [
-        "Yousaf became the first Muslim leader of a Western nation when he took over as first minister of Scotland.",
-        "On 7 October 2023, Yousaf's family faced a crisis as his in-laws were visiting relatives in Gaza during the attacks.",
-        "Yousaf had to balance condemning a terrorist atrocity with the safety of his family."
-      ]
-    },
-    {
-      "summary": "French school protests continue, with parents worried about their children's future amid violent clashes.",
-      "url": "https://www.theguardian.com/world/2026/dec/07/parents-fear-children-future-french-school-protests",
-      "points": [
-        "Protests at Lycée Hélène Boucher in east Paris have lasted two months.",
-        "Riot police intervention led to injuries including a broken arm and dislocated shoulder.",
-        "Students have missed so many hours of class that exams are now under threat."
-      ]
-    },
-    {
-      "summary": "England faces a \"hugely troubling\" decline in health, with growing inequalities costing £100bn annually.",
-      "url": "https://www.theguardian.com/politics/2026/dec/07/decline-england-health-marmot-report-analysis",
-      "points": [
-        "Prof Michael Marmot\u2019s report highlights UK's low ranking in life expectancy increases among 38 countries.",
-        "Health inequalities in England cost at least £100bn annually.",
-        "Life expectancy has stalled, and healthy life expectancy has worsened in England."
-      ]
-    },
-    {
-      "summary": "Alan Jones's defence crumbled as five credible men testified against him in his sexual assault trial.",
-      "significance": "Five credible witnesses' testimonies undermined Alan Jones's defence, impacting his trial for sexual assault allegations.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/alan-jones-trial-case-collapsed-with-credible-evidence-closing-arguments-ntwnfb",
-      "points": [
-        "Prosecutor stated Jones's defence claimed none of the 21 alleged offences occurred.",
-        "Trial against former 2GB host involves 19 counts of indecent assault, two of sexual touching.",
-        "Court heard closing arguments after a four-month trial where Jones pleaded not guilty."
       ]
     }
   ]
