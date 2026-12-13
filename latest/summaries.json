@@ -1,6 +1,71 @@
 {
-  "generated": "2026-12-13T05:41:27.413958Z",
+  "generated": "2026-12-13T13:42:27.281434Z",
   "summaries": [
+    {
+      "summary": "A feminist atheist mother struggles with her daughter's conversion to evangelical Christianity.",
+      "significance": "The story highlights the personal impact of a daughter's religious conversion on a feminist atheist mother, challenging their relationship dynamics.",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/13/clare-clark-feminist-atheist-never-dreamed-daughter-evangelical-christian-lost-for-ever",
+      "points": [
+        "Daughter Flora declared finding God, upsetting her mother.",
+        "Mother felt dismay and questioned if they could accept their differences.",
+        "Conversation occurred during a drive back to university in rainy weather."
+      ]
+    },
+    {
+      "summary": "Violent, racist protests against the new Israeli government broke out in Tel Aviv, with chants of \"death to Arabs\" and attacks on police, journalists, and Palestinian citizens.",
+      "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
+      "points": [
+        "Protesters injured police and attacked journalists during the anti-government rally.",
+        "Benjamin Netanyahu endorsed the protesters, stating \"We have only just begun.\"",
+        "Protesters vandalized cars belonging to Palestinian citizens of Israel."
+      ]
+    },
+    {
+      "summary": "Data shows a decline in white Christmases across 28 US and 22 European cities since 1951.",
+      "significance": "The story illustrates the declining frequency of white Christmases in the US and Europe, reflecting broader climate change impacts.",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "points": [
+        "19 of the 52 US metro areas with over a million people recorded no white Christmas from 1951-2025.",
+        "In 2015, the five-year average for white Christmases dropped sharply as 2010 data was excluded.",
+        "The study uses data from 5,861 weather stations and Copernicus ERA5 snow estimates."
+      ]
+    },
+    {
+      "summary": "Congress has integrated the STOP CSAM bill into the FY2027 NDAA, requiring providers to scan encrypted data for CSAM, bypassing Fourth Amendment protections.",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "points": [
+        "The bill removes liability protections from tech providers, forcing them to scan encrypted data or face lawsuits.",
+        "Providers must manually examine and report any AI-detected CSAM to NCMEC, which then reports to police.",
+        "The bill is part of the NDAA, making it more likely to pass and establishing a surveillance infrastructure."
+      ]
+    },
+    {
+      "summary": "A discussion on Hacker News about advancements in local AI models and hardware capabilities, focusing on Qwen and other models.",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "points": [
+        "Qwen4 runs efficiently on a Mac mini M5 Pro with 64GB RAM, achieving 140 tokens per second.",
+        "MOSS-Image outperforms previous models from two years ago and runs on minimal hardware.",
+        "Multi-token prediction and ISTA-DASLab\u2019s quantization boost Qwen\u2019s performance by 50%."
+      ]
+    },
+    {
+      "summary": "Healthcare CEOs earned $4.3 billion in 2025 as Americans struggled with medical bills.",
+      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+      "points": [
+        "Leonard Schleifer, CEO of Regeneron Pharmaceuticals, earned $514 million.",
+        "David Ricks, CEO of Eli Lilly, earned $104 million; Eli Lilly\u2019s GLP-1 drugs are expected to generate $60 billion in sales.",
+        "96 CEOs made at least $10 million, with six earning over $100 million."
+      ]
+    },
+    {
+      "summary": "Researchers at KAUST developed a textile that cools skin up to 12°C in extreme heat and suppresses bacteria.",
+      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+      "points": [
+        "The textile, named \"Anti-B,\" integrates antibacterial chitosan and polyoxymethylene without using potentially harmful additives.",
+        "In tests, Anti-B kept simulated skin up to 12.3°C cooler than cotton in hot, humid conditions.",
+        "The fabric showed durability, maintaining its reflective properties after 60 days of exposure to sunlight."
+      ]
+    },
     {
       "summary": "Albanese urges tech leaders to combat cyber-attacks at G20 summit in Florida.",
       "significance": "Prime minister urges tech leaders to combat cyber-attacks, setting expectations for their role in global cybersecurity solutions.",
@@ -3681,72 +3746,6 @@
         "Enigma machine used between 1932 and the end of WWII for secret communications.",
         "Machine consists of a battery, bulbs, and rotors with 26 pins and plates connected by wires.",
         "Encryption process involves pressing a key, advancing rotors, and reflecting current through a fixed reflector."
-      ]
-    },
-    {
-      "summary": "Open-source firmware for MediaTek MT7601U USB WiFi cards is available on GitHub.",
-      "url": "https://github.com/matu6968/open-mt7601u-fw",
-      "points": [
-        "Requires GNU Make, Python 3.10+, and a host C compiler for installation.",
-        "Supports WPA/RSN group rekey during WoW with native HMAC-MD5/SHA1 and AES key unwrap.",
-        "Implements Andes LED command 16 for various lighting modes controlled via the Linux driver."
-      ]
-    },
-    {
-      "summary": "The article argues for a more structured approach to AI Engineering by applying systems thinking and process engineering to address bottlenecks and constraints.",
-      "url": "https://latent.space/p/aisys/",
-      "points": [
-        "The author identifies four constraints in AI Engineering: model intelligence, cost, data, and compute/infrastructure.",
-        "The article suggests using the Theory of Constraints to pinpoint and solve limitations in AI systems.",
-        "It proposes a new field, AI Systems Engineering, to apply systematic methods to AI Engineering challenges."
-      ]
-    },
-    {
-      "summary": "Datasette Apps allow building custom HTML+JS applications within Datasette for querying databases.",
-      "significance": "Datasette Apps enable users to create custom HTML+JS applications that interact with Datasette's databases, demonstrated through a pelican sightings dashboard.",
-      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-      "points": [
-        "Datasette Apps run in a sandbox with controlled access to database queries.",
-        "A demo showcases a custom dashboard app using iNaturalist pelican sightings data.",
-        "More details are available in the datasette-apps README."
-      ]
-    },
-    {
-      "summary": "Tottenham nearly secured a win against Arsenal in the north London derby, with Kudus scoring a spectacular goal before Gabriel equalized.",
-      "significance": "Tottenham nearly ends Arsenal's dominance in north London derbies with a strong performance and Kudus's impressive goal.",
-      "url": "https://www.theguardian.com/football/2026/dec/06/tottenham-arsenal-premier-league-match-report",
-      "points": [
-        "Mohammed Kudus scored a stunning scissors-kick goal for Tottenham in the first half.",
-        "Arsenal's Gabriel equalized, salvaging a draw for his team.",
-        "Arsenal had won seven of the previous eight north London derbies under Mikel Arteta."
-      ]
-    },
-    {
-      "summary": "Likely new Israeli PM Gadi Eisenkot faces challenges in repairing Israel-US relations after Netanyahu's tenure.",
-      "significance": "Eisenkot's potential leadership may attempt to repair Israel's strained relationship with the US, previously strained under Netanyahu's tenure.",
-      "url": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us",
-      "points": [
-        "Gadi Eisenkot likely to oust Benjamin Netanyahu as PM.",
-        "Netanyahu's legacy viewed negatively in Washington, creating scepticism.",
-        "Eisenkot aims to distance Israel from Netanyahu's toxic legacy, facing an uphill battle."
-      ]
-    },
-    {
-      "summary": "Southern California beaches in Los Angeles and Ventura are closed due to storm-related sewage spills, posing health risks.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff",
-      "points": [
-        "Closure affects beaches from Ventura county line to Las Tunas State Beach.",
-        "Los Angeles and Ventura health departments issued warnings on Thursday and Friday.",
-        "Beaches are scheduled to remain closed until Monday."
-      ]
-    },
-    {
-      "summary": "British runner Mike Humphreys, injured in a Colombia crash, shows signs of improvement.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Humphreys, 40, was hit by a motorcycle in Riohacha on November 30.",
-        "He was flown to Medellín for surgery on his stomach, pelvis, and leg.",
-        "The crash happened five days before he was to finish his run across South America."
       ]
     }
   ]
