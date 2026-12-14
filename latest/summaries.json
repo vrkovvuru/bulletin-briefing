@@ -1,6 +1,81 @@
 {
-  "generated": "2026-12-14T03:41:56.245382Z",
+  "generated": "2026-12-14T05:42:06.778823Z",
   "summaries": [
+    {
+      "summary": "A widow was coerced into OnlyFans by her boyfriend after he lost £120,000 in impounded goods.",
+      "significance": "The story highlights the exploitation and pressure individuals may face in relationships to engage in explicit content creation for financial gain.",
+      "url": "https://www.theguardian.com/society/2026/dec/14/my-ex-forced-me-on-to-onlyfans-explicit-pictures",
+      "points": [
+        "Dean Holmes lost £120,000 in impounded goods from China due to safety standards issues.",
+        "Holmes suggested his girlfriend, Joanne Hadfield, create explicit OnlyFans content for profit.",
+        "Hadfield, a widow for 15 years with a stable life, was pressured into the scheme."
+      ]
+    },
+    {
+      "summary": "Swedish sludge metal band Horndal draws inspiration from their town's steel industry history and personal anecdotes for their music.",
+      "url": "https://www.theguardian.com/music/2026/dec/14/horndal-swedish-sludge-metal-skinripper-steelworks",
+      "points": [
+        "Each song on their upcoming album focuses on a tragic fatality at steelworks worldwide.",
+        "The band's parents were involved in protests against the closure of the local steel mill in the late 1970s.",
+        "The band humorously mentions their father's role as Satan in an experimental play, highlighting their unique metal ethos."
+      ]
+    },
+    {
+      "summary": "Białowieża Forest in Poland, a primeval woodland, offers a glimpse of Europe's ancient forests, accessible mainly to scientists.",
+      "url": "https://www.theguardian.com/environment/2026/dec/14/poland-biaowieza-europe-last-primeval-forest-wildwood-aoe",
+      "points": [
+        "Marta Maziarz finds five camouflaged eggs in the forest's leaf litter.",
+        "The forest features ancient oak and hornbeam trees reaching great heights.",
+        "Only scientists can access the strictest part of the \"strict reserve."
+      ]
+    },
+    {
+      "summary": "Trump expressed dissatisfaction with Houthi attacks on Saudi Arabia during a meeting with the Saudi Defence Minister.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
+      "points": [
+        "Trump met with Saudi Defence Minister Khalid bin Salman.",
+        "Houthi group reportedly no longer seeks confrontation with the US.",
+        "Trump stated he was 'not happy' with Houthi attacks on Saudi Arabia."
+      ]
+    },
+    {
+      "summary": "Greens leader calls for urgent AI controls as PM meets tech firms' CEOs.",
+      "significance": "Greens leader demands urgent AI controls, warning of risks to human survival, as PM meets AI industry leaders.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
+      "points": [
+        "Greens leader David Shoebridge warns lack of AI controls gambles with survival.",
+        "Anthony Albanese met OpenAI and Anthropic bosses in Miami.",
+        "Shoebridge urges Australia to limit AI's \"recursive self-improvement\" with allies."
+      ]
+    },
+    {
+      "summary": "Traditional owners criticize Queensland government for proposing to rename K\u2019gari back to Fraser Island without consultation.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/14/kgari-fraser-island-name-change-traditional-owners-queensland-tourism-ntwnfb",
+      "points": [
+        "Queensland government claims K\u2019gari is confusing and wants to rename it to Fraser Island (K\u2019gari).",
+        "Traditional owners were not consulted before the government proposed the name change.",
+        "The island, a world heritage site, received its traditional name three years ago."
+      ]
+    },
+    {
+      "summary": "Woman allegedly linked to Islamic State granted bail in Sydney after claiming she rejected extremism.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/14/janai-samarra-safar-granted-bail-australia-alleged-isis-links-syria-ntwnfb",
+      "points": [
+        "Janai Samarra Safar, 32, arrested in May upon returning to Australia from Syria.",
+        "Safar reportedly married two fighters linked to Islamic State.",
+        "She was released on bail after claiming to have rejected extremism and violence."
+      ]
+    },
+    {
+      "summary": "The article discusses advancements in AI research, including a new voice cloning benchmark and an AI model that autonomously created popular Hugging Face models.",
+      "significance": "This story highlights the growing capabilities of AI in voice cloning and autonomous research, indicating significant advancements and potential misuse by criminals.",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "points": [
+        "BosonAI launched Higgs-Multilingual, a text-to-speech benchmark covering 110 languages with 8,000+ speakers.",
+        "Horizon, an AI model, autonomously created 38 Hugging Face models used in 200 GitHub repositories and downloaded over 250,000 times.",
+        "The voice cloning benchmark showed that models perform worse on lower-resource languages, particularly those from Africa."
+      ]
+    },
     {
       "summary": "Al Leong, known for roles in action films like Die Hard and Lethal Weapon, died at 74.",
       "significance": "Al Leong's death marks the passing of a notable figure in 80s and 90s action films, recognized for his roles in iconic movies like Die Hard and Lethal Weapon.",
@@ -3675,80 +3750,6 @@
         "Eisenkot admits uncertainty about coalition members.",
         "Confidence vote scheduled for next week in Knesset.",
         "Eisenkot justifies move as necessary to counter Netanyahu's government."
-      ]
-    },
-    {
-      "summary": "A Brooklyn venue faces artist boycotts after hosting a Palantir holiday party.",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/07/palantir-pioneer-works-artists-boycott-brooklyn",
-      "points": [
-        "Over 30 exhibitors withdrew from the annual Press Play festival.",
-        "Cancelled events include an upcoming books fair, two art exhibitions, and live music.",
-        "The venue, Pioneer Works, is a non-profit live music and art exhibition space."
-      ]
-    },
-    {
-      "summary": "Researchers analyzed the backhaul infrastructure of residential proxies, revealing how these systems operate and identifying thousands of backhaul IP addresses.",
-      "significance": "The study reveals the backhaul infrastructure of residential proxies, enabling network operators to detect and mitigate abuse from these systems, affecting educational institutions and network security practices.",
-      "url": "https://arxiv.org/abs/2612.07426",
-      "points": [
-        "Identified 3,900 unique backhaul IP addresses over eight months.",
-        "Found that 80% of connected institutional customers in a large NREN had proxy exits.",
-        "Exits often reside on personal devices on campuses, showing weekly and term-time usage patterns."
-      ]
-    },
-    {
-      "summary": "Little Snitch 7, a network monitor and firewall for macOS, is now available, offering enhanced privacy and control over internet connections.",
-      "url": "https://www.obdev.at/products/littlesnitch/index.html",
-      "points": [
-        "Little Snitch alerts users whenever an app seeks internet connection, allowing them to decide whether to allow or deny it.",
-        "The tool includes a redesigned Control Center for managing network activity directly from the menu bar.",
-        "Little Snitch encrypts DNS requests using trusted services like Quad9 to secure browsing activity."
-      ]
-    },
-    {
-      "summary": "Israel's parliament enters a seven-day countdown to vote on Gadi Eisenkot's government formation.",
-      "significance": "Israel's parliament begins seven-day countdown to vote on Eisenkot government, signaling potential ousting of Netanyahu.",
-      "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-      "points": [
-        "Speaker Matan Kahana officially notified Knesset on Monday.",
-        "Eisenkot aims to form a government to oust Netanyahu.",
-        "Iran's foreign ministry spokesman stated Israel's leadership changes are irrelevant to them."
-      ]
-    },
-    {
-      "summary": "UNRWA head expresses hope for improved relations with Israeli government under Eisenkot.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/unrwa-hopes-relationship-with-israeli-govt-improves-under-eisenkot?traffic_source=rss",
-      "points": [
-        "Gadi Eisenkot is expected to influence the relationship positively.",
-        "No specific dates or actions outlined in the statement."
-      ]
-    },
-    {
-      "summary": "Outrage grows in NYC over the death of Chinese chef Jie Cai Liang, who was beaten in a subway; mayor secures travel visas for his family.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas",
-      "points": [
-        "Mayor Zohran Mamdani secured travel visas for the family of slain chef Jie Cai Liang.",
-        "Donald Trump granted the request for visas after being asked by the mayor.",
-        "Mayor also obtained visas for family members of victims in a Brooklyn building collapse."
-      ]
-    },
-    {
-      "summary": "Scottish salmon-farming firms Mowi and Bakkafrost accused of employing intimidating tactics to bar activists.",
-      "significance": "The story highlights alleged intimidation by salmon-farming companies against activists, potentially impacting public perception and regulation of the industry.",
-      "url": "https://www.theguardian.com/environment/2026/dec/07/salmon-fish-farming-multinationals-scotland-accused-using-legal-bullyboy-tactics",
-      "points": [
-        "Mowi and Bakkafrost seek to ban activists Don Staniford and Jamie Moyes from their sites.",
-        "The two companies own over half of Scotland\u2019s 208 fish farms.",
-        "Activists aim to uncover diseased and injured salmon at the farms."
-      ]
-    },
-    {
-      "summary": "Israeli court approves six-month administrative detention for Palestinian student activist Mahdi Tounsi without charges.",
-      "url": "https://www.theguardian.com/world/2026/dec/07/israel-extends-detention-of-palestinian-hebrew-university-student",
-      "points": [
-        "Mahdi Tounsi, a 26-year-old Hebrew University student, faces detention.",
-        "Detention linked to alleged anti-Arab crackdown, according to rights groups.",
-        "Tounsi works on Arab-Jewish coexistence initiatives and was arrested last month."
       ]
     }
   ]
