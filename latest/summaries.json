@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-14T21:41:50.921603Z",
+  "generated": "2026-12-14T23:41:44.361601Z",
   "summaries": [
+    {
+      "summary": "Federal judge dismisses charges against James Comey for leaking classified information in 2016.",
+      "significance": "The dismissal marks another setback in Trump's efforts to retaliate against James Comey, clearing Comey of potential charges for a 2016 leak.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations",
+      "points": [
+        "Judge Trevor McFadden ruled the charges were outside the statute of limitations.",
+        "The leak occurred in October 2016, before Trump became president.",
+        "This is a setback in Trump's efforts against the former FBI chief."
+      ]
+    },
+    {
+      "summary": "Morocco appointed its first ambassador to Israel, Zineb Bentahila, to deepen ties.",
+      "significance": "Morocco's appointment of its first ambassador to Israel deepens bilateral relations following Israel's new government inauguration.",
+      "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+      "points": [
+        "Zineb Bentahila named as Morocco's first ambassador to Israel.",
+        "Israeli Prime Minister Gadi Eisenkot welcomed the move, noting his Moroccan heritage.",
+        "Appointment came days after Israel formed a new government."
+      ]
+    },
+    {
+      "summary": "Woolworths and other Australian businesses face severe disruptions following a cyber-attack in December, with no timeline for full recovery.",
+      "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
+      "points": [
+        "Woolworths suffered a $180m loss due to the cyber-attack.",
+        "The attack affected at least 20 other Australian companies and two government departments.",
+        "Supply chains were severely disrupted, leading to potential shortages in some areas."
+      ]
+    },
+    {
+      "summary": "Two people died in San Francisco after police responded to an assault report, encountering a hostage situation and a fire.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/san-francisco-hostage-shooting",
+      "points": [
+        "Eugene Wong and Sue Brown identified as victims by the San Francisco Chronicle.",
+        "Wong died of blunt force trauma, Brown was found stabbed.",
+        "Incident occurred Friday after police responded to reports of an assault at a home."
+      ]
+    },
+    {
+      "summary": "Oxide emphasizes the importance of thorough and collaborative review processes across various technical artifacts.",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "points": [
+        "Oxide values responsibility, teamwork, and rigor in their review processes.",
+        "Review ranges from informal idea checks to detailed artifact examinations.",
+        "Empathy guides both creators and reviewers to ensure comprehensible and maintainable work."
+      ]
+    },
+    {
+      "summary": "AI has altered the landscape for WebAssembly (WASM) by reducing friction and increasing its necessity for various computing needs.",
+      "significance": "AI reduces friction in using WASM, making it more accessible and necessary for various applications, changing its previous limited adoption.",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "points": [
+        "AI reduces friction in toolchain and FFI/binding, making WASM more accessible.",
+        "WASM is now crucial for plugin systems, edge compute, and agent-generated code sandboxes.",
+        "Previously dismissed, WASM now merits reconsideration due to its enhanced utility."
+      ]
+    },
     {
       "summary": "Yemen's Houthis are increasingly attacking Saudi Arabia, leveraging advancements in cheaper drone technology.",
       "significance": "The article highlights how advancements in cheaper drone technology enable Yemen\u2019s Houthis to increase attacks on Saudi Arabia.",
@@ -3695,63 +3752,6 @@
         "Industrial fleets, climate crisis, and growing shark populations pressure local fishermen.",
         "A fishing crew lost their catch and gear when an inexperienced member capsized their boat.",
         "José Augusto Rodrigues da Rosa continues fishing off the south coast of Fogo Island."
-      ]
-    },
-    {
-      "summary": "Ofcom finds UK parcel couriers not knocking loudly enough and considers stricter rules.",
-      "significance": "Ofcom finds parcel couriers need to improve delivery practices, potentially leading to stricter rules to better protect customers.",
-      "url": "https://www.theguardian.com/media/2026/dec/08/parcel-uk-couriers-deliveries-ofcom-regulator",
-      "points": [
-        "Ofcom identifies issues with delivery drivers not knocking sufficiently or waiting long enough.",
-        "Regulator plans to strengthen rules to protect customers from delivery problems.",
-        "Despite 2023 rule enhancements, many customers still face delivery issues."
-      ]
-    },
-    {
-      "summary": "US disease trackers suggest state officials decide what counts as a measles death.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/what-counts-as-a-measles-death-us-group-says-state-officials-should-make-the-call",
-      "points": [
-        "Council of State and Territorial Epidemiologists provided a definition to settle the controversy.",
-        "State health departments report 17 measles-associated deaths as of Monday.",
-        "Federal health officials have reported 12 measles deaths."
-      ]
-    },
-    {
-      "summary": "Heavy menstrual bleeding led to nearly 35,000 hospitalizations in Australia over a year, impacting women's daily activities.",
-      "url": "https://www.theguardian.com/society/2026/dec/09/heavy-periods-responsible-for-nearly-35000-hospitalisations-in-australia-in-a-single-year-new-report-reveals",
-      "points": [
-        "Nearly 35,000 hospitalizations due to heavy menstrual bleeding in one year.",
-        "Half of women aged 18 to 54 struggle with daily tasks during menstruation.",
-        "One quarter of women in their 50s find it hard to work or study due to menopause symptoms."
-      ]
-    },
-    {
-      "summary": "A lawsuit claims Black students in New Orleans are disproportionately affected by public school closures, violating Brown v Board of Education.",
-      "url": "https://www.theguardian.com/education/2026/dec/08/black-new-orleans-public-school-students-likely-face-closures",
-      "points": [
-        "Black students 50 times more likely to face school closures than white students.",
-        "Lawsuit filed as a proposed class action on behalf of children.",
-        "Claims closures violate 1954 Brown v Board of Education ruling."
-      ]
-    },
-    {
-      "summary": "Audio reveals ICE agent pretended to be outraged over Alex Pretti's death to infiltrate activist groups in Minneapolis.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/first-thing-ice-agent-captured-feigning-outrage-over-alex-pretti-death-to-spy-on-activists",
-      "points": [
-        "ICE agent left a voice note on Signal to join a group chat opposing ICE policies.",
-        "Bexar county's district attorney will investigate an ICE agent's shooting of José Marcos Izaguirre.",
-        "New York is suing to block ICE from opening a new detention facility in Batavia.",
-        "Trump plans to use $300m TikTok settlement to fund a 250ft arch in Washington."
-      ]
-    },
-    {
-      "summary": "HashiCorp identified potential malicious activity in their CI systems on December 5, 2026, initiating an investigation to assess impacts on software releases.",
-      "significance": "HashiCorp's breach affects the security of their CI systems and may impact software distribution processes, prompting precautionary restrictions on new releases.",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "points": [
-        "Investigation started on December 5, 2026, to assess unauthorized access to credentials.",
-        "No evidence found yet that community or enterprise releases have been compromised.",
-        "HashiCorp is restricting new software releases as a precautionary measure."
       ]
     }
   ]
