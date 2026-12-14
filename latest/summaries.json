@@ -1,6 +1,154 @@
 {
-  "generated": "2026-12-14T05:42:06.778823Z",
+  "generated": "2026-12-14T13:45:18.985067Z",
   "summaries": [
+    {
+      "summary": "Israeli cabinet approves an inquiry into security failures leading to the deadly October 7 attack by Hamas.",
+      "significance": "The inquiry aims to address security failures leading to the deadly October 7 attack, providing answers to victims' families and examining past decisions and intelligence lapses.",
+      "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
+      "points": [
+        "Prime Minister Gadi Eisenkot stated the inquiry is the best way to provide answers.",
+        "The October 7 attack resulted in at least 1,139 deaths, mostly civilians.",
+        "Netanyahu's Likud party dismissed the inquiry as biased and politically motivated."
+      ]
+    },
+    {
+      "summary": "Israeli general Gadi Eisenkot becomes prime minister, replacing Netanyahu, but US Democrats see limited change on Gaza.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/democrats-congress-gadi-eisenkot-israel-government-gaza",
+      "points": [
+        "Gadi Eisenkot, former Israeli military leader, took office as prime minister.",
+        "US Democrats view Eisenkot's leadership as unlikely to alter Israel's Gaza stance.",
+        "Democrats anticipate applying pressure through new Congressional control in January."
+      ]
+    },
+    {
+      "summary": "UK restaurants and pubs cut or freeze Christmas menu prices to attract customers amid low festive footfall forecasts.",
+      "significance": "The story highlights restaurants and pubs adapting to economic pressures by adjusting prices to maintain customer traffic during the festive season.",
+      "url": "https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers",
+      "points": [
+        "49% of top UK restaurant chains and pub groups have cut or frozen Christmas menu prices.",
+        "27% of businesses have cut prices, while 22% have frozen them for three-course meals.",
+        "Festive footfall is forecast to drop to its lowest level since 2023."
+      ]
+    },
+    {
+      "summary": "Nigeria is the second-deadliest conflict nation after Ukraine, with over 15,400 conflict-related deaths in 2026.",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Over 15,400 people were killed in Nigeria due to conflict-related violence in 2026.",
+        "Nearly half of Nigeria's 244 million people live near areas affected by violence.",
+        "US President Donald Trump sent American troops to Nigeria to support counter-terrorism operations in February."
+      ]
+    },
+    {
+      "summary": "G20 leaders meeting in Miami urge tech CEOs to help mitigate AI cyber-attack risks.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/first-thing-g20-leaders-threat-ai-putin-miami-summit",
+      "points": [
+        "World leaders, including Australia's PM Anthony Albanese, met with tech CEOs to address AI's role in cyber-attacks.",
+        "US Commerce Secretary Howard Lutnick faces scrutiny over allowing AI chips to reach China.",
+        "UK blames Russia for a major cyber-attack on British energy systems, planning sanctions on FSB Centre 16."
+      ]
+    },
+    {
+      "summary": "Virgin Media O2's £2bn takeover of Netomnia to create a broadband rival to BT\u2019s Openreach was blocked by the UK competition watchdog.",
+      "url": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
+      "points": [
+        "CMA blocked the deal citing reduced competition in wholesale broadband.",
+        "Nexfibre, owners of Virgin Media O2, planned a £2bn acquisition.",
+        "Netomnia is the UK\u2019s fourth largest broadband operator."
+      ]
+    },
+    {
+      "summary": "Meta fixed access problems affecting tens of thousands of users on Facebook, Instagram, and WhatsApp.",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+      "points": [
+        "Over 40,000 people reported issues with Instagram.",
+        "Problems occurred during the early hours of Monday.",
+        "Downdetector tracked the outage affecting multiple platforms."
+      ]
+    },
+    {
+      "summary": "IndiGo, India's largest airline, cancelled over 280 flights due to a Microsoft Azure outage.",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Over 200 flights were cancelled, impacting passengers in Delhi and Mumbai the most.",
+        "The outage affected 12% of IndiGo's scheduled flights on Monday.",
+        "IndiGo advised passengers to check flight statuses as operations stabilized."
+      ]
+    },
+    {
+      "summary": "DeepSeek V4.1 Flash 更新至 V4.1-Flash-1214，强化长程复杂任务执行能力，API调用方式与价格保持不变。",
+      "significance": "DeepSeek-V4.1-Flash-1214提升复杂任务执行能力，增强多模态视觉理解，优化API调用，影响开发者和用户任务执行效率与体验。",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "points": [
+        "模型通过英伟达和昇腾 950DT GPU 联合训练，API调用方式与价格保持不变。",
+        "新版本提升了自主使用电脑执行长程复杂任务的能力，支持多模态视觉理解。",
+        "模型在 LiveCodebench 基准测试中的准确率从 29.2% 提升至 34.38%。"
+      ]
+    },
+    {
+      "summary": "The article discusses the shift from Go to Rust in programming languages and the emergence of new languages designed by AI agents for agents.",
+      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "points": [
+        "Rust has gained favor over Go due to better code verification, though it faces issues with slow compile times and high disk usage.",
+        "Blood, a language developed by Anomaly, is built by AI agents and has seen rapid development, replacing traditional command-line tools.",
+        "The article raises concerns about the future of human-centric programming communities as AI-generated code becomes more prevalent."
+      ]
+    },
+    {
+      "summary": "GitHub Sponsors is withholding payments from open source developers, causing significant delays and financial issues.",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "points": [
+        "Over A$5,553 unpaid or paid late across multiple cases.",
+        "GitHub fixed a bug quickly due to bad publicity but ignored another reported in 2025.",
+        "Payments were delayed up to 131 days, exceeding their own terms of service."
+      ]
+    },
+    {
+      "summary": "Google's Antigravity CLI version 1.5.11 on Linux exhibits performance issues, writing 287 GB in 3.5 hours for a 25 MB log.",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "points": [
+        "287 GB written in 3.5 hours for a 25 MB log.",
+        "Issue occurs on Linux x86_64 with model Orchestrator (Carbon).",
+        "Background task's output file is rewritten in full every second."
+      ]
+    },
+    {
+      "summary": "A spam bot aggressively targeted the dn42 gitea instance, prompting the development of new anti-spam measures.",
+      "url": "https://dn42.burble.com/additional/horb/",
+      "points": [
+        "On November 21st, a spam bot created multiple accounts and posted spam across public resources.",
+        "The bot failed at two different stages, posting spam in the username field and using real dn42 details.",
+        "A two-stage solution involving a TFA-style code matrix was implemented to disrupt bot scripts."
+      ]
+    },
+    {
+      "summary": "The author describes setting up and using Windows NT 4 for a coding event, detailing the challenges and experiences with the OS and Java 1.3.1.",
+      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+      "points": [
+        "The author used a Pentium 3 with 500 MHz to run Windows NT 4 Service Pack 2.",
+        "Java 1.3.1 was used for coding, allowing the author to run Java code on both NT 4 and Linux without modification.",
+        "Data exchange between NT 4 and a Linux laptop was achieved using a Samba client with specific mount options."
+      ]
+    },
+    {
+      "summary": "A new video command was added to the shot-scraper CLI tool for agents to create videos of their web interactions.",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "points": [
+        "shot-scraper video uses YAML to describe website interaction sequences.",
+        "The tool was added earlier this year to assist with video creation.",
+        "Agents learn the syntax from the shot-scraper video --help output."
+      ]
+    },
+    {
+      "summary": "New Datasette plugin allows signing in with Bluesky without third-party OAuth configuration.",
+      "significance": "The story introduces a new plugin enabling seamless \"Sign in with Bluesky\" for Datasette, simplifying authentication without third-party OAuth configuration.",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "points": [
+        "Plugin named datasette-auth-atproto enables \"Sign in with Bluesky\".",
+        "Unlike datasette-auth-github, no prior OAuth provider setup is needed.",
+        "Full documentation available on Datasette's authentication and permissions approach."
+      ]
+    },
     {
       "summary": "A widow was coerced into OnlyFans by her boyfriend after he lost £120,000 in impounded goods.",
       "significance": "The story highlights the exploitation and pressure individuals may face in relationships to engage in explicit content creation for financial gain.",
@@ -3603,153 +3751,6 @@
         "Transcribe 2 achieves a 4.39% WER on English datasets, outperforming previous models.",
         "The Nano version matches the accuracy of the original at a quarter of its size.",
         "Transcribe 2 leads the Hugging Face Open ASR Leaderboard in both English and multilingual tracks."
-      ]
-    },
-    {
-      "summary": "Christopher Nolan\u2019s film adaptation of The Odyssey leads Golden Globes nominations with nine, overshadowing other notable films.",
-      "significance": "The Odyssey's Golden Globes surge signals the film's significant impact and reinforces Christopher Nolan's influence on the awards season.",
-      "url": "https://www.theguardian.com/film/2026/dec/07/christopher-nolans-the-odyssey-awards-season-nominations-golden-globes-surge",
-      "points": [
-        "The Odyssey received nine nominations, leading the Golden Globes field.",
-        "You Can See Everything, despite its popularity, received only one nomination.",
-        "Dune: Part Three secured a single nomination for Hans Zimmer\u2019s music."
-      ]
-    },
-    {
-      "summary": "Severe winter weather in Gaza has damaged over 103,600 tents housing displaced Palestinians.",
-      "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
-      "points": [
-        "Over 1,000 displacement camps declared disaster areas.",
-        "Hundreds of thousands of displaced Palestinians affected.",
-        "High winds and heavy rain caused flooding and damage."
-      ]
-    },
-    {
-      "summary": "Andy Burnham is considering turning Thames Water into a customer-owned mutual.",
-      "significance": "The story matters as it potentially shifts control of Thames Water from investors to customers, marking a significant change in the utility's governance and ownership model.",
-      "url": "https://www.theguardian.com/politics/audio/2026/dec/07/will-andy-burnham-hand-thames-water-over-to-customers-podcast",
-      "points": [
-        "Andy Burnham is exploring a model similar to John Lewis or the Co-op for Thames Water.",
-        "Questions exist about how Thames Water's debt would be managed under new ownership."
-      ]
-    },
-    {
-      "summary": "Counter-terrorism police are investigating two suspicious packages found at a military barracks in Oxfordshire.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/07/bomb-disposal-team-called-after-suspicious-package-sent-to-oxfordshire-barracks",
-      "points": [
-        "Two suspicious items found at Vauxhall barracks in Didcot.",
-        "Similar to explosive devices recently posted in Northern Ireland.",
-        "Investigation led by Counter Terrorism Policing South East (CTPSE)."
-      ]
-    },
-    {
-      "summary": "BBC board held urgent talks due to public backlash against plans to extend the licence fee to streaming services.",
-      "url": "https://www.theguardian.com/media/2026/dec/07/bbc-urgent-talks-public-backlash-plans-licence-fee-streaming-netflix",
-      "points": [
-        "Public opposes extending licence fee to services like Netflix.",
-        "Talks indicate growing opposition to the proposed funding changes."
-      ]
-    },
-    {
-      "summary": "GitHub lacks tools for open source maintainers to collectively moderate spam effectively.",
-      "significance": "GitHub's lack of collective moderation tools affects open source maintainers' ability to efficiently manage spam and collaborate, highlighting the need for improved moderation primitives.",
-      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-      "points": [
-        "GitHub's current moderation tools are limited to individual accounts and organizations.",
-        "Open source maintainers often lack moderation privileges on the organizations they work with.",
-        "Implementing shared blocklists could help mitigate spam issues collaboratively."
-      ]
-    },
-    {
-      "summary": "Ocean conservationists are using AI agents to build software despite limited resources, marking a shift in how problems are solved in the field.",
-      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-      "points": [
-        "Conservationists are creating custom tagging systems, fundraising sites, and integrating complex software using AI agents.",
-        "Field workers are leveraging AI despite having minimal coding experience and limited infrastructure.",
-        "The trend indicates a shift where users are increasingly relying on AI to solve specific problems, bypassing traditional engineering methods."
-      ]
-    },
-    {
-      "summary": "An author details the custom tech stack they developed for writing a book, highlighting the challenges and benefits of using Asciidoctor and Markdown.",
-      "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
-      "points": [
-        "The author created a custom Markdown compiler, specialized linters, and a build system to manage book writing.",
-        "Asciidoctor, while generating multiple outputs from a single source, has a confusing syntax and limited layout options.",
-        "The author used Nix as a build system to manage the book's tooling without resorting to manual tweaks in Adobe InDesign."
-      ]
-    },
-    {
-      "summary": "Small acts of kindness have a bigger impact than people think, but many underestimate their value due to social anxiety and pessimistic assumptions.",
-      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-      "points": [
-        "People often underestimate how much others value small acts of kindness, leading to missed opportunities for connection.",
-        "The \"liking gap,\" identified by researchers, shows people consistently misjudge how much others like them during conversations.",
-        "Recipients of kind gestures focus on the warmth behind the act, while givers often overthink the value of what they're giving."
-      ]
-    },
-    {
-      "summary": "Tesla and SpaceX have ended discussions and dissolved committees formed to explore a potential merger.",
-      "significance": "The story matters as it affects shareholders and investors of both Tesla and SpaceX, impacting stock prices and future business strategies.",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
-      "points": [
-        "Elon Musk supported the idea but noted shareholder approval was necessary.",
-        "Regulatory hurdles included SpaceX's Pentagon contracts and Tesla's operations in China.",
-        "Tesla's share price dropped 11% on Monday following the announcement."
-      ]
-    },
-    {
-      "summary": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets UK officials and Prince William.",
-      "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "UK to deliver a new package of long-range Storm Shadow missiles to Ukraine next month.",
-        "Zelensky met Prince William at Kensington Palace, where William expressed continued support for Ukraine.",
-        "Burnham warns that unchecked Russian aggression could lead to direct threats to Europe."
-      ]
-    },
-    {
-      "summary": "Canadian pilot Steven Mylrea, who dropped leaflets over Cuba, is reportedly missing after a Florida crash, but his social media profile appears active.",
-      "significance": "The story matters as it reports on the mysterious circumstances surrounding a pilot who went missing after a crash, despite social media activity suggesting otherwise.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
-      "points": [
-        "Pilot Steven Mylrea, 37, flew over Cuba's capital on Friday.",
-        "Mylrea's plane reportedly crashed in the Florida Everglades.",
-        "Despite the crash report, Mylrea's social media profile seems active."
-      ]
-    },
-    {
-      "summary": "US Supreme Court hears arguments on parental rights in cases involving transgender youth seeking gender-affirming care in state shelters.",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
-      "points": [
-        "Researchers predict US population could decline by 340,000 to 890,000 this year.",
-        "Potential population drop attributed to Trump's immigration policies by Brookings.",
-        "US population decline forecasted for only the second time since census records began in 1970."
-      ]
-    },
-    {
-      "summary": "Former South African footballer Thando Mngomeni was found murdered in Johannesburg.",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Mngomeni, 43, was found naked with stab wounds on a street in Johannesburg.",
-        "Police confirmed they are investigating the murder case but no arrests have been made yet.",
-        "South Africa reports about 60 murders a day, according to the latest crime statistics."
-      ]
-    },
-    {
-      "summary": "New York Governor Kathy Hochul proposes $3bn in tax increases on corporations and wealthy residents to fund universal childcare.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/hochul-new-york-taxes-wealthy-childcare",
-      "points": [
-        "Governor Kathy Hochul proposes $3bn in tax hikes.",
-        "Tax increases targeted at corporations and wealthy residents.",
-        "Plan unveiled in New York Post op-ed as part of upcoming state budget."
-      ]
-    },
-    {
-      "summary": "Israeli opposition leader Eisenkot forms new coalition government, faces Knesset confidence vote next week.",
-      "url": "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel",
-      "points": [
-        "Eisenkot admits uncertainty about coalition members.",
-        "Confidence vote scheduled for next week in Knesset.",
-        "Eisenkot justifies move as necessary to counter Netanyahu's government."
       ]
     }
   ]
