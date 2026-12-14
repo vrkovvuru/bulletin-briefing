@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-14T01:41:44.321150Z",
+  "generated": "2026-12-14T03:41:56.245382Z",
   "summaries": [
+    {
+      "summary": "Al Leong, known for roles in action films like Die Hard and Lethal Weapon, died at 74.",
+      "significance": "Al Leong's death marks the passing of a notable figure in 80s and 90s action films, recognized for his roles in iconic movies like Die Hard and Lethal Weapon.",
+      "url": "https://www.theguardian.com/film/2026/dec/14/al-leong-death-martial-artist-hollywood-stuntman-die-hard-lethal-weapon-films",
+      "points": [
+        "Leong died in Burbank, California, due to complications from a stroke.",
+        "He was nicknamed the \"most killed man in Hollywood\" for frequent henchman roles.",
+        "His film credits include Die Hard, Lethal Weapon, and Big Trouble in Little China."
+      ]
+    },
+    {
+      "summary": "A royal commission will probe alleged corruption involving underworld figure Mick Gatto in Victoria\u2019s construction sector.",
+      "significance": "The inquiry into Mick Gatto's role probes alleged corruption, affecting Victoria\u2019s construction sector's integrity.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/14/mick-gatto-cfmeu-big-build-royal-commission-victoria-ntwnfb",
+      "points": [
+        "Mick Gatto attended the royal commission as a spectator for the third time.",
+        "The inquiry focuses on Gatto\u2019s role as an employer representative in construction.",
+        "The royal commission investigates alleged corruption in Victoria\u2019s construction sector."
+      ]
+    },
+    {
+      "summary": "Australian teenager pleads guilty to plotting violent crimes, including a murder solicitation, for a Swedish crime syndicate.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/14/teenager-in-australia-pleads-guilty-foxtrot-criminal-network-sweden-ntwnfb",
+      "points": [
+        "Teenager worked with Foxtrot network, a Swedish transnational crime group.",
+        "Crimes were planned via mobile phone from New South Wales, Australia.",
+        "The teenager pleaded guilty to three counts in children\u2019s court."
+      ]
+    },
+    {
+      "summary": "Coalition wins largest majority in Victoria's history, securing 74 out of 88 seats in the Legislative Assembly.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/14/victoria-election-final-seats-count-coalition-secures-majority-in-history-labor-wiped-out",
+      "points": [
+        "Coalition secured 74 seats, the largest majority in Victorian history.",
+        "Labor reduced to just three seats, Greens won nine, and One Nation two.",
+        "Key seats decided include Eureka for One Nation, Melton for Liberals, and Broadmeadows for Greens."
+      ]
+    },
+    {
+      "summary": "Young viewers are increasingly disinterested in AI-generated content, according to a recent study.",
+      "significance": "Young viewers' growing disinterest in AI-made content signals a significant shift, affecting producers' decisions on content creation methods.",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "points": [
+        "Study shows a -13% net share decrease in Gen Alpha and Gen Z interest in AI-made content from May to November 2025.",
+        "Comfort levels among young viewers fell in all categories of AI use in film and TV production.",
+        "Young listeners showed a 10-point drop in interest in AI-generated music, from -6% to -16%."
+      ]
+    },
+    {
+      "summary": "A filesystem has been fully converted to Rust, marking a significant shift from C.",
+      "url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
+      "points": [
+        "The conversion eliminated most C code, leaving only vendored shims.",
+        "Rust's type system and borrow checker helped reduce bugs, including logic bugs.",
+        "The transition improves portability and allows for more efficient, shared code."
+      ]
+    },
     {
       "summary": "The deaths of 18 elephants in Kenya\u2019s Amboseli ecosystem due to suspected poisoning have raised concerns over shrinking wildlife habitats.",
       "significance": "The deaths of 18 elephants highlight the threats posed by habitat loss and human-wildlife conflict in Kenya's Amboseli ecosystem.",
@@ -3692,62 +3749,6 @@
         "Mahdi Tounsi, a 26-year-old Hebrew University student, faces detention.",
         "Detention linked to alleged anti-Arab crackdown, according to rights groups.",
         "Tounsi works on Arab-Jewish coexistence initiatives and was arrested last month."
-      ]
-    },
-    {
-      "summary": "Supreme Court to hear arguments on a Washington state law protecting trans youth in shelters.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/supreme-court-trans-youth-washington",
-      "points": [
-        "Case involves parental rights and legal standing to challenge the 2023 law.",
-        "Law aims to protect transgender kids and those seeking reproductive healthcare.",
-        "Hearing scheduled for Monday."
-      ]
-    },
-    {
-      "summary": "Ex-LA sheriff\u2019s deputy Michael Meiser sentenced over nine years for smuggling heroin to gang members in jail via Pringles cans.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/los-angeles-sheriff-deputy-sentenced-drugs",
-      "points": [
-        "Michael Meiser, 41, received more than nine years in prison.",
-        "Meiser smuggled over a pound of heroin in potato chip cans.",
-        "The heroin was intended for detained gang affiliates in the jail."
-      ]
-    },
-    {
-      "summary": "Chevron\u2019s LNG plant in Western Australia burned off six times more gas than expected, increasing its greenhouse gas footprint.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/chevron-lng-pilbara-greenhouse-gas-footprint-methane-flaring-six-times-higher",
-      "points": [
-        "Chevron's Gorgon LNG plant burned off excess gas at six times the expected rate.",
-        "The plant also released large methane plumes to manage pressure in its CCS system.",
-        "FOI documents revealed the plant's greenhouse gas emissions were significantly higher than estimated."
-      ]
-    },
-    {
-      "summary": "A new font called Sans AI, designed to prevent AI from reading text, fails to be accessible to screen readers, effectively blocking blind users while AI can still read it.",
-      "significance": "This story highlights how an anti-AI font designed to thwart AI reading actually impedes accessibility for blind readers, failing web content accessibility guidelines.",
-      "url": "https://xogium.me/sans-ai-reads-fine-to-ai",
-      "points": [
-        "Sans AI is a font and Chrome extension from RMIT University in Melbourne.",
-        "The font replaces text with random codes, making it unreadable to screen readers but accessible to AI.",
-        "The font violates WCAG guidelines by failing to provide text alternatives for non-text content."
-      ]
-    },
-    {
-      "summary": "Users on Hacker News discuss not receiving notifications from DoorDash about a data breach affecting 274 million accounts.",
-      "url": "https://news.ycombinator.com/item?id=50795410",
-      "points": [
-        "Data breach compromised names, email addresses, phone numbers, and physical addresses.",
-        "DoorDash claims to have notified affected users as legally required, but many users report no notification.",
-        "Users learned of the breach through Have I Been Pwned (HIBP) rather than from DoorDash."
-      ]
-    },
-    {
-      "summary": "The article discusses advancements in AI research, including a new voice cloning benchmark and an AI model that autonomously created popular Hugging Face models.",
-      "significance": "This story highlights the growing capabilities of AI in voice cloning and autonomous research, indicating significant advancements and potential misuse risks.",
-      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-      "points": [
-        "BosonAI's Higgs-Multilingual benchmark assesses voice cloning in 110 languages using recordings from over 8,000 speakers.",
-        "An AI model named Horizon autonomously created 38 models on Hugging Face, achieving over 250,000 downloads and mentions in arXiv papers.",
-        "The voice cloning benchmark shows that lower-resource languages, particularly those from Africa, pose significant challenges for AI systems."
       ]
     }
   ]
