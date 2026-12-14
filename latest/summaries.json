@@ -1,6 +1,89 @@
 {
-  "generated": "2026-12-14T15:42:37.824642Z",
+  "generated": "2026-12-14T17:41:58.046224Z",
   "summaries": [
+    {
+      "summary": "Writer expresses preference for analogue methods amid concerns over tech vulnerabilities and privacy.",
+      "significance": "The article highlights growing public concern over technological overreach and data security, prompting a desire to revert to simpler, analogue methods.",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/14/age-of-tech-dread-shift-to-analogue",
+      "points": [
+        "Writer dreams of using vinyl records and battery-fuelled torches.",
+        "DNA detection can now trace individuals across 200 miles.",
+        "Advances in tech raise concerns over privacy and potential misidentification."
+      ]
+    },
+    {
+      "summary": "Charli XCX's album \"Music, Fashion, Film\" is named one of the best albums of 2026, showcasing her multifaceted career.",
+      "url": "https://www.theguardian.com/music/2026/dec/14/the-50-best-albums-of-2026-no-5-charli-xcx-music-fashion-film",
+      "points": [
+        "Charli XCX released \"Music, Fashion, Film\" in July 2026.",
+        "She has won five Brit Awards and two Grammy Awards.",
+        "The artist has appeared in seven films and launched a production company in the last two years."
+      ]
+    },
+    {
+      "summary": "Trump delivers opening remarks at G20 summit in Florida, Putin addresses via videolink.",
+      "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+      "points": [
+        "G20 summit hosted at Trump\u2019s Doral resort in Florida.",
+        "Trump hopes discussions will focus on peace.",
+        "A 22-foot gold statue of Trump is located at the resort."
+      ]
+    },
+    {
+      "summary": "A magnitude 5.8 earthquake in Gansu, China, killed 61 people and injured over 100, with rescuers facing harsh conditions.",
+      "significance": "The story highlights the devastating impact of the earthquake in China, leading to 61 deaths and extensive damage, with rescue efforts complicated by harsh weather conditions.",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "At least 61 people died and 121 were injured in the quake.",
+        "Over 6,300 houses were damaged or destroyed in the rural region.",
+        "Rescue efforts are complicated by sub-zero temperatures and icy roads."
+      ]
+    },
+    {
+      "summary": "Serbian police escort residents back to blast-devastated homes near an explosives factory where explosions killed at least 14 and injured over 1,700.",
+      "url": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
+      "points": [
+        "Explosions at Prva Iskra-Namenska Proizvodnja complex in Barič, a Belgrade suburb.",
+        "At least 14 people dead, more than 1,700 injured from the pre-dawn Saturday blasts.",
+        "Nearly 6,000 people evacuated due to damage to power, water, and structural integrity of homes."
+      ]
+    },
+    {
+      "summary": "White House holds hearing on whether to terminate Fed governor Lisa Cook, despite Supreme Court ruling her firing illegal.",
+      "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+      "points": [
+        "White House conducts closed-door hearing on Cook's termination.",
+        "Supreme Court ruled in June that Cook\u2019s firing by Trump was illegal.",
+        "Trump fired Cook in 2025, alleging mortgage fraud against her."
+      ]
+    },
+    {
+      "summary": "UK PM Burnham pushes for global AI safety standards at G20, faces challenge with US and China.",
+      "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+      "points": [
+        "Burnham met Chinese President Xi Jinping to discuss AI safety standards.",
+        "UK aims to finalize a global AI safety deal when hosting a meeting next year.",
+        "Convincing the US and China to agree on AI safety is acknowledged as a significant challenge."
+      ]
+    },
+    {
+      "summary": "UK arts charity apologizes for cancelling a Gaza documentary screening and reschedules it.",
+      "url": "https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre",
+      "points": [
+        "Midlands Arts Centre apologizes for cancelling April 2026 screening of \"The Phoenix of Gaza\".",
+        "New screening date set for the documentary by Palestinian filmmaker Yousef Alhelou.",
+        "Event will include a Q&A session with the director, Yousef Alhelou."
+      ]
+    },
+    {
+      "summary": "SpaceX's plan to purchase Boca Chica state park near its Starbase launch site faces scrutiny over wildlife concerns.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/spacex-texas-state-park-hearing-birds",
+      "points": [
+        "Texas parks and wildlife commission met on Friday to discuss the potential sale.",
+        "Environmental groups worry about impacts on the threatened piping plover shorebirds.",
+        "SpaceX argues it would pay a premium price, with funds aiding the creation of a new state park."
+      ]
+    },
     {
       "summary": "School meals in Sudan are becoming scarce due to the war, leading to concerns about children\u2019s health and education.",
       "significance": "The scarcity of school meals in Sudan affects children\u2019s health and education, exacerbating the impact of the country\u2019s ongoing conflict and economic crisis.",
@@ -3667,91 +3750,6 @@
         "OpenBSD's documentation is cohesive and thorough, covering commands, standard-library functions, and configuration files.",
         "Linux documentation is often scattered across various formats and locations, making it difficult to access and maintain.",
         "The article advocates for prioritizing documentation to ensure systems remain understandable and maintainable over time."
-      ]
-    },
-    {
-      "summary": "Neural Deformable Optimizer (NeDO) is a learned iterative solver for cloth simulation that achieves robust and penetration-free results across various scenarios.",
-      "url": "https://zhoujingyu.com/nedo/",
-      "points": [
-        "NeDO is trained unsupervised on single-layer garments and generalizes to multi-layer outfits and robotic manipulation tasks.",
-        "It runs faster than real-time on a two-layer outfit with 45K triangles on a single commodity GPU.",
-        "NeDO has only around 110K parameters and converges in less than 2 hours on a single commodity GPU."
-      ]
-    },
-    {
-      "summary": "Thinktank warns Burnham\u2019s £4.7bn first-time buyers scheme mostly benefits those already likely to buy homes.",
-      "significance": "The story highlights that Burnham\u2019s scheme may not effectively assist those most in need of housing support, potentially widening the ownership gap.",
-      "url": "https://www.theguardian.com/money/2026/dec/08/andy-burnham-first-time-buyers-scheme-your-first-home-resolution-foundation",
-      "points": [
-        "Resolution Foundation states scheme could encourage spending more on pricey new-builds.",
-        "Home ownership remains out of reach for millions of private renters with limited savings.",
-        "Scheme lacks support for those without access to family financial assistance."
-      ]
-    },
-    {
-      "summary": "Green groups criticize the government's new climate-resilience plan, stating it fails to protect homes from chronic flooding in England.",
-      "url": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
-      "points": [
-        "More than 6m properties currently at risk from flooding and coastal erosion in England.",
-        "Projected 8m properties, or one in four, will be at risk by 2050 due to worsening climate crisis.",
-        "New climate-resilience plan was published on Tuesday to address increasing climate resilience."
-      ]
-    },
-    {
-      "summary": "The article discusses new features in the LLM CLI tool, including reasoning support and integration with OpenAI endpoints, showcased in a Datasette Advent Day video.",
-      "significance": "The story matters because it showcases new features in LLM CLI tool, including reasoning support and OpenAI endpoint integration, enhancing Datasette ecosystem capabilities.",
-      "url": "https://simonwillison.net/2026/Dec/7/llm/",
-      "points": [
-        "LLM 0.32 introduced reasoning support, displaying reasoning tokens as grey text on standard error in August.",
-        "The llm openai endpoint command allows running prompts against any OpenAI-compatible API endpoint.",
-        "The video demonstrates Qwen 4 35B-A3B describing a photo of pelicans using the llm openai endpoint command."
-      ]
-    },
-    {
-      "summary": "An unusually old wolf, nicknamed Guy Fieri, challenges perceptions about the lifespan and aging of wolves.",
-      "significance": "Guy Fieri the wolf's longevity challenges existing knowledge about typical wolf lifespans and could alter understanding of animal elders.",
-      "url": "https://www.theguardian.com/environment/2026/dec/07/guy-fieri-wolf-north-america-ageing-research",
-      "points": [
-        "Guy Fieri, the wolf, has white tufts of fur resembling the celebrity chef.",
-        "Most wolves in North America rarely survive past three years of age.",
-        "Guy Fieri's advanced age and visible signs of aging are uncommon among wolves."
-      ]
-    },
-    {
-      "summary": "Indigenous deaths in Australian custody hit record levels amid tough-on-crime policies.",
-      "significance": "The record number of Indigenous deaths in Australian custody highlights the impact of tough-on-crime policies and reflects a national crisis.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/deaths-in-custody-crisis-grows-as-australia-marks-grim-milestone-for-second-year-in-a-row-ntwnfb",
-      "points": [
-        "147 people died in custody between July 2025 and June 2026.",
-        "122 deaths occurred in prison, the highest since records began.",
-        "Legal service attributes high numbers to political competition on crime toughness."
-      ]
-    },
-    {
-      "summary": "New bipartisan bill mandates traffic detection technology for US military and civilian aircraft to prevent midair collisions.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/military-civilian-aircraft-traffic-detention-bill",
-      "points": [
-        "Bill response to 2025 crash near Washington DC that killed 67 people.",
-        "Technology alerts pilots to nearby air traffic to avoid collisions.",
-        "Based on NTSB recommendations post-January 2025 midair collision."
-      ]
-    },
-    {
-      "summary": "Ofsted will pause school inspections during Sats and the week before Christmas to ease pressure on headteachers.",
-      "url": "https://www.theguardian.com/education/2026/dec/07/ofsted-school-inspections-during-sats-week-before-christmas-lucy-powell-headteachers",
-      "points": [
-        "Lucy Powell, education secretary, to outline reforms on Tuesday.",
-        "Reforms aim to rebuild trust and reduce stress on headteachers.",
-        "Complaints from headteachers about the current inspection system's impact on mental health."
-      ]
-    },
-    {
-      "summary": "A 21-year-old Linux kernel flaw allows bypassing stateful firewall rules via crafted IPv6 packets, impacting versions from 2.6.15 to 7.3.x.",
-      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "points": [
-        "Vulnerability (CVE-2026-139281, CVSS 9.1) discovered in the IPv6 fragment reassembly code.",
-        "Affects Linux kernels from 2.6.15 (January 2006) to 7.3.x, impacting virtually all Linux systems using IPv6 with stateful firewall rules.",
-        "Patched versions include 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6, and mainline 7.4-rc1."
       ]
     }
   ]
