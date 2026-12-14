@@ -1,6 +1,71 @@
 {
-  "generated": "2026-12-14T19:42:26.136568Z",
+  "generated": "2026-12-14T21:41:50.921603Z",
   "summaries": [
+    {
+      "summary": "Yemen's Houthis are increasingly attacking Saudi Arabia, leveraging advancements in cheaper drone technology.",
+      "significance": "The article highlights how advancements in cheaper drone technology enable Yemen\u2019s Houthis to increase attacks on Saudi Arabia.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss",
+      "points": [
+        "Houthis attacks on Saudi Arabia are growing in frequency and intensity.",
+        "Advancements in cheaper drone technology are enabling the Houthis' attacks."
+      ]
+    },
+    {
+      "summary": "European leaders, including UK\u2019s Burnham and Italy\u2019s Meloni, rebuked Putin at the G20 summit in Miami, where Putin defended Russia\u2019s stance on Ukraine.",
+      "url": "https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine",
+      "points": [
+        "Putin spoke via video link, praising Trump and Xi Jinping.",
+        "Putin demanded Ukraine hold a referendum for peace, calling the war \"not an invasion\".",
+        "The summit, held at Trump\u2019s golf club, lacked concrete trade deals or conflict resolutions."
+      ]
+    },
+    {
+      "summary": "Robert Pattinson, cast as James Bond, is not sexist, which may disappoint fans expecting a chauvinistic portrayal.",
+      "url": "https://www.theguardian.com/film/2026/dec/14/robert-pattinson-is-not-a-misogynist-james-bond",
+      "points": [
+        "Christina Ricci states Pattinson is not misogynist.",
+        "Daniel Craig faced backlash in 2005 for seeming to dislike guns.",
+        "James Bond character famously loves guns, creating a contrast with Craig's initial image."
+      ]
+    },
+    {
+      "summary": "Albanese demands Putin end the Ukraine war, supports a temporary Christmas ceasefire.",
+      "significance": "Albanese's demand for Putin to end the war, alongside other G20 leaders, isolates Russia further and highlights international pressure for a permanent ceasefire in Ukraine.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
+      "points": [
+        "Albanese calls for permanent end to the conflict at G20.",
+        "US President Trump announces a Christmas ceasefire from 24 to 26 December.",
+        "Putin is further isolated as absent Russian leader at G20."
+      ]
+    },
+    {
+      "summary": "Trump faces criticism for hosting G20 summit at his resorts, benefiting financially.",
+      "url": "https://www.theguardian.com/world/2026/dec/14/trump-host-g20-at-his-own-resort",
+      "points": [
+        "World leaders and entourages staying at Trump's National Doral Resort.",
+        "Trump hosted a dinner at Mar-a-Lago during the summit.",
+        "Financial benefit to Trump Organization from summit attendees is noted."
+      ]
+    },
+    {
+      "summary": "Gemini Agent offers a new continuous conversation AI assistant that handles tasks across various apps and the web.",
+      "significance": "Gemini Agent integrates task management, continuous conversation, and background work across Google apps, enhancing user productivity and convenience.",
+      "url": "https://gemini.google/overview/agent/",
+      "points": [
+        "Free on mobile in over 70 languages for users 18+ in the US, Canada, Australia, and South Korea.",
+        "Provides a tailored morning brief from Gmail and Calendar, flagging schedule conflicts, unpaid bills, or urgent emails.",
+        "Can handle multiple tasks, draft replies in Gmail, compare prices, and track savings without juggling tabs."
+      ]
+    },
+    {
+      "summary": "Researchers demonstrate a method to read keystrokes from MacBook motion sensors using a neural network trained on vibrations.",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "points": [
+        "Neural network guesses keys with up to 95% accuracy after 15 minutes of training.",
+        "MacBook's accelerometer and gyroscope record keystroke vibrations at 800 Hz.",
+        "No special permissions required to access motion sensor data on macOS 26."
+      ]
+    },
     {
       "summary": "Western allies see Israel's new government as an opportunity to realign relations after Netanyahu's tenure.",
       "significance": "Western allies see Israel\u2019s new government as an opportunity to realign relations after Netanyahu's far-right era.",
@@ -3687,70 +3752,6 @@
         "Investigation started on December 5, 2026, to assess unauthorized access to credentials.",
         "No evidence found yet that community or enterprise releases have been compromised.",
         "HashiCorp is restricting new software releases as a precautionary measure."
-      ]
-    },
-    {
-      "summary": "The official War Thunder forum will shut down and transition to read-only mode before being entirely removed.",
-      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
-      "points": [
-        "The forum will switch to read-only on December 28th and be removed entirely after February 8th.",
-        "All forum data, including posts, comments, and messages, will be deleted upon removal.",
-        "Players are encouraged to join the newly created Discord for continued discussions."
-      ]
-    },
-    {
-      "summary": "A software engineer recounts their journey from unemployment to a successful career, highlighting the importance of community support and mental health treatment.",
-      "url": "https://news.ycombinator.com/item?id=50805617",
-      "points": [
-        "The author posted on HN in 2016, struggling to find a job after graduating with a software engineering degree.",
-        "By 2018, the author secured a job, moved out, and improved their health after applying to over 250 positions.",
-        "The author was diagnosed with ADHD and mild depression in 2022, emphasizing the importance of seeking medical help for mental health issues."
-      ]
-    },
-    {
-      "summary": "Successful OnlyFans creators, like Siri Dahl, face relationship challenges due to the site's emphasis on fostering intimate connections with subscribers.",
-      "significance": "The story highlights that OnlyFans creators who succeed most are those offering relational intimacy rather than explicit content, impacting their personal relationships.",
-      "url": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
-      "points": [
-        "Siri Dahl, an OnlyFans creator, lives in the San Fernando Valley, a known porn industry hub.",
-        "Dahl and her fiancé Coco have shot scenes together in their affluent home.",
-        "The article raises questions about maintaining personal intimacy amidst professional sexual content creation."
-      ]
-    },
-    {
-      "summary": "Etiquette experts offer 43 rules to navigate Christmas social stresses, from office parties to gift-giving dilemmas.",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/08/christmas-etiquette-rules",
-      "points": [
-        "43 rules cover everything from mistletoe to regifting.",
-        "Experts aim to ease stress and tension during the holiday season.",
-        "Guidelines include how to politely decline holiday party accessories."
-      ]
-    },
-    {
-      "summary": "A new documentary reveals Desmond Tutu's aggressive stance against Reagan and Thatcher over apartheid sanctions.",
-      "url": "https://www.theguardian.com/film/2026/dec/08/reagan-fierce-furious-archbishop-desmond-tutu-apartheid-south-africa",
-      "points": [
-        "Tutu met Reagan in 1984, frustrated by his resistance to sanctions.",
-        "Tutu told reporters in 1986: \"The west as represented by President Reagan can go to hell.\"",
-        "The documentary by Sam Pollard shows Tutu's fierce resistance, contrasting his peaceful image."
-      ]
-    },
-    {
-      "summary": "Woolworths shut down online shopping services after experiencing a second cyber-attack within days.",
-      "significance": "Cyber-attack forces Woolworths to temporarily shut down online shopping services in Australia and New Zealand, affecting customers' ability to shop and earn rewards.",
-      "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
-      "points": [
-        "Attack affects online shopping in Australia and New Zealand.",
-        "Woolworths promises to fix the issue as soon as possible."
-      ]
-    },
-    {
-      "summary": "Alan Jones, a former radio host, is on trial for allegedly indecently assaulting a young athlete he sponsored and introduced to figures like John Howard.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/alan-jones-introduced-young-athlete-he-allegedly-assaulted-to-high-profile-people-such-as-john-howard-court-hears-ntwnfb",
-      "points": [
-        "Jones faces 19 counts of indecent assault and two counts of sexual touching.",
-        "Prosecutor claims the athlete, known as complainant J, did not consent to any sexual contact.",
-        "Jones introduced the athlete to high-profile individuals including former PM John Howard."
       ]
     }
   ]
