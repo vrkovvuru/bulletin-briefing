@@ -1,6 +1,90 @@
 {
-  "generated": "2026-12-14T13:45:18.985067Z",
+  "generated": "2026-12-14T15:42:37.824642Z",
   "summaries": [
+    {
+      "summary": "School meals in Sudan are becoming scarce due to the war, leading to concerns about children\u2019s health and education.",
+      "significance": "The scarcity of school meals in Sudan affects children\u2019s health and education, exacerbating the impact of the country\u2019s ongoing conflict and economic crisis.",
+      "url": "https://www.aljazeera.com/features/2026/12/14/school-meals-in-sudan-become-scarce-sparking-fears-about-childrens-health?traffic_source=rss",
+      "points": [
+        "19.5 million people in Sudan, about 41% of the population, face acute food insecurity.",
+        "More than 5 million people are experiencing emergency levels of hunger, while 135,000 face famine-level hunger.",
+        "Community initiatives like Taftor Bas aim to support over 800,000 children at risk of severe malnutrition."
+      ]
+    },
+    {
+      "summary": "Germany's far-right AfD party made a significant political gain with Ulrich Siegmund's election as leader of Saxony-Anhalt.",
+      "url": "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
+      "points": [
+        "Ulrich Siegmund of the AfD became leader of Saxony-Anhalt.",
+        "Chancellor Friedrich Merz described the event as a \"profound turning point.\"",
+        "Germany has historically maintained a firewall against far-right resurgence since WWII."
+      ]
+    },
+    {
+      "summary": "Ivanka Trump declines UN ambassador role after being floated by her father, President Trump.",
+      "significance": "Ivanka Trump's rejection of the UN ambassador role clarifies her future path and responds to the president's public suggestion.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/ivanka-trump-united-nations",
+      "points": [
+        "Ivanka Trump expressed gratitude but declined the UN ambassador position.",
+        "Donald Trump had publicly considered both Ivanka and Melania for the role.",
+        "Ivanka's response was shared on X, formerly known as Twitter."
+      ]
+    },
+    {
+      "summary": "House to vote on legislation barring Chinese entities from buying US farmland, while progressives focus on pushing candidates to the left.",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+      "points": [
+        "House to vote on legislation on Monday or Tuesday.",
+        "Legislation aims to prevent Chinese entities from purchasing US farmland.",
+        "Alexandria Ocasio-Cortez emphasizes the importance of making progressive messages resonate across the field."
+      ]
+    },
+    {
+      "summary": "EU urged to prioritize human rights in Gulf dealings during Brussels security summit.",
+      "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+      "points": [
+        "Campaigners emphasized issues of political prisoners and migrant labor abuse.",
+        "EU\u2019s foreign policy chief Kaja Kallas chaired the meeting with Gulf Cooperation Council.",
+        "Ministers aimed to strengthen ties amid Middle East instability."
+      ]
+    },
+    {
+      "summary": "Anne Longfield warns that child abuse by grooming gangs continues despite numerous inquiries.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/14/abuse-children-grooming-gangs-still-happening-says-inquiry-chair-anne-longfield-england-wales",
+      "points": [
+        "Anne Longfield states abuse severity and scale are \"shocking\".",
+        "The issue persists across England and Wales.",
+        "Hundreds of previous inquiries have not stopped the abuse."
+      ]
+    },
+    {
+      "summary": "Independent grocers in Australia are seeing a surge in customers due to ongoing supply chain issues at Woolworths caused by a cyber-attack.",
+      "url": "https://www.theguardian.com/business/2026/dec/14/australians-turn-to-independent-grocers-as-cyber-attack-on-woolworths-continues-to-bite",
+      "points": [
+        "Cattle farmers will face significant impacts due to meat supply chain backlogs.",
+        "Dom Mollica, owner of MNM Fruit in Melbourne, reported an influx of new customers.",
+        "Extra stock appeared in Melbourne\u2019s Epping wholesale market as some deliveries were halted."
+      ]
+    },
+    {
+      "summary": "A nostalgic look at web design in 1995 contrasts it with modern web development practices.",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/11/",
+      "points": [
+        "5MB of space was allocated on a college's studentweb server in 1995.",
+        "Websites in 1995 were simple HTML files, easily edited via telnet on UNIX terminals.",
+        "Modern websites use complex frameworks and languages, often automated by AI."
+      ]
+    },
+    {
+      "summary": "HashiCorp's HCP Terraform service remains down due to unauthorized access, impacting a subset of customers.",
+      "significance": "The story matters as it highlights ongoing service disruptions and security issues affecting HashiCorp customers, impacting service availability and functionality.",
+      "url": "https://status.hashicorp.com",
+      "points": [
+        "Security incident announced in a December 9, 2026, bulletin (HCSEC-2026-64).",
+        "Service restoration delayed as HashiCorp conducts security hardening.",
+        "HCP Infragraph and Vault Dedicated functions also face temporary service degradations."
+      ]
+    },
     {
       "summary": "Israeli cabinet approves an inquiry into security failures leading to the deadly October 7 attack by Hamas.",
       "significance": "The inquiry aims to address security failures leading to the deadly October 7 attack, providing answers to victims' families and examining past decisions and intelligence lapses.",
@@ -3668,89 +3752,6 @@
         "Vulnerability (CVE-2026-139281, CVSS 9.1) discovered in the IPv6 fragment reassembly code.",
         "Affects Linux kernels from 2.6.15 (January 2006) to 7.3.x, impacting virtually all Linux systems using IPv6 with stateful firewall rules.",
         "Patched versions include 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6, and mainline 7.4-rc1."
-      ]
-    },
-    {
-      "summary": "Cohere launched Transcribe 2, a new speech-to-text model family, with a web app for live transcription.",
-      "significance": "This story matters as it showcases a new web app enabling live transcription using Cohere Transcribe 2 models, enhancing real-time speech-to-text capabilities.",
-      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-      "points": [
-        "The web app supports uploading audio or live microphone input for transcription using either model.",
-        "Live transcription mode processes audio in segments up to 20 seconds, updating transcriptions as new audio is captured."
-      ]
-    },
-    {
-      "summary": "A car crash off a cliff in the Blue Mountains resulted in a nine-year-old's death, a teenage girl in critical condition, and a woman rescued.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/child-dead-after-car-plunges-over-blue-mountains-cliff-west-of-sydney",
-      "points": [
-        "Nine-year-old boy died after a car plunged off a cliff in Hawkesbury Heights.",
-        "Teenage girl is in critical condition following the crash.",
-        "Woman was airlifted to hospital from the wreckage."
-      ]
-    },
-    {
-      "summary": "Trump threatens to end Ukraine aid and withdraw US troops unless Congress extends government funding by Friday.",
-      "significance": "Trump's ultimatum over aid and troop presence escalates pressure on bipartisan agreement to avoid government shutdown.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding",
-      "points": [
-        "Trump demands funding extension by December 11 to avoid government shutdown.",
-        "Ultimatum includes potential withdrawal of US troops from NATO countries.",
-        "Democratic majorities set to take over Congress at the start of 2027."
-      ]
-    },
-    {
-      "summary": "A man returning to NSW from the Democratic Republic of Congo with symptoms tested negative for Ebola but positive for malaria.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/nsw-man-tests-negative-for-ebola-after-returning-from-trip-to-democratic-republic-of-congo-with-symptoms",
-      "points": [
-        "The patient is being treated at the NSW Biocontainment Centre at Westmead.",
-        "Health authorities confirmed the man tested positive for malaria.",
-        "The test results came in on Tuesday morning."
-      ]
-    },
-    {
-      "summary": "New York sues to prevent ICE from opening a temporary detention facility for women in Batavia.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/new-york-sues-ice-batavia-detenion-center",
-      "points": [
-        "Lawsuit filed by Governor Kathy Hochul and Attorney General Letitia James.",
-        "Facility described as \"tent-like,\" raising safety and well-being concerns.",
-        "Batavia's harsh winter conditions cited as a significant concern."
-      ]
-    },
-    {
-      "summary": "Founders of Uncle Nearest whiskey brand indicted for defrauding investors and lenders of over $250m.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/uncle-nearest-whisky-founders-fraud-charges",
-      "points": [
-        "Fawn and Keith Weaver charged with six counts including securities fraud and money laundering.",
-        "The couple diverted funds for personal use to portray their company as a high-growth business.",
-        "Uncle Nearest, once valued at $1.1bn, is based in Tennessee."
-      ]
-    },
-    {
-      "summary": "Unprivileged users can hijack TCP ports on Linux kernels from 4.11 to 7.4-rc3, affecting any configuration.",
-      "significance": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11, allowing interception of traffic from other processes.",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "points": [
-        "Vulnerability introduced in v4.11 (2017-04-30) with commit 637bc8bbe6c0a288a596edfdcdd5657c72a848db.",
-        "Fixed in v7.4-rc4 (2026-11-22) with commit f675070191f202010b010160b509a543dd232ae6.",
-        "CVSS score: 7.8 High, affecting all unpatched kernels since 2017."
-      ]
-    },
-    {
-      "summary": "A person completed a Master's in Mathematics over six years as a hobby through the Open University, Milton Keynes, United Kingdom.",
-      "url": "https://news.ycombinator.com/item?id=50798828",
-      "points": [
-        "Completed Master's in Mathematics with Distinction after 15 years away from formal education.",
-        "Inspired by a comment on HN, the individual pursued mathematics modules as a hobby.",
-        "The journey was compared to someone pursuing an advanced degree in physics after financial ruin."
-      ]
-    },
-    {
-      "summary": "Cohere launches Transcribe 2, an advanced speech recognition model that offers higher accuracy and efficiency, now available in a smaller Nano version.",
-      "url": "https://cohere.com/blog/transcribe-2",
-      "points": [
-        "Transcribe 2 achieves a 4.39% WER on English datasets, outperforming previous models.",
-        "The Nano version matches the accuracy of the original at a quarter of its size.",
-        "Transcribe 2 leads the Hugging Face Open ASR Leaderboard in both English and multilingual tracks."
       ]
     }
   ]
