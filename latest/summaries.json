@@ -1,6 +1,73 @@
 {
-  "generated": "2026-12-14T23:41:44.361601Z",
+  "generated": "2026-12-15T01:42:09.310992Z",
   "summaries": [
+    {
+      "summary": "EU imposes new sanctions targeting Russia\u2019s Rassvet satellite project and other sectors, amid discussions at the G20 summit.",
+      "significance": "EU sanctions targeting Russia\u2019s version of Starlink aim to disrupt Russian military communications capabilities, affecting the technological warfare dynamics in Ukraine.",
+      "url": "https://www.theguardian.com/world/2026/dec/15/ukraine-war-briefing-fresh-eu-sanctions-russia-rassvet-version-starlink",
+      "points": [
+        "EU sanctions target Russian Rassvet satellite project, aiming to have over 900 satellites by 2035.",
+        "Putin faces criticism at G20 for Russia\u2019s war in Ukraine, while Trump defends Putin\u2019s stance.",
+        "Ukraine and Russia agree to three holiday ceasefires, including a Christmas truce from December 24-26."
+      ]
+    },
+    {
+      "summary": "BookTok star Luke Bateman postpones his book tour due to criticism over high ticket prices.",
+      "significance": "Bateman's response to criticism over ticket prices for his book tour highlights the debate around accessibility in celebrity-led publishing.",
+      "url": "https://www.theguardian.com/books/2026/dec/15/luke-bateman-postpones-son-of-ember-book-tour-ticket-price-backlash",
+      "points": [
+        "Bateman faced backlash for a $250 meet-and-greet tier.",
+        "He retired from rugby league in 2020 and gained fame on TikTok as a book reviewer.",
+        "Bateman secured a two-book deal with Simon & Schuster last year."
+      ]
+    },
+    {
+      "summary": "Ingham\u2019s, a major poultry producer, forecasts a $20m loss due to supply chain disruptions from Woolworths' cyber-attack.",
+      "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
+      "points": [
+        "Supply chain disruptions caused by Woolworths' cyber-attack will cost Ingham\u2019s up to $20m.",
+        "Lower sales volumes into Woolworths and increased product wastage are contributing factors.",
+        "Disruptions are impacting the lead-up to Christmas, with some stores low on essential items."
+      ]
+    },
+    {
+      "summary": "NSW planning commission rejects a proposed mine near Mudgee due to health risks, relieving local residents.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
+      "points": [
+        "Independent Planning Commission rejected the Bowdens silver project near Mudgee, NSW.",
+        "Project aimed to extract up to 30m tonnes of ore over 23 years.",
+        "Decision based on potential 'irreversible adverse health effects' on locals."
+      ]
+    },
+    {
+      "summary": "Independent checks verified 15 Lean projects against 41 published statements, confirming proof validity.",
+      "significance": "Verification confirms Lean\u2019s acceptance of proofs for 41 mathematical statements, validating formal conjectures without settling their intended meaning.",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "points": [
+        "15 Lean projects checked against 41 statements published on 7 December 2026.",
+        "All projects passed checks, dependent only on Lean\u2019s three standard axioms.",
+        "Some proof checkers reached limits on some targets but did not reject any proofs."
+      ]
+    },
+    {
+      "summary": "A new \"extract columns\" feature in Datasette allows refactoring denormalized tables.",
+      "significance": "The story matters as it introduces a new UI feature for refactoring tables in Datasette, aiding in data cleaning and management for users.",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "points": [
+        "Feature enables extracting columns into a separate foreign key relationship table.",
+        "Part of Datasette's evolution to include more data cleaning features.",
+        "Uses sqlite-utils extract mechanism, a growing trend in Datasette features."
+      ]
+    },
+    {
+      "summary": "sqlite-utils 4.4 introduces new callback features for table transformations.",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "points": [
+        "New before_swap= callback for table.transform() and table.extract().",
+        "Feature suggested by GPT-6.3 Astra to address Datasette column extraction issue.",
+        "Release tagged with sqlite-utils and annotated-release-notes."
+      ]
+    },
     {
       "summary": "Federal judge dismisses charges against James Comey for leaking classified information in 2016.",
       "significance": "The dismissal marks another setback in Trump's efforts to retaliate against James Comey, clearing Comey of potential charges for a 2016 leak.",
@@ -3687,71 +3754,6 @@
       "points": [
         "Her final episode will air on December 20 with actress Sigourney Weaver.",
         "Laverne, 48, has faced personal challenges including caring for her parents and two cancer diagnoses."
-      ]
-    },
-    {
-      "summary": "Award-winning boxing writer Donald McRae answers questions about the highly anticipated Fury v Joshua fight.",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/07/fury-v-joshua-put-your-questions-to-award-winning-boxing-writer-donald-mcrae",
-      "points": [
-        "McRae addresses concerns over hyperbole in boxing journalism and its causes.",
-        "Discussion on whether boxing has adapted to the 24-hour news cycle and social media.",
-        "The fight between Fury and Joshua, after years of delays, is finally happening."
-      ]
-    },
-    {
-      "summary": "Supreme Court considers allowing states to remove suspected non-citizens from voter rolls.",
-      "significance": "Case could enable states to remove suspected non-citizens from voter rolls, impacting electoral processes and voter eligibility standards.",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
-      "points": [
-        "Federal law bans purges of \"ineligible voters\" within 90 days of an election.",
-        "RNC argues non-citizens are always ineligible, exempting them from the ban.",
-        "Debate centers on interpretation of who qualifies as an \"ineligible voter."
-      ]
-    },
-    {
-      "summary": "New York Times sues Elon Musk\u2019s AI company, SpaceXSI, for copyright infringement over Grok chatbot.",
-      "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
-      "points": [
-        "Lawsuit filed in San Francisco\u2019s federal court on Monday.",
-        "Claims Grok chatbot 'recites Times content verbatim'.",
-        "Seeks billions of dollars in damages for copyright infringement and web traffic diversion."
-      ]
-    },
-    {
-      "summary": "Retirees face difficulties as their superannuation fails to keep up with rising rents.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/09/renting-superannuation-super-rent-hikes-retirement-housing",
-      "points": [
-        "Retired renters require nearly four times the superannuation compared to homeowners.",
-        "Sharon Dyson, a single mum and former casual teacher, depleted her super for rent and family aid.",
-        "Problem may escalate due to declining home ownership rates among retirees."
-      ]
-    },
-    {
-      "summary": "Donald Knuth, renowned computer scientist, discusses his work on TAOCP and his interactions with AI systems.",
-      "significance": "The growing number of bug reports for Knuth's books highlights the shifting landscape of computer science, affecting his ability to continue his work.",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "points": [
-        "Knuth has been working on TAOCP since 1962, with volumes five, six, and seven still unfinished.",
-        "In 2025, Knuth received a surge in bug reports for his books, with some emails containing over 200 errors."
-      ]
-    },
-    {
-      "summary": "R2 storage pricing increases to $0.0185 per GB-month starting January 1, 2027, with existing users transitioning by March 15, 2027.",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
-      "points": [
-        "New subscriptions on or after January 1, 2027, pay $0.0185 per GB-month.",
-        "Existing users pay $0.015 per GB-month until March 15, 2027, then $0.0185.",
-        "High-bandwidth options available in increments of 100 Gbps for dedicated network links."
-      ]
-    },
-    {
-      "summary": "Fishing in Cape Verde faces threats from industrial fleets, climate change, and shark population growth, endangering a traditional livelihood.",
-      "significance": "Industrial fleets, climate change, and shark population growth threaten Cape Verde's traditional fishing communities, jeopardizing a centuries-old way of life.",
-      "url": "https://www.theguardian.com/environment/2026/dec/08/cape-verde-fogo-artisanal-fishing-climate-shark",
-      "points": [
-        "Industrial fleets, climate crisis, and growing shark populations pressure local fishermen.",
-        "A fishing crew lost their catch and gear when an inexperienced member capsized their boat.",
-        "José Augusto Rodrigues da Rosa continues fishing off the south coast of Fogo Island."
       ]
     }
   ]
