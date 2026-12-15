@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-15T17:43:08.399258Z",
+  "generated": "2026-12-15T19:41:54.017554Z",
   "summaries": [
+    {
+      "summary": "Trump's G20 summit in Florida focused on individual deals benefiting the US rather than joint communiques or multilateral policies.",
+      "significance": "The story highlights a shift from multilateral policy discussions to US-centric bilateral deals at the G20 summit.",
+      "url": "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
+      "points": [
+        "Trump hosted profitable side hustles at his Florida estates.",
+        "Summit included peace deals, trade deals, arms deals, and infrastructure deals.",
+        "US prepared summit papers late, reflecting focus on bilateral, not multilateral, deals."
+      ]
+    },
+    {
+      "summary": "Kiran Kaur, mother of Henry Nowak's killer, is set to be deported to India on January 9.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Kiran Kaur was jailed for three years in July for hiding the murder weapon.",
+        "Kaur's deportation hearing will be considered by the Upper Tribunal Immigration and Asylum Chamber.",
+        "Kaur's lawyers have until 16:00 GMT on Wednesday to file an application to prioritize the case."
+      ]
+    },
+    {
+      "summary": "The Eskimo curlew, once abundant in western Canada and Alaska, has been declared globally extinct by Canadian authorities.",
+      "significance": "The declaration marks a significant loss in Canadian wildlife, highlighting the long-term impacts of human activities on migratory bird populations.",
+      "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
+      "points": [
+        "Last reliably seen in 1963 in Barbados, where it was mistakenly shot.",
+        "Once numbered in the hundreds of thousands across its habitat.",
+        "First Canadian bird to be declared extinct in over a century."
+      ]
+    },
+    {
+      "summary": "UK drug advisers warn that privately prescribed cannabis products may pose greater risks than illicit drugs.",
+      "url": "https://www.theguardian.com/society/2026/dec/15/privately-prescribed-cannabis-risk-illicit-drug-advisers-warn",
+      "points": [
+        "Advisory Council on the Misuse of Drugs raises concerns over the strength and safety of millions of cannabis products.",
+        "Dozens of private clinics offer cannabis products for conditions like anxiety and chronic pain with little evidence of effectiveness.",
+        "Concerns include prescribing practices and the lack of evidence supporting the safety and efficacy of these products."
+      ]
+    },
+    {
+      "summary": "The Scottish government opposes UK's plan to lower electric vehicle sales targets, blocking Andy Burnham's proposal.",
+      "url": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
+      "points": [
+        "Stephen Flynn, Scotland\u2019s economy and transport secretary, deems the UK's proposal \"not credible.\"",
+        "The UK government aims to reduce EV sales target from 80% to 53% by 2030.",
+        "Scottish government refuses to introduce necessary legislation, potentially blocking the change."
+      ]
+    },
+    {
+      "summary": "The author's Go project's binary size ballooned to over 100 MB due to the inclusion of Anthropic and OpenAI SDKs.",
+      "significance": "The story highlights how Anthropic and OpenAI SDKs significantly increase Go binary sizes, affecting developers using these SDKs for simple API calls.",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "points": [
+        "The binary size increased by 75 MB solely due to the SDKs.",
+        "Go's dead-code elimination did not help because of the use of reflection in the HTML templating library.",
+        "The author replaced SDK usage with direct HTTP calls to reduce the binary size."
+      ]
+    },
     {
       "summary": "New Israeli foreign minister Yair Lapid condemns settler violence in the West Bank while aiming to rebuild ties with the EU.",
       "significance": "The story matters as it signals a potential shift in Israel's diplomatic approach under the new foreign minister, Yair Lapid, aiming to address settler violence and mend ties with the EU.",
@@ -3698,63 +3755,6 @@
         "Simon Peter Carman, from Perth, is accused of killing Tunchanok Donhomla, 17.",
         "Carman asked a translator to alter parts of his statement in court.",
         "The trial took place in Pattaya provincial court and lasted three days."
-      ]
-    },
-    {
-      "summary": "New White House press secretary Michael Waltz previously urged Republican voters to oppose Trump in 2016.",
-      "significance": "The story highlights a shift in Waltz's stance from opposing Trump in 2016 to serving in his administration, impacting perceptions of political loyalty and principle.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/michael-waltz-urged-republicans-stop-trump",
-      "points": [
-        "Waltz condemned Trump's military service record and comments on POWs.",
-        "He introduced himself as Lt Col, highlighting his multiple tours in Afghanistan.",
-        "The ad was produced by anti-Trump conservatives during the 2016 primary campaign."
-      ]
-    },
-    {
-      "summary": "Nancy Pelosi, in her farewell speech, urged fellow Democrats to take transformative action for Americans, marking the end of her nearly 40-year congressional career.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/nancy-pelosi-farewell-speech",
-      "points": [
-        "Pelosi, the first and only female House speaker, will retire in January.",
-        "She encouraged colleagues to \"know your why\" and fight for it.",
-        "Pelosi's career spans nearly 40 years in Congress."
-      ]
-    },
-    {
-      "summary": "Tasmanian salmon farms receive emergency permit for antibiotic florfenicol to manage disease.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/09/tasmanian-salmon-farms-antibiotic-florfenicol-emergency-permit",
-      "points": [
-        "Permit valid for seven months to use florfenicol in south-east Tasmania.",
-        "Australian Pesticides and Veterinary Medicines Authority granted the permit.",
-        "Conservation groups, fishers, and Greens voice concerns over antibiotic use."
-      ]
-    },
-    {
-      "summary": "Fighting in Yemen has endangered refugees like Daniel, an Ethiopian who walked hundreds of miles to Aden, finding no work and harsh conditions.",
-      "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
-      "points": [
-        "Daniel and three relatives walked hundreds of miles from Shabwah to Aden.",
-        "Upon reaching Aden, Daniel found no work and his friends were sleeping on the streets.",
-        "Mid-August departure from Ethiopia, journey via Somalia and Yemen's Shabwah governorate."
-      ]
-    },
-    {
-      "summary": "The Rust compiler's debug builds have become 15% faster since early 2024, with TPDE showing significant potential but facing challenges in real-world performance.",
-      "significance": "TPDE aims to significantly speed up unoptimized debug builds in the Rust compiler, potentially reducing compile times, though actual improvements vary.",
-      "url": "https://technop.org/blog/tpde/",
-      "points": [
-        "Debug builds of the Rust compiler have improved by 15% since the start of 2024.",
-        "TPDE, a new codegen backend, compiles 10-20x faster than LLVM for unoptimized debug builds.",
-        "Despite TPDE's speed, compile times showed only a 1.5% difference in wall times compared to LLVM, highlighting frontend bottlenecks."
-      ]
-    },
-    {
-      "summary": "High E.coli levels in the River Thames question the effectiveness of the £4.6bn super sewer in cleaning the river.",
-      "significance": "The story questions the effectiveness of the £4.6bn Thames Tideway Tunnel in cleaning the River Thames, as high E.coli levels persist.",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "E.coli levels reached 46,667 CFU/100ml at Hammersmith, far above the 900 CFU/100ml limit for safe swimming.",
-        "The Thames Tideway Tunnel, completed in 2024, claims to have reduced sewage discharges by 86%.",
-        "Tideway acknowledges that there are still pollution sources upstream affecting the river's health."
       ]
     }
   ]

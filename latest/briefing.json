@@ -2,39 +2,21 @@
   "date": "2026-12-15",
   "stories": [
     {
-      "title": "Three people injured after planes clip tails at JFK airport in New York",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
-      "alsoReportedBy": ["The Guardian", "Al Jazeera"]
-    },
-    {
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "alsoReportedBy": ["Al Jazeera"]
-    },
-    {
-      "title": "New Israeli foreign minister says settler violence in West Bank ‘brings shame on us’",
-      "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
-      "source": "The Guardian",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Yair Lapid hopes to rebuild relations with EU and says Netanyahu government did not do enough to stop attacks Israel’s new foreign minister promised to crack down on militant Israeli extremists, as he sought to rebuild relations with the EU, but did not distance himself from state-backed settlements that are still expanding across occupied Palestine. Yair Lapid, who took up his post as Israel’s foreign minister last week, was speaking alongside the EU’s foreign policy chief, Kaja Kallas, who became the first foreign leader to visit Israel since Gadi Eisenkot’s new government took office with a promise to restore Israel’s international standing. Continue reading...",
-      "alsoReportedBy": ["Al Jazeera"]
-    },
-    {
-      "title": "French MP decries inaction over babies dying from cold in Gaza",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/french-mp-decries-inaction-over-babies-dying-from-cold-in-gaza?traffic_source=rss",
+      "title": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
+      "url": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "French MP Marianne Maximi has demanded the immediate entry of aid into Gaza, as two infants die from hypothermia.",
+      "summary": "The US president is seeking $10bn in damages over a documentary about the January 6, 2021 attack on the US Capitol.",
+      "alsoReportedBy": ["The Guardian"]
+    },
+    {
+      "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity.",
       "alsoReportedBy": []
     },
     {
@@ -47,21 +29,57 @@
       "alsoReportedBy": []
     },
     {
+      "title": "African champs Mamelodi Sundowns eye Intercontinental Cup shock over PSG",
+      "url": "https://www.aljazeera.com/sports/2026/12/15/african-champs-mamelodi-sundowns-eye-intercontinental-cup-shock-over-psg?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Against expectations, the Sundowns have found themselves in the Intercontinental Cup final against European giants PSG.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Trump to host new Israeli Prime Minister Gadi Eisenkot",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "US President Donald Trump has confirmed he’ll host newly elected Israeli Prime Minister Gadi Eisenkot in the coming week",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests",
+      "url": "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
+      "source": "The Guardian",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Instead of joint communiques, multilateral declarations or policies, this summit was largely a commercial transaction Away from the video call with Vladimir Putin denying he had ever invaded Ukraine and the insistence by Xi Jinping that China’s dominance of world manufacturing was a contribution to multilateralism, Donald Trump had an array of profitable side hustles going at the G20 summit at his Florida estates all designed to benefit the US. It is a far cry from when such summits discussed development, debt or the climate crisis. Indeed this was not really a summit about joint communiques, multilateral declarations or policies (reflected in the US’s late preparation of summit papers for visiting delegations) but one about bilateral deals – peace deals, trade deals, arms deals and infrastructure deals. The summit just provided a convenient backdrop to getting everyone to sign on the relevant dotted line. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Mother of Henry Nowak's killer to be deported on 9 January",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.",
+      "alsoReportedBy": []
+    },
+    {
       "title": "Trump puts himself at the center of G20 in Miami",
       "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
       "source": "NPR",
       "category": "top",
       "categoryLabel": "Top Stories",
       "summary": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Toxic gas stalls rescue of 50 miners trapped in India coal mine",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Rescuers are struggling to reach at least 50 miners trapped underground in eastern India.",
       "alsoReportedBy": []
     },
     {
@@ -74,30 +92,39 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Trump says Turkiye’s purchase of F-35s ‘all set to go’",
-      "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to-go?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "The fighter jets will be &#039;delivered quickly&#039;, says US President Trump.",
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
+      "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct The Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmation of an extinction of a Canadian bird in more than a century. The species, which was once numbered in the hundreds of thousands and found across western Canada and Alaska, was last reliably seen in 1963 when the last known individual bird was mistakenly shot at an overwintering site in Barbados. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Privately prescribed cannabis may be riskier than illicit drug, UK advisers warn",
+      "url": "https://www.theguardian.com/society/2026/dec/15/privately-prescribed-cannabis-risk-illicit-drug-advisers-warn",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Government review raises concerns over strength of products, prescribing practices and lack of evidence of effectiveness Millions of cannabis products being used by patients via private prescription in the UK may carry even greater risks than taking the drug illegally, the government’s drug advisers have warned. Dozens of private clinics are offering powerful cannabis products to people with conditions ranging from anxiety and chronic pain to post-traumatic stress disorder, despite little or no evidence they are effective or safe, according to a review by the Advisory Council on the Misuse of Drugs. Continue reading...",
       "alsoReportedBy": []
     },
     {
       "title": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-      "source": "The Guardian",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "US president and world leaders meet in Florida after tense first day saw European leaders rebuke Vladimir Putin over Ukraine war Trump faces criticism for hosting G20 at his own resorts European leaders at G20 summit confront Vladimir Putin over Ukraine Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "No 10 says ‘only one aggressor in this situation’ as head of the armed forces says ‘we are seeking the defeat of Russia in Ukraine’ Andy Burnham met Xi Jinping , the Chinese president, at the G20 summit last night. Here is the readout from Mao Ning , spokesperson for the Chinese foreign ministry. President Xi noted that historical experience shows that to advance mutually beneficial cooperation on the basis of mutual respect best serves the common interests of both China and the U.K. Next year marks the 55th anniversary of the establishment of China-U.K. ambassadorial-level diplomatic relations. The two sides should take it as an opportunity to build on the momentum, strengthen strategic mutual trust, deepen mutually beneficial cooperation, and enhance people-to-people exchanges, so as to keep taking the long-term and consistent comprehensive strategic partnership between China and the U.K. to a higher level. The leaders noted next year marked 55 years of ambassadorial relations between China and the UK and agreed a consistent approach benefited both countries, with Premier Li due to visit the UK in January. There were common areas where the countries could work with mutual trust and respect, whilst maintaining open dialogue on areas of disagreement, the leaders agreed. The prime minister raised areas of concern to the UK. Continue reading...",
+      "summary": "US president and world leaders meet in Florida after tense first day saw European leaders rebuke Vladimir Putin over Ukraine war Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -119,15 +146,6 @@
       "alsoReportedBy": []
     },
     {
-      "title": "UN decries Haiti raids that killed nearly 300 people",
-      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
-      "alsoReportedBy": []
-    },
-    {
       "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
       "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -137,57 +155,30 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Trump’s ‘friendship’ with Putin blocking Ukraine progress, UK ambassador told Burnham",
-      "url": "https://www.theguardian.com/us-news/2026/dec/15/trump-friendship-putin-ukraine-uk-ambassador",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "In private memo to the prime minister, Christian Turner said US president would be ‘angry bird’ rather than lame duck after midterms defeat UK politics live – latest updates The UK’s ambassador to the US, Christian Turner, expressed concern over Donald Trump’s “friendship” with Vladimir Putin, and cautioned he would be “more angry bird than lame duck” after the midterms, in a private memo to Andy Burnham. The briefing from Turner, first reported by the Times , said that the US president was facing a stalemate in both the Ukraine and Iran conflicts. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
-      "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "UK’s second biggest supermarket chain says breach linked to specialist site used to pre-order Christmas food Sainsbury’s has become the latest large retailer to be hit by a cyber-attack, with thousands of customers’ personal data accessed including names and addresses. The UK’s second biggest supermarket chain said the hack was linked to its Christmas food pre-ordering site, where shoppers can order turkey, cheeses and desserts for pick-up in store. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "‘The AfD is a completely irrational party’ – Kate Connolly and Philip Oltermann answered your quesitons",
-      "url": "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Can the AfD’s victory in Saxony-Anhalt be contained? Our Berlin correspondent and European culture editor answered your questions. Ask a question: log in or sign up here Mikeyboy asks : There seems to be split happening between the East and West of Germany now with the East having sympathy for autocratic Russian like leadership, why is this and could it lead to the old pre wall divisions. meaningfulvote adds: Is this still a legacy of re-unification in 1989? Hi Mikeyboy and meaningfulvote , I thought I’d try to answer your questions together as they’ve landed in the same area. While it’s undeniably the case that the AfD has experienced its electoral breakthrough in the eastern states, I think we’ve got to a place now where we can no longer say: this is just a GDR hangover. The AfD was founded in western Germany by western Germans, and it’s currently polling in second place across the west: in Lower Saxony, North-Rhine Westphalia, Rhineland Palatinate, Baden-Württemberg, Hesse, the Saarland and Bavaria. You can’t explain that away with the mistakes of re-unification. That said, I think it’s also right to say the authority of the big established parties of the political centre, the Volksparteien , has crumbled quicker in the east than in the west. This is in part because these had shorter roots in these parts of the country or less credibility – the Social Democrats were banned in the GDR, after all. And my impression is that to many eastern Germans political authority looks different to how it looks to many voters in the west: engaging yourself politically doesn’t mean joining a party, a union or a Verein , but going to a rally or a march (the AfD still has the lowest membership numbers of all the parties in the Bundestag). And it means that the AfD’s anarchic, disorganised appearance is perceived as a plus. As to the question of whether there was enough integration after the wall came down, to meet the aspirations of those in east: let’s remember that just before the AfD entered the Bundestag for the first time, the German chancellor, the German president, and the leader of the opposition in parliament were all politicians who had grown up in the east. I think the problem with the “they will eat themselves from within” view is that that is exactly what we have seen happening to the AfD for the last thirteen years. But in practice that seems to mean the more moderate figures in the AfD get eaten by the hardliners, and the nativists become ever stronger. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Venezuela pardons more than 1,000 people detained over political protests",
-      "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+      "title": "UN decries Haiti raids that killed nearly 300 people",
+      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+      "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
       "alsoReportedBy": []
     },
     {
-      "title": "Couple running unlicensed daycare arrested after baby fatally mauled by raccoon",
-      "url": "https://www.theguardian.com/us-news/2026/dec/15/unlicensed-daycare-baby-mauled-raccoon",
+      "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Investigators found 13 other children younger than four in home, with only one adult supervising them A husband and wife operating an evidently unlicensed childcare facility in Florida were arrested after a four-month-old girl was fatally mauled by a raccoon the couple kept in their home, authorities said. Cynthia Marie Roe, 43, and her husband, 42-year-old Robert Roe, were charged with child neglect with great bodily harm or disfigurement as well as aggravated manslaughter of a child, said Paul Blackman, the Highlands county sheriff, at a news conference on Monday. Continue reading...",
+      "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of Adele’s friends who refused to walk any further. Terrified, the other women were taken to a house, where they were repeatedly raped. “They stripped us of our clothes and gave us only a loincloth to wear to prevent us from escaping,” said Adele*. “It’s the hardest thing a woman can experience.” Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "source": "Lobsters",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "",
+      "title": "SNP stands in way of Burnham’s plan to water down UK electric vehicle target",
+      "url": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Exclusive: Proposals hang in the balance as they need approval from all UK legislatures to take effect Andy Burnham’s plans to cut the UK’s electric vehicle targets have been left in the balance after the Scottish government decided to oppose them, putting Downing Street on a collision course with Holyrood. Scotland’s economy and transport secretary, Stephen Flynn, said proposals from the UK government to cut the proportion of EVs that car companies had to sell from 80% to 53% by 2030 were “not credible”. He said Westminster had failed to provide any justification for the proposed cut and had also failed to gain support from the UK’s devolved governments before leaking the revised target to the media. “The UK government’s watering down of the ZEV mandate, and blatant disregard of the four nations policy, is wholly unacceptable. Any changes to the mandate requires agreement from all four of the UK’s government and parliaments and is dependent on devolved legislation,” Flynn said. A Scottish government source said it would not introduce the necessary legislation to change the target at Holyrood, preventing Burnham from implementing it. One suggested the Welsh and Northern Irish governments would also block it. “The consultation was an opportunity to consider evidence and strengthen the transition to cleaner vehicles,” Flynn said. “Instead, the UK government plans to reduce headline targets to 53%, despite this not being consulted upon or proposed by any of the respondents. That is not a credible basis for such a fundamental change in policy. “Scottish ministers are unequivocal: we will not support any attempt to weaken the mandate at the expense of consumers, industry or our climate ambitions.” One Scottish government source said: “Our view is this decision has nothing to do with climate change and nothing to do with the cost of living. This is about Burnham being afraid of far-right commentators. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -209,9 +200,18 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Ask HN: How do I stop getting dumber",
-      "url": "https://news.ycombinator.com/item?id=50906074",
-      "source": "Hacker News",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "source": "Lobsters",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "MNT Research: AI Policy",
+      "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+      "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
@@ -227,17 +227,17 @@
       "alsoReportedBy": []
     },
     {
-      "title": "The Apparent End Of The Road For Oracle VirtualBox",
-      "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
-      "source": "Lobsters",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
       "alsoReportedBy": []
     },
     {
-      "title": "MNT Research: AI Policy",
-      "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+      "title": "The Apparent End Of The Road For Oracle VirtualBox",
+      "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
       "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -263,12 +263,21 @@
       "alsoReportedBy": []
     },
     {
-      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://news.ycombinator.com/item?id=50906074",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "source": "Latent Space",
+      "category": "ai",
+      "categoryLabel": "AI & Agents",
+      "summary": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
       "alsoReportedBy": []
     },
     {
@@ -287,15 +296,6 @@
       "category": "ai",
       "categoryLabel": "AI & Agents",
       "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. — Sarah Drasner , Recalculating How We Use WebAssembly Tags: sandboxing , webassembly",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "sqlite-utils 4.4",
-      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "categoryLabel": "AI & Agents",
-      "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes",
       "alsoReportedBy": []
     },
     {
@@ -344,21 +344,21 @@
       "alsoReportedBy": []
     },
     {
+      "title": "sqlite-utils 4.4",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "categoryLabel": "AI & Agents",
+      "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes",
+      "alsoReportedBy": []
+    },
+    {
       "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
       "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
       "source": "Simon Willison",
       "category": "ai",
       "categoryLabel": "AI & Agents",
       "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax. Tags: youtube , shot-scraper , coding-agents",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "categoryLabel": "AI & Agents",
-      "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full documentation on Datasette's approach to authentication and permissions. Tags: youtube , datasette , bluesky",
       "alsoReportedBy": []
     }
   ]
