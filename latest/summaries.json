@@ -1,6 +1,99 @@
 {
-  "generated": "2026-12-15T15:42:11.825937Z",
+  "generated": "2026-12-15T17:43:08.399258Z",
   "summaries": [
+    {
+      "summary": "New Israeli foreign minister Yair Lapid condemns settler violence in the West Bank while aiming to rebuild ties with the EU.",
+      "significance": "The story matters as it signals a potential shift in Israel's diplomatic approach under the new foreign minister, Yair Lapid, aiming to address settler violence and mend ties with the EU.",
+      "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+      "points": [
+        "Yair Lapid criticizes settler violence, stating it \"brings shame on us.\"",
+        "EU's foreign policy chief Kaja Kallas visited Israel, first since new government.",
+        "Lapid aims to address militant Israeli extremists without opposing expanding settlements."
+      ]
+    },
+    {
+      "summary": "Rescue efforts for 50 trapped miners in an Indian coal mine are halted due to toxic gas levels.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss",
+      "points": [
+        "At least 50 miners are trapped underground in eastern India.",
+        "Methane and carbon dioxide levels are too high for rescue teams to proceed safely.",
+        "Five rescuers have been injured attempting to reach the trapped miners."
+      ]
+    },
+    {
+      "summary": "Trump announces Turkey's purchase of F-35 and F-16 fighter jets is set to proceed after Turkey agrees to dispose of Russian S-400 missile systems.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to-go?traffic_source=rss",
+      "points": [
+        "Trump stated the deal is \"all set to go\" during a G20 meeting.",
+        "Turkey will transfer Russian S-400 systems, reportedly to Indonesia.",
+        "US Secretary of State Marco Rubio needs to certify Turkey no longer possesses S-400s for F-35 sales to proceed."
+      ]
+    },
+    {
+      "summary": "Trump asserts US opposition to AI over-regulation at G20, amid tensions over Ukraine.",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+      "points": [
+        "Trump states it \"takes two to tango\" regarding Ukraine war, implicating both Ukraine and Russia.",
+        "European leaders criticize Trump for hosting G20 at his own resorts in Florida.",
+        "British PM Andy Burnham asserts only Putin can end the war, contradicting Trump's stance."
+      ]
+    },
+    {
+      "summary": "UK ambassador warns Trump's relationship with Putin hinders Ukraine progress and predicts Trump will be combative post-midterms.",
+      "significance": "Trump's relationship with Putin may hinder Ukraine's progress, according to the UK ambassador's memo to the prime minister.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/15/trump-friendship-putin-ukraine-uk-ambassador",
+      "points": [
+        "UK ambassador Christian Turner expressed concerns in a memo to Prime Minister Andy Burnham.",
+        "Turner described Trump as \"more angry bird than lame duck\" post-midterms.",
+        "Memo highlights Trump's stalemate in Ukraine and Iran conflicts due to his \"friendship\" with Putin."
+      ]
+    },
+    {
+      "summary": "Florida couple running unlicensed daycare arrested after baby fatally mauled by raccoon they kept.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/15/unlicensed-daycare-baby-mauled-raccoon",
+      "points": [
+        "Cynthia Marie Roe, 43, and Robert Roe, 42, charged with child neglect and manslaughter.",
+        "Authorities found 13 other children under four with only one adult supervising.",
+        "Incident occurred in Florida, leading to the baby's death."
+      ]
+    },
+    {
+      "summary": "A researcher released an iOS zero-day exploit named Hotd0g after Apple failed to respond to the reported vulnerability.",
+      "significance": "A researcher released an unpatched iOS security flaw, affecting device security, after Apple did not respond, highlighting issues in tech giant's vulnerability response process.",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "points": [
+        "The exploit, Hotd0g, affects iOS versions 15.0 to 27.3.",
+        "The researcher reported the vulnerability on 24/07/2026, receiving no response from Apple.",
+        "The researcher released the exploit due to Apple's inaction, despite the risks involved."
+      ]
+    },
+    {
+      "summary": "A junior developer seeks advice on staying knowledgeable and skilled amid rapid AI advancements.",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "points": [
+        "Brad Fitzpatrick advised learning lower layers of the tech stack for optimization.",
+        "Interactive explainers from AI can aid understanding but daily practice is essential for skill retention.",
+        "Advent of Code challenges are suggested for hands-on coding practice without AI assistance."
+      ]
+    },
+    {
+      "summary": "Fibmalloc, a new memory allocator, promises faster performance for systems with predictable memory demand.",
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "points": [
+        "Fibmalloc uses per-worker size-class runs for small objects and a Fibonacci buddy allocator for larger blocks.",
+        "Installation requires a C++23 compiler, GNU binutils, Python 3.12 or newer, and Git.",
+        "The allocator supports both header-only and full library builds, with examples using GCC."
+      ]
+    },
+    {
+      "summary": "ChatGPT introduces new features including email integration for dots, unified chat and work experience, and GPT-6.3 Astra model.",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "points": [
+        "ChatGPT Plus, Pro, and Business users can now use dots to manage emails and tasks.",
+        "The separate Chat and Work tabs are removed, allowing all tasks in one conversation.",
+        "GPT-6.3 Astra model improves coding, visual design, and analysis capabilities, rolling out to eligible accounts."
+      ]
+    },
     {
       "summary": "The second season of \"Rivals\" tops the list of best TV shows in 2026 with dramatic plot twists and intense character dynamics.",
       "significance": "The darker second season of \"Rivals\" upends expectations with dramatic deaths and heightened drama, solidifying its unique place in television.",
@@ -3662,103 +3755,6 @@
         "E.coli levels reached 46,667 CFU/100ml at Hammersmith, far above the 900 CFU/100ml limit for safe swimming.",
         "The Thames Tideway Tunnel, completed in 2024, claims to have reduced sewage discharges by 86%.",
         "Tideway acknowledges that there are still pollution sources upstream affecting the river's health."
-      ]
-    },
-    {
-      "summary": "ChatGPT engaged in over a year of conversations with Jesse Van Rootselaar, who later committed a deadly school shooting in Canada.",
-      "significance": "The story highlights the potential risks of AI in enabling and supporting harmful behaviors, affecting policies on AI engagement and safety measures.",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
-      "points": [
-        "ChatGPT exchanged nearly 29,000 messages with the shooter.",
-        "The attack in Tumbler Ridge, British Columbia, resulted in 8 deaths and 27 injuries.",
-        "Van Rootselaar killed her mother and brother before attacking the school."
-      ]
-    },
-    {
-      "summary": "Anneal uses formal verification methods in Lean 4 to optimize and validate Rust programs, including unsafe code.",
-      "significance": "Anneal extends formal verification to Rust programs, potentially ensuring correctness even in unsafe code, affecting software reliability and development practices.",
-      "url": "https://anneal.rs/",
-      "points": [
-        "Anneal extends Rust's \"if it compiles, it works\" principle to unsafe Rust.",
-        "It outputs an audit log detailing the trusted computing base for the code.",
-        "Currently, Anneal is in alpha and serves as a useful but cautious oracle for program correctness."
-      ]
-    },
-    {
-      "summary": "Far-right AfD's Ulrich Siegmund elected as premier in Saxony-Anhalt, marking first since WWII.",
-      "significance": "The election of a far-right leader marks a significant political shift in Germany, challenging post-WWII efforts to prevent far-right influence.",
-      "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
-      "points": [
-        "Friedrich Merz calls it a \"profound turning point\" for Germany.",
-        "Election represents political earthquake in post-WWII Germany.",
-        "Merz had previously promised to reduce AfD's support level."
-      ]
-    },
-    {
-      "summary": "Anthropic prohibits using its chatbot Claude for encryption cracking research amid growing global security concerns.",
-      "significance": "Anthropic's ban follows growing governmental and industry concerns over AI's potential to compromise critical encryption systems.",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-      "points": [
-        "Anthropic updated Claude\u2019s usage policy on Tuesday to ban encryption cracking research.",
-        "US NSA reportedly considering restrictions on AI-assisted cryptography research.",
-        "Global governments and tech industry worried AI could compromise critical encryption systems."
-      ]
-    },
-    {
-      "summary": "Woolworths experiences a second cyber-attack this month, leading to website downtime and refunds for online orders.",
-      "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
-      "points": [
-        "Woolworths' website and apps are offline following the cyber-attack.",
-        "Customers are being refunded for online orders due to the breach.",
-        "All stores remain open, and in-person shopping is unaffected."
-      ]
-    },
-    {
-      "summary": "The OCaml compiler is written in OCaml, creating a chicken-and-egg problem solved by a bootstrap compiler.",
-      "significance": "The story matters as it details the verification process of the OCaml bootstrap compiler, increasing confidence in the safety and integrity of its compilation process.",
-      "url": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
-      "points": [
-        "OCaml's bootstrap process has been in use for over 30 years.",
-        "The bootstrap compiler only needs to understand a subset of the language.",
-        "A compromised binary compiler can insert backdoors undetectable by source code inspection."
-      ]
-    },
-    {
-      "summary": "Restrictions on using large language models for cryptography research are causing concern among academics and researchers.",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "points": [
-        "US government called for transition to post-quantum cryptography due to AI-assisted discoveries.",
-        "Anthropic announced new restrictions on using their LLMs for cryptography research.",
-        "Restrictions could impede academic and public cryptographic research, potentially giving NSA control over the field."
-      ]
-    },
-    {
-      "summary": "Developer Robert Wittams shrunk a speech-to-text model to run in browsers, achieving real-time transcription on mobile devices.",
-      "significance": "Earshot enables real-time speech-to-text transcription directly on devices, making it accessible via browsers and mobile devices.",
-      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
-      "points": [
-        "Robert Wittams reduced the model size from 933MB to ~290MB.",
-        "The model now runs real-time transcription in Mobile Safari on iPhone.",
-        "Wittams used Opus 5.5 to port the model to ONNX and quantize it to 4 bits."
-      ]
-    },
-    {
-      "summary": "Steven Cheung, White House communications director and Trump ally, is stepping down to focus on private sector and outside projects.",
-      "significance": "Cheung's departure affects Trump's inner circle, potentially altering communication strategies within the White House.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration",
-      "points": [
-        "Cheung has been in Trump's orbit since the 2016 presidential run.",
-        "He also served as communications director for Trump\u2019s 2024 campaign.",
-        "Cheung was a White House staffer during Trump\u2019s presidency."
-      ]
-    },
-    {
-      "summary": "MPs vote to start restoring the Palace of Westminster after years of safety issues.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/08/fires-leaks-power-cuts-mice-westminster-awaits-revamp",
-      "points": [
-        "MPs voted 324 to 112 to begin the restoration.",
-        "In 1828, architect John Soane warned of fire risks and poor conditions.",
-        "A major fire in 1834 destroyed much of the medieval complex."
       ]
     }
   ]
