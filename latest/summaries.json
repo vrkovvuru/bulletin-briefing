@@ -1,6 +1,54 @@
 {
-  "generated": "2026-12-15T03:42:03.601613Z",
+  "generated": "2026-12-15T05:41:46.176689Z",
   "summaries": [
+    {
+      "summary": "Ketamine use has surged in Bristol, UK, leading to severe personal and financial consequences for users.",
+      "significance": "The story highlights the normalization and proliferation of ketamine use in Bristol, illustrating a broader international drug crisis.",
+      "url": "https://www.theguardian.com/society/2026/dec/15/how-bristol-became-europes-ketamine-capital-it-was-like-an-octopus-slowly-suffocating-me",
+      "points": [
+        "Ketamine is colloquially known as 'Bristol Crystal' due to its prevalence.",
+        "User Frankie escalated her use from occasional to daily, facing severe financial troubles.",
+        "Increased ketamine use correlated with the pandemic and AI's impact on the creative industry."
+      ]
+    },
+    {
+      "summary": "An author recounts her journey to a grief camp for bereaved children, reflecting on her father's death and her delayed processing of his loss.",
+      "url": "https://www.theguardian.com/news/2026/dec/15/summer-at-grief-camp-could-140-bereaved-kids-help-me-to-finally-process-my-fathers-death",
+      "points": [
+        "The author's father died of a heart attack 21 years, seven months, and four days ago.",
+        "They had only a few years together before his death, as the author moved from Bangladesh to the UK at age four.",
+        "The author has only three or four memories of her father, with one vivid memory of the night he died."
+      ]
+    },
+    {
+      "summary": "Sexual violence, including mass rapes, is escalating in DR Congo, with over 90,000 cases in 2025, and medical facilities are under attack.",
+      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+      "points": [
+        "Over 90,000 cases of sexual violence reported in DR Congo in 2025.",
+        "Soldiers attacked women in fields, killing one and raping others.",
+        "Clinics aiding survivors are being targeted, reducing access to help."
+      ]
+    },
+    {
+      "summary": "British PM Andy Burnham announces crackdown on \"headphone dodgers\" on public transport, inspiring discussion in Australia.",
+      "significance": "The story matters as it highlights growing complaints about 'headphone dodgers' in Australia, potentially leading to similar regulations as in the UK.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/australia-uk-headphone-dodgers-public-transport",
+      "points": [
+        "Andy Burnham allows UK transport authorities to fine headphone dodgers up to £100.",
+        "Australian transport authorities report more complaints but few fines for headphone dodgers.",
+        "Article calls for readers to share their experiences with headphone dodgers in Australia."
+      ]
+    },
+    {
+      "summary": "Large language models (LLMs) have significantly increased contributions to the Go project, but also raised concerns about maintainability and quality.",
+      "significance": "LLMs have increased the volume of contributions to open source projects like Go, significantly raising the workload for maintainers to ensure quality and consistency.",
+      "url": "https://go.dev/blog/llm-era",
+      "points": [
+        "Total CLs to the Go project have more than doubled over the past three months compared to the same period last year.",
+        "The rate of successfully landing \"casual\" contributions has halved to only 30%.",
+        "Go project emphasizes human review to maintain code quality, simplicity, and long-term maintainability."
+      ]
+    },
     {
       "summary": "Warren Buffett's will allocates millions to family and staff, including $100,000 to long-term employees.",
       "significance": "Buffett's will highlights his commitment to rewarding long-term employees, setting a precedent for corporate generosity.",
@@ -3708,54 +3756,6 @@
         "19 out of 23 senators who spoke received $1,205,740 in donations.",
         "Donations were traced back to Anthropic employees, AnthroPAC, and lobbyists.",
         "Independent researcher Kevin Bass used FEC records and lobbying disclosures to identify contributions."
-      ]
-    },
-    {
-      "summary": "The article compares programming languages Zig, C, Rust, and Go, detailing when each is most appropriate based on specific use cases.",
-      "url": "https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/",
-      "points": [
-        "C is preferred for compatibility with existing C projects and long-term stability.",
-        "Rust is chosen for security-critical applications where memory safety is paramount.",
-        "Go is selected for network services, database interactions, and complex command-line utilities.",
-        "Zig is favored for small UNIX tools, precise memory control, and understanding OS-level operations."
-      ]
-    },
-    {
-      "summary": "Germany's far-right AfD party won control of Saxony-Anhalt, marking the first time since WWII a far-right party leads a state government.",
-      "significance": "A far-right party's control over a German state government marks a historic shift, shocking the country and potentially influencing national and European policies.",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/08/germany-afd-nazi-past-far-right-party-europe",
-      "points": [
-        "Ulrich Siegmund of AfD elected as premier with 44 of 83 votes.",
-        "AfD gained nearly 44% in September's regional elections.",
-        "Event caused significant shock in Germany, especially in political circles."
-      ]
-    },
-    {
-      "summary": "Banksy created a new mural paying tribute to the late Michael Caine while also protesting surveillance.",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/08/banksy-michael-caine-tribute-review-street-art",
-      "points": [
-        "Mural consists of only two sprayed lines, unlike typical detailed Banksy works.",
-        "Artwork both honors Michael Caine and critiques surveillance states.",
-        "Banksy's new piece deviates from his usual recognizable themes and subjects."
-      ]
-    },
-    {
-      "summary": "Trump administration informs Congress it lacks tracking for deported individuals sent to third countries.",
-      "significance": "The story highlights lack of oversight in third-country deportations, potentially exposing migrants to abuse and persecution.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/trump-administration-congress-deportation-tracking",
-      "points": [
-        "Report highlights migrants facing beatings, confinement, and pressure to return to dangerous areas.",
-        "Senate Democrats' report indicates deportation program operates with minimal oversight.",
-        "Foreign governments' promises to protect deported individuals are not adequately monitored."
-      ]
-    },
-    {
-      "summary": "Conservative leader Kemi Badenoch defends her controversial consent joke and questions Andy Burnham's transparency regarding Manchester City meetings.",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
-      "points": [
-        "Badenoch claims no apology needed for her Commons joke about consent",
-        "Accuses Burnham of having \"something to hide\" over undisclosed Manchester City meetings",
-        "Suggests Burnham had up to 14 meetings with Manchester City, contrary to his claims"
       ]
     }
   ]
