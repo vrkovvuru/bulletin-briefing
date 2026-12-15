@@ -1,6 +1,72 @@
 {
-  "generated": "2026-12-15T01:42:09.310992Z",
+  "generated": "2026-12-15T03:42:03.601613Z",
   "summaries": [
+    {
+      "summary": "Warren Buffett's will allocates millions to family and staff, including $100,000 to long-term employees.",
+      "significance": "Buffett's will highlights his commitment to rewarding long-term employees, setting a precedent for corporate generosity.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
+      "points": [
+        "Wife receives $100m, each of three kids gets $20m.",
+        "Assistant Debbie Bosanek gets $3m, CFO Marc Hamburg receives $2m.",
+        "About two dozen Omaha headquarters staff get at least $100,000 each."
+      ]
+    },
+    {
+      "summary": "Rescue teams are working to save at least 50 miners trapped after a blast in a coalmine in India.",
+      "url": "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine",
+      "points": [
+        "At least 50 miners are missing after a blast at the Chinakuri No. 3 colliery in West Bengal.",
+        "Rescuers face challenges due to toxic gas in deep tunnels.",
+        "Anxious relatives clashed with police outside the mine site."
+      ]
+    },
+    {
+      "summary": "Podcast discusses newly released court documents on Operation Puppet Master, involving ICE agents posing as activists.",
+      "significance": "The story reveals details about ICE's Operation Puppet Master, where agents posed as activists, impacting the trust and operations of protest groups opposing Trump's immigration policies.",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/15/the-secrets-of-the-ice-spies-disguised-as-activists-podcast",
+      "points": [
+        "Operation Puppet Master involves ICE agents disguised as immigration activists.",
+        "Documents reveal details about Direct Action Minnesota, a coalition protesting Trump's immigration policies.",
+        "The case includes the death of demonstrator Alex Pretti at the hands of ICE agents."
+      ]
+    },
+    {
+      "summary": "Experts argue sniffer dogs at festivals encourage dangerous drug habits, despite NSW police maintaining their use.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/sydney-epik-festival-deaths-nsw-police-drug-sniffer-dogs-pill-testing-ntwnfb",
+      "points": [
+        "Coroner's inquest found a 19-year-old took MDMA to avoid sniffer dogs, leading to her death.",
+        "Six young people died at music festivals in NSW between 2017 and 2019.",
+        "Temperature at a Sydney festival reached 33C by 3pm when Alex Ross-King and friends arrived."
+      ]
+    },
+    {
+      "summary": "Legal group claims Nauru Airlines poses serious safety risks and should be grounded, impacting Australia\u2019s immigration deal.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/nauru-airlines-safety-concerns-australia-off-shore-detention-naoero-ntwnfb",
+      "points": [
+        "Legal advocacy group urges regulator to ground Nauru Airlines due to safety concerns.",
+        "Nauru Airlines is crucial for Australia\u2019s $2.5bn offshore detention deal with Nauru.",
+        "The airline is the sole carrier for regular services between Nauru and Brisbane."
+      ]
+    },
+    {
+      "summary": "The Haiku Project's November 2026 report details contributions from various developers, including code improvements and bug fixes.",
+      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/",
+      "points": [
+        "AutumnMeowMeow improved Terminal's mouse event support and fixed color scheme issues.",
+        "waddlesplash fixed folder background image issues in Tracker and implemented multibyte shortcuts in menu items.",
+        "phoudoin reworked the Print Preview window to use layouts and a toolbar, and fixed keymap handling."
+      ]
+    },
+    {
+      "summary": "Rumors of AI's ability to build an advanced attack machine have caused panic, despite existing critiques and ambiguities from NSA statements.",
+      "significance": "The story highlights cryptographic community confusion and panic due to ambiguous information from NSA regarding potential new attack methods.",
+      "url": "https://projectbullrun.org/statements/20261214-cuberoot.html",
+      "points": [
+        "Commentators link rumors to a 2012 paper, suggesting rediscovery.",
+        "NSA's vague information has fueled speculation and panic among cryptographic decision-makers.",
+        "NSA's 2021 statement advised delaying post-quantum cryptography work, contradicting earlier recommendations."
+      ]
+    },
     {
       "summary": "EU imposes new sanctions targeting Russia\u2019s Rassvet satellite project and other sectors, amid discussions at the G20 summit.",
       "significance": "EU sanctions targeting Russia\u2019s version of Starlink aim to disrupt Russian military communications capabilities, affecting the technological warfare dynamics in Ukraine.",
@@ -3690,70 +3756,6 @@
         "Badenoch claims no apology needed for her Commons joke about consent",
         "Accuses Burnham of having \"something to hide\" over undisclosed Manchester City meetings",
         "Suggests Burnham had up to 14 meetings with Manchester City, contrary to his claims"
-      ]
-    },
-    {
-      "summary": "A 14-year-old boy was found guilty of murdering Lilly Jones, 14, by stabbing her in a woodland near her home in south Wales.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/08/boy-14-guilty-murdering-lilly-jones-blaina-south-wales",
-      "points": [
-        "The victim, Lilly Jones, went missing the day after her 14th birthday in June.",
-        "The body was discovered in woodland within walking distance of her home in Blaina.",
-        "The accused, a 14-year-old boy, denied the charges but was found guilty."
-      ]
-    },
-    {
-      "summary": "A Southport attack survivor, awarded a gallantry medal, questions the fairness of the recognition.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/08/southport-attack-survivors-honoured-king-singled-out",
-      "points": [
-        "Girl injured while protecting others in Southport attack awarded George Cross.",
-        "Survivor initially asked if \"every girl\" would receive a medal.",
-        "Only three children escaping the attack will receive awards from the king."
-      ]
-    },
-    {
-      "summary": "German migrant groups demand protection amid the election of a far-right premier in Saxony-Anhalt.",
-      "url": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt",
-      "points": [
-        "Ulrich Siegmund of AfD became Saxony-Anhalt's first far-right state premier since WWII.",
-        "AfD plans to segregate refugee education and redirect integration funds to 'remigration.'",
-        "Migrant organizations urge federal and state governments to enhance minority protections."
-      ]
-    },
-    {
-      "summary": "US Supreme Court to consider Arizona's voter purge law, potentially allowing states to remove suspected non-citizens before elections.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges",
-      "points": [
-        "Case involves Republican National Committee v Mi Familia Vota.",
-        "Arizona law requires citizenship proof for voter registration.",
-        "Law also mandates monthly review and removal of suspected non-citizens from voter rolls."
-      ]
-    },
-    {
-      "summary": "Nano Banana 3 offers precise image editing capabilities, allowing users to isolate and edit objects within images without affecting the rest of the scene.",
-      "significance": "Nano Banana 3 enhances image editing precision, allowing users to make detailed adjustments to specific objects within images without altering the rest of the scene.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "points": [
-        "Nano Banana 3 supports transparent backgrounds and can upscale images up to 8K.",
-        "The model is available today in tools like Adobe, Figma, and Google AI Studio.",
-        "It uses spatial understanding to isolate objects for precise editing with simple prompts."
-      ]
-    },
-    {
-      "summary": "Australia Post suffered a cybersecurity incident affecting data of 5 million customers and 335,000 staff.",
-      "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
-      "points": [
-        "Data accessed included names, addresses, email addresses, and in some cases, salary information.",
-        "The hack did not involve banking or credit card details, tax file numbers, passports, or driver\u2019s licenses.",
-        "The federal opposition criticized the delay in informing the public about the breach, which took four days."
-      ]
-    },
-    {
-      "summary": "Lauren Laverne will step down as the host of Desert Island Discs after eight years.",
-      "significance": "Lauren Laverne's departure from Desert Island Discs after eight years affects the show's continuity and impacts its listeners, following her significant contribution to the program's history.",
-      "url": "https://www.bbc.co.uk/news/articles/cq0742k85kz9o?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Her final episode will air on December 20 with actress Sigourney Weaver.",
-        "Laverne, 48, has faced personal challenges including caring for her parents and two cancer diagnoses."
       ]
     }
   ]
