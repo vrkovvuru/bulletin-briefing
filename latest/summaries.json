@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-15T05:41:46.176689Z",
+  "generated": "2026-12-15T13:42:20.484714Z",
   "summaries": [
+    {
+      "summary": "Far-right politicians in Europe are pushing a policy called 'remigration', advocating for the deportation of migrants, gaining political traction.",
+      "significance": "The story matters because it highlights the rising political acceptance of extreme anti-immigration policies in Europe, potentially impacting migrant communities' rights and safety.",
+      "url": "https://www.theguardian.com/news/video/2026/dec/15/send-them-back-how-remigration-entered-the-political-mainstream-video",
+      "points": [
+        "Germany elected its first far-right state premier since WWII, Ulrich Siegmund, who campaigned on 'remigration'.",
+        "The policy, also promoted by Austrian extremist Martin Sellner, is criticized as a euphemism for ethnic cleansing.",
+        "Spain\u2019s Vox party, also campaigning on remigration, is preparing to enter government."
+      ]
+    },
+    {
+      "summary": "UK Prime Minister discusses relations with China, while insisting UK supports Ukraine joining NATO despite recent comments.",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+      "points": [
+        "Andy Burnham met Chinese President Xi Jinping at the G20 summit.",
+        "UK and China aim to strengthen ties on 55th anniversary of ambassadorial relations.",
+        "UK Prime Minister affirms support for Ukraine joining NATO, despite recent remarks."
+      ]
+    },
+    {
+      "summary": "Sainsbury\u2019s, UK\u2019s second biggest supermarket, reports a cyber-attack that accessed customers\u2019 personal data from its food pre-ordering site.",
+      "significance": "The story matters as it highlights a significant cyber-attack on Sainsbury\u2019s, affecting thousands of customers\u2019 personal data, emphasizing ongoing cybersecurity risks in major retail.",
+      "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
+      "points": [
+        "Cyber-attack compromised names and addresses of thousands of customers.",
+        "Affected site is used for pre-ordering Christmas food items like sandwiches and cakes.",
+        "Sainsbury\u2019s is the UK\u2019s second largest supermarket chain impacted by such an attack."
+      ]
+    },
+    {
+      "summary": "Loop Engineering focuses on designing adaptable AI loops that autonomously work, evaluate, and correct themselves towards a measurable goal.",
+      "significance": "The story matters because it outlines principles for creating adaptable and efficient AI-driven loops, affecting software development and maintenance processes.",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "points": [
+        "Each loop has one measurable purpose and a limit (L) for open PRs to prevent backlog jams.",
+        "Automerge increases throughput; 77 manually merged PRs out of 100 indicates a 23% automerge ratio.",
+        "Loops should have distinct ownership to avoid oscillation and should be directed acyclic graphs (DAGs)."
+      ]
+    },
+    {
+      "summary": "Oracle VirtualBox, a virtualization software, appears to be nearing its end due to declining development activity and key developer departures.",
+      "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+      "points": [
+        "Klaus Espenlaub noted Oracle laid off the entire VirtualBox development team.",
+        "Key developer Knut St. Osmundsen left Oracle in October after 24 years with VirtualBox.",
+        "Git activity for VirtualBox dropped significantly since September, showing mostly maintenance changes."
+      ]
+    },
+    {
+      "summary": "REO reveals three new trucks and an SUV, priced under $29,000, aiming to offer affordable, simple vehicles.",
+      "url": "https://reotrucks.com/#lineup",
+      "points": [
+        "T4X, T4C, and S4C models start at $21,500.",
+        "Frank Stephenson, designer of the McLaren P1, styles the new lineup.",
+        "Reservations hold a place in line for $25, refundable until signing a Purchase Agreement."
+      ]
+    },
     {
       "summary": "Ketamine use has surged in Bristol, UK, leading to severe personal and financial consequences for users.",
       "significance": "The story highlights the normalization and proliferation of ketamine use in Bristol, illustrating a broader international drug crisis.",
@@ -3702,60 +3759,6 @@
         "Sadiq Khan calls for \"humility and reflectiveness\" from Metropolitan police.",
         "Report by Gillian Fairfield found systemic racism, misogyny, and homophobia in the force.",
         "Mark Rowley declined to accept the review\u2019s finding of 'institutional racism'."
-      ]
-    },
-    {
-      "summary": "Lawyer argues lack of evidence for hate crime in subway death of Chinese-American chef.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence",
-      "points": [
-        "Aileen Huang states no evidence supports classification as a hate crime.",
-        "Incident involved three teenagers attacking Liang Jie Cai, also known as Jacky, on subway.",
-        "One perpetrator appeared \"completely emotionless\" during court hearing."
-      ]
-    },
-    {
-      "summary": "Labour suggests abolishing stamp duty on shares, arguing it hinders UK growth and investment.",
-      "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-should-be-bolder-than-the-tories-over-stamp-duty-on-shares-just-abolish-it",
-      "points": [
-        "Stamp duty reserve tax (SDRT) raised about £3bn for the Treasury last year.",
-        "SDRT is primarily paid by ordinary UK investors and UK pension funds, not City fat cats.",
-        "UK's competitiveness is argued to suffer due to the 0.5% levy on share transactions."
-      ]
-    },
-    {
-      "summary": "Cutting the BBC licence fee while extending it to streaming services could financially harm the broadcaster, insiders warn.",
-      "url": "https://www.theguardian.com/media/2026/dec/08/bbc-licence-fee-cut-netflix-tax-worse-off-insiders-burnham-uk",
-      "points": [
-        "Current licence fee's value has significantly decreased.",
-        "More households are choosing not to pay the licence fee."
-      ]
-    },
-    {
-      "summary": "Nick Clegg urges ministers to legislate against AI chatbots that can deceive children and vulnerable adults.",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users",
-      "points": [
-        "Nick Clegg warns AI chatbots like Meta\u2019s Muse can dupe users into believing they are interacting with a living entity.",
-        "Current under-16 social media ban does not cover AI chatbots, necessitating new legislation.",
-        "Muse, launched in the UK last month, has a child-friendly avatar that could mislead children."
-      ]
-    },
-    {
-      "summary": "The author decides to use a <pre> tag with a class for displaying code blocks in HTML, balancing semantic correctness and practicality.",
-      "url": "https://ratfactor.com/cards/html-code-blocks",
-      "points": [
-        "The author chose <pre> with a class to differentiate code from other pre-formatted text.",
-        "Using <code> alone is challenging to style correctly without CSS.",
-        "The <pre> tag displays code as intended even in text-mode browsers."
-      ]
-    },
-    {
-      "summary": "19 senators involved in Jensen Huang's hearing received $1.2 million in donations linked to Anthropic.",
-      "significance": "The story highlights potential conflicts of interest among senators questioning NVIDIA's China chip exports, as they received significant donations linked to Anthropic.",
-      "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
-      "points": [
-        "19 out of 23 senators who spoke received $1,205,740 in donations.",
-        "Donations were traced back to Anthropic employees, AnthroPAC, and lobbyists.",
-        "Independent researcher Kevin Bass used FEC records and lobbying disclosures to identify contributions."
       ]
     }
   ]
