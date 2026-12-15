@@ -1,6 +1,72 @@
 {
-  "generated": "2026-12-15T13:42:20.484714Z",
+  "generated": "2026-12-15T15:42:11.825937Z",
   "summaries": [
+    {
+      "summary": "The second season of \"Rivals\" tops the list of best TV shows in 2026 with dramatic plot twists and intense character dynamics.",
+      "significance": "The darker second season of \"Rivals\" upends expectations with dramatic deaths and heightened drama, solidifying its unique place in television.",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/15/the-50-best-tv-shows-of-2026-no-5-rivals",
+      "points": [
+        "Monica Baddingham's death during the Great Storm of 1987 upends Rutshire's social dynamics.",
+        "Tony Baddingham chases mourners out of his house with a shotgun, yelling profanely.",
+        "Rupert Campbell-Black suffers most, having been with Monica during her death."
+      ]
+    },
+    {
+      "summary": "AfD leader in Saxony-Anhalt plans to establish a 'remigration' unit and a mandatory work requirement for asylum seekers.",
+      "significance": "AfD leader's plans for 'remigration' unit and work requirement for asylum seekers highlight far-right influence in German politics.",
+      "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
+      "points": [
+        "Ulrich Siegmund aims to create a 'remigration' unit in Saxony-Anhalt.",
+        "Mandatory work requirement for asylum seekers is planned.",
+        "AfD's media plans, including exiting public broadcaster Rise, will be discussed."
+      ]
+    },
+    {
+      "summary": "California's supreme court suggests it may block Governor Newsom's plan to commute over 500 death sentences.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/15/california-supreme-court-death-sentence-commutations",
+      "points": [
+        "Governor Newsom's proposal is one vote short of approval.",
+        "Chief Justice Patricia Guerrero gave Newsom until Friday for additional details.",
+        "Three justices support, two oppose the universal commutation plan."
+      ]
+    },
+    {
+      "summary": "Financial watchdog scraps £9.1bn car finance compensation scheme due to errors in its figures.",
+      "url": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca",
+      "points": [
+        "FCA admits to inconsistencies in data used for determining consumer payouts.",
+        "Scheme's abandonment labeled a \"total embarrassment\" for the financial watchdog.",
+        "Initial compensation amount for the car finance scandal was £9.1bn."
+      ]
+    },
+    {
+      "summary": "The article distinguishes between skilled programmers and \"vibecoders,\" who rely heavily on AI without understanding underlying principles.",
+      "significance": "The story clarifies the distinction between skilled programmers who use AI as a tool and vibecoders who rely solely on AI without understanding underlying principles.",
+      "url": "https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/",
+      "points": [
+        "Skilled programmers use AI as a tool for learning and acceleration, not just a shortcut.",
+        "Vibecoding involves wishful thinking and iterating with prompts without deep understanding.",
+        "A vibecoder might request \"make it faster, fix all bugs\" without profiling or understanding issues."
+      ]
+    },
+    {
+      "summary": "MNT Research outlines its policy against using GenAI in contributions and communications, emphasizing human trust and understanding.",
+      "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+      "points": [
+        "MNT prohibits GenAI/LLMs from generating contributions to their open-source software or hardware.",
+        "Use of GenAI for text or image communication on MNT platforms will be flagged, deleted, and repeat offenders banned.",
+        "Despite restrictions, LLM-generated code has already infiltrated parts of MNT's software stack, such as the Linux kernel."
+      ]
+    },
+    {
+      "summary": "The article discusses the versatile uses of OpenSSH beyond just logging into servers, highlighting its role in managing various network tasks securely.",
+      "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
+      "points": [
+        "OpenSSH 10.6 supports hybrid post-quantum key exchange and hybrid authentication keys.",
+        "OpenBSD's proactive security measures, such as work done in 2001, protected against a 2024 Qualys-reported bug.",
+        "SSH port forwarding examples show how to securely access services on remote servers without exposing them publicly."
+      ]
+    },
     {
       "summary": "Far-right politicians in Europe are pushing a policy called 'remigration', advocating for the deportation of migrants, gaining political traction.",
       "significance": "The story matters because it highlights the rising political acceptance of extreme anti-immigration policies in Europe, potentially impacting migrant communities' rights and safety.",
@@ -3693,72 +3759,6 @@
         "MPs voted 324 to 112 to begin the restoration.",
         "In 1828, architect John Soane warned of fire risks and poor conditions.",
         "A major fire in 1834 destroyed much of the medieval complex."
-      ]
-    },
-    {
-      "summary": "Parliamentary inquiry finds joint enterprise law in England and Wales leads to unfair prosecutions and lengthy sentences for minor involvement.",
-      "url": "https://www.theguardian.com/law/2026/dec/08/joint-enterprise-law-catalyst-for-injustice",
-      "points": [
-        "Law allows accessories to be tried as principal offenders in crimes like murder.",
-        "Commission states the law amplifies racist and other prejudices during prosecutions.",
-        "Individuals face long sentences for no or minor involvement in serious crimes."
-      ]
-    },
-    {
-      "summary": "Official review led by Louise Casey criticizes PM's plan for care overhaul in England as insufficient to fix the system.",
-      "url": "https://www.theguardian.com/society/2026/dec/08/pms-plan-for-care-overhaul-in-england-will-not-fix-system-official-review-to-say",
-      "points": [
-        "Review states current care system fails, forcing many to use life savings for care.",
-        "Andy Burnham\u2019s plan for free personal care deemed not radical enough.",
-        "Louise Casey-led review to be published next week, prioritizing families."
-      ]
-    },
-    {
-      "summary": "Louise Casey's report on adult social care in England calls for urgent reform, prioritizing users' needs over funding decisions.",
-      "url": "https://www.theguardian.com/society/2026/dec/08/louise-casey-report-adult-social-care-england-families-first",
-      "points": [
-        "Report criticizes current system as dysfunctional, chaotic, and unjust.",
-        "Casey began her review nine months ago, highlighting the system's mess.",
-        "PM\u2019s plan for care overhaul is deemed insufficient by the official review."
-      ]
-    },
-    {
-      "summary": "Vega, a new foundation model for physical AI, offers precise vision-based positioning and 3D reconstruction across various environments and data sources.",
-      "significance": "Vega introduces a foundation model for physical AI, enabling precise real-world positioning and reconstruction faster than previous methods, impacting robotics, inspections, and autonomous systems.",
-      "url": "https://www.nianticspatial.com/blog/vega",
-      "points": [
-        "Vega reconstructs sites at metric scale and localizes machines faster than previous methods, using a single GPU to map a large underwater site in 2 minutes 47 seconds.",
-        "The model can reconstruct a city with street-level detail more than 500 times faster than before, completing a 15-billion-Gaussian splat of San Francisco in a weekend.",
-        "Vega supports various spatial data inputs, from phone video to LiDAR and satellite imagery, creating precise 3D reconstructions up to 15 times faster than previous pipelines."
-      ]
-    },
-    {
-      "summary": "Syrians mark two years since the fall of the Assad regime with celebrations amid ongoing economic and security challenges.",
-      "significance": "This story marks a significant shift in Syria's political landscape, celebrating the ouster of the Assad regime and the challenges of rebuilding post-conflict.",
-      "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
-      "points": [
-        "Syrian President Ahmed al-Sharaa pledged to rebuild the country, which has seen over 3 million displaced people return.",
-        "The government has restored territorial integrity but faces 90% poverty rates due to war damage and unfulfilled international investment promises.",
-        "Former President Bashar al-Assad and family members were sentenced to death in absentia for war crimes."
-      ]
-    },
-    {
-      "summary": "Ethiopian athlete Firehiwot Gesese, 20, found dead at home; husband, Getahun Eshetu, a suspect who later took his own life.",
-      "significance": "The case follows a string of murders involving east African female runners, highlighting a pattern of violence.",
-      "url": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
-      "points": [
-        "Firehiwot Gesese, a 20-year-old steeplechaser, was found dead in Addis Ababa.",
-        "Getahun Eshetu, her husband, was named as a suspect and later committed suicide.",
-        "Incident adds to a series of murders involving east African female runners."
-      ]
-    },
-    {
-      "summary": "London mayor Sadiq Khan criticizes Met police chief Mark Rowley for rejecting a report's findings of institutional racism within the force.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/08/mark-rowley-sadiq-khan-racism-metropolitan-police",
-      "points": [
-        "Sadiq Khan calls for \"humility and reflectiveness\" from Metropolitan police.",
-        "Report by Gillian Fairfield found systemic racism, misogyny, and homophobia in the force.",
-        "Mark Rowley declined to accept the review\u2019s finding of 'institutional racism'."
       ]
     }
   ]
