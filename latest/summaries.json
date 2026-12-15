@@ -1,6 +1,44 @@
 {
-  "generated": "2026-12-15T21:41:20.610496Z",
+  "generated": "2026-12-15T23:41:53.249095Z",
   "summaries": [
+    {
+      "summary": "FDA approves first blood-draw cancer-screening test, Galleri, though experts warn of its limitations.",
+      "significance": "FDA approval of the Galleri blood test marks a new approach in cancer screening, though its effectiveness and impact on survival rates remain uncertain.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda",
+      "points": [
+        "Galleri test misses 60% of cancers and gives false positives.",
+        "Test searches for cancer signals in cell-free DNA in the bloodstream.",
+        "Uncertainty exists about whether the test will improve cancer survival rates."
+      ]
+    },
+    {
+      "summary": "New York Governor Kathy Hochul pledges $350m for subway gates following a chef's killing.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/15/new-york-subway-gates-jacky-jie-cai-liang",
+      "points": [
+        "$350m allocated for additional fare gates across NYC subway stations.",
+        "Investment aims to cover 50 more stations, totaling 200 stations with modern gates.",
+        "Initiative targets enhancing safety after Jacky Jie Cai Liang's subway attack."
+      ]
+    },
+    {
+      "summary": "The article discusses optimizing ASCII validation in Rust using techniques like branchless algorithms and SIMD, achieving up to 145 GiB/s on a 4 GHz CPU.",
+      "significance": "The story matters as it demonstrates techniques to significantly speed up ASCII validation in Rust, potentially improving performance for strings known to be ASCII.",
+      "url": "https://gendx.dev/blog/2026/12/14/ascii-validation.html",
+      "points": [
+        "Achieved up to 145 GiB/s on a 4 GHz CPU with explicit SIMD implementation.",
+        "Base CPU frequency is 1.8 GHz, with a maximum of 4 GHz.",
+        "Performance hits a wall when input doesn't fit in L1 cache, which is 4x32 KiB."
+      ]
+    },
+    {
+      "summary": "Google releases Gemini Decision 2, a faster and more accurate decision model that supports multimodal tasks and is available in Google AI Studio and Gemini for business.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "points": [
+        "Gemini Decision 2 scores 79 on the Artificial Analysis Decision Index, tying for the top spot.",
+        "The model reduces API latency to 120-170 ms and supports text, images, audio, video, and PDFs.",
+        "It is available at $0.10 per 1M input tokens, with no cost for output tokens."
+      ]
+    },
     {
       "summary": "Dermatologists discuss the necessity of using washcloths during showers amid social media debates.",
       "significance": "Dermatologists provide insights into the ongoing social media debate about the necessity of using washcloths during showers, offering guidelines for effective cleansing.",
@@ -3715,44 +3753,6 @@
         "Kodak's microfilm products will be available worldwide starting in 2027 through Genus, a U.K.-based distribution partner.",
         "Kodak microfilm is designed to last 500 years when stored properly, offering a secure, unalterable record.",
         "The company's return to microfilm manufacturing follows the exit of the last major supplier in 2025."
-      ]
-    },
-    {
-      "summary": "Intel introduced the 8087 floating-point coprocessor in 1980, featuring logarithm algorithms for numerical applications.",
-      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-      "points": [
-        "The 8087 chip includes two logarithm instructions, using a hybrid algorithm based on CORDIC and rational polynomial approximation.",
-        "The logarithm algorithm's history dates back to 1617, starting with Briggs' manual creation of base-10 logarithm tables.",
-        "The chip's microcode ROM contains 1648 micro-instructions controlling the floating-point calculations."
-      ]
-    },
-    {
-      "summary": "Datasette 1.0a48 introduces new features including an enhanced table filter form and improved API token creation UI.",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
-      "points": [
-        "New table filter form includes autocomplete search for foreign keys and common values.",
-        "Users can now create restricted API tokens through an improved web UI.",
-        "Users with trust-query permission can create trusted stored queries via the web UI.",
-        "Drag and drop CSV/TSV/JSON files for direct data import into databases."
-      ]
-    },
-    {
-      "summary": "EU prepares a 'kill switch' mechanism to swiftly ban imports if trade tensions with China escalate.",
-      "significance": "The EU's 'kill switch' mechanism aims to protect European industries from Chinese trade threats by enabling quicker import bans, addressing escalating trade tensions.",
-      "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
-      "points": [
-        "EU's trade deficit with China reached roughly one billion euros daily last year.",
-        "An October deal capped Chinese hybrid vehicle imports at 350,000 annually.",
-        "EU industry commissioner Stephane Sejourne aims to act proactively to protect European companies."
-      ]
-    },
-    {
-      "summary": "Australia and New Zealand begin their men\u2019s Test series with Australia revealing their lineup the day before the game at Optus Stadium.",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/09/australia-v-new-zealand-first-test-day-one-cricket-optus-stadium-perth-live-updates",
-      "points": [
-        "Jack Clayton and Corey Rocchiccioli debut among three quick bowlers.",
-        "Josh Inglis plays as a specialist batter at No 6, ahead of Alex Carey.",
-        "Cameron Green, recovering from injury, is set to bowl again."
       ]
     }
   ]
