@@ -1,6 +1,44 @@
 {
-  "generated": "2026-12-15T19:41:54.017554Z",
+  "generated": "2026-12-15T21:41:20.610496Z",
   "summaries": [
+    {
+      "summary": "Dermatologists discuss the necessity of using washcloths during showers amid social media debates.",
+      "significance": "Dermatologists provide insights into the ongoing social media debate about the necessity of using washcloths during showers, offering guidelines for effective cleansing.",
+      "url": "https://www.theguardian.com/wellness/2026/dec/15/washcloth-showering-social-media-debate-dermatologists",
+      "points": [
+        "Comedian Kevin Fredericks emphasizes his need for a washcloth to help distribute soap.",
+        "Debate exists between those who use washcloths and those who use just hands and soap.",
+        "Dermatologists provide insights on best showering practices, including the washcloth debate."
+      ]
+    },
+    {
+      "summary": "G20 declaration omits Ukraine war amid controversy over US officials' photo with Lavrov.",
+      "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+      "points": [
+        "G20 declaration, 3,000 words long, avoids mentioning Ukraine or Russia's invasion.",
+        "Marco Rubio and JD Vance pictured in friendly exchanges with Russian foreign minister Lavrov.",
+        "Donald Trump tried to refocus summit after late-night events and rambling speeches."
+      ]
+    },
+    {
+      "summary": "OpenPilot 1.0, a decade in the making, offers full driver assistance including steering, gas, and brakes, learned from 10 million minutes of human driving.",
+      "significance": "OpenPilot 1.0 upgrades existing cars with comprehensive driver assistance, learned from millions of minutes of human driving data, making advanced autonomous features accessible to a wide range of vehicles.",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "points": [
+        "OpenPilot supports 335 car models from 26 brands, including Toyota, Hyundai, Ford, and Rivian.",
+        "The system can drive for hours without disengagement with an attentive driver.",
+        "OpenPilot's sleep detection feature is always on, even when not engaged, to monitor driver alertness."
+      ]
+    },
+    {
+      "summary": "NeonTerm is a new DOS terminal emulator supporting Unicode, turning retro PCs into modern UNIX terminals.",
+      "url": "https://luke8086.dev/neonterm/",
+      "points": [
+        "Requires a 286+ CPU, VGA card, and serial connection.",
+        "Supports 640x480x16 video mode for 80x34 character grid and Unicode.",
+        "Compatible with xterm, tested on Toshiba T3200SX and T2130CT."
+      ]
+    },
     {
       "summary": "Trump's G20 summit in Florida focused on individual deals benefiting the US rather than joint communiques or multilateral policies.",
       "significance": "The story highlights a shift from multilateral policy discussions to US-centric bilateral deals at the G20 summit.",
@@ -3715,46 +3753,6 @@
         "Jack Clayton and Corey Rocchiccioli debut among three quick bowlers.",
         "Josh Inglis plays as a specialist batter at No 6, ahead of Alex Carey.",
         "Cameron Green, recovering from injury, is set to bowl again."
-      ]
-    },
-    {
-      "summary": "Prosecutor argues Alan Jones's graphic texts about alleged victim's genitals indicate sexual interest, not banter.",
-      "significance": "Prosecutor argues Alan Jones's graphic texts indicate sexual intent, not banter, signaling potential legal acknowledgment of non-verbal sexual coercion.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/09/alan-jones-trial-graphic-texts-genitals-ntwnfb",
-      "points": [
-        "Prosecutors claim Jones's messages imply sexual invitation.",
-        "Jones, 85, faces charges of indecently assaulting younger men.",
-        "The trial centers on allegations of kissing and groping without consent."
-      ]
-    },
-    {
-      "summary": "Anneal is a formal verification tool for Rust programs in Lean 4, extending safety guarantees beyond memory safety to include developer-defined contracts.",
-      "significance": "Anneal extends formal verification from safe Rust to unsafe Rust and beyond memory safety, impacting software reliability in security-critical domains.",
-      "url": "https://github.com/google/anneal",
-      "points": [
-        "Anneal is currently in alpha and focuses on verifying Rust code beyond memory safety.",
-        "It uses Lean 4 to validate Rust code specifications, ensuring verified code is free from undefined behavior.",
-        "The tool employs strict isolation and continuous testing to prevent false theorems and surface bugs quickly."
-      ]
-    },
-    {
-      "summary": "dbshare.town, by Alex Garcia, allows users to share SQLite databases via Bluesky's AT Protocol.",
-      "significance": "dbshare.town enables sharing SQLite databases via Bluesky's AT Protocol, expanding the protocol's use beyond typical social media content to include structured data, benefiting data sharing and storage applications.",
-      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-      "points": [
-        "Public and private SQLite databases can be stored directly on users' PDS, with private databases supported via Spaces since December 1st.",
-        "The platform enables direct access to files hosted on PDS through CORS-enabled APIs, exemplified by the NYC squirrel census database.",
-        "Users sign in with their AT Protocol handle, granting dbshare.town access to specific collections and file types on their PDS."
-      ]
-    },
-    {
-      "summary": "An Australian man accused of murdering a Thai teenager appeared confused and argued with his lawyers during his trial.",
-      "significance": "The chaotic court proceedings highlight the accused's confusion and conflict with his legal team, potentially impacting the trial's outcome.",
-      "url": "https://www.theguardian.com/world/2026/dec/09/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb",
-      "points": [
-        "Simon Peter Carman, from Perth, is accused of killing Tunchanok Donhomla, 17.",
-        "Carman asked a translator to alter parts of his statement in court.",
-        "The trial took place in Pattaya provincial court and lasted three days."
       ]
     }
   ]
