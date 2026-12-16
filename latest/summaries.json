@@ -1,6 +1,118 @@
 {
-  "generated": "2026-12-16T05:42:21.506467Z",
+  "generated": "2026-12-16T13:43:18.099535Z",
   "summaries": [
+    {
+      "summary": "A Christian tech community in LA aims to reindustrialize America with US-made drones.",
+      "significance": "A community backed by a controversial pastor is working to reindustrialize America using US-made technology, aiming for 'superabundance'.",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/drones-rainmaking-and-christian-nationalism-inside-las-rightwing-hard-tech-hub",
+      "points": [
+        "Neros produced 5,200 drones in October, planning to increase to 100,000 in a few months.",
+        "The company avoids Chinese-made parts, emphasizing US manufacturing.",
+        "The warehouse features a large US flag, reflecting patriotic and nationalist sentiments."
+      ]
+    },
+    {
+      "summary": "JD Vance delivers speech at Samford University, addressing Republican setbacks and advocating for a shift in focus.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/jd-vance-campaign-maga-midterms",
+      "points": [
+        "Vance gave speech at Alabama's Samford University, a Christian college.",
+        "He acknowledged recent electoral setbacks for his party.",
+        "Vance called for a conservative focus on improving lives of poor and working-class Americans."
+      ]
+    },
+    {
+      "summary": "MacKenzie Scott gives $1bn to Feeding America, the largest donation in the organization's history.",
+      "significance": "The record donation addresses increased food bank demand due to high food prices and SNAP aid cuts.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/mackenzie-scott-feeding-america-donation",
+      "points": [
+        "MacKenzie Scott's $1bn donation is the largest in Feeding America\u2019s history.",
+        "Feeding America is the biggest hunger-relief network in the US.",
+        "The donation comes amid rising food prices and SNAP aid cuts."
+      ]
+    },
+    {
+      "summary": "Four US states filed a lawsuit against major tech companies to block AI systems deemed a threat to public safety.",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+      "points": [
+        "Lawsuit targets companies like OpenAI, Google, Meta, SpaceX, Alibaba, and DeepSeek.",
+        "Filed by attorneys general from Kentucky, New Mexico, New Hampshire, and Rhode Island.",
+        "Aims to block AI systems that pose risks to children and public safety."
+      ]
+    },
+    {
+      "summary": "G20 summit declaration omits Ukraine, sparking controversy over photos of Lavrov with US figures.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/first-thing-trump-g20-lavrov-photo-op-ukraine-snub",
+      "points": [
+        "G20 declaration, 3,000 words long, did not mention Ukraine or Russia\u2019s invasion.",
+        "Photos of Lavrov chatting with US figures led to sharp rebukes from US Democrats and Ukrainians.",
+        "Trump stated AI safety depends on China\u2019s actions, echoing their stance on guardrails."
+      ]
+    },
+    {
+      "summary": "British Sign Language adds 100 new AI-related terms to help deaf people discuss technology.",
+      "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+      "points": [
+        "\"Deepfake\", \"AI slop\", and \"machine learning\" among new terms.",
+        "Previously, users had to fingerspell these terms letter by letter.",
+        "Royal Society and University of Edinburgh supported the development."
+      ]
+    },
+    {
+      "summary": "Woolworths announces online shopping services won't return until 2027 following cyber-attacks,获法院临时禁令保护数据.",
+      "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+      "points": [
+        "Woolworths' online services won't be restored until the new year.",
+        "The company suggests using DoorDash as an alternative for online shopping.",
+        "An interim injunction was granted in New South Wales supreme court to protect data."
+      ]
+    },
+    {
+      "summary": "Democratic senators support Palestinians' lawsuit challenging US military aid to Israel under human rights law.",
+      "url": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
+      "points": [
+        "Senators Chris Van Hollen, Jeff Merkley, and Peter Welch filed a brief on 25 November.",
+        "The brief supports the use of the Leahy law, which bars aid to foreign forces violating human rights.",
+        "Senators request limited discovery, including review of a classified state department report."
+      ]
+    },
+    {
+      "summary": "Ten years after Hinton's prediction, a study found that AI models fail to produce accurate full CT reports, with error rates between 81-93%.",
+      "significance": "The story matters because it shows that despite early claims, AI still fails significantly in generating full CT reports, affecting the debate on AI replacing radiologists.",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "points": [
+        "The study tested 8 AI models on 70 paired Chest and Abdominal CTs, finding that even the best model failed 81% of the time.",
+        "AI models performed well on narrow tasks like detecting pleural effusion but struggled with comprehensive clinical reports.",
+        "The study also found that increasing reasoning effort had minimal impact on improving report accuracy."
+      ]
+    },
+    {
+      "summary": "Old CPUs can handle strong cryptography efficiently, challenging the notion that cryptography is inherently expensive.",
+      "url": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/",
+      "points": [
+        "Xeon Gold 6134, released in 2017, achieves nearly 3.7 gigabytes of authenticated encryption per second.",
+        "P-521 elliptic curve cryptography outperforms P-384 on the tested machine, offering more security with faster operation.",
+        "ML-KEM, a post-quantum cryptography method, outperforms traditional ECDH methods on the same hardware."
+      ]
+    },
+    {
+      "summary": "Datasette 1.0a49 introduces column extraction, a new API explorer, and improved permission debugging.",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "points": [
+        "Column extraction allows selecting and extracting columns to another table with a foreign key.",
+        "New API explorer added for better navigation and interaction.",
+        "Tracks 200 most recent permission checks for debugging by users with permissions-debug permission."
+      ]
+    },
+    {
+      "summary": "A new plugin for Datasette Agent uses Fly.io's Sprites 2.0 for sandboxed code execution.",
+      "significance": "The story matters as it introduces a new plugin enabling sandboxed code execution in Datasette Agent, enhancing data import and cleanup capabilities beyond SQL.",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "points": [
+        "Released Sprites 2.0 today by Fly.io for sandboxed code execution.",
+        "Plugin named datasette-agent-sandbox-sprites demonstrates new capabilities.",
+        "No compensation received for the video despite past sponsorship from Fly.io."
+      ]
+    },
     {
       "summary": "A man faces 29 manslaughter charges in connection with the 2010 Pike River mine disaster in New Zealand.",
       "significance": "The arrest marks a significant legal step for the families of the 29 victims, 16 years after the Pike River mine disaster, transforming the tragedy into a criminal case.",
@@ -3645,116 +3757,6 @@
         "Merz claims no evidence CDU members voted for AfD's Siegmund as premier.",
         "Siegmund became the first far-right state leader in Germany since the Nazi era.",
         "Chancellor threatens expulsion for CDU members found aiding AfD's power grab."
-      ]
-    },
-    {
-      "summary": "Dow will fund water tests in Louisiana following an investigation that uncovered the release of a potentially carcinogenic toxin.",
-      "significance": "The story matters because it follows an investigation that exposed a chemical release, leading Dow to pay for water tests, affecting Louisiana residents' health concerns.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/dow-louisiana-test-tap-water-toxin",
-      "points": [
-        "Dow's facility released 40 tons of a likely carcinogenic chemical in 2024.",
-        "The company will pay for new water tests in St Charles parish."
-      ]
-    },
-    {
-      "summary": "Supreme Court hears arguments on Trump's policy of deporting migrants to third countries.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/supreme-court-trump-third-country-deportations",
-      "points": [
-        "Over 29,000 immigrants deported to at least 31 countries.",
-        "Policy denies migrants chance to object to deportation decisions.",
-        "Trump administration resumed this policy upon returning to office in January 2025."
-      ]
-    },
-    {
-      "summary": "Farage argues for engagement with Germany\u2019s far-right AfD party, now in power in Saxony-Anhalt.",
-      "url": "https://www.theguardian.com/politics/2026/dec/09/nigel-farage-germany-far-right-afd-andy-burnham",
-      "points": [
-        "Farage claims AfD attracts voters feeling they are \u201cnot allowed to have their own German identity\u201d.",
-        "AfD leader became premier of Saxony-Anhalt, marking the first time far-right controls a regional government since Nazis.",
-        "Farage believes Andy Burnham should also consider speaking to AfD."
-      ]
-    },
-    {
-      "summary": "The article questions why AI executives are advocating for regulation and explores whether their concerns about AI's dangers are genuine or strategic.",
-      "significance": "The story matters because it questions the motives behind AI executives' calls for regulation, suggesting a mix of genuine concern, regulatory capture, and marketing strategy.",
-      "url": "https://news.ycombinator.com/item?id=50822944",
-      "points": [
-        "AI executives claim AI is dangerous and needs regulation.",
-        "Possible motivations include regulatory capture, marketing, and genuine concern.",
-        "The article suggests executives' fears are likely genuine, given AI's potential to cause significant harm."
-      ]
-    },
-    {
-      "summary": "A guide to installing NetBSD 11.1 on a HP Jornada 680 in 2026 highlights manual installation requirements and outdated documentation.",
-      "url": "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/",
-      "points": [
-        "Manual installation required due to sysinst issues",
-        "Requires a CF card with at least 2GB capacity",
-        "Documentation is outdated, with the NetBSD.org wiki guide being 14 years old"
-      ]
-    },
-    {
-      "summary": "Denmark's Christian Eriksen retires from professional football at 34, five years after a cardiac arrest.",
-      "significance": "Eriksen's retirement marks the end of a career impacted by his life-threatening cardiac arrest during Euro 2020.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-christian-eriksen-retires-professional-football?traffic_source=rss",
-      "points": [
-        "Eriksen suffered a cardiac arrest during Euro 2020.",
-        "He made 151 appearances for Denmark's national team.",
-        "Throughout his career with the national team, he scored 46 goals."
-      ]
-    },
-    {
-      "summary": "Merz denies CDU members helped AfD win in Saxony-Anhalt, while Ukraine and US teams plan talks on ending the war.",
-      "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-      "points": [
-        "Merz states there is 'no evidence' CDU members supported AfD in Saxony-Anhalt.",
-        "Ukraine's top negotiator, Kyrylo Budanov, announced talks with US and Europeans.",
-        "The war-ending talks are scheduled for later that day."
-      ]
-    },
-    {
-      "summary": "A cannabis company sued claiming the city manager was bribed with drugs, sex, and cash by a competitor to eliminate competition.",
-      "significance": "The lawsuit alleges a city manager was involved in bribery and blackmail, potentially impacting local cannabis business regulations and public trust in Adelanto's governance.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/suit-bribes-adelanto-california-cannabis-business",
-      "points": [
-        "Jessie Flores, Adelanto city manager, accused of accepting bribes.",
-        "David Separzadeh, real estate developer, allegedly used cash, drugs, and prostitutes.",
-        "Separzadeh referred to Flores as his \"puppet\" in the lawsuit."
-      ]
-    },
-    {
-      "summary": "Judge overturns murder conviction of Douglas Stewart Carter, who spent 41 years on Utah's death row.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/douglas-carter-utah-murder-conviction-overturned",
-      "points": [
-        "Douglas Stewart Carter, 71, freed on bail in September.",
-        "DNA testing proved Carter was unconnected to 1985 killing.",
-        "Eva Olesen, the victim, was the aunt of Provo's former police chief."
-      ]
-    },
-    {
-      "summary": "PM Burnham to announce plans for BBC funding next week amid Brexit policy debates.",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
-      "points": [
-        "Nigel Farage outlines 10 \"golden rules\" for Reform UK candidates, focusing on hard Brexit.",
-        "21 of 30 prospective Reform UK candidates support policies contrary to the party\u2019s stance."
-      ]
-    },
-    {
-      "summary": "European Commission unveils Diversify EU plan with rapid-action measures, including a \"kill switch,\" to protect against trade wars.",
-      "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
-      "points": [
-        "Plan includes imposing tariffs and quotas on foreign goods.",
-        "Measures aim to restrict foreign investment and bidding for EU contracts.",
-        "Announced on Wednesday, proposes acting in advance to prevent trade dependencies."
-      ]
-    },
-    {
-      "summary": "Netflix's My Brilliant Career and films Tenzing and Leviticus lead 2027 Aacta award nominations.",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
-      "points": [
-        "My Brilliant Career receives 16 nominations, leading all television categories.",
-        "Tenzing, directed by Jennifer Peedom, gets 16 film category nominations.",
-        "Horror movie Leviticus secures 14 nominations in the film categories."
       ]
     }
   ]
