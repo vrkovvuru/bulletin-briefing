@@ -1,6 +1,43 @@
 {
-  "generated": "2026-12-15T23:41:53.249095Z",
+  "generated": "2026-12-16T01:41:48.455126Z",
   "summaries": [
+    {
+      "summary": "Zelenskyy offers to step down to end the war, while Putin demands a legitimate government for peace talks.",
+      "significance": "Zelenskyy's willingness to step down highlights the complex political dynamics and challenges in ending the war with Russia.",
+      "url": "https://www.theguardian.com/world/2026/dec/16/ukraine-war-briefing-zelenskyy-step-down-president-to-end-conflict",
+      "points": [
+        "Zelenskyy's term officially ended in 2024, but martial law prevents elections.",
+        "Trump urged Zelenskyy to hold elections, despite the logistical challenges.",
+        "A Russian missile attack on Kyiv killed at least seven people and caused heating outages."
+      ]
+    },
+    {
+      "summary": "California drivers are being warned by the CHP that decorating cars with Christmas lights could lead to traffic stops.",
+      "significance": "The story matters as it highlights a conflict between holiday traditions and traffic regulations, potentially affecting how drivers decorate their vehicles during Christmas.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/15/california-drivers-christmas-lights-car-warning",
+      "points": [
+        "California Highway Patrol warns festive lights can be mistaken for emergency lights.",
+        "A photo of a decorated van being pulled over sparked online backlash.",
+        "Decorating vehicles with Christmas lights is a holiday tradition for some drivers."
+      ]
+    },
+    {
+      "summary": "Andy Burnham plans to reduce the BBC licence fee as part of a funding settlement.",
+      "url": "https://www.theguardian.com/media/2026/dec/15/bbc-further-cuts-under-andy-burnham-funding-plans-chair-warns",
+      "points": [
+        "Expected cut of £30 from the current £180 annual fee.",
+        "Prime Minister aims to demonstrate a \"cost of living\" government approach."
+      ]
+    },
+    {
+      "summary": "Advice on continuous learning includes exploring new technical layers and using AI as a learning tool.",
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "points": [
+        "Brad Fitzpatrick advised learning lower layers of tech stacks for optimization.",
+        "Joel Spolsky's \"Law of Leaky Abstractions\" is referenced for deeper understanding.",
+        "AI can accelerate learning if used thoughtfully to create interactive explainers."
+      ]
+    },
     {
       "summary": "FDA approves first blood-draw cancer-screening test, Galleri, though experts warn of its limitations.",
       "significance": "FDA approval of the Galleri blood test marks a new approach in cancer screening, though its effectiveness and impact on survival rates remain uncertain.",
@@ -3716,43 +3753,6 @@
         "Average selling price fell to £473,000 in the six months to 31 October.",
         "Same period last year saw an average price of £570,000.",
         "Decline reflects deepening slowdown in London\u2019s property market."
-      ]
-    },
-    {
-      "summary": "JCB CEO summoned by MPs to address claims of equipment shipments to Russia supporting its war in Ukraine.",
-      "url": "https://www.theguardian.com/business/2026/dec/09/jcb-boss-faces-questioning-mps-russian-war-equipment-claims",
-      "points": [
-        "CEO Graeme Macdonald requested to appear before parliament on 12 January 2027.",
-        "Allegations stem from a Channel 4 News report on equipment shipments to Russia.",
-        "Claims suggest JCB's products were used to aid Russia's war effort against Ukraine."
-      ]
-    },
-    {
-      "summary": "UK security minister says Iran likely behind a cyber-attack on a UK firm in July.",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
-      "points": [
-        "Dan Jarvis states it is \"highly likely\" Iranian state actors were responsible.",
-        "The attack was part of a global campaign targeting \"industrial devices.\"",
-        "A British power plant was reportedly among the affected entities."
-      ]
-    },
-    {
-      "summary": "Rumors suggest elliptic curve cryptography (ECC) may offer less security than previously thought, prompting a shift to larger key sizes and curves like P-384 and Ed448.",
-      "significance": "The story highlights potential vulnerabilities in widely used 256-bit elliptic curve cryptography, prompting a shift to more secure alternatives like the 384-bit P-384 or Ed448 curves.",
-      "url": "https://www.johndcook.com/blog/2026/12/06/ed448/",
-      "points": [
-        "NSA recommends moving from 256-bit ECC to 384-bit P-384 curve.",
-        "Ed448 curve offers more security and faster implementation than P-384.",
-        "Concerns over NSA-designed P-384 curve include potential backdoors and implementation vulnerabilities."
-      ]
-    },
-    {
-      "summary": "Kodak is reviving microfilm production to help organizations preserve records securely for centuries.",
-      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-      "points": [
-        "Kodak's microfilm products will be available worldwide starting in 2027 through Genus, a U.K.-based distribution partner.",
-        "Kodak microfilm is designed to last 500 years when stored properly, offering a secure, unalterable record.",
-        "The company's return to microfilm manufacturing follows the exit of the last major supplier in 2025."
       ]
     }
   ]
