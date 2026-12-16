@@ -1,6 +1,90 @@
 {
-  "generated": "2026-12-16T15:42:50.929795Z",
+  "generated": "2026-12-16T17:42:42.785727Z",
   "summaries": [
+    {
+      "summary": "Israeli strikes near a Gaza girls\u2019 school hit a charity kitchen, causing casualties.",
+      "significance": "The strike near a Gaza girls' school escalates conflict tensions and highlights the impact of violence on civilian areas.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
+      "points": [
+        "Israeli attacks in Gaza killed one Palestinian and wounded others.",
+        "A charity kitchen right outside a girls\u2019 school was hit by an Israeli strike.",
+        "Protests against Israel\u2019s new government led to manhunts targeting Palestinians."
+      ]
+    },
+    {
+      "summary": "US homebuilder confidence hit a 15-year low in December, falling to 24 on the NAHB/Wells Fargo Housing Market Index.",
+      "significance": "The drop in US homebuilder confidence to a 15-year low signals potential economic challenges in 2027, influenced by high mortgage rates and economic uncertainty.",
+      "url": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
+      "points": [
+        "Confidence index dropped to 24, its lowest since December 2011.",
+        "Analysts expected the index to remain at 25, but it fell one point.",
+        "High mortgage rates and economic uncertainty cited as reasons for the decline."
+      ]
+    },
+    {
+      "summary": "Swedish teacher fined for taping mouths of six-year-old students due to noise.",
+      "url": "https://www.theguardian.com/world/2026/dec/16/sweden-teacher-fined-for-taping-shut-mouths-of-six-year-old-pupils",
+      "points": [
+        "Teacher ordered to pay 91,000 kronor (£6,700) fine.",
+        "Court ruled taping was a 'physical and humiliating violation'.",
+        "Incident involved five children in a Gothenburg classroom."
+      ]
+    },
+    {
+      "summary": "Chipotle will replace Teflon grills and cookware due to social media backlash over Pfas concerns.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/chipotle-teflon-grills-pfas-forever-chemicals",
+      "points": [
+        "Video of employee using nonstick grill garnered 14.6m views.",
+        "Debate centers on use of Pfas \"forever chemicals\" in 2,000 restaurants.",
+        "Social media outrage prompted company announcement to ditch Teflon cookware."
+      ]
+    },
+    {
+      "summary": "Flowers Foods recalls bread products in 12 US states due to potential aluminum contamination.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/bread-recall-aluminum-contamination",
+      "points": [
+        "Recall affects breads sold under eight brands, including Dave\u2019s Killer Bread and Nature\u2019s Own.",
+        "Routine quality inspection found aluminum fragments in some bread products.",
+        "No illnesses or incidents reported as of the announcement on Monday."
+      ]
+    },
+    {
+      "summary": "Gemini Titanium, a new frontier cybersecurity model, is introduced to combat AI-assisted cyberattacks with advanced defense capabilities.",
+      "significance": "Gemini Titanium introduces advanced cybersecurity capabilities to defend against AI-assisted cyberattacks, enhancing protection for organizations and users.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "points": [
+        "Gemini Titanium discovered 5x more verified vulnerabilities than competing models in Chromium\u2019s codebase.",
+        "The model generated higher-quality patches in over 97% of cases compared to other leading models.",
+        "Fairwind Beacon, a new tier for critical infrastructure defense, requires additional vetting and strong security controls."
+      ]
+    },
+    {
+      "summary": "Allstate faced continuous AI-driven cyberattacks over several weeks, leading to system outages and operational disruptions.",
+      "url": "https://www.allstate.com/serviceupdate",
+      "points": [
+        "Allstate experienced over several weeks continuous AI-driven cyberattacks aimed at breaking into or disabling tech systems.",
+        "The company implemented rolling outages of operating systems to enhance cyber defenses, impacting customer service.",
+        "Allstate reversed late fees and reinstated expired policies to protect customers from financial harm due to disruptions."
+      ]
+    },
+    {
+      "summary": "A professor reflects on teaching a graduate programming languages course and shares insights and advice for students.",
+      "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
+      "points": [
+        "The professor taught CSE210A for the first time, praising the TA, Jonathan, for extensive contributions.",
+        "Students are encouraged to view themselves as language designers, capable of intentional choices and appreciating thoughtful designs.",
+        "Studying PL is framed as resistance against tech oligarchy, emphasizing the importance of understanding software behavior independently of expensive tools."
+      ]
+    },
+    {
+      "summary": "Opensky is an open-source AI desktop agent for macOS, Windows, and Linux, allowing voice or text control of desktop actions.",
+      "url": "https://github.com/saadkamal/opensky",
+      "points": [
+        "Opensky supports voice or text commands to control apps, click, scroll, and type across windows.",
+        "It works with models like ChatGPT, Gemini Live, and supports offline use with Ollama and Whisper.",
+        "Users can customize settings, including language preferences, and control whether processing is local or cloud-based."
+      ]
+    },
     {
       "summary": "Israel accidentally fires artillery shell at UN post in Syria, killing two and injuring others.",
       "significance": "The incident escalates tensions in the Israel-Syria conflict zone and impacts UN peacekeeping operations.",
@@ -3674,89 +3758,6 @@
         "Hoover Elementary had 41% less bacteria and fewer absences than the control school MLK Elementary.",
         "Global Family Elementary had 22% less bacteria and stable absences compared to the control school Bridges Academy.",
         "OUSD installed air purifiers in early childhood centers and plans to place them in special education and transitional kindergarten classrooms."
-      ]
-    },
-    {
-      "summary": "Olo, a new Linux desktop environment, integrates coding agents and modern features inspired by BeOS.",
-      "url": "https://olo-desktop.com/",
-      "points": [
-        "Olo supports seven tiling layouts and five different looks.",
-        "The desktop includes persistent multi-agent fleets like Claude Code and Codex.",
-        "Every action is recorded and can be scrubbed back through or exported as a video."
-      ]
-    },
-    {
-      "summary": "Arsenal scores early against Real Madrid in the Champions League with Mbappe's goal.",
-      "url": "https://www.theguardian.com/football/live/2026/dec/09/arsenal-v-real-madrid-champions-league-live",
-      "points": [
-        "Declan Rice signs new contract with Arsenal, extending to 2031.",
-        "Mbappe scores for Arsenal after 87 seconds, curling shot into top right.",
-        "Match kicks off at 8pm GMT with a fine atmosphere in north London."
-      ]
-    },
-    {
-      "summary": "Elizabeth Warren proposes jail time for AI executives causing harm.",
-      "significance": "Senator Elizabeth Warren proposes jail time for AI executives causing harm, warning against self-regulation by tech companies.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
-      "points": [
-        "Warren suggests jail time if AI causes injury.",
-        "She targets tech companies self-regulating.",
-        "Warren is set to lead the Senate banking committee."
-      ]
-    },
-    {
-      "summary": "Pediatricians recommend an early measles vaccine dose for infants amid national outbreaks.",
-      "url": "https://www.theguardian.com/society/2026/dec/09/infant-measles-vaccine-recommendation",
-      "points": [
-        "American Academy of Pediatrics advises \"dose zero\" for infants in outbreak areas.",
-        "Recommendation follows US losing measles-free status in 48 states.",
-        "Guidance issued as families prepare for winter holiday gatherings."
-      ]
-    },
-    {
-      "summary": "Four of five men arrested near RAF Fairford in September cleared of criminal wrongdoing.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/09/four-men-arrested-near-raf-fairford-cleared-of-criminal-wrongdoing",
-      "points": [
-        "Five men arrested near RAF Fairford early hours of 27 September.",
-        "US withdrew bombers from RAF Fairford shortly after the incident.",
-        "Counter-terrorism detectives cleared four men of criminal wrongdoing."
-      ]
-    },
-    {
-      "summary": "The article discusses the water and electricity usage of AI in answering queries, providing specific data for ChatGPT and Codex in July 2026.",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-      "points": [
-        "Median query uses 0.15 grams of CO\u2082 equivalent, similar to a car driving two feet.",
-        "155 million median queries use the same amount of water as an average American's daily home water use.",
-        "Average electricity per query fell 27% from March to July, while average water use at data centers fell 49%."
-      ]
-    },
-    {
-      "summary": "Far-right Alternative for Germany (AfD) wins power in Saxony-Anhalt, marking a turning point in German politics.",
-      "significance": "The far-right Alternative for Germany party's victory marks a political shift, forming a government in Saxony-Anhalt and signaling a turning point for the country.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss",
-      "points": [
-        "AfD forms government in eastern state Saxony-Anhalt for the first time.",
-        "Chancellor Friedrich Merz calls the event a turning point for the country.",
-        "Protesters express anger over the far-right's victory in the region."
-      ]
-    },
-    {
-      "summary": "US Federal Reserve raised interest rates to a range of 4 to 4.25 percent in the final meeting of 2026.",
-      "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss",
-      "points": [
-        "The rate hike is the second this year, following a previous increase in September.",
-        "All 12 members of the Federal Reserve's board of governors voted for the rate hike.",
-        "The US economy lost 6,000 jobs in November, marking the third month of job losses this year."
-      ]
-    },
-    {
-      "summary": "Experts advise on improving sleep quality to enhance health and wellbeing.",
-      "url": "https://www.theguardian.com/wellness/2026/dec/09/how-to-start-sleeping-better-experts",
-      "points": [
-        "50 million to 70 million Americans suffer from sleep disorders.",
-        "One in three adults in the US do not get the recommended amount of sleep.",
-        "Chronic poor sleep increases risks of dementia, heart disease, and type 2 diabetes."
       ]
     }
   ]
