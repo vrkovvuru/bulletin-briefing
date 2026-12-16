@@ -1,6 +1,117 @@
 {
-  "generated": "2026-12-16T13:43:18.099535Z",
+  "generated": "2026-12-16T15:42:50.929795Z",
   "summaries": [
+    {
+      "summary": "Israel accidentally fires artillery shell at UN post in Syria, killing two and injuring others.",
+      "significance": "The incident escalates tensions in the Israel-Syria conflict zone and impacts UN peacekeeping operations.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
+      "points": [
+        "Israeli military expresses regret and orders investigation into the incident.",
+        "Attack occurred in the security zone in southern Syria where Israeli forces operate.",
+        "Prime Minister Gadi Eisenkot and security services heads meet to assess the situation."
+      ]
+    },
+    {
+      "summary": "Macron defends Ukraine's peace stance against Trump's suggestion, while Romania shoots down an object in its airspace.",
+      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+      "points": [
+        "Macron asserts Ukraine's desire for peace in response to Trump's comments.",
+        "Romanian F-16 fighter jets shot down an object that entered the country\u2019s airspace.",
+        "Initially, the object was thought to resemble a weather balloon by Romanian pilots."
+      ]
+    },
+    {
+      "summary": "Four US states sued major AI companies, comparing AI risks to nuclear weapons and demanding safety oversight.",
+      "significance": "Four states seek to regulate AI companies, comparing AI risks to nuclear weapons, aiming to protect public safety, especially children.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+      "points": [
+        "States allege AI dangers are akin to nuclear weapons, seeking federal court protection.",
+        "Lawsuit targets OpenAI, Anthropic, Meta, Google, and other American and Chinese firms.",
+        "Complaint claims defendants are \"playing Russian roulette with the lives\" of residents."
+      ]
+    },
+    {
+      "summary": "Europe's proposed datacentre expansion faces backlash due to high social and environmental costs.",
+      "url": "https://www.theguardian.com/world/2026/dec/16/the-environmental-impact-of-the-proposed-datacentre-boom-is-creating-a-fierce-backlash",
+      "points": [
+        "Investigation by multiple European media outlets mapped datacentre pipeline.",
+        "Datacentres' environmental impact raises concerns among the public.",
+        "AI-assistant frustrations highlight broader tech expansion issues."
+      ]
+    },
+    {
+      "summary": "Welsh health board criticized for serious failings linked to two patient deaths.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/16/welsh-health-board-criticised-over-serious-failings-contributed-to-two-deaths",
+      "points": [
+        "Public services ombudsman report highlights failings at Betsi Cadwaladr University health board.",
+        "Health board serves about a quarter of north Wales' population.",
+        "Report published on Wednesday identifies issues in patient care."
+      ]
+    },
+    {
+      "summary": "Far-right figure Tommy Robinson, real name Stephen Yaxley-Lennon, intimidates individuals, forcing them into hiding or to flee the country.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/16/tommy-robinson-far-right-intimidation-playbook",
+      "points": [
+        "Tommy Robinson given suspended sentence for harassing journalists.",
+        "Incident on 11 July 2026, in Glasgow\u2019s Gorbals park, where far-right activists threatened residents.",
+        "Victims like Quroum Beg faced intimidation, with some neighbors fleeing."
+      ]
+    },
+    {
+      "summary": "Rapper Doechii faces a $10m lawsuit from Gotye over an uncleared sample in her hit \"Anxiety.\"",
+      "url": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
+      "points": [
+        "Gotye claims he never approved the use of his song \"Somebody That I Used to Know.\"",
+        "Doechii asserts her record label was \"solely responsible\" for clearing the sample.",
+        "The sampled song, \"Somebody That I Used to Know,\" was a chart-topping hit in 2011."
+      ]
+    },
+    {
+      "summary": "Two staff members at courier firm Evri were arrested for allegedly misclassifying parcels to reduce driver payments.",
+      "url": "https://www.theguardian.com/business/2026/dec/16/two-arrests-leeds-serious-fraud-office-investigates-courier-firm-evri",
+      "points": [
+        "Two male staff arrested in Leeds.",
+        "Accused of misclassifying parcels to cut driver payments.",
+        "Investigation launched by the Serious Fraud Office."
+      ]
+    },
+    {
+      "summary": "Residents near a NSW goldmine have elevated metal levels in their blood, prompting calls for an investigation.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
+      "points": [
+        "Voluntary tests found raised levels of nickel and molybdenum in residents.",
+        "The Cadia Community Sustainability Network is seeking an independent investigation.",
+        "Concerns are over potential pollution from the Cadia goldmine near Orange."
+      ]
+    },
+    {
+      "summary": "Researchers propose separating Unix dynamic linker from C library to reduce maintenance burden and encourage innovation.",
+      "significance": "The decoupling enables independent innovation in Unix dynamic linkers without altering C libraries, reducing maintenance burdens for developers.",
+      "url": "https://arxiv.org/abs/2612.23815",
+      "points": [
+        "Rui Ueyama and another author define a small public interface between loader and libc.",
+        "The separation allows writing a new loader that works with glibc, musl, and FreeBSD's libc.",
+        "New loader features can be added with minimal changes, enhancing control-flow protection."
+      ]
+    },
+    {
+      "summary": "Micron and Apple expand their partnership to produce advanced American-made memory for Apple's 5G modems.",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "points": [
+        "$8.5 billion in direct financial commitments for memory product purchases from Micron\u2019s Virginia facility.",
+        "Production of LPDDR5X, the most advanced low-power DRAM in the U.S., starts in 2028 and extends beyond 2030.",
+        "Micron invests over $1 billion to expand capacity in Manassas, Virginia, supporting over 3,100 jobs."
+      ]
+    },
+    {
+      "summary": "Ubiquiti launches UniFi Remote, integrating screen sharing, remote desktop, and hardware KVM into a single, license-free platform.",
+      "url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "points": [
+        "UniFi Remote allows secure screen sharing and remote desktop access without additional licensing.",
+        "The platform supports Mac and Windows computers, accessible directly from UniFi Site Manager.",
+        "UniFi's KVM offers 4K video and BIOS-level control, expandable with features like remote power control and USB file sharing."
+      ]
+    },
     {
       "summary": "A Christian tech community in LA aims to reindustrialize America with US-made drones.",
       "significance": "A community backed by a controversial pastor is working to reindustrialize America using US-made technology, aiming for 'superabundance'.",
@@ -3646,117 +3757,6 @@
         "50 million to 70 million Americans suffer from sleep disorders.",
         "One in three adults in the US do not get the recommended amount of sleep.",
         "Chronic poor sleep increases risks of dementia, heart disease, and type 2 diabetes."
-      ]
-    },
-    {
-      "summary": "Researchers found the oldest known case of elephant butchery, dating back 2.6 million years in Ethiopia.",
-      "significance": "This discovery pushes back evidence of elephant butchery by early humans to 2.6 million years ago, indicating early human-carnivore competition over carcasses.",
-      "url": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
-      "points": [
-        "Elephant remains showed cut marks from stone tools and tooth marks from carnivores.",
-        "The elephant carcass weighed approximately 10 tonnes.",
-        "Discovery site is located in Ethiopia."
-      ]
-    },
-    {
-      "summary": "Four progressive US lawmakers urge Congress to cut funding to Israel during a documentary screening at the Capitol.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/congress-naza-screening-israel-funding",
-      "points": [
-        "Lawmakers include Bernie Sanders, Peter Welch, Pramila Jayapal, and Becca Balint.",
-        "The documentary, NAZA, is directed by Israeli journalists Yuval Abraham and Rachel Szor.",
-        "The film became free to stream worldwide on Monday."
-      ]
-    },
-    {
-      "summary": "UK attorney general warns of rising tech and AI-enabled abuse against women and girls.",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves",
-      "points": [
-        "Attorney General Ellie Reeves pledges support for victims through trained prosecutors.",
-        "The abuse includes targeting, controlling, and harming via AI and tech devices.",
-        "The issue is described as part of a \"rapidly evolving\" landscape of tech-facilitated violence."
-      ]
-    },
-    {
-      "summary": "Friends claim police mishandled case of Adrian Smith, who took his life after being accused of being a sex offender.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/09/man-who-who-killed-himself-after-police-questioning-was-let-down-by-police-say-friends",
-      "points": [
-        "Adrian Smith, 48, with mental illness and dementia, jumped from M4 bridge.",
-        "Smith was questioned by police over online \"child protection team\" allegations.",
-        "Friends say he was denied chance to clear his name by group and police actions."
-      ]
-    },
-    {
-      "summary": "US Federal Reserve raises interest rates for the second time this year to combat rising inflation.",
-      "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
-      "points": [
-        "Fed raised rates by a quarter-percentage point to a range of 4% to 4.25%.",
-        "Decision was unanimous among the central bank\u2019s rate-setting board members.",
-        "Rate hike comes despite pressure from former President Trump."
-      ]
-    },
-    {
-      "summary": "US House approves a stopgap funding measure to prevent an imminent government shutdown.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill",
-      "points": [
-        "Measure passed with a bipartisan vote of 344-74 in the House.",
-        "Funding measure aims to prevent shutdown in two days.",
-        "Its approval in the Senate is still uncertain."
-      ]
-    },
-    {
-      "summary": "AI has exposed weaknesses in internet encryption, necessitating costly upgrades and raising concerns about NSA's influence on cryptographic standards.",
-      "significance": "The story highlights the urgent need for stronger internet encryption due to AI-exposed vulnerabilities, challenging reliance on NSA recommendations for security upgrades.",
-      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-      "points": [
-        "NSA advises an immediate transition to post-quantum cryptography after AI companies found flaws in deployed cryptography.",
-        "Google will stop trusting website encryption certificates using a specific 256-bit curve on March 15, 2027.",
-        "NSA's response includes tightening security clearances and discovery timelines, potentially pushing research to open-source models, many of which are Chinese."
-      ]
-    },
-    {
-      "summary": "HashiCorp identified unauthorized access within the HCP Terraform environment and is investigating potential impacts.",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-      "points": [
-        "Investigation began on December 5, 2026, after identifying malicious activity.",
-        "Self-managed and on-premises products like Vault, Terraform, Packer, Boundary, Consul, and Nomad are not impacted.",
-        "No evidence of compromise found in published community or enterprise product releases as of December 9, 2026."
-      ]
-    },
-    {
-      "summary": "Neovim 0.13 release introduces multicursor, remote-SSH, and vim.async features, enhancing flexibility and usability.",
-      "url": "https://neovim.io/news/release-0.13/",
-      "points": [
-        "Neovim 0.13 includes multicursor functionality, allowing users to define multiple marks (cursors) and perform actions on them.",
-        "The release supports remote-SSH, enabling users to work on remote servers directly from the editor.",
-        "vim.async feature allows any function to await within a task context, simplifying asynchronous operations without needing an AbortController."
-      ]
-    },
-    {
-      "summary": "SwiftCrossUI is a SwiftUI-style framework for building cross-platform native apps in Swift.",
-      "url": "https://swiftcrossui.dev",
-      "points": [
-        "Supports macOS, Linux, Windows, iOS, Android, and tvOS.",
-        "SwiftCrossUI includes over 20 example apps showcasing various features.",
-        "Swift Bundler automates project creation, building, and running processes."
-      ]
-    },
-    {
-      "summary": "A two-part documentary series explores the transformative impact of the 1980s on the Arab world through wars, political upheavals, and economic shifts.",
-      "significance": "The 1980s reshaped the Arab world through wars, political upheavals, and economic crises, creating a landscape that still influences the Middle East.",
-      "url": "https://www.aljazeera.com/video/al-jazeera-world/2026/12/9/the-1980s-in-the-arab-world-politics-economy-and-society?traffic_source=rss",
-      "points": [
-        "The series covers key events like the Iran-Iraq War and Israel\u2019s 1982 invasion of Lebanon.",
-        "Episode One examines the Camp David Accords and the 1979 Iranian Revolution's impact on Arab politics.",
-        "Episode Two focuses on the Gulf oil boom and subsequent price collapse, and their effects on economies and societies."
-      ]
-    },
-    {
-      "summary": "Merz denies CDU members helped the far-right AfD seize power in Saxony-Anhalt.",
-      "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt",
-      "points": [
-        "Merz claims no evidence CDU members voted for AfD's Siegmund as premier.",
-        "Siegmund became the first far-right state leader in Germany since the Nazi era.",
-        "Chancellor threatens expulsion for CDU members found aiding AfD's power grab."
       ]
     }
   ]
