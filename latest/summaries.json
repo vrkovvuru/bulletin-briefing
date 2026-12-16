@@ -1,6 +1,72 @@
 {
-  "generated": "2026-12-16T21:41:58.567174Z",
+  "generated": "2026-12-16T23:41:46.873964Z",
   "summaries": [
+    {
+      "summary": "Visitors can now carry firearms in public areas of federal buildings within US national parks.",
+      "significance": "The rule change expands gun rights in national park federal buildings, following legal opinion under the Trump administration.",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/national-park-service-visitors-firearms",
+      "points": [
+        "National Park Service announced the rule change effective immediately.",
+        "Change follows a legal opinion from the US Department of Justice\u2019s office of legal counsel.",
+        "Policy expands gun rights under the Trump administration."
+      ]
+    },
+    {
+      "summary": "The Great Barrier Reef is at risk of severe coral bleaching due to a fifth global heat stress event.",
+      "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
+      "points": [
+        "30% of Australia\u2019s Great Barrier Reef, a world heritage site, is under threat.",
+        "This event marks the fifth global heat stress on corals worldwide, driven by climate change.",
+        "The reef faces severe bleaching risk, less than two years after the fourth global event."
+      ]
+    },
+    {
+      "summary": "US Supreme Court to decide on New Jersey's law limiting magazine capacity to 10 rounds.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/supreme-court-gun-righs-new-jersey-case",
+      "points": [
+        "Court to assess if law violates Second Amendment.",
+        "New Jersey bans magazines holding more than 10 rounds.",
+        "Case provides another opportunity to define gun rights scope."
+      ]
+    },
+    {
+      "summary": "Family of slain San Francisco paraeducator Olivia Kim Quinn calls for de-escalation by the CBP agent who killed her.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
+      "points": [
+        "Quinn's family highlights her struggle with \"psychological challenges.\"",
+        "San Francisco police released footage of the incident on Tuesday.",
+        "Quinn, a mother of two and paraeducator, was shot by an off-duty CBP agent."
+      ]
+    },
+    {
+      "summary": "Victorian Coalition lacks upper house majority, needing support from One Nation, Greens, or Labor to pass legislation.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/victorian-election-results-final-upper-house-coalition-one-nation-greens-labor-ntwnfb",
+      "points": [
+        "Coalition falls short of 21 seats needed for majority in Legislative Council.",
+        "Results declared after computerised count of preferences across eight regions.",
+        "Final makeup of the upper house decided on Thursday by Victorian Electoral Commission."
+      ]
+    },
+    {
+      "summary": "The article discusses design issues with feed readers and suggests changes to improve user experience.",
+      "significance": "The story highlights design flaws in feed readers that deter user adoption, affecting how people consume blog content.",
+      "url": "https://dynomight.net/feed-readers/",
+      "points": [
+        "Feed readers have high user abandonment rates; zero percent of convinced users continued using them months later.",
+        "Unread counts create a sense of dread and obligation, leading to user dissatisfaction.",
+        "Proposes simplifying feed readers by removing unread counts and showing last publication times instead."
+      ]
+    },
+    {
+      "summary": "California Brown Pelicans are struggling due to scarce food caused by poor ocean conditions.",
+      "significance": "The story highlights the struggle of California Brown Pelicans due to scarce food caused by ocean conditions, affecting their breeding season.",
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "points": [
+        "International Bird Rescue reports a tough winter for the seabirds.",
+        "Pelicans should have migrated south for breeding season.",
+        "The organization has numerous pelican patients and seeks financial support."
+      ]
+    },
     {
       "summary": "Donald Trump's 2026 was marked by a lengthy State of the Union, a G20 summit at his property, and claims about Putin's intentions.",
       "url": "https://www.theguardian.com/us-news/2026/dec/16/trump-timeline-year",
@@ -3692,72 +3758,6 @@
         "At least seven states took their unemployment portals offline.",
         "The attacks involved spikes in claims by deceased individuals.",
         "The US Department of Labor was informed about the attacks in a Wednesday meeting."
-      ]
-    },
-    {
-      "summary": "American seismologist Youlin Chen had a secret trial in China, his wife revealed, ahead of a G20 meeting where Trump plans to discuss his case.",
-      "url": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting",
-      "points": [
-        "Youlin Chen's \"one-day secret trial\" occurred on 20 October.",
-        "Chen's research focuses on detecting underground nuclear tests via seismological data.",
-        "Trump and Xi Jinping have discussed Chen's case twice this year."
-      ]
-    },
-    {
-      "summary": "Fortinet confirms an authentication bypass vulnerability in FortiManager and FortiAnalyzer was exploited.",
-      "significance": "The story matters because it reveals a critical exploited vulnerability in FortiManager, affecting cybersecurity and necessitating immediate action to restrict unauthorized access.",
-      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-      "points": [
-        "Vulnerability allows unauthenticated attackers to execute unauthorized commands via HTTP/HTTPS requests.",
-        "Exploitation detected with command: \"diagnose system filesystem list tmp\".",
-        "Theo Leleu of Fortinet's Product Security team internally discovered and reported the issue."
-      ]
-    },
-    {
-      "summary": "Meta has developed a Universal Brain Model capable of processing brain signals from five different devices using a single encoder.",
-      "url": "https://github.com/facebookresearch/universal-brain",
-      "points": [
-        "The model processes data from EEG, MEG, iEEG, fMRI, and fNIRS devices.",
-        "It was trained on 113,000 hours of data and can perform 74 tasks grouped by domain.",
-        "The model's performance scales with its size and the amount of computational power used."
-      ]
-    },
-    {
-      "summary": "Met Office predicts 2027 will be the hottest year on record with global temperatures 1.7C above pre-industrial levels.",
-      "significance": "The forecast underscores the ongoing impact of global warming, with 2027 likely surpassing previous temperature records due to greenhouse gases and El Niño.",
-      "url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record",
-      "points": [
-        "Prof Adam Scaife states 2027 is \"virtually certain\" to be the hottest year since 1850.",
-        "Global temperatures are expected to average 1.7C above pre-industrial levels in 2027.",
-        "El Niño is contributing to the warming trend alongside greenhouse gases."
-      ]
-    },
-    {
-      "summary": "A firefighter died after driving a car filled with accelerants into an apartment complex in a suspected domestic violence attack.",
-      "significance": "The story highlights the fatal consequences of domestic violence, affecting victims, families, and first responders.",
-      "url": "https://www.theguardian.com/society/2026/dec/10/firefighter-dead-car-domestic-violence-fire-gold-coast-tugun-ntwnfb",
-      "points": [
-        "Christopher Sherring, 37, crashed the vehicle at 4am in Tugun, Gold Coast.",
-        "The building contained two women and children known to Sherring.",
-        "Sherring was hospitalized with serious injuries and died later the same day."
-      ]
-    },
-    {
-      "summary": "Scientists attribute severe droughts in Fiji and Papua New Guinea to a record-breaking El Niño, affecting 2 million people.",
-      "url": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change",
-      "points": [
-        "El Niño has reduced rainfall by over 25%.",
-        "Approximately 2 million people require humanitarian aid.",
-        "Drought impacts drinking water, food production, and hydroelectric power."
-      ]
-    },
-    {
-      "summary": "House passes bipartisan bill to limit stock trading by top government officials.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials",
-      "points": [
-        "Bill passed 296-126, barring officials from buying stocks in publicly traded companies.",
-        "Bipartisan effort to address government corruption concerns before Congress ends session.",
-        "Broader proposal on the issue did not pass."
       ]
     }
   ]
