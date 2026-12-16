@@ -1,6 +1,81 @@
 {
-  "generated": "2026-12-16T03:40:34.300408Z",
+  "generated": "2026-12-16T05:42:21.506467Z",
   "summaries": [
+    {
+      "summary": "A man faces 29 manslaughter charges in connection with the 2010 Pike River mine disaster in New Zealand.",
+      "significance": "The arrest marks a significant legal step for the families of the 29 victims, 16 years after the Pike River mine disaster, transforming the tragedy into a criminal case.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
+      "points": [
+        "The man was arrested abroad and awaits extradition to New Zealand.",
+        "Families of the 29 victims have waited 16 years for charges to be filed.",
+        "The disaster occurred in November 2010, caused by methane gas explosions."
+      ]
+    },
+    {
+      "summary": "Europe's protected areas face increased wildfire risk, with a significant rise in affected conservation zones over two decades.",
+      "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+      "points": [
+        "Protected areas are more than twice as likely to burn now compared to two decades ago.",
+        "Nearly a third of the area burned between 2020 and 2025 was within Europe\u2019s conservation areas.",
+        "Between 2002 and 2006, only 13% of the burned area was inside protected regions."
+      ]
+    },
+    {
+      "summary": "James Logan, a chemical ecologist, discusses how understanding olfaction could revolutionize health and longevity.",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/16/how-smell-could-transform-health-diagnosis-james-logan",
+      "points": [
+        "Logan compares insects' smelling abilities to \"Transformers,\" highlighting their extraordinary sensory capabilities.",
+        "Insects can detect smells over vast distances; moths can sense others from two kilometers away.",
+        "Logan suggests that comprehending olfaction could accelerate disease diagnosis and improve quality of life."
+      ]
+    },
+    {
+      "summary": "Researchers warn that heatwaves can make male zebrafish sterile, signaling potential human fertility issues in a warming climate.",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
+      "points": [
+        "Study shows male zebrafish can become sterile during heatwaves.",
+        "Global human sperm counts have crashed in recent decades.",
+        "Plastics, forever chemicals, air pollution, and unhealthy lifestyles are also linked to declining fertility."
+      ]
+    },
+    {
+      "summary": "Trump indicates US AI regulation stance hinges on China's actions, discussing the issue with Xi at the G20 summit.",
+      "significance": "The story matters because it indicates the US's willingness to follow China's lead on AI regulation, potentially shaping global AI policy directions.",
+      "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+      "points": [
+        "Trump suggests US will implement AI guardrails if China does.",
+        "Discussion took place during dinner at the G20 summit in Miami.",
+        "Trump previously opposed global AI regulation but is open to a US-China led approach."
+      ]
+    },
+    {
+      "summary": "Richard Coles discusses his transition from being a member of the band Communards to becoming a vicar.",
+      "url": "https://www.theguardian.com/lifeandstyle/audio/2026/dec/16/richard-coles-vicar-and-broadcaster-podcast",
+      "points": [
+        "Coles was part of the Communards, which had a No 1 hit in the UK.",
+        "Before joining the church, Coles was openly gay and left school at 16.",
+        "He now appears on the podcast \"Comfort Eating\" with Siobhán McSweeney."
+      ]
+    },
+    {
+      "summary": "Australian band Temper Trap criticizes PM Albanese for using their song without permission in a video promoting AI.",
+      "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+      "points": [
+        "Band expresses disappointment over uncredited use of their song Sweet Disposition.",
+        "Video featured Albanese's meeting with OpenAI CEO Sam Altman at G20 in Miami.",
+        "Song was used to promote an AI agenda that the band believes undermines creators' rights."
+      ]
+    },
+    {
+      "summary": "AI-based cyberattack tools like ARTEX are exploiting tech debt, leading to numerous data breaches and outages in the U.S.",
+      "significance": "The story highlights how AI-based attack tools exploit existing security weaknesses, underscoring the urgent need to address tech debt in organizations.",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "points": [
+        "ARTEX, an AI penetration testing tool, was taken offline in October 2026 but had already been forked into dozens of variants.",
+        "ARTEX and similar tools exploit low-level misconfigurations and vulnerabilities, requiring minimal technical skill from attackers.",
+        "The FBI warns that these tools automate vulnerability exploitation, enabling small groups to conduct large-scale attacks."
+      ]
+    },
     {
       "summary": "Indigenous artist and healer Kunmanara (Betty) Muffler, known for her monochromatic paintings, has passed away at 82.",
       "significance": "Muffler's death marks the loss of a significant Indigenous voice in art and healing, affecting cultural preservation and activism.",
@@ -3680,80 +3755,6 @@
         "My Brilliant Career receives 16 nominations, leading all television categories.",
         "Tenzing, directed by Jennifer Peedom, gets 16 film category nominations.",
         "Horror movie Leviticus secures 14 nominations in the film categories."
-      ]
-    },
-    {
-      "summary": "Ohio mother allegedly shoots dead two girls, aged 12 and 14, involved in a fistfight with her daughter outside an elementary school.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/ohio-mother-shoots-dead-two-girls",
-      "points": [
-        "Incident occurred on Tuesday afternoon in Columbus, Ohio.",
-        "The girls were engaged in a fistfight with the mother's daughter.",
-        "The fight took place outside an elementary school the students did not attend."
-      ]
-    },
-    {
-      "summary": "Theta, a new foundation model, is the first to train on neural network weights directly, offering a new paradigm for AI training and inference.",
-      "significance": "Theta introduces a new paradigm for AI training and inference by treating neural network weights as a data modality, potentially revolutionizing how models are stored, retrieved, and optimized.",
-      "url": "https://weightspacelabs.ai/theta/",
-      "points": [
-        "Theta is trained on 50,000 open-weight models from over 3.2M Hugging Face models.",
-        "It compresses models 2×, with a reconstructed ImageNet ResNet-50 achieving 60.4% top-1 accuracy."
-      ]
-    },
-    {
-      "summary": "A taxi driver charged with spying on UK Foreign Office staff for Iran.",
-      "significance": "The story highlights a potential breach in UK government security, with serious implications for national security and the safety of government staff.",
-      "url": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Siavash Rastinifard, 45, charged under the National Security Act.",
-        "Alleged spying period from 1 May 2025 to 31 March 2026.",
-        "Foreign Secretary Ed Miliband summoned the Iranian ambassador."
-      ]
-    },
-    {
-      "summary": "Houthis attacked Riyadh's Kingdom Tower, injuring thirteen people in the third strike on a major skyscraper this week.",
-      "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-      "points": [
-        "Thirteen people were injured in the early hours of Wednesday.",
-        "Attack is the third on a major skyscraper in Riyadh this week.",
-        "Kingdom Tower, known for its unique inverted arch design, was damaged."
-      ]
-    },
-    {
-      "summary": "Melrose Industries, known for its aggressive takeover tactics, receives an £8.8bn buyout bid from Advent and Bain.",
-      "significance": "Melrose Industries, known for its aggressive takeover tactics, faces its own £8.8bn buyout bid, potentially removing another firm from the FTSE 100.",
-      "url": "https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid",
-      "points": [
-        "Melrose Industries, valued at £8.8bn, faces a buyout bid.",
-        "Firm previously criticized for \"robber baron capitalism\" tactics.",
-        "Potential deal could result in another FTSE 100 company loss."
-      ]
-    },
-    {
-      "summary": "Despite Trump's pressure and his aide's urging, the Fed is expected to raise interest rates.",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
-      "points": [
-        "Trump complained on Truth Social that current interest rates are too high.",
-        "Trump's aide emailed Fed officials urging a cut in interest rates.",
-        "The Fed is set to announce its interest rate decision at 2pm ET."
-      ]
-    },
-    {
-      "summary": "Utah's supreme court will decide whether to revive a wrongful death lawsuit filed by Gabby Petito's parents against police.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/gabby-petito-utah-court-death",
-      "points": [
-        "Petito's parents claim police could have prevented her death by responding differently to a domestic violence report.",
-        "The incident occurred on August 12, 2021, outside Arches National Park.",
-        "Police interviewed Petito and her fiancé, Brian Laundrie, and had them spend a night apart."
-      ]
-    },
-    {
-      "summary": "The Supreme Court will hear arguments against Trump's policy of deporting migrants to third countries where they have no ties.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/first-thing-supreme-court-challenge-trump-deportation",
-      "points": [
-        "The policy has led to the deportation of tens of thousands since January 2025.",
-        "Advocates claim the policy exposes migrants to risks including persecution and abuse.",
-        "The court has temporarily allowed the policy to continue despite challenges."
       ]
     }
   ]
