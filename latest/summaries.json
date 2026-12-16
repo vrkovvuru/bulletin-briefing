@@ -1,6 +1,62 @@
 {
-  "generated": "2026-12-16T19:41:48.433757Z",
+  "generated": "2026-12-16T21:41:58.567174Z",
   "summaries": [
+    {
+      "summary": "Donald Trump's 2026 was marked by a lengthy State of the Union, a G20 summit at his property, and claims about Putin's intentions.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/trump-timeline-year",
+      "points": [
+        "Trump held the G20 summit at his own venue, featuring a 15ft gold-plated statue of himself.",
+        "Trump delivered the longest-ever State of the Union address in 2026.",
+        "Trump claimed his \"gut\" sensed Putin's desire to end the war in Ukraine, contrasting with Zelenskyy's stance."
+      ]
+    },
+    {
+      "summary": "Burnham's government will introduce new laws to increase transparency in lobbying following the Mandelson scandal.",
+      "significance": "The story matters as it indicates a governmental response to increase transparency in lobbying following the Peter Mandelson scandal.",
+      "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
+      "points": [
+        "Laws will overhaul the current system requiring only limited disclosure of lobbying activity.",
+        "Announcement made on Wednesday.",
+        "Move comes after the Peter Mandelson scandal."
+      ]
+    },
+    {
+      "summary": "Initiative pushes for legal protections to allow users to modify and install any software on their phones, arguing for true ownership and reduced e-waste.",
+      "significance": "The story highlights a movement pushing for legal protections to allow users to modify their phones, addressing issues of consumer rights, environmental impact, and innovation stifling.",
+      "url": "https://www.ownyourphone.org/",
+      "points": [
+        "Promotes European tech innovation by opposing hardware giants' locked systems.",
+        "Reduces e-waste by keeping physically functional devices in use with alternative OSes.",
+        "Protects access to essential services by advocating for open standards in banking and government apps."
+      ]
+    },
+    {
+      "summary": "Google introduces Gemini Live 1 and Gemini Live Duplex 1, new AI models for natural real-time audio and video conversations.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "points": [
+        "Gemini Live Duplex 1 supports full-duplex communication, allowing simultaneous talking, listening, and seeing.",
+        "Both models are available in Google AI Studio; Gemini Live 1 is also accessible via the Gemini app on mobile.",
+        "Gemini Live Duplex 1 ranks #1 on the Artificial Analysis Speech-to-Speech Index, leading in task completion and human preference."
+      ]
+    },
+    {
+      "summary": "A humorous xkcd comic mocks outdated technology and internet practices.",
+      "url": "https://xkcd.com/3338/",
+      "points": [
+        "Best viewed with Netscape Navigator 4.0 or below on emulated Pentium 3 hardware.",
+        "Requires a screen resolution of 1024x1 and caps lock to be on.",
+        "Encourages sharing comics but prohibits selling them."
+      ]
+    },
+    {
+      "summary": "A proof-of-concept app demonstrated that iOS allowed unauthorized access to camera feeds despite user permissions.",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "points": [
+        "Apple fixed the vulnerability (CVE-2026-86990) on 26 October 2026 across multiple OS versions.",
+        "The PoC app exploited Measure's camera permission to access live camera frames without its own permission.",
+        "The camera daemon did not verify the requesting app's ownership, only the owner's permission."
+      ]
+    },
     {
       "summary": "British Prime Minister Andy Burnham's 10-year plan, focusing heavily on AI, concerns Britons amid rising costs.",
       "significance": "Britons worry the plan will exacerbate economic pressures by focusing heavily on AI, ignoring public concerns over costs and infrastructure.",
@@ -3702,64 +3758,6 @@
         "Bill passed 296-126, barring officials from buying stocks in publicly traded companies.",
         "Bipartisan effort to address government corruption concerns before Congress ends session.",
         "Broader proposal on the issue did not pass."
-      ]
-    },
-    {
-      "summary": "A critical vulnerability in Cisco Secure Email Gateway's Anti-Spam engine allows unauthenticated remote attackers to execute arbitrary commands.",
-      "significance": "This vulnerability allows unauthenticated attackers to execute arbitrary commands on Cisco Secure Email Gateway devices, affecting both physical and virtual installations running vulnerable Anti-Spam engine versions.",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-      "points": [
-        "Cisco assigned a Critical Security Impact Rating to the vulnerability.",
-        "The vulnerability affects versions of the Anti-Spam engine earlier than 3.13.3-118.",
-        "Exploitation allows attackers to execute commands with root privileges and access private SSH keys."
-      ]
-    },
-    {
-      "summary": "A new Datasette plugin allows running local LLMs like Qwen to analyze data and build custom apps.",
-      "significance": "This story matters because it introduces a new way to leverage local LLMs like Qwen for data analysis and app development within Datasette, enabling offline capabilities.",
-      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-      "points": [
-        "Datasette-llama-server plugin uses llama-server subprocess to serve local models.",
-        "Demonstrates using Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) models.",
-        "Models can run entirely offline after installation, enabling offline data exploration and app building."
-      ]
-    },
-    {
-      "summary": "A new plugin, datasette-llama-server-mac 1.1.1a0, bundles llama-server for macOS to enable a single command setup for Datasette and related tools.",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-      "points": [
-        "Plugin allows starting Datasette, Datasette Agent, and llama-server with one command.",
-        "Uses uvx --with flags to integrate multiple components seamlessly.",
-        "Bundles the latest compiled macOS binary of llama-server from llama.cpp."
-      ]
-    },
-    {
-      "summary": "Real Madrid defeated Arsenal in a high-energy Champions League match, ending Arsenal's five-game draw streak.",
-      "significance": "The story highlights Arsenal's worst run under Arteta, contrasting their poor performance against Real Madrid's strong Champions League start.",
-      "url": "https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report",
-      "points": [
-        "Kylian Mbappé scored twice for Real Madrid.",
-        "It was Mikel Arteta's first six-game winless streak as Arsenal manager.",
-        "Real Madrid started their Champions League campaign with a perfect record."
-      ]
-    },
-    {
-      "summary": "Nvidia's delayed quarterly report reveals Jensen Huang will be paid $1 annually and other executives receive retention bonuses amid scandal.",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing",
-      "points": [
-        "Jensen Huang's new pay: $1 annually, relinquishing $189m in unvested equity.",
-        "CFO Colette Kress and General Counsel Tim Teter each receive $15m retention bonuses.",
-        "Report lists ongoing government investigations into Nvidia following CEO scandal."
-      ]
-    },
-    {
-      "summary": "Civilians flee Carrefour as forces intensify attacks on controlling gangs amid warnings of crossfire.",
-      "significance": "The story highlights the humanitarian impact of intensified anti-gang operations in Haiti, affecting civilians caught in the conflict.",
-      "url": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
-      "points": [
-        "Hundreds of Haitians walk for days to escape shooting and drone attacks.",
-        "Rights activists warn civilians are caught in the crossfire during the conflict.",
-        "Gangs beat and extort people attempting to flee the area."
       ]
     }
   ]
