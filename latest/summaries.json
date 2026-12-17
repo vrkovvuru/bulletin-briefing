@@ -1,6 +1,90 @@
 {
-  "generated": "2026-12-17T17:41:24.936526Z",
+  "generated": "2026-12-17T19:42:42.792393Z",
   "summaries": [
+    {
+      "summary": "Historic Paris department store BHV faces collapse after controversial decision to host fast-fashion retailer Shein.",
+      "significance": "The story highlights the decline of a historic Parisian department store, BHV, following controversial business decisions, affecting its reputation and financial stability.",
+      "url": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france",
+      "points": [
+        "BHV, a Paris institution for 170 years, known for diverse offerings from DIY to fashion.",
+        "Controversial move to host fast-fashion retailer Shein seen as 'beginning of the end' by shoppers.",
+        "Store traditionally celebrated Christmas with festive lights and animated window displays."
+      ]
+    },
+    {
+      "summary": "Government blocks six councils from imposing up to 150% council tax rises, requiring referendums instead.",
+      "significance": "The story matters because it highlights government intervention in local taxation, potentially affecting council finances and local governance autonomy.",
+      "url": "https://www.theguardian.com/society/2026/dec/17/government-blocks-six-councils-extraordinary-council-tax-rises",
+      "points": [
+        "Six councils blocked from raising taxes by up to 150%.",
+        "Councils now limited to a 5% increase plus £150 without a referendum.",
+        "Hammersmith council considers legal action, citing a 'precarious state' financially."
+      ]
+    },
+    {
+      "summary": "Man found guilty of murdering Chloe Mitchell and hiding her remains in wheelie bins near his flat.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/17/man-found-guilty-of-murdering-woman-and-hiding-her-remains-in-wheelie-bins",
+      "points": [
+        "Brandon Rainey faces life sentence after jury rejects diminished responsibility defence.",
+        "Jury deliberated for over an hour before convicting Rainey of murder.",
+        "Chloe Mitchell, 21, was Rainey's on-off girlfriend, murdered in June 2023."
+      ]
+    },
+    {
+      "summary": "Epstein files bill becomes law after Congress overrides Trump\u2019s veto with supermajority votes in both chambers.",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+      "points": [
+        "Senate and House passed the measure with margins significantly higher than the required two-thirds.",
+        "Bill aims to accelerate the release of additional files related to Jeffrey Epstein held by the administration.",
+        "Trump issued an 11th-hour veto, which was overridden by both chambers in back-to-back votes."
+      ]
+    },
+    {
+      "summary": "US saw more people leaving than arriving for the first time since 1930, Census Bureau reports.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/us-immigration-negative-flow-population",
+      "points": [
+        "US experienced negative immigration flow for the year to July 2026.",
+        "US population grew by only 0.15% between July 2025 and July 2026.",
+        "This is the first negative immigration flow since the Great Depression era."
+      ]
+    },
+    {
+      "summary": "Mistral AI launches two new models, Mistral 5 Nano and Flash, which offer high performance at a fraction of the size and cost of typical models.",
+      "significance": "Mistral 5 Nano and Flash offer more efficient, cost-effective, and secure AI models, outperforming larger models in efficiency and malicious task refusal rates.",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "points": [
+        "Mistral 5 Nano has 95B parameters (7B active) and excels in cyber defense with a 97.7% to 100% refusal rate for malicious tasks.",
+        "Mistral 5 Flash, with 422B (24B active) parameters, matches top models' performance while being significantly smaller and more cost-effective.",
+        "Both models are available under a flexible open-weight license for preview and customization."
+      ]
+    },
+    {
+      "summary": "Ottawa passes Bill C-22, rejecting key amendments and locking in mass surveillance powers.",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "points": [
+        "Bill C-22 allows government to require electronic service providers to record user movements and activities.",
+        "The bill includes permanently secret orders that can be issued to tech companies without public reporting.",
+        "Despite warnings from security experts and civil society, the bill was passed with minimal safeguards."
+      ]
+    },
+    {
+      "summary": "HTC, a new Haskell typechecker, aims to improve readability and formalization of typechecking processes compared to GHC.",
+      "url": "https://artingh.com/posts/introducing-htc/index.html",
+      "points": [
+        "HTC is developed by Simon Peyton Jones and Richard Eisenberg for better readability and formalization.",
+        "Unlike GHC, HTC provides a one-to-one correspondence between formalism and implementation, enhancing clarity.",
+        "HTC can generate derivation trees for programs it typechecks, offering a visual inspection tool for typechecking processes."
+      ]
+    },
+    {
+      "summary": "Scientists are sharing a catalog of promising biological discoveries, dubbed Claude Conjectures, and offering up to $100 million in grants for further research.",
+      "url": "https://www.anthropic.com/conjectures",
+      "points": [
+        "Catalog includes conjectures about DNA read in eight-letter sequences, challenging basic biological rules.",
+        "Grant program offers up to $100 million for scientists to pursue the conjectures.",
+        "Preliminary evidence supports four conjectures involving RNA-guided enzymes and \"self-splicing\" proteins."
+      ]
+    },
     {
       "summary": "Burnham plans to replace the House of Lords with an elected senate by 2030, risking conflict with King Charles.",
       "significance": "Burnham\u2019s plan to replace the House of Lords could lead to conflict with King Charles and challenge the current political structure.",
@@ -3679,90 +3763,6 @@
         "Trump stated China will buy more soybeans and other goods.",
         "The truce was initially agreed upon in Busan, South Korea, last year.",
         "Trump plans to meet Chinese President Xi Jinping at the G20 summit in Miami on Monday."
-      ]
-    },
-    {
-      "summary": "US stocks fell sharply due to concerns over AI spending and rising interest rates, with new data showing persistent inflation.",
-      "significance": "US stocks decline due to concerns over AI spending and rising interest rates, exacerbated by inflation data and financing troubles in tech.",
-      "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
-      "points": [
-        "S&P dropped 1.8% and Dow fell 2.23%, over 1,000 points, by Thursday morning.",
-        "November inflation rose to 3.7% annually, indicating persistent economic pressures.",
-        "Nscale, backed by Nvidia, halted construction at an Anthropic site due to financing issues."
-      ]
-    },
-    {
-      "summary": "Trump requests review of presidential pardon industry amid scrutiny over monetary ties to allies.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-pardon-industry",
-      "points": [
-        "Trump asked White House lawyers to gather information on pardon industry.",
-        "Industry involves paying \"brokers\" large sums for clemency from the president.",
-        "Activity in the industry surged after Trump's return to office in January 2025."
-      ]
-    },
-    {
-      "summary": "Investigation reveals top fashion retailers sold real ostrich feathers labelled as fake, misleading consumers.",
-      "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-      "points": [
-        "Seven retailers, including River Island and Anthropologie, were involved.",
-        "Campaigners claim ostriches face painful feather removal for fashion demand.",
-        "Shoppers unknowingly support an industry that may involve animal cruelty."
-      ]
-    },
-    {
-      "summary": "Police Scotland has charged three men in 18 cases of alleged drug-facilitated sexual assault, describing the scale as \"industrial.\"",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/three-men-charged-scottish-police-investigate-alleged-drug-facilitated-sexual-assaults",
-      "points": [
-        "Three men charged in 18 investigations of drug-facilitated sexual abuse.",
-        "Survivors often unaware of abuse until contacted by police.",
-        "Senior officer describes offending scale as \"industrial."
-      ]
-    },
-    {
-      "summary": "Google launched Gemini Transcribe Live 1 and Gemini Transcribe 1, offering higher accuracy in speech-to-text for real-time and long-form audio.",
-      "significance": "Gemini Transcribe 1 and Gemini Transcribe Live 1 offer higher accuracy in speech-to-text, affecting developers and businesses by improving real-time and long-form audio transcription.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "points": [
-        "Gemini Transcribe Live 1 supports 88 languages and handles real-time streaming and noisy phone calls.",
-        "Gemini Transcribe 1 processes up to 8 hours of pre-recorded audio with word-level timestamps and multi-speaker separation.",
-        "Both models allow adding up to 1,000 custom terms for improved recognition of specialized vocabulary."
-      ]
-    },
-    {
-      "summary": "Critical vulnerabilities in orjson allow arbitrary code execution and JSON alteration, with no fixes from the maintainer.",
-      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
-      "points": [
-        "About 3,000 packages depend directly on orjson, with 17,000 indirect dependencies.",
-        "Vulnerabilities affect versions from 3.10.6 to 3.13.0, impacting deserialization and cache operations.",
-        "Trail of Bits and OpenAI discovered the issues and recommend migrating to a temporary fork, meteorjson."
-      ]
-    },
-    {
-      "summary": "Anthropic gathered feedback from 490k people on AI, revealing preferences for safer AI and increased access, with regional differences in priorities.",
-      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
-      "points": [
-        "76% of respondents reported AI improved their economic circumstances, while 80% noted negative impacts on others.",
-        "People in Africa were four times more likely than those in North America to find AI too expensive.",
-        "The top areas for AI intervention were education, work, and government, while jobs, friendships, and arts were most sought to be protected from AI changes."
-      ]
-    },
-    {
-      "summary": "Trump's White House ballroom architect is redesigning the proposed National Global War on Terrorism Memorial in a classical style.",
-      "significance": "The redesign of the proposed memorial reflects Trump's architectural preferences, altering the vision for honoring post-9/11 veterans and their families.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/10/washington-dc-terrorism-war-memorial-trump-redesign",
-      "points": [
-        "James McCrery, Trump's chosen architect for the White House ballroom, is working on the memorial.",
-        "The memorial aims to honor veterans and families involved in post-9/11 wars.",
-        "The design shift emphasizes classical architecture favored by Donald Trump."
-      ]
-    },
-    {
-      "summary": "A fried bologna sandwich was chosen as the grand marshal of Leiper\u2019s Fork\u2019s annual Christmas parade.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/10/tennessee-parade-fried-bologna-sandwich",
-      "points": [
-        "The sandwich, a southern culinary staple, is typically served with lettuce and melted cheese.",
-        "Leiper\u2019s Fork, known for celebrating the sandwich, is located about an hour south of Nashville.",
-        "The unique choice has sparked conversation in the small Tennessee town."
       ]
     }
   ]
