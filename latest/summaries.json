@@ -1,6 +1,45 @@
 {
-  "generated": "2026-12-17T15:42:39.896069Z",
+  "generated": "2026-12-17T17:41:24.936526Z",
   "summaries": [
+    {
+      "summary": "Burnham plans to replace the House of Lords with an elected senate by 2030, risking conflict with King Charles.",
+      "significance": "Burnham\u2019s plan to replace the House of Lords could lead to conflict with King Charles and challenge the current political structure.",
+      "url": "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan",
+      "points": [
+        "Prime Minister Andy Burnham aims to establish a senate of national and regional representatives by 2030.",
+        "The new chamber would consist of members elected during general elections.",
+        "Burnham anticipates a confrontation with King Charles over the proposed reforms."
+      ]
+    },
+    {
+      "summary": "Trump fired Tammy Bruce, deputy US ambassador to the UN, due to reported frustration with her.",
+      "significance": "The firing of Tammy Bruce highlights tensions within the Trump administration and may signal changes in the US approach to UN diplomacy.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/tammy-bruce-fired-deputy-un-ambassador",
+      "points": [
+        "Bruce announced her last day was Thursday in a social media post.",
+        "Reports indicate tension between Bruce and Trump officials had lasted a year.",
+        "Bruce plans to share her story \"on my own terms\" soon."
+      ]
+    },
+    {
+      "summary": "Orcas were spotted twice in a week off the coast of north Wales, described as a rare and exciting event.",
+      "url": "https://www.theguardian.com/environment/2026/dec/17/rare-and-exciting-orcas-spotted-off-the-coast-of-wales",
+      "points": [
+        "Two orcas were filmed 16 nautical miles off Bardsey Island on 4 December.",
+        "Five to six orcas were seen near Pwllheli on 11 December.",
+        "Marine experts think the orcas came from waters off Spain and Portugal."
+      ]
+    },
+    {
+      "summary": "Mistral AI released Mistral 5 Flash and Nano models with a 1M token context window.",
+      "significance": "Mistral AI releases new models with expanded capabilities, including a 1M context window, without formal announcements, changing typical release practices.",
+      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "points": [
+        "Flash model has 422B parameters with 24B active.",
+        "Nano model has 95B parameters with 7B active.",
+        "Models distributed via torrent links without formal announcement."
+      ]
+    },
     {
       "summary": "The Philippine Senate has voted to oust Vice-President Sara Duterte and ban her from public office due to unexplained wealth.",
       "significance": "The ouster of Sara Duterte as Philippines vice-president and ban from politics ends her 2028 presidential bid and marks the first impeachment of a vice-president in the country.",
@@ -3724,43 +3763,6 @@
         "The sandwich, a southern culinary staple, is typically served with lettuce and melted cheese.",
         "Leiper\u2019s Fork, known for celebrating the sandwich, is located about an hour south of Nashville.",
         "The unique choice has sparked conversation in the small Tennessee town."
-      ]
-    },
-    {
-      "summary": "UK firm Nscale halts work on Anthropic datacentre in West Virginia due to financing issues.",
-      "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
-      "points": [
-        "Nscale, backed by Nvidia, pauses construction at West Virginia site.",
-        "Anthropic planned to spend up to $45bn on the site for AI models.",
-        "Pause raises concerns about funding for global AI infrastructure buildout."
-      ]
-    },
-    {
-      "summary": "Putin holds annual televised news conference amid the sentencing of investigative journalist Oleg Roldugin.",
-      "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-      "points": [
-        "Putin discusses international figures including Xi, Macron, and Burnham during conference.",
-        "Journalist Oleg Roldugin sentenced to 5 years and 10 months in prison for alleged misuse of personal data.",
-        "Roldugin detained following a search of his home and a raid on Novaya Gazeta offices by masked security agents."
-      ]
-    },
-    {
-      "summary": "Gatwick plans £7bn expansion including a second runway to double passenger numbers by 2041.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/london-gatwick-airport-plans-expand-terminals-second-runway",
-      "points": [
-        "£7bn total cost for redevelopment, up from £2.2bn previously.",
-        "£3.6bn allocated to make emergency runway operational by 2035.",
-        "Expansion aims to double passenger numbers by 2041, adding 100,000 flights annually."
-      ]
-    },
-    {
-      "summary": "libexpat warns against Sorona.xyz's bounty program for Open Source projects.",
-      "significance": "The story highlights risks associated with Sorona.xyz's bounty program for Open Source projects, potentially harming upstream projects like libexpat.",
-      "url": "https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/",
-      "points": [
-        "Sorona.xyz runs a bounty program for Open Source projects, including libexpat.",
-        "No guarantee that libexpat is informed in-time or ever of the issues found.",
-        "Participants may inadvertently support the black market instead of helping society."
       ]
     }
   ]
