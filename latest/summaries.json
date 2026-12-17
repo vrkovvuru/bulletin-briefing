@@ -1,6 +1,62 @@
 {
-  "generated": "2026-12-17T05:41:05.729940Z",
+  "generated": "2026-12-17T13:41:50.085077Z",
   "summaries": [
+    {
+      "summary": "Luca Guadagnino's \"Artificial\" explores the AI revolution through a mix of dark humor and existential dread, starring Andrew Garfield as Sam Altman.",
+      "significance": "The film \"Artificial\" provokes mixed reactions, blending humor and dread about AI's rapid advancement and potential threats, reflecting societal anxieties.",
+      "url": "https://www.theguardian.com/film/2026/dec/17/best-movies-2026-us-no-2-artificial-garfield-luca-guadagnino",
+      "points": [
+        "Andrew Garfield portrays OpenAI founder Sam Altman in a scenery-chewing performance.",
+        "The film balances high farce with psychological thriller elements, addressing AI's impact.",
+        "Audience reactions ranged from gleeful laughter to paralysing terror post-screening."
+      ]
+    },
+    {
+      "summary": "A St. Lucian priest believes in and practices exorcisms, seeing demonic activity as a real threat.",
+      "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
+      "points": [
+        "Fr Lambert St Rose claims to have seen a woman transform into a pig during an exorcism.",
+        "The priest's rectory in Castries, St Lucia, serves as a site for deliverance from spiritual oppression.",
+        "St Rose views a growing conflict between divine and satanic forces as a reality."
+      ]
+    },
+    {
+      "summary": "Venezuela's former president Maduro and his wife face a US court over drug-trafficking and torture charges, claiming sovereign immunity.",
+      "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+      "points": [
+        "Maduro and Flores seized by US military from Caracas home in January.",
+        "Indictment updated in October to include state-sponsored repression and torture of victims.",
+        "Couple arguing for dismissal of charges based on sovereign immunity claim."
+      ]
+    },
+    {
+      "summary": "HSBC prohibits AI agents from accessing customer accounts, citing potential risks.",
+      "significance": "HSBC prevents AI from accessing customer accounts, citing need for safer technology implementation, affecting 41 million customers and setting a precedent for AI use in banking.",
+      "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+      "points": [
+        "HSBC warns autonomous assistants could \"go astray\".",
+        "Bank seeks a \"safe route\" before embracing AI fully.",
+        "HSBC has 41 million global customers."
+      ]
+    },
+    {
+      "summary": "Prime Minister Burnham proposes replacing the House of Lords with an elected senate as part of his 10-year plan.",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+      "points": [
+        "Burnham's plan includes reforms for the upper chamber, to be replaced by an elected senate.",
+        "A decade-long social care worker from Angola emphasizes the need for respect and recognition in the profession.",
+        "The prime minister highlighted the importance of maintaining the dignity and identity of dementia patients."
+      ]
+    },
+    {
+      "summary": "User complains about Opus5.5 safeguards triggering when inquiring about Huawei GPUs and local models, leading to dissatisfaction with the service.",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "points": [
+        "User will not renew Claude subscription due to perceived bait and switch.",
+        "User regrets paying upfront for a year, citing hidden thinking tokens and API usage removal.",
+        "User finds DeepSeek more favorable, noting its pay-as-you-go model and better value."
+      ]
+    },
     {
       "summary": "Taiwan accuses Beijing of distorting US stance on Taiwan after Trump-Xi meeting.",
       "significance": "Taiwan accuses Beijing of misrepresenting US policy on Taiwan after a meeting between Trump and Xi, highlighting tensions in US-China-Taiwan relations.",
@@ -3706,61 +3762,6 @@
         "Data breach affected about 1.7 million passengers.",
         "Hackers accessed flight booking and passport information.",
         "Airport warns passengers to be vigilant against phishing and scams."
-      ]
-    },
-    {
-      "summary": "Hospital flu cases in England increased by 50% last week, with an average of 5,793 flu patients daily.",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
-      "points": [
-        "Average of 5,793 flu patients in hospital beds daily last week in England.",
-        "212 flu patients were in critical care last week.",
-        "Stephen Kinnock, Welsh secretary, declared relevant interests according to government process."
-      ]
-    },
-    {
-      "summary": "Nvidia CEO Jensen Huang faces Capitol scrutiny over security protocols and foreign espionage concerns, with new salary details revealed.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/10/first-thing-jensen-huang-capitol-scrutiny-salary-details",
-      "points": [
-        "Huang to appear at a classified House intelligence committee hearing, his fourth government appearance.",
-        "Huang's salary reduced to $1 annually following his reinstatement.",
-        "AI attacks affected at least 17 states\u2019 unemployment systems, with seven states taking their portals offline."
-      ]
-    },
-    {
-      "summary": "Ofcom's chair suggests legal changes to allow Royal Mail to end Saturday deliveries.",
-      "url": "https://www.theguardian.com/business/2026/dec/10/royal-mail-saturday-deliveries-ofcom-warning",
-      "points": [
-        "Sir Ian Cheshire wrote to Liam Byrne, business committee chair, about potential law changes.",
-        "Changes may be needed for the \"long-term future of service\" regarding the USO.",
-        "Current USO requires first-class letter delivery six days a week, including Saturdays."
-      ]
-    },
-    {
-      "summary": "The toktokkie beetle, found in the Namib desert, harvests water from fog by standing on its forelegs at night.",
-      "url": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
-      "points": [
-        "Toktokkie is endemic to the coastal Namib desert in south-western Africa.",
-        "The beetle stands on forelegs to collect fog droplets on its back, channeling them to its mouth.",
-        "Only two species exhibit this fog-basking behavior, both found in the same region."
-      ]
-    },
-    {
-      "summary": "UK Prime Minister Andy Burnham plans to place public control over water and utilities as part of a 10-year plan, criticizing privatization.",
-      "url": "https://www.theguardian.com/politics/2026/dec/10/thames-water-capita-andy-burnham-war-on-neoliberalism-10-year-plan",
-      "points": [
-        "Andy Burnham criticized water privatization, citing soaring bills and environmental damage.",
-        "Burnham will unveil a 10-year plan focusing on public control over critical utilities this month.",
-        "Critics argue the policies are a political compromise to appease concerns about private finance."
-      ]
-    },
-    {
-      "summary": "GitHub Sponsors withheld one-time donations to OpenFreeMap, charging full amounts to sponsors but only paying a small fee to the project.",
-      "significance": "GitHub's misappropriation of donation fees affects open-source projects' funding, potentially undermining their financial sustainability.",
-      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "points": [
-        "GitHub kept $5,400 from one-time sponsorships as \"fees\" for OpenFreeMap.",
-        "The project has 219 million monthly unique visitors and serves 2 PB of data each month.",
-        "GitHub charged sponsors the full amount but only paid a 6% fee to OpenFreeMap."
       ]
     }
   ]
