@@ -1,6 +1,62 @@
 {
-  "generated": "2026-12-16T23:41:46.873964Z",
+  "generated": "2026-12-17T01:41:51.961958Z",
   "summaries": [
+    {
+      "summary": "Sam Wood, former Bachelor star, pleads guilty to assaulting and strangling his wife Snezana during a holiday.",
+      "significance": "Wood's guilty plea highlights ongoing issues of domestic violence within public figures, affecting public perception and legal precedents for celebrity cases.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/sam-wood-pleads-guilty-to-strangling-and-assaulting-his-wife-ntwnfb",
+      "points": [
+        "Wood was charged on October 4 with assault and strangulation.",
+        "The incidents occurred while the couple was on holiday in Noosa, Queensland.",
+        "Wood has been in custody since his October 4th arrest."
+      ]
+    },
+    {
+      "summary": "Multiple Australian businesses and government agencies have been targeted in a series of cyber-attacks.",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+      "points": [
+        "Woolworths and Bunnings are among the affected companies.",
+        "Government agencies have also fallen victim to the cyber-attacks.",
+        "Readers are invited to share their experiences with the online outages."
+      ]
+    },
+    {
+      "summary": "Australia's unemployment rate fell to 4.8% in November, signaling potential labor market stability.",
+      "url": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
+      "points": [
+        "Unemployment rate decreased from 4.9% to 4.8% in November.",
+        "Full-time employment dropped by 41,800 people.",
+        "Part-time employment increased by 59,700 people."
+      ]
+    },
+    {
+      "summary": "Author expresses frustration with overreliance on AI-generated content, particularly from Claude, and its impact on workplace culture and communication.",
+      "significance": "The story highlights the disruptive impact of LLM outputs in professional communication, affecting workplace culture and human interaction.",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "points": [
+        "Author criticizes the disrespectful use of AI-generated content in workplace communication.",
+        "Use of AI like Claude in workplace communication has a chilling effect, discouraging human interaction.",
+        "Leadership's promotion of AI in communication may lead to cultural toxicity and job displacement concerns."
+      ]
+    },
+    {
+      "summary": "Canada passed Bill C-22, allowing government surveillance without judicial authorization, prompting some companies to leave.",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "points": [
+        "Canadian companies like Windscribe are leaving due to privacy concerns.",
+        "Bill C-22 allows government to order digital services to build surveillance tools.",
+        "The bill was opposed by all opposition parties in Canada\u2019s legislature."
+      ]
+    },
+    {
+      "summary": "Datasette Enrichments allows row-by-row data transformations and now supports Datasette Agent for suggestions and configurations.",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "points": [
+        "Supports transformations like geocoding and data extraction via regular expressions",
+        "Latest update integrates Datasette Agent for enrichment suggestions and configurations",
+        "Tags include youtube, datasette, enrichments, and datasette-agent"
+      ]
+    },
     {
       "summary": "Visitors can now carry firearms in public areas of federal buildings within US national parks.",
       "significance": "The rule change expands gun rights in national park federal buildings, following legal opinion under the Trump administration.",
@@ -3702,62 +3758,6 @@
         "Russian attacks target Kyiv daily, including residential areas.",
         "Her dermatologist was mobilized as a military medic.",
         "Faces daily threats while noticing signs of aging in the mirror."
-      ]
-    },
-    {
-      "summary": "Python Software Foundation launches a 2026 fundraiser campaign with a tool to create personalized snake images.",
-      "url": "https://simonwillison.net/2026/Dec/10/donate/",
-      "points": [
-        "Tool allows users to make their own snake images.",
-        "Campaign aims to support Python and its ecosystem.",
-        "Created by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin."
-      ]
-    },
-    {
-      "summary": "China displays advanced military technology including drones and robot soldiers at its biennial airshow in Zhuhai.",
-      "significance": "The showcase indicates China's technological military advancements, narrowing the gap with the US despite lower spending.",
-      "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
-      "points": [
-        "Showcase highlights PLA's technological advances despite lower spending compared to the US.",
-        "Event features uncrewed stealth fighters, submarine-hunting helicopters, and combat humanoid robots.",
-        "Airshow held biennially in Zhuhai, emphasizing national pride and military strength."
-      ]
-    },
-    {
-      "summary": "Major cyber-attacks hit Woolworths and NAB, with federal crisis management group to meet in response.",
-      "significance": "The story matters as it highlights widespread cyber-attacks affecting major Australian services, prompting a federal response.",
-      "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
-      "points": [
-        "Woolworths\u2019 website and apps remain offline following a security breach.",
-        "NAB experienced an online banking outage but services have since returned.",
-        "National Coordination Mechanism to meet again today to address the cyber-attacks."
-      ]
-    },
-    {
-      "summary": "Health minister Mark Butler reverses decision, ensuring government insurance for all midwives attending homebirths.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/midwives-attending-homebirths-win-fight-over-insurance-after-government-backdown",
-      "points": [
-        "Mark Butler scrapped plans that would limit insurance to only about 5% of registered midwives.",
-        "All private midwives attending homebirths will now be covered by government insurance.",
-        "The controversial plans, set to begin in 2027, required midwives to meet higher professional standards."
-      ]
-    },
-    {
-      "summary": "Media mogul Antony Catalano admits to falsely imprisoning his wife in a plea deal.",
-      "url": "https://www.theguardian.com/media/2026/dec/10/media-mogul-antony-catalano-pleads-guilty-falsely-imprisoning-wife-ntwnfb",
-      "points": [
-        "Catalano, 59, pleaded guilty to false imprisonment in Melbourne magistrates court.",
-        "Serious assault charges against Catalano were dropped as part of the deal.",
-        "Catalano is the former chief executive of property portal Domain."
-      ]
-    },
-    {
-      "summary": "AI attacks hit at least 17 US states' unemployment systems, causing seven to go offline.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
-      "points": [
-        "At least seven states took their unemployment portals offline.",
-        "The attacks involved spikes in claims by deceased individuals.",
-        "The US Department of Labor was informed about the attacks in a Wednesday meeting."
       ]
     }
   ]
