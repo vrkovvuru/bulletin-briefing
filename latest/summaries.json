@@ -1,6 +1,35 @@
 {
-  "generated": "2026-12-17T01:41:51.961958Z",
+  "generated": "2026-12-17T03:41:17.782015Z",
   "summaries": [
+    {
+      "summary": "UK diplomats urge release of UN report accusing UAE of violating Sudan's arms embargo.",
+      "significance": "The story matters as it highlights potential UN inaction and the UK's push for transparency regarding the UAE's alleged violations of the Sudan arms embargo.",
+      "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+      "points": [
+        "Report completed in August details UAE's arming of factions despite embargo.",
+        "Document includes accounts of Rapid Support Forces' brutality in El Fasher in October 2025.",
+        "Report highlights use of rape as a tactic of war by UAE-backed forces."
+      ]
+    },
+    {
+      "summary": "Woolworths lost over $7bn in market value due to cyber-attacks, impacting customer records and operations.",
+      "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
+      "points": [
+        "Cyber-attacks compromised millions of customer records and crippled Woolworths' systems.",
+        "Online shopping services will remain offline until 2027.",
+        "Attacks are part of a broader wave hitting dozens of businesses, prompting leaders to advise stockpiling essentials."
+      ]
+    },
+    {
+      "summary": "A Linux vulnerability, \"Dirty Wrap,\" allows unprivileged users to escalate privileges to root across multiple kernels.",
+      "significance": "This vulnerability allows unprivileged users to escalate to root on Linux kernels from v4.20 to v7.4-rc6, affecting major distributions.",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "points": [
+        "Affects kernels from v4.20 (2018) to v7.4-rc6, impacting at least Ubuntu 22.04, 24.04, and SLES 16.1.",
+        "Exploit confirmed effective in 6 major distributions with default configurations.",
+        "Fixed in v7.4-rc6 (2026-12-06) with commit 80a141905909ae1f46938180e7fb8c7291363c9a."
+      ]
+    },
     {
       "summary": "Sam Wood, former Bachelor star, pleads guilty to assaulting and strangling his wife Snezana during a holiday.",
       "significance": "Wood's guilty plea highlights ongoing issues of domestic violence within public figures, affecting public perception and legal precedents for celebrity cases.",
@@ -3730,34 +3759,6 @@
         "Verified 150 laws for Elixir's type operations, finding bugs in the process.",
         "Wrote over 95k lines of code in Lean\u2019s tactic language for the verification.",
         "Discovered bugs, such as a soundness issue with function types and map operations."
-      ]
-    },
-    {
-      "summary": "Travelers arrive at their destination to find their Airbnb booking is a non-existent property, leading to a terrifying experience.",
-      "significance": "The story highlights the risks of booking non-existent accommodations online, affecting travelers and underscoring the need for better verification processes.",
-      "url": "https://www.theguardian.com/travel/2026/dec/10/hoax-hotel-travel-scam-holiday-travel-scam",
-      "points": [
-        "Dina Jugurnauth and friends found an abandoned building in Bucharest, Romania, instead of their booked accommodation.",
-        "Airbnb advised them to knock on the door despite no response from the host, suggesting self-sourced accommodation if unsuccessful.",
-        "The booking promised a recently renovated, ultra-central apartment with balconies overlooking Magheru Boulevard and Piața Romană."
-      ]
-    },
-    {
-      "summary": "Andreas Noe, known as the Trash Traveller, spent seven years cleaning Portugal\u2019s coastline to raise awareness about ocean protection.",
-      "url": "https://www.theguardian.com/environment/2026/dec/10/walked-portugal-coastline-plastic-andreas-noe-trash-traveller",
-      "points": [
-        "Andreas Noe, 38, walked and cycled along Portugal\u2019s coastline for seven years.",
-        "His mission involved working with communities to clean up beach rubbish.",
-        "Encountering mostly plastic bottles, Noe shifted focus to changing ocean protection practices."
-      ]
-    },
-    {
-      "summary": "A Ukrainian artist reflects on aging and survival amid the war's constant threat.",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/10/i-look-at-the-changes-in-my-face-and-i-wonder-has-time-done-this-or-four-winters-of-war",
-      "points": [
-        "Russian attacks target Kyiv daily, including residential areas.",
-        "Her dermatologist was mobilized as a military medic.",
-        "Faces daily threats while noticing signs of aging in the mirror."
       ]
     }
   ]
