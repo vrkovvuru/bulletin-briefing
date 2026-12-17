@@ -1,6 +1,53 @@
 {
-  "generated": "2026-12-17T03:41:17.782015Z",
+  "generated": "2026-12-17T05:41:05.729940Z",
   "summaries": [
+    {
+      "summary": "Taiwan accuses Beijing of distorting US stance on Taiwan after Trump-Xi meeting.",
+      "significance": "Taiwan accuses Beijing of misrepresenting US policy on Taiwan after a meeting between Trump and Xi, highlighting tensions in US-China-Taiwan relations.",
+      "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
+      "points": [
+        "Taiwan's foreign ministry claims Beijing is misleading on US policy.",
+        "China stated the US does not support Taiwan's leader's views and actions.",
+        "Comments follow Trump's meeting with Xi in Miami."
+      ]
+    },
+    {
+      "summary": "US House rejects defense policy bill, potentially leading to its first-ever failure since 1961.",
+      "significance": "The rejection of the NDAA by the US House threatens a continuous 61-year tradition of annual defense policy legislation passage.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure",
+      "points": [
+        "Vote was 216 to 205 against the National Defense Authorization Act (NDAA).",
+        "Bill, worth $1.15tn, faces opposition from Democrats and conservative Republicans.",
+        "NDAA has passed every year since 1961, making this year's failure a historic possibility."
+      ]
+    },
+    {
+      "summary": "UK mosques cautioned to remain alert following receipt of emailed bomb threats.",
+      "url": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
+      "points": [
+        "Threats cited recent failed mass shooting at a Milwaukee mosque.",
+        "At least one mosque in West Yorkshire visited by police.",
+        "Dozens of threatening emails were sent to mosques and Muslim organizations."
+      ]
+    },
+    {
+      "summary": "Queensland health officials apologize and order investigation after a mix-up at a hospital led to the wrong body being buried.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/queensland-health-service-apologises-after-wrong-body-buried-due-to-hospital-mix-up",
+      "points": [
+        "Health minister ordered an urgent review into the Logan hospital incident.",
+        "Metro South hospital and health service chief executive Noelle Cridland announced a comprehensive external review.",
+        "The mix-up occurred at Logan hospital where a deceased patient was incorrectly identified."
+      ]
+    },
+    {
+      "summary": "Victorian Labor faces criticism for excluding members in choosing a new leader post-election loss.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/victorian-labor-election-defeat-new-leadership-vote-uncontested",
+      "points": [
+        "Labor's new leader will be selected by remaining MPs on Friday.",
+        "Greens will become the official state opposition for the first time.",
+        "Party members are denied a say in the leader selection process."
+      ]
+    },
     {
       "summary": "UK diplomats urge release of UN report accusing UAE of violating Sudan's arms embargo.",
       "significance": "The story matters as it highlights potential UN inaction and the UK's push for transparency regarding the UAE's alleged violations of the Sudan arms embargo.",
@@ -3714,51 +3761,6 @@
         "GitHub kept $5,400 from one-time sponsorships as \"fees\" for OpenFreeMap.",
         "The project has 219 million monthly unique visitors and serves 2 PB of data each month.",
         "GitHub charged sponsors the full amount but only paid a 6% fee to OpenFreeMap."
-      ]
-    },
-    {
-      "summary": "Danish nonprofit social network Theta surpassed its two-year user goal of 50,000 in just two days.",
-      "url": "https://maccus.fr/en/theta-danish-social-network/",
-      "points": [
-        "Theta reached 98,000 users by December 9, 2026, nearly double its 2028 target.",
-        "The social network is run by Os & Data and funded by eight Danish foundations.",
-        "Theta aims to replace Facebook groups for Danish communities and has no ads or data harvesting."
-      ]
-    },
-    {
-      "summary": "Qwen-SVG proposes a new method for generating vision, language, and audio using a unified code-based representation.",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "points": [
-        "Qwen-SVG uses CodeImage, CodeVideo, CodeLanguage, and CodeAudio to represent visual, motion, text, and sound elements.",
-        "The system reconstructs 73,168 audio samples using 107 lines of code through a JavaScript decoder.",
-        "Qwen-SVG aims to transform multimodal generation into a structured, editable, and executable format, enhancing understanding and interaction with the environment."
-      ]
-    },
-    {
-      "summary": "Redox OS, a Rust-based operating system, saw significant improvements in November 2026, including performance enhancements and new features.",
-      "url": "https://www.redox-os.org/news/this-month-261130/",
-      "points": [
-        "Wildan Mubarok implemented basic kernel-based OOM handling, improving system recovery.",
-        "Package decompression time reduced by almost 5x, from 10 minutes and 18 seconds to 2 minutes and 47 seconds.",
-        "Performance of Wayland and GLib improved by 19x through optimized system calls."
-      ]
-    },
-    {
-      "summary": "Cloudflare will stop offering its public DNS resolver 1.1.1.1 in Belgium starting January 2, 2027, due to a court order.",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "points": [
-        "Court order from the French-speaking Commercial Court of Brussels demands blocking access to infringing websites.",
-        "Daily penalties of \u20ac100,000 for noncompliance with the court order.",
-        "1.1.1.1 will stop answering requests from Belgian IP addresses, affecting access to websites and apps."
-      ]
-    },
-    {
-      "summary": "Dashbit formally verified Elixir's type operations against 150 laws, uncovering bugs and enhancing the type system's reliability.",
-      "url": "https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types",
-      "points": [
-        "Verified 150 laws for Elixir's type operations, finding bugs in the process.",
-        "Wrote over 95k lines of code in Lean\u2019s tactic language for the verification.",
-        "Discovered bugs, such as a soundness issue with function types and map operations."
       ]
     }
   ]
