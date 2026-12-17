@@ -1,6 +1,61 @@
 {
-  "generated": "2026-12-17T13:41:50.085077Z",
+  "generated": "2026-12-17T15:42:39.896069Z",
   "summaries": [
+    {
+      "summary": "The Philippine Senate has voted to oust Vice-President Sara Duterte and ban her from public office due to unexplained wealth.",
+      "significance": "The ouster of Sara Duterte as Philippines vice-president and ban from politics ends her 2028 presidential bid and marks the first impeachment of a vice-president in the country.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Sara Duterte was found guilty by a 15-4 vote in the Senate impeachment court.",
+        "The decision bars Duterte from running for president in 2028, her planned candidacy.",
+        "This is the first time a vice-president has been ousted after an impeachment trial in the Philippines."
+      ]
+    },
+    {
+      "summary": "Image of Trump\u2019s face on National Park Service annual pass will be replaced with a fire look-out tower image.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/national-park-service-trump-image-replaced",
+      "points": [
+        "Image of fire look-out tower in Colorado\u2019s Medicine Bow-Routt national forest selected as replacement.",
+        "Previous pass featured Trump\u2019s photo alongside George Washington\u2019s.",
+        "Change seen as a victory by some, with celebratory posts on social media."
+      ]
+    },
+    {
+      "summary": "Trump vetoes the Epstein Files Transparency Act, facing criticism from lawmakers and victims' relatives.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills",
+      "points": [
+        "Trump vows to block the legislation repeatedly.",
+        "The bill aims to compel the release of more Epstein investigation files.",
+        "Victims' relatives criticize Trump's decision to veto the bill."
+      ]
+    },
+    {
+      "summary": "The UK and New Zealand advise stockpiling essentials amid cyber-attack fears, but Australia does not issue similar warnings.",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
+      "points": [
+        "UK and New Zealand warn citizens to stockpile essentials due to potential cyber-attacks.",
+        "Discussion at Canberra barbecue centered on AI-fueled hacking incidents targeting Australian businesses.",
+        "Concerns raised about Labor's lack of warning to the public regarding potential service disruptions."
+      ]
+    },
+    {
+      "summary": "OpenCode switches from Electron to Rust, achieving significant performance improvements and memory reductions.",
+      "significance": "OpenCode's switch from Electron to native Rust significantly improves performance and reduces resource usage, affecting developers and users seeking faster, more efficient software.",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "points": [
+        "Up to 100x faster performance and reduced RAM usage to as low as 40 MB.",
+        "Subagents can now delegate to their own subagents, with default nesting raised to 2."
+      ]
+    },
+    {
+      "summary": "A PHP shell escaping bypass vulnerability allows command injection through legacy charsets.",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "points": [
+        "Vulnerability affects PHP versions 5.2.6 and later, enabling unauthenticated attackers to run arbitrary commands.",
+        "Issue arises from PHP failing to escape shell metacharacters in multibyte characters of certain locales.",
+        "Exploitation requires the use of specific multibyte charsets like GBK, GB18030, Big5, or Shift_JIS."
+      ]
+    },
     {
       "summary": "Luca Guadagnino's \"Artificial\" explores the AI revolution through a mix of dark humor and existential dread, starring Andrew Garfield as Sam Altman.",
       "significance": "The film \"Artificial\" provokes mixed reactions, blending humor and dread about AI's rapid advancement and potential threats, reflecting societal anxieties.",
@@ -3706,62 +3761,6 @@
         "Sorona.xyz runs a bounty program for Open Source projects, including libexpat.",
         "No guarantee that libexpat is informed in-time or ever of the issues found.",
         "Participants may inadvertently support the black market instead of helping society."
-      ]
-    },
-    {
-      "summary": "A Google Translate engineer resigned due to concerns over the company's AI development pace and its breach of a promise not to develop AI for autonomous weapons.",
-      "url": "https://whyileftgoogle.ai/",
-      "points": [
-        "The engineer worked at Google for 14 years, mostly on the Google Translate team.",
-        "Google broke a promise not to work on AI for weapons, causing the engineer to lose trust in the company's responsible AI development.",
-        "The engineer is concerned about AI's potential to enable engineered pandemics and its rapid pace of recursive self-improvement."
-      ]
-    },
-    {
-      "summary": "Heavy rain and strong winds in Gaza caused building collapses, resulting in at least four deaths and 16 injuries.",
-      "significance": "Heavy rain and strong winds exacerbate Gaza's existing infrastructure vulnerabilities, causing building collapses and casualties.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/at-least-four-killed-in-building-collapses-after-rain-in-gaza?traffic_source=rss",
-      "points": [
-        "At least four people killed due to building collapses.",
-        "Sixteen individuals were injured in the incidents.",
-        "Heavy rain and strong winds exacerbated the situation in Gaza."
-      ]
-    },
-    {
-      "summary": "Trump's dominance and humiliation of Republicans makes finding a successor difficult and contributes to the party's defeat.",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/10/donald-trump-ego-successor",
-      "points": [
-        "Trump's systematic sabotage is a key factor in the Republican's historic midterm defeat.",
-        "His low poll ratings reflect his poor standing among voters.",
-        "Republicans cannot speak about Trump's treatment of them due to the unspeakable nature of the topic."
-      ]
-    },
-    {
-      "summary": "Putin asserts the conquest of eastern Ukraine is inevitable during his annual press conference, despite slow military progress.",
-      "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Putin claims Ukraine's control of Donetsk has declined from 18% to 8% this year.",
-        "Independent estimates suggest Ukraine still controls 20% of Donetsk and 25% of Zaporizhzhia.",
-        "Putin met with military chief Gerasimov, asserting steady and systematic conquest of Zaporizhzhia."
-      ]
-    },
-    {
-      "summary": "Colombia's president claimed his helicopter was targeted by a drone attack in Pasto, resulting in one death.",
-      "significance": "The incident highlights escalating threats against Colombian officials from drone attacks, impacting national security and political stability.",
-      "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
-      "points": [
-        "President Abelardo de la Espriella labeled the incident as a \"terrorist attack.\"",
-        "The attack occurred in Pasto, capital of Nariño, Colombia.",
-        "One person was killed, and another was seriously injured in the incident."
-      ]
-    },
-    {
-      "summary": "Personal data of 1.7 million passengers at Singapore Changi Airport was stolen in a hack.",
-      "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Data breach affected about 1.7 million passengers.",
-        "Hackers accessed flight booking and passport information.",
-        "Airport warns passengers to be vigilant against phishing and scams."
       ]
     }
   ]
