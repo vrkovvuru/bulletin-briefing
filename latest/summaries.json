@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-17T19:42:42.792393Z",
+  "generated": "2026-12-17T21:41:54.664889Z",
   "summaries": [
+    {
+      "summary": "FDA's acting head, Sara Brenner, faces tough questions from staff about vaccines and peptides amid agency turmoil.",
+      "significance": "The story highlights internal FDA tensions over vaccine policies and regulatory decisions, affecting public health trust and agency morale.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/sara-brenner-fda-vaccines-measles-staff-meeting",
+      "points": [
+        "Staff questions Brenner on her history with vaccines and peptides.",
+        "Measles spreading globally, not just in the US, according to Brenner.",
+        "FDA faces low morale due to layoffs and forced in-person work."
+      ]
+    },
+    {
+      "summary": "Burnham unveils 10-year plan for UK, including abolishing the Lords and implementing a national care service.",
+      "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace",
+      "points": [
+        "Plan includes abolishing House of Lords and establishing a senate of nations and regions.",
+        "Proposes a £60bn fund for council house construction and stricter rental property regulations.",
+        "Introduces free-at-point-of-use national care service and European-style employment insurance."
+      ]
+    },
+    {
+      "summary": "A new free post-quantum certification authority called Magnolia is being developed in Europe to support the transition to post-quantum cryptography.",
+      "significance": "Magnolia, a free post-quantum CA, facilitates the transition to post-quantum cryptography, affecting developers and website operators by offering necessary tools and certificates.",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "points": [
+        "Magnolia will issue free certificates designed for post-quantum algorithms, aiming to be integrated into ACME clients.",
+        "Merkle Tree Certificates, used by Magnolia, can reduce certificate sizes from 13.3 kB to as small as 2,300 bytes.",
+        "Geomys, the company behind Magnolia, has a team of WebPKI and internet infrastructure experts, including Filippo Valsorda and Daniel Migault."
+      ]
+    },
+    {
+      "summary": "Alex Garcia demonstrates a collaborative markdown document editing plugin for Datasette called Datasette Paper.",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "points": [
+        "Plugin allows multiple authors to edit markdown documents simultaneously.",
+        "Users can embed Datasette widgets and SQL queries into documents.",
+        "Custom embed plugin provides Leaflet-powered view of earthquake data rows."
+      ]
+    },
+    {
+      "summary": "Datasette-enrichments-re2 0.2a0 released, enhancing data transformation with regular expressions.",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+      "points": [
+        "Adds hints for Datasette Agent and previews expected edits.",
+        "Utilizes re2-pyodide library for Pyodide/WebAssembly environments.",
+        "Demonstrated in Datasette Lite with a linked demo."
+      ]
+    },
+    {
+      "summary": "A new version of re2-pyodide, v1.1.20261208, was released to fill a gap in Google's re2 library for Pyodide.",
+      "significance": "This story matters because it fills a gap in re2 library availability for Pyodide/WebAssembly, enabling safer regular expression handling in web environments.",
+      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+      "points": [
+        "Released package named re2-pyodide on PyPI for Emscripten/Pyodide/WebAssembly.",
+        "Syntax for installing the package uses Python packaging environment markers.",
+        "Google's re2 library now available for almost every platform except Emscripten previously."
+      ]
+    },
     {
       "summary": "Historic Paris department store BHV faces collapse after controversial decision to host fast-fashion retailer Shein.",
       "significance": "The story highlights the decline of a historic Parisian department store, BHV, following controversial business decisions, affecting its reputation and financial stability.",
@@ -3707,62 +3764,6 @@
         "HM Prison and Probation Service to issue paperwork by 31 December deadline.",
         "Prison Officers\u2019 Association received numerous requests for assistance from foreign staff.",
         "Decision aims to address concerns over prison staffing levels."
-      ]
-    },
-    {
-      "summary": "FBI director Kash Patel honored Donald Trump as an \"honorary special agent\" despite his 34 felony convictions.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-fbi-honorary-special-agent",
-      "points": [
-        "Kash Patel named Donald Trump an \"honorary special agent\" at FBI graduation.",
-        "Trump has 34 felony convictions but was still honored at the ceremony.",
-        "The ceremony took place at FBI headquarters in Quantico, Virginia."
-      ]
-    },
-    {
-      "summary": "Chancellor John Healey refuses to guarantee public sector pay rises in line with inflation next year.",
-      "url": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
-      "points": [
-        "Chancellor confident of beating growth forecasts.",
-        "No additional funding for Whitehall departments before next year\u2019s spending review.",
-        "Departments must prioritize spending due to lack of extra funds."
-      ]
-    },
-    {
-      "summary": "Louisiana governor\u2019s office blocked use of a John Lewis-themed bus for transporting seniors to polls, prompting ACLU to threaten legal action.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/10/john-lewis-voting-buses-louisiana",
-      "points": [
-        "ACLU threatened legal action over denial of bus use featuring John Lewis's photo.",
-        "The bus was planned for use during Louisiana\u2019s runoff elections ending on 12 December.",
-        "Voting rights group also planned to offer a food truck and \"gen Z ambassadors\" at senior centers."
-      ]
-    },
-    {
-      "summary": "DeepSeek, a Chinese AI company, reportedly aims for a $250 billion valuation in a Shanghai IPO.",
-      "significance": "DeepSeek's reported $250 billion IPO valuation in Shanghai signifies a significant increase from its previous funding rounds, reflecting growing investor confidence in AI companies post-R1 model impact.",
-      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-      "points": [
-        "DeepSeek plans to file its IPO application by February 6, 2027, targeting a mid-2027 debut.",
-        "The $250 billion valuation is nearly three times the company's October 2026 valuation of $90 billion.",
-        "DeepSeek expects revenue growth from price hikes and increased institutional adoption of its models."
-      ]
-    },
-    {
-      "summary": "The x86-64 levels do not accurately reflect the hardware capabilities of processors.",
-      "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
-      "points": [
-        "Red Hat Enterprise Linux 10 requires v3, which incorrectly describes Haswell processors.",
-        "v4 level includes early AVX-512 processors with known performance issues.",
-        "Proposed v4+ level targets Ice Lake and later Intel processors, and AMD Zen 4 and Zen 5."
-      ]
-    },
-    {
-      "summary": "US President Donald Trump announced the extension of a trade truce with China, set to expire January 10.",
-      "significance": "The extension of the trade truce affects US-China trade relations, potentially stabilizing tariffs and trade volumes.",
-      "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss",
-      "points": [
-        "Trump stated China will buy more soybeans and other goods.",
-        "The truce was initially agreed upon in Busan, South Korea, last year.",
-        "Trump plans to meet Chinese President Xi Jinping at the G20 summit in Miami on Monday."
       ]
     }
   ]
