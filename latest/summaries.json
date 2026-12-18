@@ -1,6 +1,44 @@
 {
-  "generated": "2026-12-18T01:41:54.224641Z",
+  "generated": "2026-12-18T03:41:23.841204Z",
   "summaries": [
+    {
+      "summary": "Zimbabwe\u2019s diamond industry struggles with unpaid wages and job losses, affecting workers and their families.",
+      "significance": "Zimbabwe\u2019s diamond crisis, marked by unpaid wages and job losses, is straining workers and their families, highlighting the industry's vulnerability to market pressures and competition.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
+      "points": [
+        "Mhofu, a ZCDC worker, has gone nearly nine months without pay.",
+        "Clever Mutswarai, a former Anjin Investments employee, is owed around $8,000 in unpaid salary and benefits.",
+        "Murowa Diamond Mine workers face job cuts and have been owed three months\u2019 salary."
+      ]
+    },
+    {
+      "summary": "Woolworths' online services remain down a week after a second cyber-attack, amid a wave affecting over 60 Australian entities.",
+      "significance": "The story highlights the severe impact of cyber-attacks on essential services, affecting customers and operations at a major retailer during the holiday season.",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+      "points": [
+        "Woolworths offline for over a week due to hacking.",
+        "Over 60 Australian companies and agencies hit by cyber-attacks in December.",
+        "Woolworths is the only business to take down services for an extended period."
+      ]
+    },
+    {
+      "summary": "Gabrielle Williams elected as the new leader of the Victorian Labor Party after a significant election defeat.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/18/gabrielle-williams-elected-victorian-labor-leader-natalie-suleyman-deputy",
+      "points": [
+        "Gabrielle Williams, former deputy premier, elected as leader.",
+        "Natalie Suleyman named deputy leader alongside Williams.",
+        "Labor party now has only nine MPs following the election loss."
+      ]
+    },
+    {
+      "summary": "Uganda's army chief and potential presidential candidate calls for repeal of anti-gay laws.",
+      "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
+      "points": [
+        "Gen Muhoozi Kainerugaba, son of President Yoweri Museveni, claims Jesus told him to remove legislation.",
+        "Critics suggest the move reflects presidential ambitions.",
+        "The Anti-Homosexuality Act (AHA) is described as impractical by Kainerugaba."
+      ]
+    },
     {
       "summary": "New Zealand sees a surge in the black market for injectable peptides due to body image concerns and healthcare gaps.",
       "significance": "The story highlights the risks and motivations behind the surge in unregulated peptide use in New Zealand, driven by body image pressures and healthcare access issues.",
@@ -3726,45 +3764,6 @@
         "Attorney General\u2019s department confirms cyber-attack on family dispute resolution register.",
         "Woolworths remains offline due to cyber incidents.",
         "PM Albanese plans to meet AI leaders in the US to discuss hacking concerns."
-      ]
-    },
-    {
-      "summary": "Florida's Governor Ron DeSantis reached 50 executions during his tenure, with the last being Willie Crain.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/10/ron-desantis-50th-florida-execution",
-      "points": [
-        "Willie Crain, 80, executed for 1998 murder of a seven-year-old girl.",
-        "Execution took place at 6:12 PM local time in Raiford, Florida.",
-        "DeSantis will step down next month due to term limits."
-      ]
-    },
-    {
-      "summary": "A new algorithm processes Hebrew dates up to 10 times faster than previous methods.",
-      "significance": "The story matters because it presents a significantly faster algorithm for processing Hebrew dates, enhancing computational efficiency compared to existing methods and correcting bugs in widely used libraries.",
-      "url": "https://www.benjoffe.com/fast-hebrew-date",
-      "points": [
-        "Achieved 10x faster throughput on Apple M4 Pro and AMD Ryzen 9 9950X3D processors.",
-        "The algorithm outperforms even fast Gregorian date functions in benchmark tests.",
-        "Existing Hebrew date libraries often store partial results in RAM to speed up computations."
-      ]
-    },
-    {
-      "summary": "UK bars Eritreans from obtaining visitor visas due to Eritrea's refusal to accept deportees.",
-      "significance": "The UK's visa ban on Eritreans affects travel and family visits, responding to Eritrea's refusal to accept deportees, setting a precedent for immigration enforcement.",
-      "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss",
-      "points": [
-        "Home Secretary Shabana Mahmood issued a warning in October, threatening visa restrictions if Eritrea did not cooperate.",
-        "Visa ban includes family visits, vacations, and business trips until Eritrea accepts deportees.",
-        "Eritreans account for nearly one in six small-boat arrivals in the UK."
-      ]
-    },
-    {
-      "summary": "Gadi Eisenkot elected as Israeli prime minister, ousting Netanyahu, with international leaders extending congratulations.",
-      "significance": "The story marks a significant political transition in Israel, with international recognition, potentially ending Netanyahu's long tenure.",
-      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-      "points": [
-        "US, France, UK, EU, and Ukraine among countries congratulating Eisenkot.",
-        "Eisenkot appeared emotional during his swearing-in at the Knesset.",
-        "Netanyahu ousted about an hour after arriving at the Knesset for the vote."
       ]
     }
   ]
