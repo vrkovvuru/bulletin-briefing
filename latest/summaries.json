@@ -1,6 +1,79 @@
 {
-  "generated": "2026-12-18T15:43:00.639723Z",
+  "generated": "2026-12-18T17:42:29.569812Z",
   "summaries": [
+    {
+      "summary": "Indiana appeals court overturns 130-year sentence and orders new trial for Richard Allen in teen murder case.",
+      "significance": "The overturning of Allen's conviction and sentence due to improper trial procedures affects his potential for a fair retrial and release.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction",
+      "points": [
+        "Court ruled Richard Allen did not receive a fair trial.",
+        "Richard Allen was sentenced to 130 years in prison two years ago."
+      ]
+    },
+    {
+      "summary": "UK Foreign Secretary Ed Miliband warns US against escalating conflict with Iran at Berlin meeting.",
+      "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+      "points": [
+        "Miliband urges end to Iran conflict by start of 2027 through diplomacy.",
+        "UK foreign secretary links Iran conflict to higher energy bills in the UK.",
+        "Miliband emphasizes Iran must not acquire nuclear weapons and Hormuz navigation must be restored."
+      ]
+    },
+    {
+      "summary": "Rachel Reeves urges ministers to proceed with the £5bn Leeds tram project despite a Whitehall review.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves",
+      "points": [
+        "Reeves states there is \"no alternative\" to the tram network for Leeds.",
+        "The project's value for money is under consideration by ministers.",
+        "A Whitehall review criticized the project's handling by local leaders."
+      ]
+    },
+    {
+      "summary": "Luigi Mangione appeared in Manhattan federal court for sentencing in the fatal shooting of UnitedHealthcare CEO Brian Thompson.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+      "points": [
+        "Prosecutors request life sentence for Mangione.",
+        "Witness impact statements, including from Thompson\u2019s family, will be heard.",
+        "Mangione allowed to wear civilian clothes in court due to pending state charges."
+      ]
+    },
+    {
+      "summary": "US Senate passes a multibillion-dollar farm bill to help struggling farmers and sends it to President Trump for approval.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/us-senate-farm-bill",
+      "points": [
+        "Senate voted 88-9 in favor of the bill.",
+        "Bill aims to aid farmers affected by global conflicts, climate crisis, and Trump\u2019s tariffs.",
+        "Passed before Democrats take majority control in the new year."
+      ]
+    },
+    {
+      "summary": "GPT-Live-1.2 introduces full-duplex video capabilities, enhancing voice and visual interaction in real-time.",
+      "significance": "GPT-Live-1.2 introduces full-duplex video capabilities, enhancing interactive and real-time assistance in various tasks for users and developers across multiple platforms and languages.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "points": [
+        "GPT-Live-1.2 now supports live video and screen sharing on iOS and Android for Plus, Pro, Business, and Enterprise users.",
+        "The model includes 15 new voices across multiple languages, totaling 41 unique voices.",
+        "GPT-Live-1.2 scored higher or tied on 4 out of 5 video and voice benchmarks compared to other models."
+      ]
+    },
+    {
+      "summary": "Gemini Helium, a new AI model, offers faster and more efficient performance for complex tasks and high-volume workflows compared to its predecessor, Gemini Hydrogen.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "points": [
+        "Gemini Helium uses over 40% fewer output tokens than Gemini Hydrogen at its default setting.",
+        "It reduces live coding costs by up to 30% and completes coding tasks up to two times faster at high thinking levels.",
+        "Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window."
+      ]
+    },
+    {
+      "summary": "Anthropic introduces Rattle, a Rust-like, dependently-typed language designed for end-to-end verification and high-performance systems programming.",
+      "url": "https://github.com/anthropics/rattle",
+      "points": [
+        "Rattle aims for 10x faster debug builds than Rust, with incremental builds under 100ms.",
+        "The language includes a fully verified, self-hosted O3 backend competitive with LLVM O3.",
+        "Rattle's design scales to large codebases, intended to integrate with smarter models for complex proofs."
+      ]
+    },
     {
       "summary": "Experts answer questions about the criteria and results of the 2026 best albums list.",
       "significance": "The story matters as it provides insight into the voting process and criteria behind a list of top albums, clarifying the reasons for notable omissions.",
@@ -3684,81 +3757,6 @@
         "Lavrov appreciates Trump's understanding of Ukraine conflict roots despite Biden-era sanctions.",
         "Lavrov claims frequent US elections negatively impact global stability.",
         "Lavrov contrasts Russia's world domination accusations with US dominance in oil and gas."
-      ]
-    },
-    {
-      "summary": "Palestinians in Gaza doubt new PM Eisenkot will alter Israel\u2019s policies towards them.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss",
-      "points": [
-        "Gadi Eisenkot succeeded Benjamin Netanyahu as Israel\u2019s prime minister.",
-        "Palestinians cite Eisenkot\u2019s military background as reason for doubt.",
-        "Skepticism rooted in Eisenkot\u2019s opposition to Palestinian statehood."
-      ]
-    },
-    {
-      "summary": "New Snap program restrictions and increased state funding requirements lead to millions losing aid, increasing reliance on food banks.",
-      "significance": "States face increased financial burden as stricter Snap program rules lead to reduced federal support and increased reliance on food banks.",
-      "url": "https://www.theguardian.com/environment/2026/dec/11/states-lose-snap-food-stamp-assistance",
-      "points": [
-        "Arizona food banks will feed more residents than Snap for the first time in at least a decade.",
-        "States must pay a larger share of food aid due to new restrictions and work mandates.",
-        "Millions of Americans are being removed from the Snap program, increasing food bank reliance."
-      ]
-    },
-    {
-      "summary": "UK bans all Eritreans from visiting in response to Eritrea's refusal to take back criminals and rejected asylum seekers.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-      "points": [
-        "Home Office claims it's the first time visas were suspended for an entire country.",
-        "Eritrean government refused to repatriate criminals and rejected asylum seekers.",
-        "Refugee and human rights organizations express concern over the ban."
-      ]
-    },
-    {
-      "summary": "An AI agent built a fully functional Kubernetes cluster with NGINX Gateway Fabric upon request.",
-      "significance": "This story demonstrates how AI agents can now efficiently build complex Kubernetes clusters with minimal input, significantly speeding up setup processes for tech professionals.",
-      "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
-      "points": [
-        "The agent created a status page served by three replicas across worker nodes.",
-        "The setup included one control plane node, two workers, and automatic DNS/IPAM entries.",
-        "The agent performed a final check by curling the page from outside the cluster and took a screenshot."
-      ]
-    },
-    {
-      "summary": "Supermarkets have reduced the price of the traditional Christmas dinner to £1 per person, leading to criticism of a \"race to the bottom.\"",
-      "significance": "Supermarkets' price cuts on Christmas dinner ingredients below production cost dismay food producers, highlighting a competitive \"race to the bottom.",
-      "url": "https://www.theguardian.com/business/2026/dec/11/uk-supermarket-christmas-dinner-price-cost-turkey-aldi",
-      "points": [
-        "Food producers are concerned as some ingredients are sold below production cost.",
-        "Despite rising food bills, the price of key ingredients like turkey is lower than last year.",
-        "Major UK grocers are engaged in aggressive discounting, sparking criticism."
-      ]
-    },
-    {
-      "summary": "Police warn of \"romance fraud\" after a woman married an elderly man to cheat him, then passed him to her sister.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/11/police-romance-fraud-warning-sisters-cheat-elderly-man",
-      "points": [
-        "Woman Marie Larkin married 96-year-old man to cheat him out of money and property.",
-        "Larkin \"passed on\" the man to her sister Caroline Herne after months.",
-        "Warning issued by police and a charity working with older people."
-      ]
-    },
-    {
-      "summary": "John Bolton may serve his prison sentence in a high-security unit due to threats from Iran.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/11/john-bolton-prison-iran-threat",
-      "points": [
-        "Bolton faces credible threats to his safety from Iran, according to the FBI.",
-        "He is set to serve a six-month prison sentence.",
-        "His placement in a higher-security unit is due to safety concerns, not his sentence."
-      ]
-    },
-    {
-      "summary": "Websites of B&Q, Wickes, and Travis Perkins, major UK DIY retailers, were shut down in a suspected coordinated cyber-attack.",
-      "url": "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
-      "points": [
-        "Attack affected three major UK DIY retailers' websites, making them inaccessible.",
-        "Cyber-attack suspected to be carried out by a group focused on data theft and ransom demands.",
-        "Incident occurred on Friday, impacting browsing and transactions on the affected sites."
       ]
     }
   ]
