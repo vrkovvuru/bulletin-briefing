@@ -1,6 +1,81 @@
 {
-  "generated": "2026-12-18T21:42:15.830506Z",
+  "generated": "2026-12-18T23:42:12.739106Z",
   "summaries": [
+    {
+      "summary": "Global study shows tree photosynthesis increased by 25% from 1901 to 2014, indicating forests are adapting to higher carbon levels.",
+      "significance": "The study shows forests have increased photosynthesis rates in response to higher carbon dioxide levels, indicating a potential boost in their ability to mitigate climate change.",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
+      "points": [
+        "Leaf photosynthesis increased 25% between 1901 and 2014.",
+        "Study analyzed tree rings from 144 species worldwide.",
+        "Trees are using water more efficiently due to increased photosynthesis."
+      ]
+    },
+    {
+      "summary": "Experts offer tips for mastering small talk during the holiday season as remote work has made socializing more challenging.",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/18/how-win-small-talk-party-sara-cox-philippa-perry-cariad-lloyd",
+      "points": [
+        "About 37% of UK employees now work remotely compared to 4.7% a decade ago.",
+        "Tips aim to help avoid awkward topics like nasal infections or AI diatribes.",
+        "The advice comes from figures like Sara Cox, Philippa Perry, and Cariad Lloyd."
+      ]
+    },
+    {
+      "summary": "UN warns Equatorial Guinea may deport an Eritrean man, Filimon Ghirmay, back to Eritrea despite US protection.",
+      "significance": "The story highlights risks of refugee deportation against UN and US court protections, affecting Filimon Ghirmay's safety and international refugee policies.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+      "points": [
+        "US judge ruled Filimon Ghirmay cannot be deported to Eritrea due to persecution fears.",
+        "Equatorial Guinea booked a flight to send Ghirmay back to Eritrea on Sunday.",
+        "Ghirmay was granted protection by the UN refugee agency before deportation to Equatorial Guinea."
+      ]
+    },
+    {
+      "summary": "Immigrant detainees sue CoreCivic for wage theft, alleging unpaid labor and violation of minimum wage laws.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft",
+      "points": [
+        "Detainees accuse CoreCivic of not paying wages as low as $3 per shift.",
+        "Lawsuit filed in Bernalillo county, New Mexico state court.",
+        "CoreCivic is one of the largest private prison operators in the US."
+      ]
+    },
+    {
+      "summary": "Australia's bid to send astronaut Katherine Bennell-Pegg to space via the European Space Agency was rejected due to funding issues.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+      "points": [
+        "Australian government's offer to ESA reflects the country's 'challenging fiscal environment'.",
+        "Science minister Tim Ayres cited 'competing pressures' on the federal budget.",
+        "Australian of the Year, Katherine Bennell-Pegg, will not be sent to the International Space Station as planned."
+      ]
+    },
+    {
+      "summary": "Muse Glimmer 1.5, a 30B-parameter model, offers advanced agentic and coding performance, designed for local use on GPUs and Macs.",
+      "significance": "Muse Glimmer 1.5 offers enhanced agentic and coding performance, running efficiently on various hardware, including Macs and consumer GPUs.",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "points": [
+        "Muse Glimmer 1.5 has 30 billion parameters, providing best-in-class performance for its size.",
+        "The model supports reliable tool calling and maintains state across restarts on local machines.",
+        "Users can deploy Muse Glimmer 1.5 on supported GPUs and compatible Macs with Apache 2.0 licensing."
+      ]
+    },
+    {
+      "summary": "Git prepares for its 3.0 release with plans to make SHA-256 hashes default and improve repository storage.",
+      "url": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/",
+      "points": [
+        "Git 2.98.0, a second release candidate, was released on December 15.",
+        "The 2.99 series, planned for April 2027, will be a long-term-support release.",
+        "Git plans to make SHA-256 the default hash, though the ecosystem may not be ready."
+      ]
+    },
+    {
+      "summary": "ijson-pyodide 3.6.0.post1 released as a temporary fix for lack of WebAssembly/Pyodide wheel on PyPI.",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "points": [
+        "Release version is 3.6.0.post1.",
+        "Intended for use with sys_platform 'emscripten'.",
+        "Part of efforts to make Datasette plugins work in Datasette Lite."
+      ]
+    },
     {
       "summary": "Trump's veto of the Epstein bill is criticized by co-sponsor Thomas Massie as harmful to the country, party, and himself.",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
@@ -3681,82 +3756,6 @@
         "Datasette-graphql plugin adds GraphQL endpoint for SQLite data.",
         "Latest update integrates Datasette Agent for AI-assisted query building.",
         "Video showcases GPT-6.3 Astra's workaround for incorrectly formatted data."
-      ]
-    },
-    {
-      "summary": "A targeted shooting at a Milwaukee mosque left one dead and another injured.",
-      "significance": "The shooting highlights ongoing targeted violence against the Muslim community in the United States.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
-      "points": [
-        "Police identified the attacker as a 19-year-old man wearing ballistic armor with a swastika.",
-        "The shooting occurred at 1:15 PM after Friday afternoon prayers at the Islamic Da\u2019wa Center.",
-        "Authorities described the incident as a \"targeted attack on the Muslim community."
-      ]
-    },
-    {
-      "summary": "A new file format,.pmd, combines Markdown content with styling and images into a single, universally accessible file.",
-      "significance": "Portable Markdown (.pmd) offers a self-contained, universally editable alternative to PDF, ensuring consistent document appearance across different devices and editors.",
-      "url": "https://portablemarkdown.com",
-      "points": [
-        "Content changes in.pmd files automatically update the document's layout without needing external tools.",
-        "The format supports form fields and notes as separate layers, which do not alter the document's layout when modified."
-      ]
-    },
-    {
-      "summary": "Sony's Alpha 7 IV camera has security vulnerabilities including a common authentication code for the bootrom backdoor and lack of secure boot chain.",
-      "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
-      "points": [
-        "The camera lacks IOMMU, allowing peripherals to access the CPU's physical address space.",
-        "Bootrom has a serial bootloader backdoor with an authentication code common across models.",
-        "Secure boot chain is absent, and encryption key for eMMC contents is the same across models."
-      ]
-    },
-    {
-      "summary": "Police responded to a shooting at the Milwaukee Islamic Dawah Center, resulting in multiple victims.",
-      "significance": "The shooting at the Milwaukee Islamic center highlights escalating threats against mosques nationwide, affecting Muslim communities and raising security concerns.",
-      "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
-      "points": [
-        "Two people were killed, including the shooter.",
-        "The FBI and Milwaukee police are investigating the critical incident.",
-        "Advocacy groups have warned of a surge in threats against mosques nationwide."
-      ]
-    },
-    {
-      "summary": "England\u2019s exams watchdog suggests incorporating more multiple-choice questions into A-level and GCSE exams.",
-      "significance": "Ofqual endorses use of multiple-choice questions in A-level and GCSE exams, potentially changing assessment formats despite parental concerns.",
-      "url": "https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions",
-      "points": [
-        "Ofqual, the exams regulator, supports the use of selected-response questions.",
-        "The proposal aims to mix multiple-choice questions with traditional essay-type questions.",
-        "Parents generally view the multiple-choice format as less challenging for students."
-      ]
-    },
-    {
-      "summary": "UK's Africa minister condemns the use of hunger as a weapon in Sudan's conflict.",
-      "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
-      "points": [
-        "Kirsty McNeill calls it an \"affront to humanity\".",
-        "Centre for Information Resilience report accuses Sudanese Armed Forces of exploiting food shortages.",
-        "Report finds Rapid Support Forces more culpable in weaponizing hunger."
-      ]
-    },
-    {
-      "summary": "Crush, a terminal-based coding agent, reaches version 1.0.0 with enhanced interactive terminal support and improved session management.",
-      "significance": "Crush v1.0.0 introduces interactive terminal capabilities and smarter session management, significantly enhancing its functionality for users across multiple operating systems.",
-      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-      "points": [
-        "Crush now supports interactive terminal sessions, allowing users to run full-screen TUI applications.",
-        "Session compaction retains the most recent part of the conversation word for word, summarizing older content.",
-        "Crush's documentation is now available on its own website, accessible via the repository for community contributions."
-      ]
-    },
-    {
-      "summary": "Interviews with 23 tech bloggers reveal insights into why they write engineering blog posts.",
-      "url": "https://writethatblog.substack.com/p/why-write-engineering-blog-posts",
-      "points": [
-        "Gergely Orosz began blogging in 2010 to learn cloud computing concepts and retain knowledge.",
-        "Charity Majors found blogging useful for sharing knowledge and getting feedback from a wide audience.",
-        "Jeff Atwood was inspired by early bloggers like Tom Kyte and Jonathan Lewis to start his own blog in 2007."
       ]
     }
   ]
