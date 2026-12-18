@@ -1,6 +1,99 @@
 {
-  "generated": "2026-12-18T13:43:19.341967Z",
+  "generated": "2026-12-18T15:43:00.639723Z",
   "summaries": [
+    {
+      "summary": "Experts answer questions about the criteria and results of the 2026 best albums list.",
+      "significance": "The story matters as it provides insight into the voting process and criteria behind a list of top albums, clarifying the reasons for notable omissions.",
+      "url": "https://www.theguardian.com/music/live/2026/dec/17/the-50-best-albums-of-2026-laura-snapes-ben-beaumont-thomas-and-alexis-petridis-answer-your-questions",
+      "points": [
+        "Iceage received votes ranging from 1 to 4, missing the list entirely.",
+        "Protomartyr received medium-high votes from two people but also missed the cut.",
+        "The list is determined by the aggregated votes of the writers, not individual preferences over time."
+      ]
+    },
+    {
+      "summary": "A migrant boat sank off Lampedusa, Italy, killing at least 15 people.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
+      "points": [
+        "32 of the 49 people aboard were rescued, with 15 confirmed dead and 2 missing.",
+        "The victims included eight women and seven children, originating from countries like Ethiopia and Somalia.",
+        "The incident occurred on International Migrants Day, with over 1,200 deaths or disappearances this year along the route."
+      ]
+    },
+    {
+      "summary": "Several UK peers were suspended or required to apologize for breaching lobbying rules and misusing their positions.",
+      "significance": "Recent suspensions highlight inadequate regulation of conflicts of interest among peers in the House of Lords.",
+      "url": "https://www.theguardian.com/politics/2026/dec/18/bans-lobbying-rules-behaviour-peers-heart-of-lords-debate",
+      "points": [
+        "Richard Dannatt suspended for four months for offering to secure meetings with ministers for payment.",
+        "Lord David Evans of Watford suspended for five months for offering introductions to parliamentarians.",
+        "Earl of Shrewsbury suspended for two weeks for fiddling expenses in an \"unacceptably casual\" manner."
+      ]
+    },
+    {
+      "summary": "Guardian reporter uncovers harsh working conditions at a Chinese-owned UK warehouse.",
+      "url": "https://www.theguardian.com/business/2026/dec/18/shifts-pay-uk-chinese-warehouses",
+      "points": [
+        "Workers report grueling 12-hour shifts with little rest.",
+        "Supervisor discourages sick leave, emphasizing tough working conditions.",
+        "Facility supplies for Shein and TikTok Shop, impacting UK agency workers' pay and rights."
+      ]
+    },
+    {
+      "summary": "Australia's PBAC rejected an attempt to subsidize the weight loss drug Wegovy for more patients.",
+      "url": "https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected",
+      "points": [
+        "PBAC did not recommend Novo Nordisk\u2019s revised proposal for Wegovy.",
+        "Decision means Australians will continue to pay for the weight loss drug privately.",
+        "Manufacturer described the rejection as \u2018disappointing\u2019."
+      ]
+    },
+    {
+      "summary": "Anna's Archive, a significant public library website, has been indefinitely taken down under anti-piracy measures.",
+      "significance": "The indefinite takedown of Anna's Archive, a significant public library, highlights disparities in how anti-piracy laws affect public access versus AI companies.",
+      "url": "https://murugappan.com/long-live-annas-archive/",
+      "points": [
+        "Anna's Archive, the largest public library site, was shut down indefinitely.",
+        "The creators were locked out of their servers due to anti-piracy actions.",
+        "In contrast, Anthropic faced minimal consequences for damaging rare books to train AI."
+      ]
+    },
+    {
+      "summary": "Anna's Archive, a free academic resource, shut down under mysterious circumstances, echoing the fate of Aaron Swartz.",
+      "url": "https://carette.xyz/posts/money_vs_justice/",
+      "points": [
+        "Aaron Swartz downloaded 4.8 million JSTOR articles, facing up to 35 years in prison.",
+        "Swartz committed suicide in January 2013 at age 26, before his trial.",
+        "Meta used data from similar sources like Anna's Archive to train AI models, facing legal challenges."
+      ]
+    },
+    {
+      "summary": "Contabo, a Munich-based hosting company, experienced a security breach in November, leaving uncertainty about the extent of the data compromise.",
+      "url": "https://chalmovsky.com/posts/contabo",
+      "points": [
+        "Breach occurred from November 13 to 14, with Contabo notified on November 14.",
+        "Contabo informed affected customers on December 17, 33 days after the breach was detected.",
+        "Contabo's incident response was criticized for lack of transparency and delayed communication."
+      ]
+    },
+    {
+      "summary": "Wolfram Community highlights the integration of Apple's foundation models into Wolfram Language sessions.",
+      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+      "points": [
+        "Wolfram Language now supports direct API access to GPT-4 features including vision, DALL-E, and TTS.",
+        "The contribution received a Staff-Pick badge for its significance in programming advancements.",
+        "Free LLMs can now be used locally on personal computers with Wolfram Language."
+      ]
+    },
+    {
+      "summary": "An article explores the complexities of ADHD through personal experiences and interviews, highlighting the condition's impact on attention, emotions, and daily tasks.",
+      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+      "points": [
+        "ADHD disrupts the ability to consciously shift focus, making routine tasks challenging.",
+        "Individuals with ADHD experience overwhelming emotions and task paralysis due to perceived rejection.",
+        "The article includes high-motion animation and flashing content that may be sensitive for some readers."
+      ]
+    },
     {
       "summary": "Israeli forces fired tear gas and stun grenades at an Al Jazeera reporting team during a live report.",
       "significance": "The incident highlights risks faced by journalists in conflict zones, potentially impacting press freedom and safety.",
@@ -3666,99 +3759,6 @@
         "Attack affected three major UK DIY retailers' websites, making them inaccessible.",
         "Cyber-attack suspected to be carried out by a group focused on data theft and ransom demands.",
         "Incident occurred on Friday, impacting browsing and transactions on the affected sites."
-      ]
-    },
-    {
-      "summary": "Thomas Meaney leaves Granta after three and a half years as editor to focus on his own writing.",
-      "url": "https://www.theguardian.com/books/2026/dec/11/thomas-meaney-leaves-granta-after-three-and-a-half-years-as-editor",
-      "points": [
-        "Meaney's departure marks another period of uncertainty for the literary magazine.",
-        "Granta praised Meaney\u2019s \u201cexcellent editions\u201d and his unique introductions.",
-        "Sigrid Rausing publishes Granta, the literary magazine Meaney has left."
-      ]
-    },
-    {
-      "summary": "Radius, an extension of Pi, offers curated language, image, and decision models for a monthly fee ranging from $15 to $195.",
-      "significance": "Radius extends Pi with optional paid services, enhancing user experience and efficiency, and offering financial incentives for sustained usage.",
-      "url": "https://earendil.com/posts/radius/",
-      "points": [
-        "Radius members receive $1 of free usage for every $5 spent.",
-        "Radius Inference, the first product, integrates with Pi to offer a curated list of models.",
-        "Radius supports both individual and organizational use, allowing for customizable budgets and virtual models."
-      ]
-    },
-    {
-      "summary": "Servo 0.9.0 release includes popovers, improved forms, and performance enhancements.",
-      "url": "https://servo.org/blog/2026/12/11/servo-0.9.0-release/",
-      "points": [
-        "Popovers feature light dismiss and a new pseudo-element for styling.",
-        "Forms now support smarter features like text input mode selection.",
-        "Performance improvements: speed increased by 55%, memory use reduced to 1,063 MB from 2,833 MB."
-      ]
-    },
-    {
-      "summary": "OpenFace is an open-source archive for AI models and datasets, distributed via BitTorrent v2 swarms and HTTP WebSeeds.",
-      "url": "https://openface.co/",
-      "points": [
-        "Uses BitTorrent v2 swarms and HTTP WebSeeds for distribution.",
-        "Volunteer nodes automatically replicate models with few active copies.",
-        "Cryptographically verifies every 16 KiB block against upstream commits."
-      ]
-    },
-    {
-      "summary": "Alexandria Ocasio-Cortez will not run for president as she plans to run for New York's Senate seat.",
-      "significance": "The story highlights the shift in political strategy for Alexandria Ocasio-Cortez, focusing on Senate rather than presidential ambitions, impacting the field of potential female presidential candidates.",
-      "url": "https://www.theguardian.com/politics/video/2026/dec/11/with-aoc-out-will-any-women-run-in-2028-politics-weekly-america",
-      "points": [
-        "Ocasio-Cortez announced her Senate run after Chuck Schumer's re-election announcement.",
-        "The decision rules AOC out as a presidential candidate.",
-        "Ankita Rao discusses with Jonathan Freedland the scarcity of women running for the White House."
-      ]
-    },
-    {
-      "summary": "Senate races to pass funding bill to avoid government shutdown as Trump schedules meetings and Christmas events.",
-      "significance": "The Senate's rush to pass a funding bill aims to prevent a government shutdown, following Republican leaders' decision to abandon plans for a broader spending package.",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-      "points": [
-        "Republican leaders abandoned plans for a broader spending package, boosting hopes of avoiding shutdown.",
-        "Trump has a busy schedule including two closed Christmas receptions at the White House.",
-        "Trump plans a 23-day trip to Florida, his longest absence in both presidencies, starting tomorrow."
-      ]
-    },
-    {
-      "summary": "A suspected car bombing in central Kyiv killed four and injured one during ongoing Russian airstrikes.",
-      "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
-      "points": [
-        "Explosion occurred in Shevchenkivskyi district near a business centre.",
-        "The blast was strong enough to throw a vehicle dozens of metres.",
-        "Incident happened amid intense Russian airstrikes across Ukraine."
-      ]
-    },
-    {
-      "summary": "Bolton council's Reform UK leader called a disabled resident a \"scrounger\" during a byelection campaign.",
-      "url": "https://www.theguardian.com/politics/2026/dec/11/reforms-leader-on-bolton-council-calls-disabled-resident-a-scrounger",
-      "points": [
-        "Trevor Jones questioned the man's disability while driving a battlebus.",
-        "The incident occurred in Westhoughton, Bolton, Greater Manchester.",
-        "The byelection took place on Thursday."
-      ]
-    },
-    {
-      "summary": "Texas firefighter Mayura Saranga Don Dissanayaka, honored for life-saving actions, was detained by ICE at California airport.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/11/texas-firefighter-ice-detention",
-      "points": [
-        "Detained on 5 November at Long Beach airport by ICE.",
-        "Has worked for Katy city fire department since 2018 with valid work authorization.",
-        "Won a life-saving award from the city of Katy."
-      ]
-    },
-    {
-      "summary": "Far-right podcaster James English sentenced to 220 hours of community work for attacking his pregnant former partner.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/11/podcaster-james-english-convicted-attacking-pregnant-ex-partner-domestic-abuse",
-      "points": [
-        "James English, 43, convicted of abusing a woman between July 2022 and November 2023.",
-        "Sentence includes a five-year ban on contacting the victim.",
-        "English, a father of three, is associated with the manosphere and far-right groups."
       ]
     }
   ]
