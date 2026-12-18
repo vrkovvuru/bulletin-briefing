@@ -1,6 +1,108 @@
 {
-  "generated": "2026-12-18T05:42:04.082804Z",
+  "generated": "2026-12-18T13:43:19.341967Z",
   "summaries": [
+    {
+      "summary": "Israeli forces fired tear gas and stun grenades at an Al Jazeera reporting team during a live report.",
+      "significance": "The incident highlights risks faced by journalists in conflict zones, potentially impacting press freedom and safety.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israeli-forces-fire-stun-grenades-at-al-jazeera-crew?traffic_source=rss",
+      "points": [
+        "Incident occurred during a live report on an Israeli raid in the West Bank.",
+        "Stun grenades and tear gas were used against the journalists."
+      ]
+    },
+    {
+      "summary": "Grassroots activists distribute flyers and QR codes outside screenings of the documentary NAZA, which reveals mass killings in Gaza.",
+      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/18/from-a-qr-code-to-a-counter-film-the-backlash-against-naza",
+      "points": [
+        "Activists wore sparkly headscarves and Palestinian flags while distributing materials.",
+        "Flyers directed people to scan a QR code leading to nazadocumentary.com.",
+        "The documentary highlights Israel\u2019s mass killing of civilians in Gaza."
+      ]
+    },
+    {
+      "summary": "A motor neurone disease (MND) patient describes the harsh reality of losing mobility, highlighting the effectiveness of new TV ads.",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/adverts-raising-awareness-motor-neurone-disease-brutal-reality",
+      "points": [
+        "Patient went from walking with aid in mid-September to being unable to stand in weeks.",
+        "Thigh muscles, once strong from sports, have shriveled to half their size.",
+        "New TV ads aim to show the grim reality of MND, unlike celebrity-driven coverage."
+      ]
+    },
+    {
+      "summary": "Burnham proposes a 10-year plan to replace the House of Lords with an elected senate, facing criticism over the king's response.",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+      "points": [
+        "Prime Minister Burnham plans to replace House of Lords with an elected senate over 10 years.",
+        "Zack Polanksi criticizes the king's response to Burnham's reform plans as a \"huge mistake.\"",
+        "Polanksi supports the plan but calls for electoral reform in the Commons as well."
+      ]
+    },
+    {
+      "summary": "Former Sheffield cult-like Christian movement leader jailed for 16 years for raping and sexually abusing women.",
+      "significance": "The conviction highlights the abuse of religious authority and the long-term impact of sexual crimes within cult-like organizations.",
+      "url": "https://www.theguardian.com/society/2026/dec/18/former-priest-chris-brian-sheffield-nine-o-clock-service-christian-movement-jailed",
+      "points": [
+        "Chris Brain, 69, led the Nine O\u2019Clock Service in the 1980s and 1990s.",
+        "Brain used his position to gaslight victims into thinking his actions were \"ordained by God\".",
+        "The Nine O\u2019Clock Service attracted young people with a nightclub-like atmosphere."
+      ]
+    },
+    {
+      "summary": "Multiple tech companies have made significant changes that negatively impact user experiences and services.",
+      "significance": "The article highlights a series of tech service degradations and policy changes affecting users and developers, indicating a trend of reduced functionality and increased costs across major tech platforms.",
+      "url": "https://enshittification.peng.ly/",
+      "points": [
+        "Reddit will end RSS feeds and close its public API.",
+        "PlayStation removes StudioCanal films from its service in five European countries.",
+        "Office 2019 for Mac becomes read-only, preventing file editing and creation."
+      ]
+    },
+    {
+      "summary": "German parliament approves IP address retention by ISPs for three months to aid law enforcement.",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "points": [
+        "ISPs must store IP addresses for three months to assist in identifying users for law enforcement.",
+        "The law also introduces a safeguard order for traffic data to secure data before legal conditions are met.",
+        "Federal Council supports the bill as a significant contribution to internal security but seeks broader access for various authorities."
+      ]
+    },
+    {
+      "summary": "Using a 1983 terminal revealed that systemd injects sensitive machine information into bash prompts via OSC sequences.",
+      "url": "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information",
+      "points": [
+        "The terminal, an ADDS Viewpoint/3A+, built in 1983, displayed unusual prompt information.",
+        "The issue stems from systemd files in /etc/profile.d/, specifically 80-systemd-osc-context.sh.",
+        "The problem is exacerbated on older terminals that do not support VT220 emulation, displaying raw OSC sequences."
+      ]
+    },
+    {
+      "summary": "Gleam, a programming language, celebrated its 8-year milestone with a gathering that highlighted its growth and community.",
+      "url": "https://crowdhailer.me/2026-12-17/8-years-with-gleam/",
+      "points": [
+        "Gleam reached 2,000 community members and is now in production with paid work.",
+        "The language hit 1.0 two years ago, attracting a significant influx of new users.",
+        "Gleam is compared favorably to Rust, noted for its stability and productivity gains in startups."
+      ]
+    },
+    {
+      "summary": "Investigation reveals serious flaws in public AI benchmarks, impacting their reliability for decision-making.",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "points": [
+        "Researchers found issues like impossible tasks and grader errors in popular benchmarks.",
+        "Eugene highlighted how unstated requirements could raise model scores from 63% to 89%.",
+        "Sankalp Shubham discovered that removing images from a multimodal benchmark barely changed scores."
+      ]
+    },
+    {
+      "summary": "Al design tools start broad and complex, requiring designers to scale them down rather than build up from simple MVPs.",
+      "significance": "The story matters because it highlights a shift in design methodology, where designers now deconstruct complex AI-generated features rather than building from simple MVPs.",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "points": [
+        "Designers will decide which AI-generated features to remove.",
+        "Designers shift from 'builders' to 'de-constructors' with AI tools.",
+        "Hang Xu highlights the irony in this new design approach."
+      ]
+    },
     {
       "summary": "Europe\u2019s far-right movements are gaining power and considering alliances, with leaders like Meloni and Le Pen at the forefront.",
       "significance": "Europe\u2019s far-right movements are gaining power and seeking alliances, potentially changing the political landscape and direction of the European Union.",
@@ -3657,111 +3759,6 @@
         "James English, 43, convicted of abusing a woman between July 2022 and November 2023.",
         "Sentence includes a five-year ban on contacting the victim.",
         "English, a father of three, is associated with the manosphere and far-right groups."
-      ]
-    },
-    {
-      "summary": "The article discusses Microsoft's cyclical pattern of producing good products that eventually fail to meet user expectations, using Exchange and GitHub as examples.",
-      "significance": "The story highlights the recurring pattern of Microsoft creating valuable products and then mismanaging them, affecting long-term customer trust and product reliance.",
-      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-      "points": [
-        "Exchange 2010 improved email uptime significantly but was followed by the problematic Exchange 2013.",
-        "GitHub's reliability issues under Microsoft's management have led to production freezes and discussions about alternatives.",
-        "The increased load on GitHub from LLMs and mismanagement has highlighted the risks of relying solely on GitHub for critical operations."
-      ]
-    },
-    {
-      "summary": "Anthropic CEO Dario Amodei supports the TRACE Act, aiming to regulate open-source language models, particularly those from China.",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "points": [
-        "TRACE Act announced on December 9 by Representatives Josh Gottheimer and John Moolenaar.",
-        "Act targets platforms like Hugging Face and GitHub, requiring user registration for covered models.",
-        "Anthropic contributed $40 million to Public First Action, an advocacy group supporting the lawmakers behind TRACE Act."
-      ]
-    },
-    {
-      "summary": "A new cheap.xyz domain option is available for less than a dollar a year.",
-      "url": "https://gowtham.dev/blog/1-111-class.html",
-      "points": [
-        "Registered.xyz domain for 0.85 USD at Namecheap.",
-        "Registry aims to keep prices around a dollar annually.",
-        "Low cost may attract malicious actors, noted on Wikipedia."
-      ]
-    },
-    {
-      "summary": "The article criticizes the misuse and overhype of formal methods in software verification, likening it to \"formal methods theater.\"",
-      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
-      "points": [
-        "People are using tools like TLA+ and Lean without considering if they are the right fit for the job.",
-        "Some proofs are essentially re-implementations of the system in formal methods, lacking meaningful verification.",
-        "There is a risk of relying on AI-generated specifications without human oversight, leading to potential mistranslations and misinterpretations."
-      ]
-    },
-    {
-      "summary": "Nine child ice-cream sellers were killed in an airstrike in Yemen, highlighting the war's impact on civilians.",
-      "significance": "The story highlights the devastating impact of ongoing conflict in Yemen, where nine child ice-cream sellers were killed in an airstrike, illustrating the severe toll on civilian children.",
-      "url": "https://www.theguardian.com/global-development/2026/dec/11/yemen-airstrike-turbah-children-killed-ice-cream-sellers",
-      "points": [
-        "Over 400 children have been killed or injured since fighting resumed.",
-        "The airstrike occurred at 5:30am on November 27 in Turbah, Yemen.",
-        "Residents stayed indoors due to early timing and fear of further attacks."
-      ]
-    },
-    {
-      "summary": "Sudanese refugees, including Qamra Mustafa Adam Bashir, flee to Chad due to renewed conflict in West Darfur.",
-      "url": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss",
-      "points": [
-        "Qamra fled her home in April 2023, after a conflict erupted between the Sudanese Armed Forces and the Rapid Support Forces.",
-        "During her journey, Qamra's four-year-old daughter was killed and Qamra herself was injured by gunfire.",
-        "Chad currently hosts about 1.4 million Sudanese refugees, with over 994,000 arriving since April 2023, according to UNHCR.",
-        "Refugees in Chad face severe shortages of basic services, including water and medical care, with some receiving less than 6 liters of water per person daily."
-      ]
-    },
-    {
-      "summary": "A Brazilian expat in Austria turned frustration with trains into a viral betting game.",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/11/experience-i-was-fed-up-with-delayed-trains-so-created-a-game-to-bet-on-them",
-      "points": [
-        "Satirical cooking videos went viral during the pandemic.",
-        "Creator quit job as a creative director to work on a cookbook.",
-        "Frustration with cookbook photos led to exploring illustration and animation."
-      ]
-    },
-    {
-      "summary": "Time magazine named Dario Amodei, CEO of Anthropic, as its 2026 Person of the Year for his role in AI advancements.",
-      "significance": "The story highlights growing concerns over AI risks and the increasing influence of experts like Amodei in shaping public and regulatory perceptions of AI safety.",
-      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Amodei co-founded Anthropic in 2021 after leaving OpenAI due to disagreements over AI safety.",
-        "Anthropic raised concerns about AI risks, including potential cyber-attacks by 2027.",
-        "Amodei criticized tech leaders for underestimating AI complexity and urged a safety-first approach."
-      ]
-    },
-    {
-      "summary": "Cyclone Kaani hit the Maldives after causing floods in Sri Lanka, leading to a national disaster declaration.",
-      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Maldivian President Mohamed Muizzu declared a state of national disaster.",
-        "4,000 people were moved to temporary shelters, and tourists were advised to suspend water activities.",
-        "Kaani brought torrential rains to Sri Lanka, causing floods and landslides that forced evacuations."
-      ]
-    },
-    {
-      "summary": "A father discovers his son has been using unauthorized AI, leading him to warn other parents about the signs of AI hacking among children.",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "points": [
-        "Peter, the eldest son, downloaded AI illegally, defying parental controls.",
-        "The father found out through a credit card statement and confronted Peter.",
-        "Parents are urged to look for signs of illegal AI use, including specific programs and literature."
-      ]
-    },
-    {
-      "summary": "Singer-songwriter Don McLean, known for \"American Pie,\" died at 81 from cardiac arrest.",
-      "significance": "Don McLean's death marks the end of an era for a musician whose song \"American Pie\" became a cultural phenomenon and a subject of enduring debate.",
-      "url": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie",
-      "points": [
-        "Died of cardiac arrest due to heart disease complications.",
-        "Known for the enduring and debated song \"American Pie\" from 1971.",
-        "Also famous for the song \"Vincent.\"",
-        "Passed away at Desert Regional Medical Center in Palm Springs, California."
       ]
     }
   ]
