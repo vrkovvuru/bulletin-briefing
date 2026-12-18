@@ -1,6 +1,71 @@
 {
-  "generated": "2026-12-18T19:41:20.423077Z",
+  "generated": "2026-12-18T21:42:15.830506Z",
   "summaries": [
+    {
+      "summary": "Trump's veto of the Epstein bill is criticized by co-sponsor Thomas Massie as harmful to the country, party, and himself.",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+      "points": [
+        "Thomas Massie, Epstein bill co-sponsor, criticizes Trump's veto decision.",
+        "Survivors begin applying to release additional Epstein-related files.",
+        "House ethics committee examines Cory Mills' ATM deposits under $10,000."
+      ]
+    },
+    {
+      "summary": "Judge ruled Trump's administration broke US law by detaining migrants at Guantánamo Bay for deportation.",
+      "significance": "The ruling blocks Trump's administration from detaining deportees at Guantánamo Bay, declaring the policy illegal.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/guantanamo-bay-migrants-judge-trump",
+      "points": [
+        "Judge Sparkle Sooknanan issued an 80-page ruling blocking the policy.",
+        "The policy involved detaining non-citizens at the US naval base in Cuba.",
+        "Guantánamo Bay is known for holding foreign terrorism suspects post-9/11."
+      ]
+    },
+    {
+      "summary": "A 44-year-old woman is in critical condition after an incident at the Irn-Bru Carnival in Glasgow, with two others hospitalized.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
+      "points": [
+        "44-year-old woman in life-threatening condition following the incident.",
+        "A nine-year-old girl and a 21-year-old woman also hospitalized.",
+        "Incident occurred at the Irn-Bru Carnival on Friday in Glasgow."
+      ]
+    },
+    {
+      "summary": "Redis confirmed a GitHub breach where hijacked accounts were used to push malicious workflows, potentially compromising the APT signing key.",
+      "significance": "The breach affects users of Redis from the official APT repository and highlights the risks of compromised CI pipelines and signing keys.",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "points": [
+        "Two Redis engineers' GitHub accounts were compromised on December 16, 2026.",
+        "The attacker pushed 27 commits across at least nine public repositories.",
+        "Redis rotated its APT and RPM keys on the same day the breach was confirmed."
+      ]
+    },
+    {
+      "summary": "A GitHub project achieves 107.9 tok/s on one RTX 3090 for Mistral 5 Nano (95B) model.",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "points": [
+        "The setup reads a 4,096-token prompt at 576 tok/s.",
+        "The test PC used 64 GB RAM and up to 21.88 GiB of dedicated VRAM.",
+        "The project uses CUDA MoE hot-expert cache, async PCIe prefetch, and MTP-2 rollback."
+      ]
+    },
+    {
+      "summary": "Cockroach Labs will no longer publish new versions of CockroachDB and Pebble source code to public repositories due to security and legal concerns related to AI.",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "points": [
+        "New versions of CockroachDB and Pebble will be developed in private repositories starting in 2024.",
+        "Existing open-source repositories will remain available but will not be updated.",
+        "Decision is driven by risks associated with AI-assisted code analysis and reproduction."
+      ]
+    },
+    {
+      "summary": "Two new plugins for Datasette allow users to search and import open data directly into the database.",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "points": [
+        "datasette-import-from-url lets users paste URLs to CSV, TSV, and JSON data for import.",
+        "datasette-open-data-search finds URLs to data on Socrata portals and pre-fills the import form.",
+        "Both plugins are available for testing in Datasette Lite within browsers."
+      ]
+    },
     {
       "summary": "Sports broadcasters turn fans' private moments into entertainment, as seen with Georgia Tech students on ESPN.",
       "significance": "The story highlights how sports broadcasts are now focusing on speculating about fans' private lives, turning spectator interactions into entertainment content.",
@@ -3692,71 +3757,6 @@
         "Gergely Orosz began blogging in 2010 to learn cloud computing concepts and retain knowledge.",
         "Charity Majors found blogging useful for sharing knowledge and getting feedback from a wide audience.",
         "Jeff Atwood was inspired by early bloggers like Tom Kyte and Jonathan Lewis to start his own blog in 2007."
-      ]
-    },
-    {
-      "summary": "Fashion museum in Santiago, Chile, bought Princess Diana's \"revenge dress\" for $5.8m.",
-      "significance": "The acquisition by a Chilean fashion museum highlights global interest in Princess Diana's fashion legacy and its cultural significance.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
-      "points": [
-        "Museo de la Moda in Santiago, Chile, acquired the dress.",
-        "Purchase price was $5.8m (£4.4m).",
-        "Dress will be part of a collaboration with Paris's Musée des Arts Décoratifs."
-      ]
-    },
-    {
-      "summary": "Downing Street releases dossier detailing 54 events of Burnham's interactions with Manchester City during his tenure as mayor.",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
-      "points": [
-        "Dossier handed to No 10 on November 11 after Burnham ordered a \"manual trawl\".",
-        "Publication delayed due to No 10 ordering further searches, uncovering more events.",
-        "Prime minister stresses transparency to avoid interference in Premier League process."
-      ]
-    },
-    {
-      "summary": "Fraudster Terence Kelly jailed over 10 years for using false identities to dodge £2.9m in payments.",
-      "url": "https://www.theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors",
-      "points": [
-        "Kelly used six fake identities to run four companies operating about 50 pubs.",
-        "He invented having cancer to avoid creditors,被判超过10年监禁。",
-        "从2012年到2019年，他故意不支付商业税、市政税、公用事业账单和税款，总额近£2.9m。",
-        "判处超过10年监禁，因使用虚假身份逃避支付近£2.9m。"
-      ]
-    },
-    {
-      "summary": "Florida's largest modern dengue outbreak in the continental U.S. may be ending after over 700 cases.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/11/florida-dengue-outbreak",
-      "points": [
-        "Over 700 locally acquired dengue cases reported in Florida this year.",
-        "One elderly woman in Tampa died from the disease.",
-        "Outbreak is the largest in the continental U.S. since at least the 1940s."
-      ]
-    },
-    {
-      "summary": "Burnham outlines a 10-year plan to support struggling families and reset EU relations.",
-      "url": "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan",
-      "points": [
-        "Burnham promises tangible benefits for families before the next election.",
-        "Formal process for closer UK-EU ties to be revealed next week, excluding rightwing populists like AfD."
-      ]
-    },
-    {
-      "summary": "Federal ban on hemp-derived THC products took effect, impacting edibles and beverage industries.",
-      "url": "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products",
-      "points": [
-        "Ban outlaws sale of hemp-derived products like gummies and THC-infused beverages.",
-        "Legal action on Thursday failed to block the loophole closure in the 2018 Farm Act.",
-        "Manufacturers and retailers in THC drinks and edibles industries oppose new restrictions."
-      ]
-    },
-    {
-      "summary": "The programming project jank will be renamed to ClojureNative, becoming part of the Clojure family.",
-      "significance": "The renaming of jank to ClojureNative unifies the Clojure community under a single brand, affecting code, packages, and social platforms.",
-      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-      "points": [
-        "Rich Hickey offered the Clojure name to jank at Clojure Conj 2026.",
-        "The renaming process will affect code, GitHub organization, and published packages.",
-        "The project will transition prior to the upcoming beta release, aiming to strengthen its association with Clojure."
       ]
     }
   ]
