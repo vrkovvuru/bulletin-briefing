@@ -1,6 +1,45 @@
 {
-  "generated": "2026-12-19T15:41:46.255617Z",
+  "generated": "2026-12-19T17:41:30.956364Z",
   "summaries": [
+    {
+      "summary": "Cybersecurity firms warn of increased AI-enabled hacking attacks, predicting a tough year ahead for organizations.",
+      "significance": "AI-enabled hacking attacks are overwhelming cybersecurity firms,预留给翻译的部分提示：请将最后的句子翻译成中文，使得整个回答符合要求。",
+      "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+      "points": [
+        "AI systems like Artex enable autonomous attacks, overwhelming cybersecurity firms.",
+        "Experts anticipate a \"very rough year\" for companies due to the rise in AI hacks.",
+        "Cybersecurity companies report a dramatic increase in incidents from AI-directed attacks."
+      ]
+    },
+    {
+      "summary": "California church leader Matthew Wirgler, dubbed \"New Age Moses,\" faces a $3.3m wire fraud case for allegedly misusing congregant funds.",
+      "significance": "Church leader faces significant sentence for alleged wire fraud, highlighting misuse of congregant donations for personal luxuries.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
+      "points": [
+        "Wirgler, 55, charged with spending congregant money on luxury items like Teslas and expensive dining.",
+        "Prosecutors claim Wirgler pressured parishioners to donate while he lived lavishly, renting a home for $15,000 monthly.",
+        "Wirgler leads multiple churches in Huntington Beach under various names, facing up to 20 years in prison."
+      ]
+    },
+    {
+      "summary": "A new license, MITNC-1.0, grants MIT-style permissions to all except Anthropic, PBC, which is excluded from using the licensed work.",
+      "significance": "The story matters because it introduces a license that excludes Anthropic from using certain software, reflecting tensions in AI research and development practices.",
+      "url": "https://github.com/the-shop/mitnc",
+      "points": [
+        "The license explicitly excludes Anthropic and its affiliates from any rights to copy, modify, or use the work.",
+        "It reserves all text-and-data-mining rights, including under EU DSM Directive Art. 4(3), from Anthropic.",
+        "Everyone else, including independent developers and researchers, can freely use, modify, and redistribute the work under MIT-style terms."
+      ]
+    },
+    {
+      "summary": "A webring for low tech, Web 1.0 inspired websites is retired but remains accessible for historical purposes.",
+      "url": "https://emreed.net/LowTech_Directory",
+      "points": [
+        "Em started the webring inspired by Geocities communities and Kris De Decker's work.",
+        "The webring includes various sites focused on games, art, and creative projects from the mid-00s internet era.",
+        "As of 2025, the webring is no longer updated but remains available for exploration."
+      ]
+    },
     {
       "summary": "Ukraine\u2019s former military chief Valerii Zaluzhnyi resigned as the Ukrainian ambassador to the UK after being seen as a political rival to President Zelenskyy.",
       "significance": "Zaluzhnyi's resignation as UK ambassador follows his emergence as a political rival to President Zelenskyy, potentially signaling a shift in Ukrainian political dynamics.",
@@ -3716,43 +3755,6 @@
         "Uses a short-throw ceiling projector to display animations like alarms and space backdrops.",
         "Controlled via phone, with a board camera aligning projections and triggering effects based on game state.",
         "Supports Nemesis and Nemesis: Lockdown games, with a 24-class detector for various game pieces and tokens."
-      ]
-    },
-    {
-      "summary": "MediaTek's mt_wifi AP driver has multiple security vulnerabilities affecting WPA2/WPA3 authentication and key management.",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-      "points": [
-        "Vulnerabilities include authentication bypass, key recovery, and unauthenticated frame injection.",
-        "Issues affect routers from GL.iNet, ASUS, Xiaomi, TP-Link, and Cudy, among others.",
-        "Practical fix involves switching to OpenWrt and using the open source mt76 driver."
-      ]
-    },
-    {
-      "summary": "Iran closes schools and government offices to conserve energy amid shortages exacerbated by the US-Israel conflict.",
-      "significance": "Iran's shutdown of schools and offices follows energy shortages exacerbated by the US-Israel conflict, aiming to conserve resources during winter.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
-      "points": [
-        "Schools and government offices closed for the second time in a week.",
-        "Closures aim to conserve energy during a harsh winter.",
-        "Energy shortages worsened by the ongoing US-Israel war."
-      ]
-    },
-    {
-      "summary": "Belgium's Prime Minister Bart De Wever resigns due to failed budget negotiations, leading to a caretaker government.",
-      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "King Philippe accepted De Wever's resignation but asked him to continue as caretaker.",
-        "The coalition impasse was caused by one party refusing to endorse budget plans.",
-        "Belgium may face new elections or attempts to form a new coalition."
-      ]
-    },
-    {
-      "summary": "Explosions at a Serbian explosives factory in Barič left eleven dead and over a thousand injured.",
-      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
-      "points": [
-        "Eleven people died and 1,770 were injured in the blasts.",
-        "Authorities are investigating potential sabotage as one of the causes.",
-        "The explosions occurred at an explosives factory located in Barič."
       ]
     }
   ]
