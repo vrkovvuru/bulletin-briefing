@@ -1,6 +1,80 @@
 {
-  "generated": "2026-12-18T23:42:12.739106Z",
+  "generated": "2026-12-19T01:42:17.226263Z",
   "summaries": [
+    {
+      "summary": "Two prisoners escaped from Mons prison in Belgium by cutting cell bars and using bedsheets to scale walls.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
+      "points": [
+        "Escapees include an Albanian national and a French national.",
+        "Inmates cut through their cell bars to initiate the escape.",
+        "Police have launched a search operation for the fugitives."
+      ]
+    },
+    {
+      "summary": "Alpinist Jost Kobusch aims to become the first to climb Everest solo in winter without supplemental oxygen.",
+      "significance": "Kobusch's attempt marks a first-ever solo winter ascent of Everest without supplemental oxygen, highlighting extreme personal challenge and risk in mountaineering.",
+      "url": "https://www.theguardian.com/world/2026/dec/19/jost-kobusch-everest-climb-winter-solo-alpinist",
+      "points": [
+        "Jost Kobusch will climb Everest's 8,849 meters without supplemental oxygen.",
+        "Kobusch plans to use the rarely attempted and dangerous west ridge route.",
+        "Climbers are concerned about the risks of this perilous winter solo mission."
+      ]
+    },
+    {
+      "summary": "Trump threatened to withdraw US troops from South Korea unless trade deficit issues are addressed.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+      "points": [
+        "Trump met South Korean leader Lee Jae Myung at Mar-a-Lago on Friday.",
+        "Nearly 30,000 US troops are currently stationed in South Korea.",
+        "Trump linked troop withdrawal to South Korea cutting the trade deficit with the US."
+      ]
+    },
+    {
+      "summary": "Trump threatened to withdraw US troops from South Korea unless trade deficit issues are addressed and more financial burden is taken by Seoul.",
+      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "points": [
+        "Trump plans to meet with North Korea\u2019s Kim Jong-un sometime next year.",
+        "The meeting took place at Trump\u2019s Mar-a-Lago estate with South Korean president Lee Jae Myung.",
+        "Trump reiterated a threat to withdraw troops to negotiate trade deficit and financial burden sharing."
+      ]
+    },
+    {
+      "summary": "Luigi Mangione was sentenced to 35 years in prison for killing UnitedHealthcare CEO Brian Thompson.",
+      "significance": "Mangione's sentencing concludes a high-profile case that shocked America, impacting both the victim's family and public views on corporate crime.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
+      "points": [
+        "Mangione pleaded guilty to two stalking charges on August 14.",
+        "Judge Margaret Garnett sentenced Mangione to 35 years, rejecting both life and 25 years.",
+        "The case concluded a two-year saga that shocked America."
+      ]
+    },
+    {
+      "summary": "Anthropic's formally verified Rattle parser contains three bugs despite its correctness proof.",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "points": [
+        "Bugs arise from discrepancies between the parser's specification and intended design.",
+        "One bug involves hints before char literals breaking match statements.",
+        "Another bug occurs with supertraits named \"contract\" disrupting trait declarations."
+      ]
+    },
+    {
+      "summary": "A blind programmer describes how they perceive and work with code using screen readers and braille.",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "points": [
+        "Uses NVDA with a speech synthesizer at 910 words per minute on Windows.",
+        "Configures screen reader to read braces but not all punctuation for programming.",
+        "Visualizes code in a mix of Nemeth, EBAE, and UEB braille codes in their mind."
+      ]
+    },
+    {
+      "summary": "A new Datasette plugin, datasette-unsafe-root-for-all 0.1a0, was released for local development testing.",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "points": [
+        "The plugin provides a root session for all requests using a simple implementation.",
+        "It can be run with the command: uvx --with datasette-unsafe-root-for-all datasette",
+        "Tags associated with the release include datasette and uv."
+      ]
+    },
     {
       "summary": "Global study shows tree photosynthesis increased by 25% from 1901 to 2014, indicating forests are adapting to higher carbon levels.",
       "significance": "The study shows forests have increased photosynthesis rates in response to higher carbon dioxide levels, indicating a potential boost in their ability to mitigate climate change.",
@@ -3677,85 +3751,6 @@
         "Bill passed Senate with a bipartisan vote of 82-14.",
         "Funding will continue until March 19th.",
         "House approved the bill earlier on Wednesday."
-      ]
-    },
-    {
-      "summary": "Critical vulnerabilities found in orjson by Trail of Bits, with no patched version available.",
-      "significance": "Critical vulnerabilities in orjson affect millions of users and popular software, necessitating immediate action to switch or remove the library.",
-      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-      "points": [
-        "orjson is the 155th most popular package on PyPI, with 227 million monthly downloads.",
-        "Users should remove orjson or switch to the meteorjson fork if handling JSON from untrusted sources.",
-        "Affected dependents include vLLM, AutoGPT, Streamlit, and DSPy."
-      ]
-    },
-    {
-      "summary": "New Zealand is leading in the first men\u2019s Test match against Australia on day four at Optus Stadium.",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/12/australia-v-new-zealand-first-test-day-four-cricket-optus-stadium-perth-live-updates",
-      "points": [
-        "New Zealand score: 399-7 with Blundell at 67 and Smith at 7.",
-        "Smith narrowly avoids being run out after a mix-up with Blundell.",
-        "Starc delivers an unplayable delivery that seams away from Blundell's bat."
-      ]
-    },
-    {
-      "summary": "Robert Singleton, a civil rights activist and Freedom Rider, has died at 90 in California.",
-      "significance": "Singleton's death marks the passing of a key figure in the civil rights movement, affecting the legacy of activism and education for racial equality.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/11/robert-singleton-dies",
-      "points": [
-        "Singleton spearheaded Freedom Rides while studying at UCLA.",
-        "He helped create UCLA's Center for African American Studies.",
-        "He died in Inglewood, California, after battling cancer and Alzheimer\u2019s disease."
-      ]
-    },
-    {
-      "summary": "Over 500 scientific papers present randomly generated numbers as real data.",
-      "significance": "This story highlights widespread issues of data integrity in scientific research, potentially undermining the reliability of numerous studies across high-impact journals.",
-      "url": "https://blacklight.science/posts/papers-report-rng-data",
-      "points": [
-        "500 papers out of over a million were found to use random numbers as measured data.",
-        "The random numbers matched outputs from common random number generators with specific seeds.",
-        "The issue has doubled in the last year, possibly due to easier data fabrication with AI tools."
-      ]
-    },
-    {
-      "summary": "Experts discuss the realities of longevity, debunking myths around supplements and extreme measures.",
-      "significance": "The article matters as it clarifies misconceptions about longevity and highlights the importance of healthy aging over just living longer, affecting those seeking to improve their quality of life.",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/11/secrets-to-living-long-healthy-life",
-      "points": [
-        "Jeanne Calment, a French woman, holds the record for the longest human lifespan at 122 years.",
-        "The US has around 800 longevity clinics, with some charging up to $50,000 per session.",
-        "Sir Muir Gray emphasizes the importance of \"healthy longevity\" over just living longer."
-      ]
-    },
-    {
-      "summary": "A judge ruled a 15-year-old girl accused in the fatal subway attack on Jacky Jie Cai Liang will stay in custody.",
-      "significance": "The judge's decision keeps the 15-year-old accused in custody, impacting the legal process following the fatal subway attack.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack",
-      "points": [
-        "The girl faces charges including jumping a turnstile, menacing, and attempted assault.",
-        "The incident occurred at a Brooklyn subway station last month.",
-        "The judge's decision leaves open the possibility of her returning home before trial."
-      ]
-    },
-    {
-      "summary": "Cosmopolitan v5.0 introduces a POSIX-approved polyglot format for C/C++ that runs natively across multiple operating systems without needing an interpreter.",
-      "significance": "This release of Cosmopolitan v5.0 significantly enhances C/C++ cross-platform compatibility and performance, addressing numerous bugs and improving API conformity across multiple operating systems.",
-      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-      "points": [
-        "Fixes historical quirks by changing errno values to constants.",
-        "Implements thread-scalable malloc() and realloc() functions using new dlmalloc wrapper.",
-        "Adds support for C11 threads API and reliable fcntl file lock for Windows."
-      ]
-    },
-    {
-      "summary": "Datasette now supports GraphQL through a plugin and includes AI assistance for query construction.",
-      "significance": "The addition of GraphQL support and Datasette Agent to Datasette enhances data querying capabilities, offering AI assistance for constructing GraphQL queries.",
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "points": [
-        "Datasette-graphql plugin adds GraphQL endpoint for SQLite data.",
-        "Latest update integrates Datasette Agent for AI-assisted query building.",
-        "Video showcases GPT-6.3 Astra's workaround for incorrectly formatted data."
       ]
     }
   ]
