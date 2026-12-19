@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-19T17:41:30.956364Z",
+  "generated": "2026-12-19T19:42:16.689001Z",
   "summaries": [
+    {
+      "summary": "At least 12 people died in Ecuador due to catastrophic rains and flash flooding linked to El Niño.",
+      "significance": "The story highlights the deadly impact of extreme weather events exacerbated by El Niño, affecting Ecuadorian communities and leading to significant loss of life.",
+      "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+      "points": [
+        "At least nine people died in San Vicente, a coastal town in Manabí province.",
+        "Three additional deaths occurred in the nearby port city of Manta.",
+        "Ecuador\u2019s president, Daniel Noboa, addressed the situation caused by heavy rains."
+      ]
+    },
+    {
+      "summary": "US plans to sell $7.8bn in weapons to four countries, including $6bn to Israel, drawing criticism from top Democrats.",
+      "significance": "The story highlights political tension over US arms sales to Israel, with Democrats criticizing the timing and potential misuse of weapons.",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Senator Jeanne Shaheen criticized the deal, calling it a lack of transparency.",
+        "Congressman Gregory Meeks expressed concern over potential violations of international law.",
+        "The shipment includes 40,000 2,000lb bombs and 20,000 bunker-penetrating warheads for Israel."
+      ]
+    },
+    {
+      "summary": "French authorities used court bans and increased police presence to curb pre-Christmas protests, leading to clashes and arrests.",
+      "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
+      "points": [
+        "Courts banned a planned march through Paris.",
+        "Police arrested 370 people nationwide.",
+        "Protest turnout was 73,000, lower than previous weekends."
+      ]
+    },
+    {
+      "summary": "Ukraine charges a Russian-born man over a Kyiv car bomb that killed a military commander and three others.",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+      "points": [
+        "Suspect is a 66-year-old who fled to Belarus after the bombing.",
+        "Bombing occurred in central Kyiv earlier this month.",
+        "Ukrainian Security Service (SBU) alleges Russian intelligence involvement."
+      ]
+    },
+    {
+      "summary": "Opus 5.5, an AI tool, has stopped working on \"biology-adjacent\" code, impacting biomedical researchers.",
+      "significance": "Opus 5.5's refusal to process \"biology-adjacent\" code disrupts biomedical research and highlights unreliability in AI tooling for scientific fields.",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "points": [
+        "Opus 5.5 refuses to process any \"biology-adjacent\" code, citing safeguards.",
+        "The issue began recently, affecting users who previously had no problems for about two months.",
+        "Fable 5.2 continues to function, though its reliability varies across fields."
+      ]
+    },
+    {
+      "summary": "Marilou Schultz, a Navajo weaver, created a weaving inspired by the LM100 voltage regulator chip.",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "points": [
+        "Schultz's latest weaving, \"Brilliant Computer Chip Diné Weaving,\" measures 41 3/4 x 38 inches.",
+        "The LM100 was the first voltage regulator chip, simplifying electronic circuits in the 1960s.",
+        "Schultz used aniline dyes to achieve the vibrant colors, differing from her usual natural tones."
+      ]
+    },
     {
       "summary": "Cybersecurity firms warn of increased AI-enabled hacking attacks, predicting a tough year ahead for organizations.",
       "significance": "AI-enabled hacking attacks are overwhelming cybersecurity firms,预留给翻译的部分提示：请将最后的句子翻译成中文，使得整个回答符合要求。",
@@ -3698,63 +3755,6 @@
         "Miser can compile a 'Hello, World' executable to around 1 MiB.",
         "It loads complex projects like Coalton in about 3.5 minutes.",
         "Unlike other implementations, Miser does not have a fixed heap size and uses dynamic memory allocation."
-      ]
-    },
-    {
-      "summary": "sqlite-utils 4.3 release adds CLI features for creating and updating migration files.",
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
-      "points": [
-        "New feature allows creation and update of migration files using CLI.",
-        "Command `sqlite-utils create-table` creates tables and records changes to migrations.py.",
-        "Command `sqlite-utils add-column` adds columns and records changes to migrations.py."
-      ]
-    },
-    {
-      "summary": "US urges countries to repatriate their citizens detained in Syria and Iraq for alleged ISIL ties.",
-      "significance": "The story highlights the dilemma of repatriating and judging ISIL-linked detainees, affecting international policies and human rights considerations.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/12/who-should-be-responsible-for-isil-linked-detainees?traffic_source=rss",
-      "points": [
-        "US demands European countries, including UK, take back their citizens.",
-        "Tens of thousands of suspected ISIL supporters and families in detention without trial.",
-        "Debate over where to hold trials for repatriated individuals."
-      ]
-    },
-    {
-      "summary": "Trump signed a spending bill to prevent a government shutdown.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss",
-      "points": [
-        "Trump signed the bill, extending government funding until March 2027.",
-        "The bill passed with bipartisan support in both chambers of Congress.",
-        "The signing averted a potential partial shutdown of the US government."
-      ]
-    },
-    {
-      "summary": "Belgian Prime Minister Bart De Wever resigns due to failure in agreeing on a cost-cutting budget.",
-      "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
-      "points": [
-        "Bart De Wever handed in resignation to King Philippe at the royal palace in Brussels.",
-        "Five-party coalition could not reach a deal on austerity savings.",
-        "Negotiations lasted months, despite an earlier set end-of-year deadline."
-      ]
-    },
-    {
-      "summary": "Adelaide University accuses Joanna Howe of harmful comments against Muslims and transgender people and other misconduct, in response to her legal action.",
-      "significance": "Adelaide University's accusations against Joanna Howe highlight conflicts over academic freedom and harmful speech, impacting her legal battle and the university's response.",
-      "url": "https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb",
-      "points": [
-        "Howe accused of making harmful comments about transgender and Muslim people.",
-        "University claims Howe engaged in distressing conduct towards a federal MP.",
-        "Howe filed legal action in October, alleging breaches of the Fair Work Act."
-      ]
-    },
-    {
-      "summary": "TableTop-Beamer uses a ceiling projector to beam animations onto board games, controlled via phone for real-time effects.",
-      "significance": "TableTop Beamer enhances tabletop board games with dynamic projections triggered in real-time, transforming player experience and interactivity.",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
-      "points": [
-        "Uses a short-throw ceiling projector to display animations like alarms and space backdrops.",
-        "Controlled via phone, with a board camera aligning projections and triggering effects based on game state.",
-        "Supports Nemesis and Nemesis: Lockdown games, with a 24-class detector for various game pieces and tokens."
       ]
     }
   ]
