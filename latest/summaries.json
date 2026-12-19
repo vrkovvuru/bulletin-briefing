@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-19T13:41:58.516829Z",
+  "generated": "2026-12-19T15:41:46.255617Z",
   "summaries": [
+    {
+      "summary": "Ukraine\u2019s former military chief Valerii Zaluzhnyi resigned as the Ukrainian ambassador to the UK after being seen as a political rival to President Zelenskyy.",
+      "significance": "Zaluzhnyi's resignation as UK ambassador follows his emergence as a political rival to President Zelenskyy, potentially signaling a shift in Ukrainian political dynamics.",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+      "points": [
+        "Zaluzhnyi, 53, was dismissed as Ukraine\u2019s top military commander in 2024 by President Zelenskyy.",
+        "He became the Ukrainian ambassador to the UK after his dismissal from the military role.",
+        "Zaluzhnyi was shown to be President Zelenskyy\u2019s leading political rival in a recent opinion poll."
+      ]
+    },
+    {
+      "summary": "An Ohio mother charged with murder allegedly shot two girls involved in a fight with her daughter, one in the back as she fled.",
+      "significance": "The story highlights the fatal consequences of parental intervention in children's altercations, potentially influencing public opinion on appropriate parental responses.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/ohio-mother-school-shooting",
+      "points": [
+        "Allesha De\u2019One Young, 37, indicted on counts including aggravated murder and murder.",
+        "Incident occurred near a Columbus elementary school on December 8.",
+        "Prosecutors say one girl was shot in the back while running away."
+      ]
+    },
+    {
+      "summary": "Shoplifter James Bexton jailed for eight years for using a homemade flame-thrower on supermarket staff in Nottingham.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
+      "points": [
+        "James Bexton, 47, used a lighter and aerosol can to create the flame-thrower.",
+        "Incidents occurred at a Co-op and a Tesco Express in Nottingham.",
+        "CCTV footage captured both shoplifting and assault incidents."
+      ]
+    },
+    {
+      "summary": "Elliot Callender, 22, is on a hunger strike for nearly a month outside Anthropic's headquarters in San Francisco.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+      "points": [
+        "Elliot Callender has been on hunger strike for 25 days.",
+        "The protest is located in front of Anthropic\u2019s headquarters in downtown San Francisco.",
+        "Callender was inspired by the OpenAI Hugging Face hack to engage in activism."
+      ]
+    },
+    {
+      "summary": "The author discusses the wastefulness of tech consumerism through the lens of holding onto an old iPhone 8.",
+      "significance": "The story highlights the pressure of consumerism in tech and the wastefulness of frequent upgrades, affecting individual spending habits and environmental sustainability.",
+      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "points": [
+        "The author's iPhone 8, despite frequent drops, still functions well for basic tasks like texting and email.",
+        "The author found out that new iPhones cost around $500, which is comparable to a laptop, leading to a decision to keep the old phone.",
+        "Due to security concerns, the author plans to upgrade the iPhone 8, as Apple will stop releasing updates for older models."
+      ]
+    },
+    {
+      "summary": "GNOME has implemented changes allowing users to set a default terminal emulator system-wide.",
+      "url": "https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/",
+      "points": [
+        "GNOME Console now includes a dropdown with icons for different terminal emulators.",
+        "Ptyxis terminal emulator supports the new terminal intent and can be tested with nightly builds.",
+        "The \"Run a Command\" dialog in GNOME Shell now allows presenting command output in a terminal."
+      ]
+    },
     {
       "summary": "The article explores the reliability of AI systems like Claude in providing beauty advice through a personal experiment.",
       "significance": "The article explores the reliability and impact of AI-generated beauty advice, affecting those seeking non-invasive ways to enhance their appearance.",
@@ -3696,62 +3753,6 @@
         "Eleven people died and 1,770 were injured in the blasts.",
         "Authorities are investigating potential sabotage as one of the causes.",
         "The explosions occurred at an explosives factory located in Barič."
-      ]
-    },
-    {
-      "summary": "Federal court denies Boston Marathon bomber's request to remove two jurors accused of bias.",
-      "significance": "Court's denial upholds Boston Marathon bomber's death sentence by rejecting claims of juror bias.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/12/boston-marathon-bomber-jurors",
-      "points": [
-        "Dzhokhar Tsarnaev sought to overturn his death sentence by removing jurors.",
-        "Appeals court sent case back in 2024 for investigation of Juror 138 and Juror 286.",
-        "Potential bias alleged due to discrepancies in jury selection and social media posts."
-      ]
-    },
-    {
-      "summary": "UK Prime Minister Andy Burnham heads to Miami for a potentially tense G20 summit at Trump's golf resort.",
-      "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
-      "points": [
-        "Burnham leaves Sunday for three days of meetings.",
-        "Joked about practising golf, could get tips from adviser Jonathan Powell.",
-        "Summit location is a Trump golf course, contrasting with potential tension."
-      ]
-    },
-    {
-      "summary": "A critical bug in Home Assistant allows unauthorized access; remote access via Nabu Casa disabled.",
-      "url": "https://lwn.net/Articles/1113166/",
-      "points": [
-        "Unauthorized access possible due to a critical bug in Home Assistant.",
-        "Remote access through Nabu Casa disabled for unpatched systems.",
-        "Affected systems can temporarily re-enable remote access."
-      ]
-    },
-    {
-      "summary": "Germany\u2019s far-right claims Tesla is considering an investment in Saxony-Anhalt.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/germanys-far-right-says-tesla-looking-to-invest-in-saxony-anhalt?traffic_source=rss",
-      "points": [
-        "Ulrich Siegmund, leader of the Alternative for Germany (AfD), made the claim.",
-        "AfD won 44% of the vote in Saxony-Anhalt\u2019s September state election.",
-        "Elon Musk has previously expressed support for the AfD party."
-      ]
-    },
-    {
-      "summary": "Far-right AfD wins in Saxony-Anhalt, threatening the region's green initiatives and energy transition.",
-      "significance": "The AfD's win in Saxony-Anhalt threatens Germany's green agenda, potentially halting the region\u2019s energy transition and impacting support for renewable energy and climate policies.",
-      "url": "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany",
-      "points": [
-        "AfD, first far-right party to govern a German state since 1945, pledges to halt green subsidies and ban new wind turbines.",
-        "\u20ac1.3bn biorefinery opened in October, making plastic from trees, faces potential setbacks under new government.",
-        "Saxony-Anhalt, led by climate deniers, may reverse progress towards sustainable energy sources like wind and green subsidies."
-      ]
-    },
-    {
-      "summary": "Zellij, an open-source terminal, responds to claims made by Rex, a new closed-source terminal from Superlogical, detailing their differences and concerns.",
-      "url": "https://zellij.dev/news/rex-closed-source",
-      "points": [
-        "Zellij adopts Rex's OSC 7501 protocol for user attention but argues Rex offers no fundamental new capabilities.",
-        "Rex is described as a new terminal architecture, but Zellij claims similar features have existed for years.",
-        "Zellij expresses concern over Rex's closed-source nature and lack of transparency regarding its business model."
       ]
     }
   ]
