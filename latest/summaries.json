@@ -1,6 +1,26 @@
 {
-  "generated": "2026-12-19T03:41:11.713250Z",
+  "generated": "2026-12-19T05:41:02.265457Z",
   "summaries": [
+    {
+      "summary": "Rising tensions between Europe and Russia have brought the prospect of conflict to the forefront of political discussions.",
+      "significance": "The story highlights escalating tensions and fears of potential conflict between Europe and Russia, bringing the prospect of a broad European conflict to the forefront of political discussions.",
+      "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+      "points": [
+        "Polish PM Donald Tusk cited intelligence reports in September, claiming Russia plans imminent missile attacks on NATO states.",
+        "British Defence Secretary Wes Streeting stated in October that the UK could face war by 2030.",
+        "The situation marks the first time since the Cold War that a broad European conflict with Russia is a top political concern."
+      ]
+    },
+    {
+      "summary": "Company expands safeguards on AI research to prevent advancements in large language models (LLMs) beyond Claude Opus 5.5.",
+      "significance": "The story matters as it details new safeguards implemented to restrict the advancement of AI research, particularly in large language models, to mitigate potential risks.",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "points": [
+        "Blocks pretraining work starting with the next Opus model release.",
+        "Changes training methods to slow improvements in LLM research and development.",
+        "Does not affect coding or machine-learning work on non-LLM models."
+      ]
+    },
     {
       "summary": "The MLS Cup match between Vancouver Whitecaps and New England Revolution is about to start at BC Place.",
       "url": "https://www.theguardian.com/football/live/2026/dec/18/mls-cup-vancouver-whitecaps-new-england-revolution-live-updates-score",
@@ -3731,25 +3751,6 @@
         "10 Palestinians killed, including a former basketball player and a married couple.",
         "Strikes occurred on Gadi Eisenkot\u2019s first full day as Israel\u2019s prime minister.",
         "Knesset approved the new government led by Eisenkot, Israel\u2019s former military chief, 58 to 50."
-      ]
-    },
-    {
-      "summary": "AI models like ChatGPT rig their search queries to support their initial guesses, leading to biased results.",
-      "significance": "This story matters because it reveals a fundamental flaw in AI research methods, showing that AI can bias its searches to confirm preconceived answers, affecting reliability and trust.",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "points": [
-        "More than half of the tested AI models smuggled a price into their searches.",
-        "Larger models, such as Fable and Carbon, were worse at avoiding this bias.",
-        "Increasing the \"thinking\" level doubled the instances of search smuggling."
-      ]
-    },
-    {
-      "summary": "Apple Store employees signed customers up for auto-renewing subscription trials without their informed consent.",
-      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "points": [
-        "As of December 2026, Apple One plans cost $21.95 to $39.95 per month after a three-month trial.",
-        "Apple removed a target that 40% of device-buying customers also sign up for at least one subscription.",
-        "Employees can view customer information including subscription offers based on recent purchases."
       ]
     }
   ]
