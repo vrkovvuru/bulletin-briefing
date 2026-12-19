@@ -1,6 +1,55 @@
 {
-  "generated": "2026-12-19T19:42:16.689001Z",
+  "generated": "2026-12-19T21:41:44.680482Z",
   "summaries": [
+    {
+      "summary": "Cuba\u2019s president warns of severe consequences if attacked by the US, amid rising tensions.",
+      "significance": "Cuba\u2019s president warns of severe consequences if attacked, escalating tensions with the US and highlighting the fragile state of Cuban-US relations.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+      "points": [
+        "Miguel Diaz-Canel stated Cuba would defend itself and create \u201chell on earth\u201d if attacked.",
+        "US President Donald Trump hinted at significant changes in Cuba within two years.",
+        "Cuba\u2019s GDP is projected to shrink by 12 percent due to US sanctions and pressure."
+      ]
+    },
+    {
+      "summary": "Tina Troberg, after moving to Istria, fell unexpectedly in love with Mikael despite her initial resistance.",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/20/the-moment-i-knew-i-insisted-we-should-just-be-friends-then-at-the-airport-i-realised-i-didnt-want-to-leave",
+      "points": [
+        "Tina, 62, moved to Istria, Croatia, in 2018, originally planning to settle in Italy.",
+        "Tina initially insisted on remaining just friends with Mikael, finding him extremely charming.",
+        "At the airport, Tina realized she didn\u2019t want to leave Mikael, marking a shift in her feelings."
+      ]
+    },
+    {
+      "summary": "Burnham demands immediate halt to anonymous briefings against King Charles amid Lords reform controversy.",
+      "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+      "points": [
+        "Burnham calls for stop to unauthorised briefings against King Charles.",
+        "Opposition demands a \"leak inquiry\" following critical anonymous sources.",
+        "Controversy deepens over King Charles\u2019s intervention in Lords reform proposals."
+      ]
+    },
+    {
+      "summary": "A guide to UK gen-Z slang helps older generations understand terms like \"boy kibble\" and \"404-coded.\"",
+      "url": "https://www.theguardian.com/society/2026/dec/19/christmas-guide-gen-z-slang",
+      "points": [
+        "\"Boy kibble\" refers to breakfast cereal.",
+        "Being \"404-coded\" means not understanding something.",
+        "\"Chopped chud\" describes someone who is clueless or out of touch."
+      ]
+    },
+    {
+      "summary": "Various tech companies are exploring alternatives to Electron for their desktop applications, with some already making the switch to other technologies like WebView2 and Rust.",
+      "significance": "The story highlights a shift away from Electron in favor of more efficient technologies like WebView2, Rust, and React Native, affecting the performance and resource usage of desktop applications.",
+      "url": "https://areweoverelectronyet.com",
+      "points": [
+        "WhatsApp switched to a native Mac app from Electron, which previously ran through Rosetta on Apple silicon.",
+        "Microsoft\u2019s Teams for Windows now uses Edge WebView2, reducing dependency on Electron.",
+        "Discord\u2019s Rust and GPUI rewrite, Phoenix, is available to Nitro members on multiple platforms but hasn\u2019t set a rollout date.",
+        "Notion rebuilt parts of its mobile app in SwiftUI, achieving faster launch times, but its desktop app still relies on Electron.",
+        "Dropbox\u2019s desktop app uses Electron, embedding React components and pages from dropbox.com, indicating a continued reliance on the framework."
+      ]
+    },
     {
       "summary": "At least 12 people died in Ecuador due to catastrophic rains and flash flooding linked to El Niño.",
       "significance": "The story highlights the deadly impact of extreme weather events exacerbated by El Niño, affecting Ecuadorian communities and leading to significant loss of life.",
@@ -3707,54 +3756,6 @@
         "Web Install API allows web apps to present an installation button directly in their user interfaces.",
         "The feature is available in Edge and Chromium-based browsers version 158 and later.",
         "Developers can use the HTML <install> element or the navigator.install() API for more control over installation."
-      ]
-    },
-    {
-      "summary": "A new Datasette plugin enables authentication via Bluesky or AT Protocol identifiers.",
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-      "points": [
-        "Plugin allows signing in with Bluesky accounts without additional setup.",
-        "Sign-in process uses URL-like identifiers, similar to OpenAI.",
-        "Unlike OAuth, no configuration is needed in provider dashboards."
-      ]
-    },
-    {
-      "summary": "World leaders are arriving in Miami for the G20 summit hosted by Donald Trump, amid issues like trade and conflicts.",
-      "significance": "The G20 summit in Miami, hosted by Donald Trump, discusses global issues but is overshadowed by a lack of concrete trade deals and political uncertainties.",
-      "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
-      "points": [
-        "About 35 countries' representatives will discuss global issues including wars and trade.",
-        "Summit activities will take place at Trump National Doral Miami and Mar-a-Lago.",
-        "The summit is overshadowed by a lack of concrete trade deals and potential Democrat-controlled Congress."
-      ]
-    },
-    {
-      "summary": "Image recycling was found in 17 of the top 200 most-cited Alzheimer's research groups, highlighting ongoing issues in the field.",
-      "significance": "The discovery of reused images in leading Alzheimer's research papers raises questions about the reliability of the field's findings and the need for more rigorous verification methods.",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
-      "points": [
-        "17 out of 200 top Alzheimer's research groups showed image recycling.",
-        "NIH spends approximately $124 per second on Alzheimer's research.",
-        "Over the last twenty years, at least eight prominent Alzheimer's researchers have faced retractions or investigations."
-      ]
-    },
-    {
-      "summary": "An OCaml bytecode CPU named ZINC was developed on an FPGA board, running unmodified OCaml 5.5.2 toplevel.",
-      "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-      "points": [
-        "The Nexys A7-100T FPGA board used has 63,400 LUTs and 128 MiB of DDR2 memory.",
-        "The ZINC CPU ran 4.2 million instructions with 21 collections in 0.32 seconds during a stress test.",
-        "The project used AMD\u2019s Vivado and an alternative toolchain, flow (Yosys, nextpnr), to build the FPGA design."
-      ]
-    },
-    {
-      "summary": "Miser is a new, economical Common Lisp implementation that produces small executables and uses dynamic memory allocation.",
-      "significance": "Miser offers a compact, efficient Common Lisp implementation, addressing the language's bloat issues and making it more suitable for environments requiring small executables and memory efficiency.",
-      "url": "https://www.stylewarning.com/posts/miser/",
-      "points": [
-        "Miser can compile a 'Hello, World' executable to around 1 MiB.",
-        "It loads complex projects like Coalton in about 3.5 minutes.",
-        "Unlike other implementations, Miser does not have a fixed heap size and uses dynamic memory allocation."
       ]
     }
   ]
