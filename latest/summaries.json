@@ -1,6 +1,33 @@
 {
-  "generated": "2026-12-19T01:42:17.226263Z",
+  "generated": "2026-12-19T03:41:11.713250Z",
   "summaries": [
+    {
+      "summary": "The MLS Cup match between Vancouver Whitecaps and New England Revolution is about to start at BC Place.",
+      "url": "https://www.theguardian.com/football/live/2026/dec/18/mls-cup-vancouver-whitecaps-new-england-revolution-live-updates-score",
+      "points": [
+        "Kickoff scheduled for 9pm ET/2am GMT.",
+        "Vancouver crowd enthusiastically singing Canadian anthem.",
+        "Players in tunnel, indicating imminent start of the game."
+      ]
+    },
+    {
+      "summary": "Australia leads New Zealand in the second men\u2019s Test cricket match at Adelaide Oval.",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/19/australia-v-new-zealand-second-test-day-three-cricket-adelaide-oval-live-updates",
+      "points": [
+        "Travis Head scored 74 runs for Australia.",
+        "Smith scored 39 runs for Australia.",
+        "Fisher bowled mostly short balls in the 45th over."
+      ]
+    },
+    {
+      "summary": "Cyberpunk 2077 achieves 70fps on Linux and macOS on an M5 Max MacBook.",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "points": [
+        "Linux version averaged 39.24 FPS, macOS version averaged 42.11 FPS at native resolution.",
+        "Experimental build reached 70.60 FPS on both Linux and macOS.",
+        "Performance tests included various settings and builds, with detailed frame time analysis."
+      ]
+    },
     {
       "summary": "Two prisoners escaped from Mons prison in Belgium by cutting cell bars and using bedsheets to scale walls.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
@@ -3723,34 +3750,6 @@
         "As of December 2026, Apple One plans cost $21.95 to $39.95 per month after a three-month trial.",
         "Apple removed a target that 40% of device-buying customers also sign up for at least one subscription.",
         "Employees can view customer information including subscription offers based on recent purchases."
-      ]
-    },
-    {
-      "summary": "Wikimedia Foundation faces tripled hardware costs since December 2025, impacting budget and infrastructure.",
-      "url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
-      "points": [
-        "Hardware costs have risen from $4 to $5 million annually to $13 million in 2027.",
-        "AI bot and scraper traffic strains infrastructure, requiring human intervention.",
-        "The Foundation hosts projects on 2,500 servers, impacting privacy and cost management."
-      ]
-    },
-    {
-      "summary": "A Rust-based decentralized web stack called PlainWeb offers a peer-to-peer internet with features like onion routing and a credit economy.",
-      "url": "https://github.com/plainprince/pwb",
-      "points": [
-        "PlainWeb uses Rust and operates without central servers, relying on peer nodes for indexing, ranking, and domain allocation.",
-        "The system includes a browser for.pwb bundles, supports decentralized search, and uses onion routing for privacy.",
-        "New peers automatically join the network using a signed descriptor, with additional seeds available for backup or load balancing."
-      ]
-    },
-    {
-      "summary": "US Senate passed a short-term bill to prevent government shutdown, continuing operations until March.",
-      "significance": "The bill prevents immediate government shutdown, deferring spending debates to the new congressional leadership.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
-      "points": [
-        "Bill passed Senate with a bipartisan vote of 82-14.",
-        "Funding will continue until March 19th.",
-        "House approved the bill earlier on Wednesday."
       ]
     }
   ]
