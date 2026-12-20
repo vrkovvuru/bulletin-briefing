@@ -1,6 +1,35 @@
 {
-  "generated": "2026-12-20T13:43:21.339768Z",
+  "generated": "2026-12-20T15:41:18.147258Z",
   "summaries": [
+    {
+      "summary": "Michigan's outgoing congresswoman Haley Stevens says she would consider working for Trump despite being a Democrat.",
+      "significance": "Stevens' openness to working with Trump highlights divisions within the Democratic party.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
+      "points": [
+        "Stevens endorsed Republican Mike Rogers for Michigan Senate over Democrat Abdul El-Sayed.",
+        "She stated she would weigh any offer to work in Trump\u2019s administration.",
+        "The interview aired on NewsNation cable network on Saturday night."
+      ]
+    },
+    {
+      "summary": "Labor's popularity has plummeted since 2025, putting Anthony Albanese's position at risk.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
+      "points": [
+        "Labor had an election-winning lead one year ago Essential poll.",
+        "Popularity declined sharply following the Bondi terror attack.",
+        "Current polls suggest Albanese would lose if elections were held today."
+      ]
+    },
+    {
+      "summary": "A designer details the process of creating an early music player with an innovative fake alpha channel effect, making it appear translucent on the desktop.",
+      "significance": "The story illustrates a breakthrough in creating the illusion of alpha-channel windows on early Mac OS, affecting interface design and user experience.",
+      "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+      "points": [
+        "Marcin Wichary, a UX designer, developed Audion's fake alpha channel effect in the late 1990s.",
+        "The technique involved capturing the desktop background and compositing it with the window to simulate transparency.",
+        "The hack sometimes caused visual glitches when underlying applications updated their appearance."
+      ]
+    },
     {
       "summary": "A sister decides to donate a kidney to her brother after learning about his urgent need for a transplant.",
       "significance": "The story highlights the personal impact and family dynamics involved in organ donation decisions, especially during medical crises.",
@@ -3724,34 +3753,6 @@
         "A new running tracker app focuses on customizable audio announcements and avoids forced account sign-ups.",
         "A WebGL-based AdamW trainer uses a simple macro assembler for browser-based machine learning.",
         "An individual mapped festive homes using a 360 camera and post-processing software, covering over 12k homes in 13 hours."
-      ]
-    },
-    {
-      "summary": "The Rust programming language project struggles with slow decision-making and stagnation, despite its success.",
-      "url": "https://jyn.dev/rust-needs-to-decentralize/",
-      "points": [
-        "Rust is slower than other languages in deciding on RFCs, with nearly half of lang RFCs opened in 2023 waiting over 3 years.",
-        "The project faces issues with the same 10 people handling multiple roles, leading to bottlenecks.",
-        "Rust's success is partly due to its unique combination of memory safety and performance, but underlying governance issues remain unaddressed."
-      ]
-    },
-    {
-      "summary": "Sydney commemorates the Bondi beach attack that killed 15 people last Hanukkah.",
-      "significance": "The story matters as it highlights the ongoing impact and commemoration of the Bondi massacre, affecting the local community and nation's healing process.",
-      "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
-      "points": [
-        "15 people were killed when two gunmen attacked Bondi beach last December.",
-        "A 90-year-old Holocaust survivor, injured in the attack, passed away last month.",
-        "Community events are planned for the anniversary to mourn and come together."
-      ]
-    },
-    {
-      "summary": "Olivia Kim Quinn, a paraeducator and mother, was fatally shot in a road-rage incident by an off-duty US border patrol officer in San Francisco.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/13/woman-killed-off-duty-border-patrol-officer-san-francisco",
-      "points": [
-        "Quinn, 50, worked at Lowell high school supporting special education students.",
-        "She was a mother of two teenagers and her husband is an athletic director.",
-        "The shooting occurred on Friday with the shooter being an off-duty CBP officer."
       ]
     }
   ]
