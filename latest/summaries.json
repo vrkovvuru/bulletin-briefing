@@ -1,6 +1,97 @@
 {
-  "generated": "2026-12-20T05:42:02.435384Z",
+  "generated": "2026-12-20T13:43:21.339768Z",
   "summaries": [
+    {
+      "summary": "A sister decides to donate a kidney to her brother after learning about his urgent need for a transplant.",
+      "significance": "The story highlights the personal impact and family dynamics involved in organ donation decisions, especially during medical crises.",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/20/my-brother-needed-kidney-transplant-i-donated",
+      "points": [
+        "Brother Matthew needed a transplant due to chronic kidney illness in November 2021.",
+        "UK transplant waiting lists were at their longest ever due to the pandemic.",
+        "Sister volunteered to be tested as a potential donor after feeling left out of initial recruitment."
+      ]
+    },
+    {
+      "summary": "Ella Bruccoleri, star of the successful BBC drama \"The Other Bennet Sister,\" discusses her breakout year and the unexpected global success of the show.",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/ella-bruccoleri-the-other-bennet-sister-becoming-mrs-hayward-interview",
+      "points": [
+        "Ella Bruccoleri, the lead actor, initially underestimated the show's potential success.",
+        "The series is set to air a three-part Christmas special."
+      ]
+    },
+    {
+      "summary": "Scientists warn that a proposed federal ban on five lesser-known psychedelics could hinder new psychiatric treatments.",
+      "significance": "Ban on lesser-known psychedelics could hinder development of new psychiatric treatments, warn researchers.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/dea-psychedelics-schedule-i-medical-research",
+      "points": [
+        "DEA moved to classify five psychedelics as Schedule I substances in September.",
+        "Ban justified due to hallucinogenic properties posing a risk to public health.",
+        "Research suggests these substances could aid in treating psychiatric conditions and auditory disorders."
+      ]
+    },
+    {
+      "summary": "Personal data can be retained by organizations long after customer relationships end, posing potential security risks.",
+      "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
+      "points": [
+        "Data breaches affected customers of various entities, including toilet paper brands and football clubs.",
+        "Individuals might be unaware their data is still held by companies they no longer engage with.",
+        "Recent hacks have reminded people their information could be stored and at risk for years."
+      ]
+    },
+    {
+      "summary": "Animal welfare campaigners criticize APHA for not inspecting Scottish salmon farms where over 2.6 million fish died.",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/animal-health-regulator-refused-to-visit-salmon-farms-where-26m-fish-died",
+      "points": [
+        "APHA deemed disease deaths as not a welfare issue, avoiding inspections.",
+        "Over 2.6 million fish died at two Scottish salmon farms in a year.",
+        "Animal Equality UK obtained records showing APHA's stance."
+      ]
+    },
+    {
+      "summary": "Health experts warn of an early flu season in the UK, urging vaccinations amid a case of a Santa figure contracting flu.",
+      "url": "https://www.theguardian.com/society/2026/dec/20/health-experts-christmas-warning-uk-flu",
+      "points": [
+        "UK health experts warn of an early flu season, urging vaccinations.",
+        "Nick Brown, 68, contracted flu after playing Santa at a UK primary school.",
+        "Brown experienced violent coughing, shortness of breath, and lost his voice."
+      ]
+    },
+    {
+      "summary": "Israeli PM Eisenkot condemns violence during rightwing protests, with 29 police injured.",
+      "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+      "points": [
+        "PM Eisenkot vows not to surrender to violence.",
+        "Netanyahu pledges to fight the government \"in the streets and everywhere\".",
+        "29 police officers were injured during the mass protests."
+      ]
+    },
+    {
+      "summary": "Instructions provided to block traffic from Anthropic's networks on websites using nftables or Cloudflare.",
+      "url": "https://github.com/LEXUGE/robotic",
+      "points": [
+        "GitHub project offers methods to block traffic from Anthropic's registered ASNs and crawler/service addresses.",
+        "Anthropic will block public users from conducting LLM pretraining research with its next Opus model.",
+        "Blocking method filters all host-input ports/protocols and can be integrated into existing nftables configuration."
+      ]
+    },
+    {
+      "summary": "A new experimental web browser uses an infinite canvas for browsing, allowing users to open webpages next to each other and move them around.",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "points": [
+        "The browser is currently free and available only on macOS 15+ with Apple silicon.",
+        "It uses Swift for the macOS app, Rust for the canvas engine, and Chromium for web rendering.",
+        "Users can open webpages by Option+clicking links and can resize, move, and zoom out to view their browsing \"rabbit hole."
+      ]
+    },
+    {
+      "summary": "TypeScript introduces a new Content Mapper API, enabling integration of external tools directly into TypeScript projects without relying on LSP hacks.",
+      "significance": "The new Content Mapper API allows direct integration of external tools into TypeScript projects, enhancing development tool integration and functionality.",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "points": [
+        "Content Mappers allow importing non-TypeScript files like SQL with full type information.",
+        "Developers can now create custom file formats and integrate them directly into TypeScript projects."
+      ]
+    },
     {
       "summary": "Turkeys, a festive staple since at least the 16th century in Britain, are more complex than commonly thought, with interesting behaviors and history.",
       "significance": "The story highlights the historical and cultural significance of turkeys in Britain, marking 500 years since their arrival.",
@@ -3661,100 +3752,6 @@
         "Quinn, 50, worked at Lowell high school supporting special education students.",
         "She was a mother of two teenagers and her husband is an athletic director.",
         "The shooting occurred on Friday with the shooter being an off-duty CBP officer."
-      ]
-    },
-    {
-      "summary": "David Lisnard, Cannes' rightwing mayor, emerges as a challenger to Marine Le Pen, advocating for reduced public spending.",
-      "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
-      "points": [
-        "Lisnard has been compared to Argentina\u2019s radical free-market politician Javier Milei.",
-        "He believes in the end of the \"French welfare state\" and supports anti-woke policies.",
-        "Lisnard held his first major presidential rally to capitalize on his rising poll numbers."
-      ]
-    },
-    {
-      "summary": "AI language models are generating text equivalent to the entire public internet every 15 days as of 2026.",
-      "significance": "The story highlights the rapid growth of AI-generated content, indicating AI produces an amount of text equivalent to the entire public internet every 15 days.",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "points": [
-        "By early February 2026, AI output tokens surpassed the total text tokens on the indexed public web.",
-        "Elon Musk commented on a time series graph on March 26, 2026, stating AI content would vastly exceed human content.",
-        "LLMs are estimated to process between 200-230 quadrillion tokens in 2026, with 6.5% being output tokens."
-      ]
-    },
-    {
-      "summary": "Google Fi introduces a new network that automatically switches between two 5G networks and millions of Wi-Fi hotspots for better coverage.",
-      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-      "points": [
-        "Google Fi's new network is available on Pixel 9 and newer phones, starting today.",
-        "The service includes automatic switching between two of America\u2019s fastest 5G networks.",
-        "Wi-Fi Auto Connect+ provides secure access to millions of Wi-Fi spots without manual login."
-      ]
-    },
-    {
-      "summary": "Republicans secured final two seats in US Congress after the Supreme Court struck down Louisiana\u2019s electoral map.",
-      "significance": "Republicans gain full control of US Congress after winning final two seats, following US Supreme Court decision on Louisiana\u2019s electoral map.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss",
-      "points": [
-        "Supreme Court invalidated Louisiana\u2019s electoral map, reducing majority-Black districts from two to one.",
-        "Republicans redrawn map led to flipping a Democratic-held seat.",
-        "Republicans now control all seats in US Congress post-redraw."
-      ]
-    },
-    {
-      "summary": "Serbia initiates three days of mourning following a deadly explosion at an explosives factory near Belgrade.",
-      "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
-      "points": [
-        "Death toll from the blast at Prva Iskra factory rises to 13.",
-        "Almost 1,800 people were injured in the explosion.",
-        "The explosion was powerful enough to register as a 2.8-magnitude earthquake."
-      ]
-    },
-    {
-      "summary": "Bank of England anticipates raising interest rates for the second consecutive month due to inflation concerns.",
-      "significance": "The story matters as it highlights the Bank of England's efforts to combat rising inflation by increasing interest rates, affecting household finances already strained by rising energy costs.",
-      "url": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
-      "points": [
-        "Expected increase of 0.25 percentage points to 4.25%.",
-        "Decision influenced by inflation fears linked to the Middle East conflict.",
-        "Comes amidst rising household energy bills in the UK."
-      ]
-    },
-    {
-      "summary": "Business lobby urges government to mediate talks between unions and employers on banning zero-hours contracts.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/13/unions-clash-business-lobby-talks-zero-hours-contract-ban",
-      "points": [
-        "CBI chief Rain Newton-Smith calls for a 'workable landing zone'.",
-        "Urgency highlighted by Alan Milburn\u2019s recent report on youth jobs crisis.",
-        "Labour pressured over specifics of 'hours threshold' in proposed ban."
-      ]
-    },
-    {
-      "summary": "A blogger created a 144 km² open world game of his Polish hometown using an old Echo Dot and AI.",
-      "significance": "This story showcases how an individual used affordable technology to create a detailed virtual world of their hometown, engaging the community and drawing local attention.",
-      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-      "points": [
-        "The game covered 144 km², from a spa park to a Czech village airfield.",
-        "Initial cost was under $100 for a Codex Pro subscription, with $2,791 in AI usage over two weeks.",
-        "Over 1,000 people played the game in the first week, including local residents and press."
-      ]
-    },
-    {
-      "summary": "A guide outlines steps for setting up a new server, emphasizing stability and automation.",
-      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-      "points": [
-        "One large root filesystem is preferred for its stability and long support window.",
-        "Setting up dotfiles early and using Git for tracking is recommended.",
-        "Certbot automates SSL certificate setup and nginx configuration updates."
-      ]
-    },
-    {
-      "summary": "A programming technique to return multiple values from a function without boxing, using TypeScript as an example, shows potential performance benefits.",
-      "url": "https://jnkr.tech/blog/unboxed-multiple-returns",
-      "points": [
-        "Technique uses higher-order functions and closures to avoid boxing, improving performance on large arrays.",
-        "Method relies on mutable state and function references, reducing garbage collection overhead.",
-        "Benchmarks on Node.js version 26.15.0 show nontrivial speedups, with faster and more predictable runtimes."
       ]
     }
   ]
