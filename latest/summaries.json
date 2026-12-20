@@ -1,6 +1,34 @@
 {
-  "generated": "2026-12-20T21:41:27.432975Z",
+  "generated": "2026-12-20T23:41:14.285193Z",
   "summaries": [
+    {
+      "summary": "A game developer details their journey in creating a multiplayer game engine using various technologies and protocols.",
+      "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
+      "points": [
+        "Developer experimented with different map generation techniques like Perlin Noise and Cellular Automatons.",
+        "The game engine is based on SDL3, with a cap of 10k clients and server messages limited to 16MB.",
+        "Network messages are uniquely identified by a 64-bit identifier, with client messages capped at 256 bytes."
+      ]
+    },
+    {
+      "summary": "Iskierka is a declarative programming language for generating synthetic data pairs of natural language and code.",
+      "url": "https://github.com/wojfil/iskierka",
+      "points": [
+        "IskierkaGen creates pseudorandom synthetic data for AI based on Iskierka codebase rules.",
+        "The system generates correlated pairs of natural language text and programming language code.",
+        "Initially designed by WojFil Games for Perun2 programming language code generation."
+      ]
+    },
+    {
+      "summary": "Datasette Lite, a web browser-based Datasette, is now easier to self-host via a new npm package.",
+      "significance": "The release of the datasette-lite npm package simplifies integrating Datasette Lite into web applications, making it easier to display database content in browsers.",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "points": [
+        "New npm package simplifies self-hosting of Datasette Lite.",
+        "Configuration tool offers UI for setting up Datasette Lite.",
+        "HTML for integrating Datasette Lite can be copied directly from the tool."
+      ]
+    },
     {
       "summary": "Jerusalem\u2019s Latin Patriarch led a pre-Christmas Mass in Gaza, calling for international action amid ongoing conflict.",
       "significance": "Cardinal Pizzaballa's presence highlights the plight of Gaza's Christian community during conflict, urging international attention and aid.",
@@ -3724,34 +3752,6 @@
         "Leong died in Burbank, California, due to complications from a stroke.",
         "He was nicknamed the \"most killed man in Hollywood\" for frequent henchman roles.",
         "His film credits include Die Hard, Lethal Weapon, and Big Trouble in Little China."
-      ]
-    },
-    {
-      "summary": "A royal commission will probe alleged corruption involving underworld figure Mick Gatto in Victoria\u2019s construction sector.",
-      "significance": "The inquiry into Mick Gatto's role probes alleged corruption, affecting Victoria\u2019s construction sector's integrity.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/mick-gatto-cfmeu-big-build-royal-commission-victoria-ntwnfb",
-      "points": [
-        "Mick Gatto attended the royal commission as a spectator for the third time.",
-        "The inquiry focuses on Gatto\u2019s role as an employer representative in construction.",
-        "The royal commission investigates alleged corruption in Victoria\u2019s construction sector."
-      ]
-    },
-    {
-      "summary": "Australian teenager pleads guilty to plotting violent crimes, including a murder solicitation, for a Swedish crime syndicate.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/teenager-in-australia-pleads-guilty-foxtrot-criminal-network-sweden-ntwnfb",
-      "points": [
-        "Teenager worked with Foxtrot network, a Swedish transnational crime group.",
-        "Crimes were planned via mobile phone from New South Wales, Australia.",
-        "The teenager pleaded guilty to three counts in children\u2019s court."
-      ]
-    },
-    {
-      "summary": "Coalition wins largest majority in Victoria's history, securing 74 out of 88 seats in the Legislative Assembly.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/victoria-election-final-seats-count-coalition-secures-majority-in-history-labor-wiped-out",
-      "points": [
-        "Coalition secured 74 seats, the largest majority in Victorian history.",
-        "Labor reduced to just three seats, Greens won nine, and One Nation two.",
-        "Key seats decided include Eureka for One Nation, Melton for Liberals, and Broadmeadows for Greens."
       ]
     }
   ]
