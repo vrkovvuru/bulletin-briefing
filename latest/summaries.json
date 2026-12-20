@@ -1,6 +1,52 @@
 {
-  "generated": "2026-12-20T03:40:53.607646Z",
+  "generated": "2026-12-20T05:42:02.435384Z",
   "summaries": [
+    {
+      "summary": "Turkeys, a festive staple since at least the 16th century in Britain, are more complex than commonly thought, with interesting behaviors and history.",
+      "significance": "The story highlights the historical and cultural significance of turkeys in Britain, marking 500 years since their arrival.",
+      "url": "https://www.theguardian.com/food/2026/dec/20/20-fascinating-facts-about-turkeys-tiny-boots-sperm-storage-and-secrets-in-their-droppings",
+      "points": [
+        "Turkeys arrived in Britain around 1526, possibly brought by William Strickland.",
+        "Charles Dickens popularized turkeys in \"A Christmas Carol\" in 1843.",
+        "Turkeys were first domesticated 2,000 years ago in the Americas."
+      ]
+    },
+    {
+      "summary": "Australia\u2019s Department of Home Affairs遭受了网络攻击，这是持续数周的攻击浪潮中的最高级别目标。",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+      "points": [
+        "攻击导致供应链混乱和数百万美元的损失。",
+        "遭攻击的部门是澳大利亚最有影响力的政府机构之一。"
+      ]
+    },
+    {
+      "summary": "DeepSeek V4.1 Flash uncensored API pricing details released.",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "points": [
+        "Input costs $0.0938 per million tokens.",
+        "Output costs $0.375 per million tokens.",
+        "Cached input costs only $0.003 per million tokens."
+      ]
+    },
+    {
+      "summary": "OpenAI presents a proof for the Birch and Swinnerton-Dyer conjecture, a significant achievement in mathematics.",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "points": [
+        "Proof added to repository on December 19, 2026 (Pacific time).",
+        "Conjecture is one of the Clay Mathematics Institute\u2019s seven Millennium Prize Problems.",
+        "Original manuscript expanded from 893 to 896 pages."
+      ]
+    },
+    {
+      "summary": "AMD's Venice SoC introduces significant improvements in memory bandwidth and performance over its predecessor, Turin.",
+      "significance": "AMD's Venice SoC significantly increases memory bandwidth, surpassing competitors and enhancing data processing capabilities in server environments.",
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "points": [
+        "Venice doubles the socket-level memory bandwidth compared to Turin, reaching up to 1.6 TB/s.",
+        "The 9996 model reads approximately 1.42 TB/s from a single socket, achieving 86% of theoretical bandwidth.",
+        "Venice features two IO dies, each handling about 800 GB/s of memory bandwidth, compared to Turin\u2019s single IO die."
+      ]
+    },
     {
       "summary": "Day four of the second men\u2019s Test between Australia and New Zealand continues at Adelaide Oval.",
       "url": "https://www.theguardian.com/sport/live/2026/dec/20/australia-v-new-zealand-second-test-day-four-cricket-adelaide-oval-live-updates",
@@ -3709,53 +3755,6 @@
         "Technique uses higher-order functions and closures to avoid boxing, improving performance on large arrays.",
         "Method relies on mutable state and function references, reducing garbage collection overhead.",
         "Benchmarks on Node.js version 26.15.0 show nontrivial speedups, with faster and more predictable runtimes."
-      ]
-    },
-    {
-      "summary": "A feminist atheist mother struggles with her daughter's conversion to evangelical Christianity.",
-      "significance": "The story highlights the personal impact of a daughter's religious conversion on a feminist atheist mother, challenging their relationship dynamics.",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/13/clare-clark-feminist-atheist-never-dreamed-daughter-evangelical-christian-lost-for-ever",
-      "points": [
-        "Daughter Flora declared finding God, upsetting her mother.",
-        "Mother felt dismay and questioned if they could accept their differences.",
-        "Conversation occurred during a drive back to university in rainy weather."
-      ]
-    },
-    {
-      "summary": "Violent, racist protests against the new Israeli government broke out in Tel Aviv, with chants of \"death to Arabs\" and attacks on police, journalists, and Palestinian citizens.",
-      "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
-      "points": [
-        "Protesters injured police and attacked journalists during the anti-government rally.",
-        "Benjamin Netanyahu endorsed the protesters, stating \"We have only just begun.\"",
-        "Protesters vandalized cars belonging to Palestinian citizens of Israel."
-      ]
-    },
-    {
-      "summary": "Data shows a decline in white Christmases across 28 US and 22 European cities since 1951.",
-      "significance": "The story illustrates the declining frequency of white Christmases in the US and Europe, reflecting broader climate change impacts.",
-      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-      "points": [
-        "19 of the 52 US metro areas with over a million people recorded no white Christmas from 1951-2025.",
-        "In 2015, the five-year average for white Christmases dropped sharply as 2010 data was excluded.",
-        "The study uses data from 5,861 weather stations and Copernicus ERA5 snow estimates."
-      ]
-    },
-    {
-      "summary": "Congress has integrated the STOP CSAM bill into the FY2027 NDAA, requiring providers to scan encrypted data for CSAM, bypassing Fourth Amendment protections.",
-      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-      "points": [
-        "The bill removes liability protections from tech providers, forcing them to scan encrypted data or face lawsuits.",
-        "Providers must manually examine and report any AI-detected CSAM to NCMEC, which then reports to police.",
-        "The bill is part of the NDAA, making it more likely to pass and establishing a surveillance infrastructure."
-      ]
-    },
-    {
-      "summary": "A discussion on Hacker News about advancements in local AI models and hardware capabilities, focusing on Qwen and other models.",
-      "url": "https://news.ycombinator.com/item?id=50872798",
-      "points": [
-        "Qwen4 runs efficiently on a Mac mini M5 Pro with 64GB RAM, achieving 140 tokens per second.",
-        "MOSS-Image outperforms previous models from two years ago and runs on minimal hardware.",
-        "Multi-token prediction and ISTA-DASLab\u2019s quantization boost Qwen\u2019s performance by 50%."
       ]
     }
   ]
