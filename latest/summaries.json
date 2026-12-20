@@ -1,6 +1,53 @@
 {
-  "generated": "2026-12-19T23:41:55.967938Z",
+  "generated": "2026-12-20T01:42:01.727532Z",
   "summaries": [
+    {
+      "summary": "US servicemen, including Airforce pilot Alejandro Muniz, are quitting over the war on Iran.",
+      "significance": "The story highlights a growing crisis of conscience among US servicemen, influenced by opposition to potential conflicts like the war on Iran.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+      "points": [
+        "Alejandro Muniz, a US Airforce pilot, quit due to the war on Iran.",
+        "The article highlights a growing crisis of conscience within the US military."
+      ]
+    },
+    {
+      "summary": "Australian home affairs, Aldi, and Kmart are among entities hit by ongoing cyber-attacks, leading to service disruptions.",
+      "significance": "The story highlights ongoing cybersecurity vulnerabilities affecting Australian businesses and government services, causing service disruptions.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "points": [
+        "Home Affairs took some online forms and portals offline in response to the cyber incident.",
+        "Kmart and Aldi are also reported to be affected by the widespread hacks.",
+        "The government apologised for inconvenience caused by the disruptions."
+      ]
+    },
+    {
+      "summary": "City Wikis, exemplified by DavisWiki, could revitalize community engagement online by focusing on local, niche content.",
+      "significance": "City Wikis could increase local community engagement and collaboration, as seen in DavisWiki's success where it was frequently used by the city's residents.",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "points": [
+        "DavisWiki had 25,000 contributors, a quarter of the city's population.",
+        "Wikipedia has a 2% participation rate compared to its readership.",
+        "Cities offer numerous niche topics, like local history and quirky maps, ideal for wiki content."
+      ]
+    },
+    {
+      "summary": "A behind-the-scenes look at the technical setup of datasette.io and its Advent calendar.",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "points": [
+        "Datasette.io operates using Datasette, featuring an Advent calendar and video transcript pages.",
+        "Video transcript pages are built with tools like MacWhisper and Claude Code.",
+        "The project uses the Baked Data architectural pattern and is hosted on GitHub."
+      ]
+    },
+    {
+      "summary": "The article discusses advancements in AI for robotics and autonomous scientific experiments, highlighting limitations and potential future impacts.",
+      "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+      "points": [
+        "WorldLeague benchmark shows top AI systems like Claude Fable 5.2 achieving a success score of 21.67% in simulated robot tasks.",
+        "MatScope tests reveal AI systems struggle with fully autonomous science experiments, with success rates ranging from 13.5% to 19%.",
+        "Despite improvements, AI systems still face challenges in transferring knowledge and updating predictions based on new experimental data."
+      ]
+    },
     {
       "summary": "Six Israeli police officers were injured during protests in Tel Aviv by Netanyahu supporters against the new government.",
       "significance": "The story highlights escalating tensions and violence in Israel as Netanyahu's supporters protest against Eisenkot's new government.",
@@ -3709,55 +3756,6 @@
         "Albanese tells tech leaders to be cyber-solution, not part of the problem.",
         "G20 summit hosted by Trump at two of his Florida properties.",
         "Albanese arrived in Miami for the world\u2019s 20 biggest economies meeting."
-      ]
-    },
-    {
-      "summary": "Researchers demonstrate extracting firmware from a Bosch Smart Home device using Electromagnetic Fault Injection (EM-FI) to unlock the debugging interface.",
-      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-      "points": [
-        "EM-FI involves inducing faults with a local magnetic field to re-open the debug interface on an EFM32 microcontroller.",
-        "A custom pulse generator and probe were used, with modifications to an EFT pulse generator for precise timing.",
-        "The process requires finding the right probe position and pulse amplitude to induce faults without resetting the device."
-      ]
-    },
-    {
-      "summary": "JXL Art Gallery showcases tiny JPEG XL files used for procedural image generation.",
-      "significance": "JXL art demonstrates innovative use of JPEG XL files to create compact, procedurally generated images, expanding digital art techniques.",
-      "url": "https://jpegxl.info/art/",
-      "points": [
-        "0b5vr's piece won the Inercia Demoparty 2022 JXL art compo at 34 bytes.",
-        "JPEG XL bitstream finalized in January 2021, enabling compact, expressive images.",
-        "August 2021 competition in #jxl-art Discord channel featured works like totocaca's 81-byte entry."
-      ]
-    },
-    {
-      "summary": "Trump states Putin will join G20 via video call, while Zelenskyy criticizes his absence and Ukraine's lack of invitation.",
-      "significance": "The story highlights the diplomatic tensions and the absence of Ukraine from the G20, underscoring the divide in global leadership on the conflict.",
-      "url": "https://www.theguardian.com/world/2026/dec/13/ukraine-war-briefing-putin-to-join-g20-via-video-call-trump-says-as-zelenskyy-slams-kyivs-absence",
-      "points": [
-        "Putin will join the G20 summit via Zoom, while Russia will be represented by Foreign Minister Sergei Lavrov.",
-        "Zelenskyy had a 50-minute call with Trump, discussing holiday ceasefires but expressing frustration over not being invited to G20.",
-        "Ukraine's military claims to have struck an electronics plant in Russia\u2019s Novgorod region, producing components for ballistic missiles."
-      ]
-    },
-    {
-      "summary": "JD Vance urges CEOs to improve worker wages to prevent US socialism.",
-      "significance": "JD Vance's warning to CEOs about the link between economic inequality and socialism highlights potential shifts in corporate responsibility and economic policy.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
-      "points": [
-        "Vance spoke to executives from IBM, Anthropic, and JPMorgan Chase.",
-        "The speech occurred before the G20 summit in Doral, Florida.",
-        "Vance warned that economic inequality could lead to socialism in the US."
-      ]
-    },
-    {
-      "summary": "S-Transistors achieved a 99.86% yield for graphene-based superconducting transistors on a 150 mm pilot wafer.",
-      "significance": "The high yield of graphene-based superconducting transistors could advance cryogenic quantum control circuits, impacting quantum computing hardware development.",
-      "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-      "points": [
-        "2,175 out of 2,178 fabricated devices passed room-temperature wafer-probing verification.",
-        "Transistors are designed for integration into cryogenic quantum control architectures.",
-        "S-Transistors will present results in Finland, supported by the Finnish Quantum Flagship."
       ]
     }
   ]
