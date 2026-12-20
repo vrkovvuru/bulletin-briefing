@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-20T15:41:18.147258Z",
+  "generated": "2026-12-20T17:41:43.144135Z",
   "summaries": [
+    {
+      "summary": "Jordan executed nine individuals convicted of terrorism-related crimes, including perpetrators of the Karak church attack.",
+      "significance": "The executions in Jordan provide closure to families affected by terrorism but highlight the ongoing struggle with extremist violence.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
+      "points": [
+        "Nine individuals were executed for terrorism-related crimes.",
+        "Executions included three men responsible for the Karak church attack.",
+        "Families of victims found some relief but acknowledged it cannot bring back their loved ones."
+      ]
+    },
+    {
+      "summary": "Premier League leaders Arsenal face last-place Manchester United in a significant match.",
+      "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
+      "points": [
+        "This is the 44th time the league leaders play the last-place team.",
+        "Leaders have 31 wins, 8 draws, and 4 losses in previous encounters.",
+        "Wolverhampton Wanderers upset Manchester United twice in those 4 losses."
+      ]
+    },
+    {
+      "summary": "Israeli attacks killed four Palestinians in Gaza, continuing policies under Eisenkot's leadership.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+      "points": [
+        "At least 4 Palestinians were killed in Deir el-Balah, Gaza, as Israeli tanks targeted the area.",
+        "Since Eisenkot's government took office on December 10, 2026, dozens of Palestinians have been killed.",
+        "Despite a ceasefire agreed in October 2025, the death toll from Israeli attacks in Gaza has reached 1,805."
+      ]
+    },
+    {
+      "summary": "Kylie Minogue hopes for a Christmas No. 1 with a charity choral version of her hit Xmas.",
+      "significance": "Kylie Minogue's charity choral version of her hit Xmas song follows her unexpected Christmas No 1 last year, aiming to support music therapy charity Nordoff and Robbins.",
+      "url": "https://www.theguardian.com/music/2026/dec/20/kylie-minogue-christmas-no-1-new-version-xmas-miracle",
+      "points": [
+        "Minogue collaborated with a young choir for a charity version.",
+        "Revenue from the track supports Nordoff and Robbins, a music therapy charity.",
+        "Last year, Minogue topped the charts with her original Xmas hit."
+      ]
+    },
+    {
+      "summary": "Stepson of 82-year-old explorer Ranulph Fiennes calls for changes to power of attorney system after court case.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
+      "points": [
+        "Court suspended Louise Millington-Cotes' lasting power of attorney over Fiennes.",
+        "Alex Millington-Cotes, Fiennes' stepson, argues the case was necessary despite being unfortunate.",
+        "Four of Fiennes' relatives applied to the court of protection over misuse of LPA."
+      ]
+    },
+    {
+      "summary": "The article criticizes Anthropic's efforts to restrict AI knowledge diffusion, arguing it's too late and the technology is already surpassing proprietary models.",
+      "significance": "The story highlights the inevitable decline of IP-heavy businesses due to AI advancements, affecting job markets and economic structures, despite current efforts to restrict AI diffusion.",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "points": [
+        "The author found 5 serious mistakes in their tax return using ChatGPT.",
+        "Open-source AI models can replace software engineers at 100x less cost.",
+        "The article claims the era of IP-heavy businesses in the US is ending due to AI advancements."
+      ]
+    },
     {
       "summary": "Michigan's outgoing congresswoman Haley Stevens says she would consider working for Trump despite being a Democrat.",
       "significance": "Stevens' openness to working with Trump highlights divisions within the Democratic party.",
@@ -3697,62 +3754,6 @@
         "GPT-6.3 Astra created a 30-second animated video using 1,635 lines of C++ code.",
         "The video generation model Sora was retired earlier this year, making Astra's capabilities more notable.",
         "Astra used a custom animation engine and combined it with static image generation model ChatGPT Images 2.6."
-      ]
-    },
-    {
-      "summary": "Article covers advancements in AI-driven kernel optimization for Huawei chips, AI systems' ability to handle scientific uncertainty, and a new AI startup.",
-      "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-      "points": [
-        "Chinese researchers developed AscendGYM, a benchmark for optimizing Huawei's Ascend NPUs, with Opus 5 performing best in tests.",
-        "Lawrence Livermore National Laboratory introduced SciResearch-Eval, testing AI's ability to handle scientific uncertainty, with GPT-6 Astra and Claude Fable 5.2 showing reliability.",
-        "Noeri, an AI startup launched by Stanford professors, aims to redefine the AI frontier with thousands of models."
-      ]
-    },
-    {
-      "summary": "Hondurans burned a sculpture of a Palestinian girl and Earth during an anti-war protest at the Giant Chimneys Festival.",
-      "significance": "Hondurans use symbolic burning of sculptures to express anti-war sentiments and environmental concerns during a cultural festival.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hondurans-burn-sculpture-of-a-palestinian-girl-in-anti-war-protest?traffic_source=rss",
-      "points": [
-        "Protesters burned a sculpture of a Palestinian girl at the three-day Giant Chimneys Festival.",
-        "Alongside, a sculpture of the Earth was burned to highlight climate change awareness.",
-        "The event was part of an anti-war protest in Honduras."
-      ]
-    },
-    {
-      "summary": "Aston Martin ended its partnership with Israeli drone maker Ondas after staff protests.",
-      "url": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-end-deal-isreali-drone-maker-ondas-backlash-formula-one",
-      "points": [
-        "Several staff members quit Aston Martin's F1 team in protest.",
-        "Ondas has a multimillion-dollar contract to build attack drones for Israel."
-      ]
-    },
-    {
-      "summary": "Burnham disclosed details of a 2023 meeting with Man City executives, discussing an independent football regulator.",
-      "significance": "Burnham provides new details about his 2023 meeting with Man City executives, revealing discussion on an independent football regulator.",
-      "url": "https://www.theguardian.com/football/2026/dec/13/andy-burnham-discussed-football-regulator-manchester-city-executives-2023-meeting",
-      "points": [
-        "Burnham mentioned the meeting for the first time on Sunday.",
-        "There were no minutes taken during the 2023 meeting.",
-        "Burnham revealed he had 54 meetings and engagements linked to Manchester City."
-      ]
-    },
-    {
-      "summary": "Gravity Linux announces Alpha release for M4 Macs and MacBook Neo with Vulkan 1.4 support, imminent M5 Alpha support pending hardware.",
-      "significance": "Gravity Linux's Alpha release for M4 Class Macs expands Linux compatibility, enhancing gaming and desktop environment options on Apple's hardware.",
-      "url": "https://gravitylinux.org/blog/m4-release/",
-      "points": [
-        "Alpha release supports all M4 Macs and MacBook Neo with Vulkan 1.4, but some features like fingerprint reader are WIP.",
-        "M5 Alpha support for MacBook Air imminent after macOS 27.3 release, expected in under a week.",
-        "Project seeks $10,000 to test and support all M5 class Macs within 1-2 weeks with available hardware."
-      ]
-    },
-    {
-      "summary": "Various individuals share their ongoing projects and innovations on a tech forum.",
-      "url": "https://news.ycombinator.com/item?id=50880426",
-      "points": [
-        "A new running tracker app focuses on customizable audio announcements and avoids forced account sign-ups.",
-        "A WebGL-based AdamW trainer uses a simple macro assembler for browser-based machine learning.",
-        "An individual mapped festive homes using a 360 camera and post-processing software, covering over 12k homes in 13 hours."
       ]
     }
   ]
