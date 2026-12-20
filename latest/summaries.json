@@ -1,6 +1,73 @@
 {
-  "generated": "2026-12-20T17:41:43.144135Z",
+  "generated": "2026-12-20T19:43:18.241417Z",
   "summaries": [
+    {
+      "summary": "Labour peers express reservations about Andy Burnham's plan to abolish the House of Lords by 2030.",
+      "significance": "The story matters as it highlights internal Labour Party discord over Prime Minister Andy Burnham's plan to abolish the House of Lords, questioning the priority and feasibility of the proposal.",
+      "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
+      "points": [
+        "Some Labour peers worry about the lack of detail in the proposals.",
+        "Burnham aims to replace the Lords with an elected chamber by 2030.",
+        "The plan is part of Burnham's 10-year agenda announced last week."
+      ]
+    },
+    {
+      "summary": "Andy Burnham's plans to scrap the House of Lords face opposition but highlight ongoing issues within the institution.",
+      "significance": "The story highlights persistent issues within the House of Lords, questioning if Burnham\u2019s reforms can succeed where previous attempts have failed, affecting the legitimacy and structure of the UK's legislative body.",
+      "url": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
+      "points": [
+        "Keir Starmer began criticizing the House of Lords in 2022.",
+        "Recent reports exposed peers working for corporate lobbying firms.",
+        "Attempts to reform the House of Lords have repeatedly failed."
+      ]
+    },
+    {
+      "summary": "3FS is a high-performance distributed file system designed for AI workloads, featuring strong consistency and high throughput.",
+      "significance": "3FS enables high-performance, efficient AI workloads by providing a scalable, consistent, and easy-to-use distributed file system.",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "points": [
+        "3FS achieves an average read bandwidth of 0.96 TiB/s and peak of 4.67 TiB/s in a 240-node cluster.",
+        "In production, a 300-node 3FS instance stores ~100 PiB of KVCache with a median read latency of 14.7 ms.",
+        "The system supports high-throughput parallel checkpointing and eliminates the need for dataset prefetching or shuffling."
+      ]
+    },
+    {
+      "summary": "A 17-year-old macOS bug causes HFS-compressed files to appear empty despite containing data.",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "points": [
+        "The bug has existed since macOS 2009.",
+        "The issue affects transparently compressed files, making them appear empty.",
+        "macOS\u2019s handling of filesystem compression is not entirely transparent to userspace."
+      ]
+    },
+    {
+      "summary": "Various predictions for 2027 include advancements in AI, robotics, and geopolitics, alongside continued AI-generated content evolution.",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "points": [
+        "AI surpasses human capabilities in math and theoretical physics, including a novel reformulation of QFT or string theory.",
+        "Robots improve lab work efficiency, raising concerns about potential pandemic risks.",
+        "AI-generated content, including novels and music, becomes more sophisticated, challenging traditional creative industries."
+      ]
+    },
+    {
+      "summary": "Ruby 4.1 is the most memory-efficient version of Ruby, designed to adapt to the current era's memory constraints.",
+      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+      "points": [
+        "Ruby 4.1.0-preview2 uses 96MB on railsbench, making it the most memory-efficient version since Ruby 3.2.",
+        "Memory improvements include reducing instruction sequence size by 13MB and optimizing hash memory usage by 0.25MB.",
+        "Ruby 4.1 introduces 12 different slot sizes for object allocation, ranging from 32 to 1024 bytes, to minimize memory waste."
+      ]
+    },
+    {
+      "summary": "News on AI advancements includes Huawei's AscendGYM benchmark for chip optimization, Lawrence Livermore's SciResearch-Eval for AI scientific judgment, and a mention of a new AI startup from Stanford professors.",
+      "significance": "AscendGYM enables Chinese researchers to optimize Huawei's chip performance independently, mitigating the impact of Western semiconductor export controls.",
+      "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+      "points": [
+        "Chinese researchers release AscendGYM, a benchmark for optimizing Huawei's Ascend NPUs, with Opus 5 performing best in tests.",
+        "Lawrence Livermore National Laboratory introduces SciResearch-Eval, testing AI's ability to handle uncertainty in scientific experiments; GPT-6 Astra and Claude Fable 5.2 show reliability.",
+        "Stanford professors are launching a new AI startup aimed at defining the future with thousands of advanced models."
+      ]
+    },
     {
       "summary": "Jordan executed nine individuals convicted of terrorism-related crimes, including perpetrators of the Karak church attack.",
       "significance": "The executions in Jordan provide closure to families affected by terrorism but highlight the ongoing struggle with extremist violence.",
@@ -3686,74 +3753,6 @@
         "John Dicer, former aged care pricing commissioner, gave a $77,000 contract to a close friend.",
         "Dicer did not declare conflict of interest despite loaning $46,000 to the friend for a property purchase.",
         "The anti-corruption watchdog report highlights subversion of usual contracting processes."
-      ]
-    },
-    {
-      "summary": "A director of engineering at Canonical is leaving the company after five-and-a-half years to focus on open-source initiatives in Namibia.",
-      "significance": "The story highlights the significant growth and transformation of Canonical's documentation team under the author's leadership, changing industry standards and perceptions.",
-      "url": "https://vurt.org/articles/leaving-canonical/",
-      "points": [
-        "The documentation team grew from 4 to 40 out of 1650 employees.",
-        "The employee plans to work on open-source software initiatives in Namibia in 2027.",
-        "Canonical is described as one of the last significant companies committed to open-source principles."
-      ]
-    },
-    {
-      "summary": "An Indonesian military helicopter crashed in West Java, killing six soldiers and injuring one.",
-      "significance": "The crash highlights ongoing risks in military operations and follows previous helicopter accidents in Indonesia.",
-      "url": "https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss",
-      "points": [
-        "Six soldiers died, one injured in the crash in Bandung Regency.",
-        "The helicopter was supporting a training exercise when it crashed.",
-        "The aircraft belonged to the 11th Squadron of the army\u2019s aviation wing."
-      ]
-    },
-    {
-      "summary": "Woolworths faces an $180m loss following a cyber-attack that halted its online services.",
-      "significance": "Woolworths' $180m loss due to cyber-attack highlights the financial impact of cyber incidents on major retailers.",
-      "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
-      "points": [
-        "Woolworths, Australia\u2019s largest supermarket, estimates an $180m financial hit.",
-        "The cyber-attack forced the suspension of online shopping services a week ago.",
-        "Further financial losses are expected until systems are fully restored."
-      ]
-    },
-    {
-      "summary": "Burnham rejects Scottish social care model for England, asserting an English-specific approach.",
-      "url": "https://www.theguardian.com/society/2026/dec/13/burnham-rules-out-scottish-style-model-for-english-social-care-system",
-      "points": [
-        "Burnham states English care service will be uniquely English, not mirroring Scotland.",
-        "Casey's upcoming interim report anticipates the Scottish system as insufficient.",
-        "Scottish system provides just over £200 of free care weekly to those over 65."
-      ]
-    },
-    {
-      "summary": "Progressive Nithya Raman will be sworn in as Los Angeles' 44th mayor, focusing on homelessness and housing.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in",
-      "points": [
-        "Nithya Raman to be sworn in as mayor on Sunday, term starts Monday.",
-        "Priorities include homelessness, housing costs, and public safety.",
-        "Raman, a democratic socialist, defeated incumbent Karen Bass in November."
-      ]
-    },
-    {
-      "summary": "OnePlus Pad 2 Pro runs native macOS with touch, stylus, and magnetic keyboard support.",
-      "significance": "The OnePlus Pad 2 Pro running native macOS introduces touch and stylus support to a macOS device at a tablet price, expanding accessibility and functionality.",
-      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-      "points": [
-        "Supports 256 GB and 512 GB models with 12 GB or 16 GB of RAM.",
-        "CPU performance of Snapdragon 8 Elite is between Apple M2 and M3.",
-        "Features a 13.2-inch 3.4K touchscreen at 120 Hz with native multi-touch support."
-      ]
-    },
-    {
-      "summary": "GPT-6.3 Astra, recently released, showcases impressive 2D and 3D animation and modeling capabilities.",
-      "significance": "GPT-6.3 Astra's advanced video creation and 3D modeling capabilities mark a significant advancement in AI-generated media, following the retirement of OpenAI's previous video generation model, Sora.",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "points": [
-        "GPT-6.3 Astra created a 30-second animated video using 1,635 lines of C++ code.",
-        "The video generation model Sora was retired earlier this year, making Astra's capabilities more notable.",
-        "Astra used a custom animation engine and combined it with static image generation model ChatGPT Images 2.6."
       ]
     }
   ]
