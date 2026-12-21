@@ -1,6 +1,44 @@
 {
-  "generated": "2026-12-21T21:42:22.057382Z",
+  "generated": "2026-12-21T23:41:11.371501Z",
   "summaries": [
+    {
+      "summary": "US Congress passed a bill to restrict China's access to US AI technology, following the Nvidia scandal.",
+      "significance": "The bill aims to restrict China's access to advanced US AI technology, escalating tensions between Washington and Beijing following the Nvidia scandal.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+      "points": [
+        "Bill passed unanimously in both House and Senate.",
+        "Aims to block China\u2019s access to advanced US AI technology.",
+        "Passage seen as a rebuke to Trump's policies."
+      ]
+    },
+    {
+      "summary": "UN appoints caretaker secretary general for two months amid UK-UAE tensions over candidate Lana Nusseibeh.",
+      "significance": "The story highlights escalating tensions between the UK and UAE over a UN secretary general candidacy, leading to the appointment of a caretaker.",
+      "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+      "points": [
+        "Catherine Pollard appointed as interim secretary general for an initial two months.",
+        "British decision to block Emirati candidate Lana Nusseibeh deepens tensions with UAE.",
+        "UN security council reached an impasse between Nusseibeh and Costa Rican candidate Grynspan."
+      ]
+    },
+    {
+      "summary": "Sydney Swans players Isaac Heeney and Chad Warner threaten defamation action against lawyers representing women who accuse them of sexual assault.",
+      "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
+      "points": [
+        "Heeney and Warner issued concern notices through defamation lawyer Sue Chrysanthou.",
+        "The alleged sexual assault took place at an East Melbourne hotel on August 17.",
+        "This action is part of the ongoing Pullman hotel scandal."
+      ]
+    },
+    {
+      "summary": "Open-source project commontraces invites contributors to upload anonymized coding agent logs to boost LLM research.",
+      "url": "https://commontraces.org/",
+      "points": [
+        "commontraces uses CC0 licensing, making all uploaded data public domain.",
+        "Uploads are anonymized and redacted locally to protect user privacy.",
+        "Contributors can select and flag sessions not to be uploaded via their coding agent."
+      ]
+    },
     {
       "summary": "Egyptian music legend Mohamed Mounir, known as El Malik, died at 72.",
       "significance": "Mohamed Mounir's death marks the end of an era in Egyptian music, affecting fans and the music industry he influenced for nearly 50 years.",
@@ -3718,43 +3756,6 @@
         "Judge Trevor McFadden ruled the charges were outside the statute of limitations.",
         "The leak occurred in October 2016, before Trump became president.",
         "This is a setback in Trump's efforts against the former FBI chief."
-      ]
-    },
-    {
-      "summary": "Morocco appointed its first ambassador to Israel, Zineb Bentahila, to deepen ties.",
-      "significance": "Morocco's appointment of its first ambassador to Israel deepens bilateral relations following Israel's new government inauguration.",
-      "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-      "points": [
-        "Zineb Bentahila named as Morocco's first ambassador to Israel.",
-        "Israeli Prime Minister Gadi Eisenkot welcomed the move, noting his Moroccan heritage.",
-        "Appointment came days after Israel formed a new government."
-      ]
-    },
-    {
-      "summary": "Woolworths and other Australian businesses face severe disruptions following a cyber-attack in December, with no timeline for full recovery.",
-      "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
-      "points": [
-        "Woolworths suffered a $180m loss due to the cyber-attack.",
-        "The attack affected at least 20 other Australian companies and two government departments.",
-        "Supply chains were severely disrupted, leading to potential shortages in some areas."
-      ]
-    },
-    {
-      "summary": "Two people died in San Francisco after police responded to an assault report, encountering a hostage situation and a fire.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/14/san-francisco-hostage-shooting",
-      "points": [
-        "Eugene Wong and Sue Brown identified as victims by the San Francisco Chronicle.",
-        "Wong died of blunt force trauma, Brown was found stabbed.",
-        "Incident occurred Friday after police responded to reports of an assault at a home."
-      ]
-    },
-    {
-      "summary": "Oxide emphasizes the importance of thorough and collaborative review processes across various technical artifacts.",
-      "url": "https://rfd.shared.oxide.computer/rfd/0801",
-      "points": [
-        "Oxide values responsibility, teamwork, and rigor in their review processes.",
-        "Review ranges from informal idea checks to detailed artifact examinations.",
-        "Empathy guides both creators and reviewers to ensure comprehensible and maintainable work."
       ]
     }
   ]
