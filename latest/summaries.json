@@ -1,6 +1,53 @@
 {
-  "generated": "2026-12-20T23:41:14.285193Z",
+  "generated": "2026-12-21T01:41:34.176947Z",
   "summaries": [
+    {
+      "summary": "Manchester United will be at the bottom of the Premier League table on Christmas Day, despite a strong second-half performance against Arsenal.",
+      "significance": "Manchester United's bottom league position at Christmas highlights their defensive vulnerabilities and historical relegation risks.",
+      "url": "https://www.theguardian.com/football/2026/dec/20/arsenal-manchester-united-premier-league-match-report",
+      "points": [
+        "Only four teams have avoided relegation when bottom at Christmas during the Premier League era.",
+        "Arsenal led 3-1 after the restart, with Kai Havertz scoring.",
+        "Arsenal's win extends their lead over Manchester City to six points."
+      ]
+    },
+    {
+      "summary": "Protesters gathered in Melbourne to oppose the Victorian Coalition's plan to repeal the First Nations treaty.",
+      "significance": "The protest highlights public opposition to the Victorian Coalition's plan to repeal the First Nations treaty, potentially altering Indigenous rights and relationships.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+      "points": [
+        "Protesters filled streets from Collins Street to La Trobe Street.",
+        "Premier Jess Wilson inaugurated the 61st parliament.",
+        "Thousands rallied against the plan to repeal Australia\u2019s first Indigenous treaty."
+      ]
+    },
+    {
+      "summary": "Traditional Christmas pudding sales are experiencing a significant increase at Waitrose, contrary to expectations of decline.",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/21/christmas-pudding-rises-to-the-occasion-waitrose",
+      "points": [
+        "Sales of Christmas puddings at Waitrose are up by a third compared to last year.",
+        "Smaller 100g versions are contributing to the revival of the tradition.",
+        "The increase challenges the belief that Britons are moving away from traditional stodgy treats."
+      ]
+    },
+    {
+      "summary": "A doctor banned from practicing in Canada, Viliam Makis, now has a license in Florida and promotes unproven treatments like industrial bleach for various illnesses.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+      "points": [
+        "Viliam Makis lost his medical license in Canada in 2019.",
+        "Florida\u2019s surgeon general, Joseph Ladapo, has publicly supported Makis' research."
+      ]
+    },
+    {
+      "summary": "Japan's smartphone competition law has led to a decrease in app fees, but only a small percentage of users have switched their default browsers or search engines.",
+      "significance": "Japan's smartphone law reduces app fees but has minimal impact on user browser choices, affecting millions of users and tech giants' practices.",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "points": [
+        "Apple and Google reduced their in-app purchase commissions to 26% and 25% respectively in Japan.",
+        "Only 4.1% of iPhone users and 5.0% of Android users switched their default browsers.",
+        "Several alternative app stores have launched on iOS, including AltStore and Aptoide."
+      ]
+    },
     {
       "summary": "A game developer details their journey in creating a multiplayer game engine using various technologies and protocols.",
       "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
@@ -3704,54 +3751,6 @@
         "Trump met with Saudi Defence Minister Khalid bin Salman.",
         "Houthi group reportedly no longer seeks confrontation with the US.",
         "Trump stated he was 'not happy' with Houthi attacks on Saudi Arabia."
-      ]
-    },
-    {
-      "summary": "Greens leader calls for urgent AI controls as PM meets tech firms' CEOs.",
-      "significance": "Greens leader demands urgent AI controls, warning of risks to human survival, as PM meets AI industry leaders.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
-      "points": [
-        "Greens leader David Shoebridge warns lack of AI controls gambles with survival.",
-        "Anthony Albanese met OpenAI and Anthropic bosses in Miami.",
-        "Shoebridge urges Australia to limit AI's \"recursive self-improvement\" with allies."
-      ]
-    },
-    {
-      "summary": "Traditional owners criticize Queensland government for proposing to rename K\u2019gari back to Fraser Island without consultation.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/kgari-fraser-island-name-change-traditional-owners-queensland-tourism-ntwnfb",
-      "points": [
-        "Queensland government claims K\u2019gari is confusing and wants to rename it to Fraser Island (K\u2019gari).",
-        "Traditional owners were not consulted before the government proposed the name change.",
-        "The island, a world heritage site, received its traditional name three years ago."
-      ]
-    },
-    {
-      "summary": "Woman allegedly linked to Islamic State granted bail in Sydney after claiming she rejected extremism.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/janai-samarra-safar-granted-bail-australia-alleged-isis-links-syria-ntwnfb",
-      "points": [
-        "Janai Samarra Safar, 32, arrested in May upon returning to Australia from Syria.",
-        "Safar reportedly married two fighters linked to Islamic State.",
-        "She was released on bail after claiming to have rejected extremism and violence."
-      ]
-    },
-    {
-      "summary": "The article discusses advancements in AI research, including a new voice cloning benchmark and an AI model that autonomously created popular Hugging Face models.",
-      "significance": "This story highlights the growing capabilities of AI in voice cloning and autonomous research, indicating significant advancements and potential misuse by criminals.",
-      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-      "points": [
-        "BosonAI launched Higgs-Multilingual, a text-to-speech benchmark covering 110 languages with 8,000+ speakers.",
-        "Horizon, an AI model, autonomously created 38 Hugging Face models used in 200 GitHub repositories and downloaded over 250,000 times.",
-        "The voice cloning benchmark showed that models perform worse on lower-resource languages, particularly those from Africa."
-      ]
-    },
-    {
-      "summary": "Al Leong, known for roles in action films like Die Hard and Lethal Weapon, died at 74.",
-      "significance": "Al Leong's death marks the passing of a notable figure in 80s and 90s action films, recognized for his roles in iconic movies like Die Hard and Lethal Weapon.",
-      "url": "https://www.theguardian.com/film/2026/dec/14/al-leong-death-martial-artist-hollywood-stuntman-die-hard-lethal-weapon-films",
-      "points": [
-        "Leong died in Burbank, California, due to complications from a stroke.",
-        "He was nicknamed the \"most killed man in Hollywood\" for frequent henchman roles.",
-        "His film credits include Die Hard, Lethal Weapon, and Big Trouble in Little China."
       ]
     }
   ]
