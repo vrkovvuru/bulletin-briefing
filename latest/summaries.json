@@ -1,6 +1,34 @@
 {
-  "generated": "2026-12-21T03:42:25.355895Z",
+  "generated": "2026-12-21T05:41:03.993980Z",
   "summaries": [
+    {
+      "summary": "Frankie Valli, known for his work with the Four Seasons, died at 92, celebrated for his longevity and versatility in American pop music.",
+      "significance": "Frankie Valli's career showcases his adaptability and influence across various pop music eras, from doo-wop to disco.",
+      "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-four-seasons-tribute",
+      "points": [
+        "Frankie Valli performed his last show in February 2026, ending a 75-year career.",
+        "Valli's debut single \"The Laugh\u2019s On Me\" was released in 1953, predating rock'n'roll.",
+        "The Four Seasons' hit \"Sherry\" in 1962 showcased a unique blend of doo-wop and R&B."
+      ]
+    },
+    {
+      "summary": "Horror film \"Obsession\" starring Inde Navarrette grossed over $500m on a $750,000 budget, launching Navarrette to fame.",
+      "url": "https://www.theguardian.com/film/2026/dec/21/what-happened-next-how-inde-navarrette-went-from-obscurity-to-obsession-by-terrifying-everyone",
+      "points": [
+        "The film featured disturbing scenes and was written and directed by Curry Barker.",
+        "Navarrette's role in \"Obsession\" made her a headline-grabbing star at 25 years old.",
+        "Despite her success, Navarrette emphasizes her continued dedication to hard work."
+      ]
+    },
+    {
+      "summary": "Hope emerges in Washington that the worst of Trump's impact on US-European relations may be over.",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/21/trump-has-bullied-europe-for-two-years-but-as-i-learned-in-washington-the-worst-may-be-over",
+      "points": [
+        "Incoming Congress expected to prevent a renewed war with Iran.",
+        "Support for Ukraine may be partially restored by the new Congress.",
+        "Trump's actions at the G20 summit highlighted tensions, giving Putin a platform."
+      ]
+    },
     {
       "summary": "Live updates from the fifth day of the second men\u2019s Test between Australia and New Zealand at Adelaide Oval.",
       "url": "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates",
@@ -3725,33 +3753,6 @@
         "Over A$5,553 unpaid or paid late across multiple cases.",
         "GitHub fixed a bug quickly due to bad publicity but ignored another reported in 2025.",
         "Payments were delayed up to 131 days, exceeding their own terms of service."
-      ]
-    },
-    {
-      "summary": "Google's Antigravity CLI version 1.5.11 on Linux exhibits performance issues, writing 287 GB in 3.5 hours for a 25 MB log.",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-      "points": [
-        "287 GB written in 3.5 hours for a 25 MB log.",
-        "Issue occurs on Linux x86_64 with model Orchestrator (Carbon).",
-        "Background task's output file is rewritten in full every second."
-      ]
-    },
-    {
-      "summary": "A spam bot aggressively targeted the dn42 gitea instance, prompting the development of new anti-spam measures.",
-      "url": "https://dn42.burble.com/additional/horb/",
-      "points": [
-        "On November 21st, a spam bot created multiple accounts and posted spam across public resources.",
-        "The bot failed at two different stages, posting spam in the username field and using real dn42 details.",
-        "A two-stage solution involving a TFA-style code matrix was implemented to disrupt bot scripts."
-      ]
-    },
-    {
-      "summary": "The author describes setting up and using Windows NT 4 for a coding event, detailing the challenges and experiences with the OS and Java 1.3.1.",
-      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
-      "points": [
-        "The author used a Pentium 3 with 500 MHz to run Windows NT 4 Service Pack 2.",
-        "Java 1.3.1 was used for coding, allowing the author to run Java code on both NT 4 and Linux without modification.",
-        "Data exchange between NT 4 and a Linux laptop was achieved using a Samba client with specific mount options."
       ]
     }
   ]
