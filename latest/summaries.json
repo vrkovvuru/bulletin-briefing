@@ -1,6 +1,80 @@
 {
-  "generated": "2026-12-21T15:42:27.923870Z",
+  "generated": "2026-12-21T17:42:11.797719Z",
   "summaries": [
+    {
+      "summary": "Israel escalates security for Minister Yair Golan amid violent rightwing protests and threats of insurrection.",
+      "significance": "Increased protection for Israel's security minister reflects growing instability due to violent protests and political tensions.",
+      "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
+      "points": [
+        "Thousands of protesters blocked roads, attacked journalists and police, and targeted Palestinians.",
+        "Golan accuses Netanyahu of working to undermine the current government through violence.",
+        "Protests included shouting \"death to Arabs\" and destroying cars, injuring dozens."
+      ]
+    },
+    {
+      "summary": "Trump's executive order to rename Lake Ontario to Lake America is challenged by upstate New York governments.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+      "points": [
+        "Two local governments claim the renaming is \"petty and unlawful\".",
+        "Trump issued the order amid a trade war with Canada in August.",
+        "The order directed the name change to be completed within 30 days."
+      ]
+    },
+    {
+      "summary": "Court of appeal dismissed a second challenge against plans to expand Wimbledon tennis site.",
+      "significance": "The dismissal allows the All England Lawn Tennis Club to proceed with plans to almost triple the size of the Wimbledon complex.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/21/second-challenge-wimbledon-tennis-expansion-dismissed-court-of-appeal",
+      "points": [
+        "Save Wimbledon Park group challenged the Greater London Authority's decision.",
+        "Plans aim to almost triple the size of the Wimbledon complex.",
+        "Legal action occurred during last year\u2019s 138th Wimbledon championship."
+      ]
+    },
+    {
+      "summary": "A 62-year-old woman from Texas turned herself in for the 1987 death of a newborn found in a Virginia dumpster.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/woman-arrested-dead-newborn-cold-case",
+      "points": [
+        "Charlotte Mary Mitchell, 62, arrested in Hanover County, Virginia.",
+        "DNA testing linked Mitchell to the infant found dead in a 7-Eleven dumpster.",
+        "Mitchell faces a first-degree murder charge for the newborn's death."
+      ]
+    },
+    {
+      "summary": "Amy Klobuchar appoints Representative Kelly Morrison to replace her in the Senate before becoming Minnesota's governor in January.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement",
+      "points": [
+        "Klobuchar has served in the US Senate since 2007.",
+        "Morrison, a doctor and Democratic US representative, will take over the Senate seat."
+      ]
+    },
+    {
+      "summary": "Pi Roam offers a flexible platform for creating and sharing various applications, from coding tools to games, across devices.",
+      "significance": "Pi Roam introduces a versatile, shareable platform for creating and collaborating on various applications, extending Pi's capabilities beyond coding to everyday tasks and entertainment.",
+      "url": "https://pi.dev/roam",
+      "points": [
+        "Pi Roam can be accessed on any device with a browser, allowing users to pick up where they left off.",
+        "The platform supports multiplayer applications with built-in features for shared state and permissions.",
+        "Users can customize views and roles, from Viewer to Admin, ensuring secure collaboration."
+      ]
+    },
+    {
+      "summary": "A massive campaign uses over 4,000 malicious skills on skills.sh to deliver a Windows infostealer.",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "points": [
+        "Over 4,000 malicious skills were used in the campaign.",
+        "The campaign targets the skills.sh directory, pushing malicious skills to the top of the \"Hot\" list.",
+        "Malicious skills were found in 106 GitHub repositories, with at least 1,270 skills involved."
+      ]
+    },
+    {
+      "summary": "An article criticizes the use of AI models in theoretical physics, suggesting they produce worthless pseudo-science.",
+      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+      "points": [
+        "The author argues that AI-generated results in theoretical physics are part of a pseudo-scientific research program.",
+        "OpenAI launched a publicity campaign for its GPT-Ada product and OpenAI Voyager program.",
+        "The article mentions a preprint claiming to find a consistent M-theory in de Sitter spacetime, highlighting issues with dynamical spacetime backgrounds."
+      ]
+    },
     {
       "summary": "Frankie Valli's collaboration with Bob Crewe and Bob Gaudio led to defining hits in the 1960s and 70s, starting with \"Sherry.\"",
       "significance": "Valli\u2019s recordings with the Four Seasons defined 1960s and 70s music, establishing him as an enduring star.",
@@ -3681,80 +3755,6 @@
         "Kryptos Logic, led by Salim Neino, previously halted the WannaCry attack in May 2017.",
         "The firm's code fueled Intellexa\u2019s Predator spyware, used globally for hacking.",
         "The exploit market has boomed, with brokers offering up to $20 million for high-end vulnerabilities."
-      ]
-    },
-    {
-      "summary": "Writer expresses preference for analogue methods amid concerns over tech vulnerabilities and privacy.",
-      "significance": "The article highlights growing public concern over technological overreach and data security, prompting a desire to revert to simpler, analogue methods.",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/14/age-of-tech-dread-shift-to-analogue",
-      "points": [
-        "Writer dreams of using vinyl records and battery-fuelled torches.",
-        "DNA detection can now trace individuals across 200 miles.",
-        "Advances in tech raise concerns over privacy and potential misidentification."
-      ]
-    },
-    {
-      "summary": "Charli XCX's album \"Music, Fashion, Film\" is named one of the best albums of 2026, showcasing her multifaceted career.",
-      "url": "https://www.theguardian.com/music/2026/dec/14/the-50-best-albums-of-2026-no-5-charli-xcx-music-fashion-film",
-      "points": [
-        "Charli XCX released \"Music, Fashion, Film\" in July 2026.",
-        "She has won five Brit Awards and two Grammy Awards.",
-        "The artist has appeared in seven films and launched a production company in the last two years."
-      ]
-    },
-    {
-      "summary": "Trump delivers opening remarks at G20 summit in Florida, Putin addresses via videolink.",
-      "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-      "points": [
-        "G20 summit hosted at Trump\u2019s Doral resort in Florida.",
-        "Trump hopes discussions will focus on peace.",
-        "A 22-foot gold statue of Trump is located at the resort."
-      ]
-    },
-    {
-      "summary": "A magnitude 5.8 earthquake in Gansu, China, killed 61 people and injured over 100, with rescuers facing harsh conditions.",
-      "significance": "The story highlights the devastating impact of the earthquake in China, leading to 61 deaths and extensive damage, with rescue efforts complicated by harsh weather conditions.",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "At least 61 people died and 121 were injured in the quake.",
-        "Over 6,300 houses were damaged or destroyed in the rural region.",
-        "Rescue efforts are complicated by sub-zero temperatures and icy roads."
-      ]
-    },
-    {
-      "summary": "Serbian police escort residents back to blast-devastated homes near an explosives factory where explosions killed at least 14 and injured over 1,700.",
-      "url": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
-      "points": [
-        "Explosions at Prva Iskra-Namenska Proizvodnja complex in Barič, a Belgrade suburb.",
-        "At least 14 people dead, more than 1,700 injured from the pre-dawn Saturday blasts.",
-        "Nearly 6,000 people evacuated due to damage to power, water, and structural integrity of homes."
-      ]
-    },
-    {
-      "summary": "White House holds hearing on whether to terminate Fed governor Lisa Cook, despite Supreme Court ruling her firing illegal.",
-      "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
-      "points": [
-        "White House conducts closed-door hearing on Cook's termination.",
-        "Supreme Court ruled in June that Cook\u2019s firing by Trump was illegal.",
-        "Trump fired Cook in 2025, alleging mortgage fraud against her."
-      ]
-    },
-    {
-      "summary": "UK PM Burnham pushes for global AI safety standards at G20, faces challenge with US and China.",
-      "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
-      "points": [
-        "Burnham met Chinese President Xi Jinping to discuss AI safety standards.",
-        "UK aims to finalize a global AI safety deal when hosting a meeting next year.",
-        "Convincing the US and China to agree on AI safety is acknowledged as a significant challenge."
-      ]
-    },
-    {
-      "summary": "UK arts charity apologizes for cancelling a Gaza documentary screening and reschedules it.",
-      "url": "https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre",
-      "points": [
-        "Midlands Arts Centre apologizes for cancelling April 2026 screening of \"The Phoenix of Gaza\".",
-        "New screening date set for the documentary by Palestinian filmmaker Yousef Alhelou.",
-        "Event will include a Q&A session with the director, Yousef Alhelou."
       ]
     }
   ]
