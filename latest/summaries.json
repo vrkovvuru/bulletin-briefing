@@ -1,6 +1,81 @@
 {
-  "generated": "2026-12-21T19:42:11.841094Z",
+  "generated": "2026-12-21T21:42:22.057382Z",
   "summaries": [
+    {
+      "summary": "Egyptian music legend Mohamed Mounir, known as El Malik, died at 72.",
+      "significance": "Mohamed Mounir's death marks the end of an era in Egyptian music, affecting fans and the music industry he influenced for nearly 50 years.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
+      "points": [
+        "Mohamed Mounir had a musical career spanning almost 50 years.",
+        "He was known for his political solidarity and challenging racial stereotypes.",
+        "Mounir was referred to as El Malik, meaning The King."
+      ]
+    },
+    {
+      "summary": "Former Olympian David Hearn files multimillion-dollar claim against Trump administration, accusing them of smear campaign over reflecting pool damage.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/david-hearn-legal-claim-reflecting-pool",
+      "points": [
+        "Hearn seeks $3.3m in compensation for the alleged smear campaign.",
+        "Claim filed less than three months after judge dismissed Hearn's criminal case.",
+        "Hearn was charged with intentionally damaging the Lincoln Memorial reflecting pool."
+      ]
+    },
+    {
+      "summary": "Man convicted of racial hate crimes for killing 10 Black people at Buffalo grocery store.",
+      "significance": "Conviction underscores legal consequences for racially motivated violence, affecting future cases and public perception on hate crimes.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/payton-gendron-hate-crime-buffalo-shooting",
+      "points": [
+        "Payton Gendron, 23, already serving life for murder.",
+        "Incident occurred at Tops Friendly store in Buffalo, New York.",
+        "Federal charges carry a possible death sentence."
+      ]
+    },
+    {
+      "summary": "A Sydney woman was charged with domestic violence murder in the death of a one-year-old boy.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
+      "points": [
+        "Woman charged after toddler's death at Seven Hills home.",
+        "Emergency services were called for a welfare check at 9:45am on December 16.",
+        "Police allege the boy suffered a head injury during the incident."
+      ]
+    },
+    {
+      "summary": "New Jersey shooting death toll rises to four after a grandmother died in hospital from her injuries.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/nj-stafford-shooting-death-toll",
+      "points": [
+        "69-year-old Brenda Monteiro, grandmother of victims, died from injuries.",
+        "Shooter killed two children and a police officer before being killed by police.",
+        "Incident occurred in early December in New Jersey."
+      ]
+    },
+    {
+      "summary": "Anthropic introduces Claude Opus 5.6 and Claude Sonnet 5.6, advanced AI models with improved capabilities and safeguards.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "points": [
+        "Opus 5.6 shows significant improvements in vision and spatial awareness, outperforming Opus 5.5 at similar or lower costs.",
+        "Sonnet 5.6 offers clearer and more dependable responses in high-volume work, becoming the new default model on the Free plan.",
+        "Both models include strong safeguards in high-risk areas like cybersecurity and AI research to prevent misuse."
+      ]
+    },
+    {
+      "summary": "Author suggests keeping coding-agent subscriptions and publicly sharing traces to democratize intelligence.",
+      "significance": "The story suggests keeping subscriptions and openly sharing coding-agent traces to democratize AI intelligence development.",
+      "url": "https://www.jonat.li/writing/share-your-traces",
+      "points": [
+        "Author recommends sharing coding-agent traces publicly under a CC0 license.",
+        "Keeping subscriptions and sharing traces helps close the data gap more effectively than canceling.",
+        "Author views centralized control over advanced intelligence as concerning."
+      ]
+    },
+    {
+      "summary": "Datasette Files plugin adds file storage and management to Datasette.",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "points": [
+        "Plugin stores file content in BLOB table, filesystem, or object storage.",
+        "Files can be attached to existing rows or added in batches automatically.",
+        "Datasette Lite allows for browser preview of the files."
+      ]
+    },
     {
       "summary": "Mass protests against the new Israeli government are growing, with Netanyahu supporters deeming the coalition \"illegitimate.\"",
       "significance": "Mass protests and claims of illegitimacy by Netanyahu supporters highlight potential instability in Israel's new government.",
@@ -3680,81 +3755,6 @@
         "Oxide values responsibility, teamwork, and rigor in their review processes.",
         "Review ranges from informal idea checks to detailed artifact examinations.",
         "Empathy guides both creators and reviewers to ensure comprehensible and maintainable work."
-      ]
-    },
-    {
-      "summary": "AI has altered the landscape for WebAssembly (WASM) by reducing friction and increasing its necessity for various computing needs.",
-      "significance": "AI reduces friction in using WASM, making it more accessible and necessary for various applications, changing its previous limited adoption.",
-      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
-      "points": [
-        "AI reduces friction in toolchain and FFI/binding, making WASM more accessible.",
-        "WASM is now crucial for plugin systems, edge compute, and agent-generated code sandboxes.",
-        "Previously dismissed, WASM now merits reconsideration due to its enhanced utility."
-      ]
-    },
-    {
-      "summary": "Yemen's Houthis are increasingly attacking Saudi Arabia, leveraging advancements in cheaper drone technology.",
-      "significance": "The article highlights how advancements in cheaper drone technology enable Yemen\u2019s Houthis to increase attacks on Saudi Arabia.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss",
-      "points": [
-        "Houthis attacks on Saudi Arabia are growing in frequency and intensity.",
-        "Advancements in cheaper drone technology are enabling the Houthis' attacks."
-      ]
-    },
-    {
-      "summary": "European leaders, including UK\u2019s Burnham and Italy\u2019s Meloni, rebuked Putin at the G20 summit in Miami, where Putin defended Russia\u2019s stance on Ukraine.",
-      "url": "https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine",
-      "points": [
-        "Putin spoke via video link, praising Trump and Xi Jinping.",
-        "Putin demanded Ukraine hold a referendum for peace, calling the war \"not an invasion\".",
-        "The summit, held at Trump\u2019s golf club, lacked concrete trade deals or conflict resolutions."
-      ]
-    },
-    {
-      "summary": "Robert Pattinson, cast as James Bond, is not sexist, which may disappoint fans expecting a chauvinistic portrayal.",
-      "url": "https://www.theguardian.com/film/2026/dec/14/robert-pattinson-is-not-a-misogynist-james-bond",
-      "points": [
-        "Christina Ricci states Pattinson is not misogynist.",
-        "Daniel Craig faced backlash in 2005 for seeming to dislike guns.",
-        "James Bond character famously loves guns, creating a contrast with Craig's initial image."
-      ]
-    },
-    {
-      "summary": "Albanese demands Putin end the Ukraine war, supports a temporary Christmas ceasefire.",
-      "significance": "Albanese's demand for Putin to end the war, alongside other G20 leaders, isolates Russia further and highlights international pressure for a permanent ceasefire in Ukraine.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
-      "points": [
-        "Albanese calls for permanent end to the conflict at G20.",
-        "US President Trump announces a Christmas ceasefire from 24 to 26 December.",
-        "Putin is further isolated as absent Russian leader at G20."
-      ]
-    },
-    {
-      "summary": "Trump faces criticism for hosting G20 summit at his resorts, benefiting financially.",
-      "url": "https://www.theguardian.com/world/2026/dec/14/trump-host-g20-at-his-own-resort",
-      "points": [
-        "World leaders and entourages staying at Trump's National Doral Resort.",
-        "Trump hosted a dinner at Mar-a-Lago during the summit.",
-        "Financial benefit to Trump Organization from summit attendees is noted."
-      ]
-    },
-    {
-      "summary": "Gemini Agent offers a new continuous conversation AI assistant that handles tasks across various apps and the web.",
-      "significance": "Gemini Agent integrates task management, continuous conversation, and background work across Google apps, enhancing user productivity and convenience.",
-      "url": "https://gemini.google/overview/agent/",
-      "points": [
-        "Free on mobile in over 70 languages for users 18+ in the US, Canada, Australia, and South Korea.",
-        "Provides a tailored morning brief from Gmail and Calendar, flagging schedule conflicts, unpaid bills, or urgent emails.",
-        "Can handle multiple tasks, draft replies in Gmail, compare prices, and track savings without juggling tabs."
-      ]
-    },
-    {
-      "summary": "Researchers demonstrate a method to read keystrokes from MacBook motion sensors using a neural network trained on vibrations.",
-      "url": "https://github.com/ds-kimi/keytremor",
-      "points": [
-        "Neural network guesses keys with up to 95% accuracy after 15 minutes of training.",
-        "MacBook's accelerometer and gyroscope record keystroke vibrations at 800 Hz.",
-        "No special permissions required to access motion sensor data on macOS 26."
       ]
     }
   ]
