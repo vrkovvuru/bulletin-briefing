@@ -1,6 +1,126 @@
 {
-  "generated": "2026-12-21T05:41:03.993980Z",
+  "generated": "2026-12-21T13:43:54.999356Z",
   "summaries": [
+    {
+      "summary": "Andrew Mountbatten-Windsor testified that a man running towards his car in Sandringham was perceived as a \"hostile threat.\"",
+      "significance": "The testimony affects the trial outcome, potentially influencing the perception of threat and justifying Mountbatten-Windsor's fear.",
+      "url": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Alex Jenkinson, 39, is charged with threatening Mountbatten-Windsor near his home on May 6.",
+        "Prosecution revealed Jenkinson's car contained a rock, a balaclava, and a sledgehammer handle.",
+        "Jenkinson denies the charges and claims he approached the car because it nearly hit his dog."
+      ]
+    },
+    {
+      "summary": "Philippine President Ferdinand Marcos Jr. nominated former comedian and Senator Vicente Sotto as his vice president.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss",
+      "points": [
+        "Ferdinand Marcos Jr. chose Vicente Sotto after Sara Duterte\u2019s impeachment.",
+        "Sotto is a former comedian turned longtime Senator.",
+        "The nomination follows Sara Duterte\u2019s impeachment proceedings."
+      ]
+    },
+    {
+      "summary": "The crime-drama \"Furious\" has been voted the best TV show of 2026 for its innovative storytelling and powerful performances.",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/the-50-best-tv-shows-of-2026-no-1-furious",
+      "points": [
+        "Elizabeth Meriwether created the eight-episode series \"Furious.\"",
+        "Emmy Rossum, Lola Petticrew, and Quincy Tyler Bernstine lead the powerful cast.",
+        "The show explores themes of justice and trauma through a cat-and-mouse plot between a detective and a suspected serial killer."
+      ]
+    },
+    {
+      "summary": "A locally produced porridge mix is helping combat malnutrition in Nigeria amid US aid cuts.",
+      "url": "https://www.theguardian.com/global-development/2026/dec/21/health-tom-brown-porridge-maiduguri-borno-nigeria-us-aid-cuts-malnutrition",
+      "points": [
+        "The mix includes cereal, soya beans, peanuts, and fish powder.",
+        "Habiba Isa, a 40-year-old mother, saw her twin daughter Hussaina grow thinner.",
+        "US aid cuts have threatened malnutrition supplements in Nigeria."
+      ]
+    },
+    {
+      "summary": "Storm Diane hit Spain with extreme weather, including record-breaking waves and strong winds.",
+      "significance": "Storm Diane causes extreme weather conditions, including record-breaking waves and winds, affecting coastal areas in Spain and Portugal.",
+      "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
+      "points": [
+        "Recorded highest wave of 21.19 metres off Galicia's coast.",
+        "Estaca de Bares saw wind gusts up to 156km/h (97mph).",
+        "Eight stretches of Portugal under red warning until Sunday afternoon."
+      ]
+    },
+    {
+      "summary": "UK's festive season in 2026 is expected to be the least boozy ever, marked by a rise in alcohol-free drink sales.",
+      "url": "https://www.theguardian.com/society/2026/dec/21/christmas-least-boozy-ever-alcohol-free-drinks",
+      "points": [
+        "Marks & Spencer reports a 31% rise in alcohol-free sales.",
+        "The increase reflects changes in how alcohol is used during festive entertaining.",
+        "More Britons are opting out of alcohol consumption during Christmas."
+      ]
+    },
+    {
+      "summary": "Burnham expresses frustration over Westminster's briefing culture and desire for change after a row involving Buckingham Palace.",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates",
+      "points": [
+        "Burnham wants to \"take action\" against those briefing against Buckingham Palace.",
+        "Housing secretary states Andy Burnham is \u2018very upset\u2019 about the Palace row.",
+        "Burnham aims for culture change in Westminster, focusing on government positives."
+      ]
+    },
+    {
+      "summary": "Prosecutor argues for life sentence for Philip Young, who drugged and raped his wife, in Winchester Crown court.",
+      "url": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
+      "points": [
+        "Prosecutor describes Young as presenting a facade of a perfect husband and father.",
+        "Young faces sentencing alongside five other men for abusing his wife.",
+        "The abuse took place at the couple\u2019s home in Wiltshire."
+      ]
+    },
+    {
+      "summary": "Mike Johnson defends overriding Trump's veto of the Epstein Files Transparency Act but warns of potential harmful lawfare.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/first-thing-mike-johnson-overriding-trump-epstein-veto",
+      "points": [
+        "Johnson, a Trump ally, expressed concern over the bill's drafting, calling it a potential source of harmful lawfare.",
+        "The act mandates the US DoJ to release Epstein's records and allows survivors to sue for non-compliance.",
+        "The vote was one of Johnson's last acts in Republican leadership before departing."
+      ]
+    },
+    {
+      "summary": "Servo project improved web performance by optimizing focus handling and reducing redundant work.",
+      "significance": "The story matters because it details improvements in Servo's performance by optimizing focus handling, aligning it with other browsers and enhancing web platform efficiency for users.",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "points": [
+        "Servo now avoids redoing work when an element already has focus, improving Speedometer performance by +3.4% in score and -26% in time per iteration.",
+        "The change aligns Servo with other browsers, which skip unnecessary focus actions, enhancing performance without noticeable impact on user experience.",
+        "The fix also addressed a WebKit scroll issue, leading to a one-liner patch that was approved and merged upstream."
+      ]
+    },
+    {
+      "summary": "ActionMeshV2 introduces a self-supervised method for long 4D generation, improving 3D asset animation by focusing on motion without altering the asset's identity.",
+      "url": "https://actionmeshv2.rsabathier.com/",
+      "points": [
+        "ActionMeshV2 uses 128 nodes per frame to animate 3D assets, making the motion space compact and representation-agnostic.",
+        "The method outperforms previous work by up to 23% on long sequences and is 11 times faster end-to-end.",
+        "By decoupling identity from motion, ActionMeshV2 ensures the 3D asset's shape remains stable even during long animations."
+      ]
+    },
+    {
+      "summary": "YubiKey Agent now supports post-quantum SSH keys on YubiKey 4/5/6, guiding users through key selection for enhanced security.",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "points": [
+        "OpenSSH 10.6 (October 2026) will support the only post-quantum key type currently.",
+        "YubiKey 5.7 (May 2024) and later support Ed25519 in the PIV applet.",
+        "Users must generate a set of keys, choosing the most secure one supported by each server."
+      ]
+    },
+    {
+      "summary": "Study finds the brain can quickly adapt to a robotic 'Third Thumb', integrating it into its body map.",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "points": [
+        "Over 100 participants wore a 3D-printed robotic thumb, with fMRI scans showing brain adaptation within a week.",
+        "Participants could distinguish materials and object sizes through the robotic thumb without touch sensors.",
+        "The study, led by Cambridge's Mind and Brain Institute, challenges assumptions about prosthetics and touch integration."
+      ]
+    },
     {
       "summary": "Frankie Valli, known for his work with the Four Seasons, died at 92, celebrated for his longevity and versatility in American pop music.",
       "significance": "Frankie Valli's career showcases his adaptability and influence across various pop music eras, from doo-wop to disco.",
@@ -3632,127 +3752,6 @@
         "Cattle farmers will face significant impacts due to meat supply chain backlogs.",
         "Dom Mollica, owner of MNM Fruit in Melbourne, reported an influx of new customers.",
         "Extra stock appeared in Melbourne\u2019s Epping wholesale market as some deliveries were halted."
-      ]
-    },
-    {
-      "summary": "A nostalgic look at web design in 1995 contrasts it with modern web development practices.",
-      "url": "https://www.htmhell.dev/adventcalendar/2026/11/",
-      "points": [
-        "5MB of space was allocated on a college's studentweb server in 1995.",
-        "Websites in 1995 were simple HTML files, easily edited via telnet on UNIX terminals.",
-        "Modern websites use complex frameworks and languages, often automated by AI."
-      ]
-    },
-    {
-      "summary": "HashiCorp's HCP Terraform service remains down due to unauthorized access, impacting a subset of customers.",
-      "significance": "The story matters as it highlights ongoing service disruptions and security issues affecting HashiCorp customers, impacting service availability and functionality.",
-      "url": "https://status.hashicorp.com",
-      "points": [
-        "Security incident announced in a December 9, 2026, bulletin (HCSEC-2026-64).",
-        "Service restoration delayed as HashiCorp conducts security hardening.",
-        "HCP Infragraph and Vault Dedicated functions also face temporary service degradations."
-      ]
-    },
-    {
-      "summary": "Israeli cabinet approves an inquiry into security failures leading to the deadly October 7 attack by Hamas.",
-      "significance": "The inquiry aims to address security failures leading to the deadly October 7 attack, providing answers to victims' families and examining past decisions and intelligence lapses.",
-      "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
-      "points": [
-        "Prime Minister Gadi Eisenkot stated the inquiry is the best way to provide answers.",
-        "The October 7 attack resulted in at least 1,139 deaths, mostly civilians.",
-        "Netanyahu's Likud party dismissed the inquiry as biased and politically motivated."
-      ]
-    },
-    {
-      "summary": "Israeli general Gadi Eisenkot becomes prime minister, replacing Netanyahu, but US Democrats see limited change on Gaza.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/14/democrats-congress-gadi-eisenkot-israel-government-gaza",
-      "points": [
-        "Gadi Eisenkot, former Israeli military leader, took office as prime minister.",
-        "US Democrats view Eisenkot's leadership as unlikely to alter Israel's Gaza stance.",
-        "Democrats anticipate applying pressure through new Congressional control in January."
-      ]
-    },
-    {
-      "summary": "UK restaurants and pubs cut or freeze Christmas menu prices to attract customers amid low festive footfall forecasts.",
-      "significance": "The story highlights restaurants and pubs adapting to economic pressures by adjusting prices to maintain customer traffic during the festive season.",
-      "url": "https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers",
-      "points": [
-        "49% of top UK restaurant chains and pub groups have cut or frozen Christmas menu prices.",
-        "27% of businesses have cut prices, while 22% have frozen them for three-course meals.",
-        "Festive footfall is forecast to drop to its lowest level since 2023."
-      ]
-    },
-    {
-      "summary": "Nigeria is the second-deadliest conflict nation after Ukraine, with over 15,400 conflict-related deaths in 2026.",
-      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Over 15,400 people were killed in Nigeria due to conflict-related violence in 2026.",
-        "Nearly half of Nigeria's 244 million people live near areas affected by violence.",
-        "US President Donald Trump sent American troops to Nigeria to support counter-terrorism operations in February."
-      ]
-    },
-    {
-      "summary": "G20 leaders meeting in Miami urge tech CEOs to help mitigate AI cyber-attack risks.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/14/first-thing-g20-leaders-threat-ai-putin-miami-summit",
-      "points": [
-        "World leaders, including Australia's PM Anthony Albanese, met with tech CEOs to address AI's role in cyber-attacks.",
-        "US Commerce Secretary Howard Lutnick faces scrutiny over allowing AI chips to reach China.",
-        "UK blames Russia for a major cyber-attack on British energy systems, planning sanctions on FSB Centre 16."
-      ]
-    },
-    {
-      "summary": "Virgin Media O2's £2bn takeover of Netomnia to create a broadband rival to BT\u2019s Openreach was blocked by the UK competition watchdog.",
-      "url": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
-      "points": [
-        "CMA blocked the deal citing reduced competition in wholesale broadband.",
-        "Nexfibre, owners of Virgin Media O2, planned a £2bn acquisition.",
-        "Netomnia is the UK\u2019s fourth largest broadband operator."
-      ]
-    },
-    {
-      "summary": "Meta fixed access problems affecting tens of thousands of users on Facebook, Instagram, and WhatsApp.",
-      "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-      "points": [
-        "Over 40,000 people reported issues with Instagram.",
-        "Problems occurred during the early hours of Monday.",
-        "Downdetector tracked the outage affecting multiple platforms."
-      ]
-    },
-    {
-      "summary": "IndiGo, India's largest airline, cancelled over 280 flights due to a Microsoft Azure outage.",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Over 200 flights were cancelled, impacting passengers in Delhi and Mumbai the most.",
-        "The outage affected 12% of IndiGo's scheduled flights on Monday.",
-        "IndiGo advised passengers to check flight statuses as operations stabilized."
-      ]
-    },
-    {
-      "summary": "DeepSeek V4.1 Flash 更新至 V4.1-Flash-1214，强化长程复杂任务执行能力，API调用方式与价格保持不变。",
-      "significance": "DeepSeek-V4.1-Flash-1214提升复杂任务执行能力，增强多模态视觉理解，优化API调用，影响开发者和用户任务执行效率与体验。",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "points": [
-        "模型通过英伟达和昇腾 950DT GPU 联合训练，API调用方式与价格保持不变。",
-        "新版本提升了自主使用电脑执行长程复杂任务的能力，支持多模态视觉理解。",
-        "模型在 LiveCodebench 基准测试中的准确率从 29.2% 提升至 34.38%。"
-      ]
-    },
-    {
-      "summary": "The article discusses the shift from Go to Rust in programming languages and the emergence of new languages designed by AI agents for agents.",
-      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
-      "points": [
-        "Rust has gained favor over Go due to better code verification, though it faces issues with slow compile times and high disk usage.",
-        "Blood, a language developed by Anomaly, is built by AI agents and has seen rapid development, replacing traditional command-line tools.",
-        "The article raises concerns about the future of human-centric programming communities as AI-generated code becomes more prevalent."
-      ]
-    },
-    {
-      "summary": "GitHub Sponsors is withholding payments from open source developers, causing significant delays and financial issues.",
-      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-      "points": [
-        "Over A$5,553 unpaid or paid late across multiple cases.",
-        "GitHub fixed a bug quickly due to bad publicity but ignored another reported in 2025.",
-        "Payments were delayed up to 131 days, exceeding their own terms of service."
       ]
     }
   ]
