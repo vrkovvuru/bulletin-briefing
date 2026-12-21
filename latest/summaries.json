@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-21T01:41:34.176947Z",
+  "generated": "2026-12-21T03:42:25.355895Z",
   "summaries": [
+    {
+      "summary": "Live updates from the fifth day of the second men\u2019s Test between Australia and New Zealand at Adelaide Oval.",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates",
+      "points": [
+        "Australia 35-0 (Head 17, Renshaw 16) facing consistent line from New Zealand.",
+        "Matt Kuhnemann did his hamstring while sub fielding yesterday.",
+        "Rae working Head nicely with low deliveries around off stump."
+      ]
+    },
+    {
+      "summary": "Mick Gatto and his wife were charged with fraud and weapons offences related to reducing debts owed to a government agency.",
+      "significance": "The charges against Mick Gatto and his wife highlight ongoing police investigation into criminal activities within the construction sector in Victoria.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
+      "points": [
+        "Charges stem from Victoria police investigation into construction sector criminal activities.",
+        "Police raided a home in Mount Martha and a city centre property in June.",
+        "Allegations involve dishonestly reducing debts owed to a government agency by Gatto and his wife."
+      ]
+    },
+    {
+      "summary": "A user cancels all Anthropic Claude Ultra subscriptions due to dissatisfaction with the company's behavior.",
+      "significance": "The story highlights a user's decision to abandon Anthropic due to discomfort with the company's behavior, potentially influencing user perceptions and choices regarding AI services.",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "points": [
+        "User spent $5,945.90 and hundreds of hours using Anthropic services since March 2024.",
+        "User previously tolerated issues for the benefits of the intelligence provided.",
+        "User prioritizes removing Anthropic's inappropriate behavior over access to their models."
+      ]
+    },
+    {
+      "summary": "Anthropic aims to enforce AI safety through legal and cryptographic means, allowing independent verification of AI compliance.",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "points": [
+        "Anthropic has pledged $40M to a pro-regulation group.",
+        "The company is developing FlashProve, a cryptographic tool for verifying AI compliance.",
+        "Anthropic supports legislation that includes waiting periods before AI can help build its successor and government intervention powers."
+      ]
+    },
+    {
+      "summary": "EY study reveals high AI adoption in workplaces but highlights a gap in workflow redesign, leading to inefficiencies.",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "points": [
+        "95% of employees use AI at work, but only 35% have seen workflows redesigned around it.",
+        "63% of employees believe their organization needs to redesign work to fully leverage AI.",
+        "AI-confident employees are 8 times more likely to report high organizational performance."
+      ]
+    },
+    {
+      "summary": "The article discusses advancements in AI research, including a new voice cloning benchmark and an AI model that autonomously created popular Hugging Face models.",
+      "significance": "This story highlights the growing capabilities of AI in voice cloning and autonomous research, indicating significant advancements and potential misuse by criminals.",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "points": [
+        "Higgs-Multilingual, a new benchmark by BosonAI, assesses voice cloning in 110 languages using recordings from over 8,000 speakers.",
+        "An AI model named Horizon autonomously created 38 models on Hugging Face, which were downloaded over 250,000 times and used in 200 GitHub repositories.",
+        "The voice cloning benchmark shows that AI systems can clone voices with relatively few recordings, raising concerns about potential misuse by criminals."
+      ]
+    },
     {
       "summary": "Manchester United will be at the bottom of the Premier League table on Christmas Day, despite a strong second-half performance against Arsenal.",
       "significance": "Manchester United's bottom league position at Christmas highlights their defensive vulnerabilities and historical relegation risks.",
@@ -3695,62 +3752,6 @@
         "The author used a Pentium 3 with 500 MHz to run Windows NT 4 Service Pack 2.",
         "Java 1.3.1 was used for coding, allowing the author to run Java code on both NT 4 and Linux without modification.",
         "Data exchange between NT 4 and a Linux laptop was achieved using a Samba client with specific mount options."
-      ]
-    },
-    {
-      "summary": "A new video command was added to the shot-scraper CLI tool for agents to create videos of their web interactions.",
-      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-      "points": [
-        "shot-scraper video uses YAML to describe website interaction sequences.",
-        "The tool was added earlier this year to assist with video creation.",
-        "Agents learn the syntax from the shot-scraper video --help output."
-      ]
-    },
-    {
-      "summary": "New Datasette plugin allows signing in with Bluesky without third-party OAuth configuration.",
-      "significance": "The story introduces a new plugin enabling seamless \"Sign in with Bluesky\" for Datasette, simplifying authentication without third-party OAuth configuration.",
-      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-      "points": [
-        "Plugin named datasette-auth-atproto enables \"Sign in with Bluesky\".",
-        "Unlike datasette-auth-github, no prior OAuth provider setup is needed.",
-        "Full documentation available on Datasette's authentication and permissions approach."
-      ]
-    },
-    {
-      "summary": "A widow was coerced into OnlyFans by her boyfriend after he lost £120,000 in impounded goods.",
-      "significance": "The story highlights the exploitation and pressure individuals may face in relationships to engage in explicit content creation for financial gain.",
-      "url": "https://www.theguardian.com/society/2026/dec/14/my-ex-forced-me-on-to-onlyfans-explicit-pictures",
-      "points": [
-        "Dean Holmes lost £120,000 in impounded goods from China due to safety standards issues.",
-        "Holmes suggested his girlfriend, Joanne Hadfield, create explicit OnlyFans content for profit.",
-        "Hadfield, a widow for 15 years with a stable life, was pressured into the scheme."
-      ]
-    },
-    {
-      "summary": "Swedish sludge metal band Horndal draws inspiration from their town's steel industry history and personal anecdotes for their music.",
-      "url": "https://www.theguardian.com/music/2026/dec/14/horndal-swedish-sludge-metal-skinripper-steelworks",
-      "points": [
-        "Each song on their upcoming album focuses on a tragic fatality at steelworks worldwide.",
-        "The band's parents were involved in protests against the closure of the local steel mill in the late 1970s.",
-        "The band humorously mentions their father's role as Satan in an experimental play, highlighting their unique metal ethos."
-      ]
-    },
-    {
-      "summary": "Białowieża Forest in Poland, a primeval woodland, offers a glimpse of Europe's ancient forests, accessible mainly to scientists.",
-      "url": "https://www.theguardian.com/environment/2026/dec/14/poland-biaowieza-europe-last-primeval-forest-wildwood-aoe",
-      "points": [
-        "Marta Maziarz finds five camouflaged eggs in the forest's leaf litter.",
-        "The forest features ancient oak and hornbeam trees reaching great heights.",
-        "Only scientists can access the strictest part of the \"strict reserve."
-      ]
-    },
-    {
-      "summary": "Trump expressed dissatisfaction with Houthi attacks on Saudi Arabia during a meeting with the Saudi Defence Minister.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
-      "points": [
-        "Trump met with Saudi Defence Minister Khalid bin Salman.",
-        "Houthi group reportedly no longer seeks confrontation with the US.",
-        "Trump stated he was 'not happy' with Houthi attacks on Saudi Arabia."
       ]
     }
   ]
