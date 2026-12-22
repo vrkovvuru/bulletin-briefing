@@ -2,37 +2,67 @@
   "date": "2026-12-22",
   "stories": [
     {
+      "title": "Man convicted of threatening Andrew Mountbatten-Windsor",
+      "url": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.",
+      "alsoReportedBy": ["The Guardian"]
+    },
+    {
       "title": "Sixth man jailed for sexual abuse of Joanne Young",
       "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "top",
       "categoryLabel": "Top Stories",
       "summary": "Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.",
-      "alsoReportedBy": [
-        "The Guardian"
-      ]
+      "alsoReportedBy": ["The Guardian"]
     },
     {
-      "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
-      "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
+      "title": "Judges to deliver verdict in trial over Maradona's death",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "The court will rule whether six members of Maradona's medical team were criminally responsible for his death.",
+      "alsoReportedBy": ["Al Jazeera"]
+    },
+    {
+      "title": "Grieving families receive bodies of miners killed in India blast",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Kremlin firmly denies Russian involvement in the incident outside Serbia\u2019s capital earlier this month.",
-      "alsoReportedBy": [
-        "BBC News"
-      ]
+      "summary": "Families have been receiving the bodies of coal miners killed in an explosion at India’s Chinakuri mine on December 13.",
+      "alsoReportedBy": []
     },
     {
-      "title": "Al-Hilal\u2019s Watkins dismisses Premier League return amid Man United link",
-      "url": "https://www.aljazeera.com/sports/2026/12/22/al-hilals-watkins-dismisses-premier-league-return-amid-man-united-link?traffic_source=rss",
+      "title": "As famine looms, the people of the world's youngest nation are losing hope",
+      "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
+      "url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "England striker Ollie Watkins rules out Premier League return from Saudi Pro League.",
-      "alsoReportedBy": [
-        "BBC News"
-      ]
+      "summary": "Luis Rubiales was convicted of sexual assault for kissing Jenni Hermoso on the mouth without consent at 2023 World Cup.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Chilean police use water cannons against river pollution protesters",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Chilean police use water cannons against river pollution protesters",
+      "alsoReportedBy": []
     },
     {
       "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
@@ -44,113 +74,75 @@
       "alsoReportedBy": []
     },
     {
-      "title": "China warns the US over threats to Cuba. What can it do?",
-      "url": "https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Beijing and Havana have long been allies but a US fuel blockade on Cuba has pushed them closer together.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Burnham says men and boys need to call out abuse after Joanne Young case",
-      "url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\".",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-      "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "alsoReportedBy": [
-        "The Guardian"
-      ]
-    },
-    {
-      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-      "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Life on $3 a month: Uganda\u2019s refugees describe daily struggle as aid runs dry",
-      "url": "https://www.theguardian.com/global-development/2026/dec/22/life-on-3-a-month-ugandas-refugees-describe-daily-struggle-as-aid-runs-dry",
+      "title": "‘I’m not afraid to die’: ultrarunner Dag Aabye, 85, on entering hospice care in Canada",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/ultrarunner-dag-aabye-85-hospice-care-canada",
       "source": "The Guardian",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "The country that houses 2 million refugees can only offer dwindling amounts of assistance, leaving people with little food, soap, sugar or cooking oil When four of his family were killed during fighting in the Democratic Republic of the Congo (DRC) in 2024, Simba Rwanika, his wife and six children, left their home and crossed the border into Uganda. \u201cMy parents and those of my wife were killed by M23 [rebels] . They were killed in front of my eyes. My wife was raped as I watched. We were held hostage for a week but as the fighting continued, we were abandoned as they fled the attacks,\u201d says the 35-year-old. Continue reading...",
+      "summary": "Endurance athlete who used to spend winters alone in converted school bus in forest is now adapting to period of rest – and sharing stories When a runner of incredible distances who has spent decades alone in the woods, an ascetic of sorts, finally descends to the nearest town, gravely ill, it is only a matter of time before word spreads. And so, for weeks, there has been a stream of gentle knocks on Dag Aabye’s door. For a man whose fortitude and perseverance is local folklore – he ran nearly 5,000 miles a year in his 70s – and whose commitment to the natural world is fierce, the transition from a forest home to neatly tended lawns and ornamental gardens has been profound. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "Chinese spies thought to have targeted US news site reporting on national security",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Investigation by Hewa Network finds link between attack on The Intercept tip line and Chinese hacking tools Suspected Chinese spies took control of a confidential tip line for a US news website specialising in national security stories, according to an investigation that has led to fresh concerns about cyber espionage threats to journalism. It emerged in July that an account on the encrypted messaging app Signal intended for confidential sources to contact The Intercept , a New York outlet, had been hijacked. It meant potentially highly sensitive messages intended for journalists could have been read by unknown recipients. Continue reading...",
+      "title": "Fans weigh new Harry Potter series against JK Rowling’s politics: ‘I don’t feel guilty’",
+      "url": "https://www.theguardian.com/books/2026/dec/22/harry-potter-show-jk-rowling-controversy-fans",
+      "source": "The Guardian",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "The author’s campaigning on trans issues has disillusioned some Harry Potter devotees, but will a new HBO Max series reel them back in? For Ashika Davechand, 40, founder of a corporate advisory firm, the hardest part of leaving Hogwarts has been her keyring. A remnant of the series through which she once understood her place in the world, she bought the serpent at the Wizarding World of Harry Potter theme park in Hollywood in 2019. Her convictions have since soured that memory. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "Tehran vows \u2018painful revenge\u2019 after US strike kills three Iranians inside Iraq",
-      "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "An Iraqi militant also died in the attack, which Iraq\u2019s prime minister called a \u2018blatant violation of international law\u2019 Iran has vowed \u201ca painful revenge\u201d and accused the US of terrorism and violating Iraqi sovereignty after America\u2019s assassination on Monday of three Iranians and one Iraqi militant driving along the Basra-Baghdad highway. Iran also struck Ali Al Salem, a US airbase in Kuwait, on Tuesday using surface-to-surface missiles, but said the attack was in response to a separate US violation of airspace in the Jask region close to the strait of Hormuz. A near daily naval battle is under way to prevent oil tankers not authorised by Iran from passing through the strait. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Major Xbox outage stops some gamers from logging in and playing games",
-      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
       "alsoReportedBy": []
     },
     {
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
       "alsoReportedBy": []
     },
     {
-      "title": "PM says he\u2019s \u2018ready\u2019 to look at bringing in law that prevents notion of third-party consent \u2013 UK politics live",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "PM pays tribute to \u2018immense\u2019 bravery of Joanne Young, and says notion that consent can be given on another\u2019s behalf is \u2018completely wrong\u2019 Andy Burnham has said that he despises Westminster\u2019s culture of unattributable briefings. He was speaking as he, again, condemned the briefing against Buckingham Palace from unnamed government sources quoted in a story in the Times on Saturday. The sources were critical of the king and his private secretary, Sir Clive Alderton, because of the statement released by Buckingham Palace implicitly challenging Burnham\u2019s plan for Lords reform. I have made it very clear that the briefings are unacceptable. I despise this unattributable Westminster briefing culture. I want no part of it whatsoever, and I don\u2019t want anyone in my government to take part in anything like that. Joanne\u2019s bravery is just immense and I think we all pay tribute to her. But it\u2019s not enough for somebody like me just to say that and not hear what she\u2019s saying, and I do hear what she\u2019s saying. She\u2019s made a call for the consent laws to be strengthened and I\u2019m ready, absolutely, to look at that with her and see if we can get in place a law that prevents the notion of third-party consent, which obviously is completely wrong. [Young] also talked about images circulating on social media and I think the social media companies need to step up here again and take more responsibility. More broadly, she makes the justified call for male allies to step forward and speak out more, and I guess that falls to me more than anybody else in the country. And I\u2019m ready to do it. I said in the 10-year plan last week that in the new year I will personally lead a national drive around culture change. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Trump administration \u2018places profits over national interests\u2019, says Democrat after House votes to limit AI chip exports \u2013 live",
+      "title": "White House AI task force reportedly says US will enforce existing laws to protect Americans - live",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "\u2018Status quo has failed\u2019, says New York representative Greg Meeks after unanimous passage of Export Controls Modernization Act Sign up for the Breaking News US email As Donald Trump enters his lame duck era, attention now turns to who will be his heir apparent. JD Vance has positioned himself as the man to lead Maga into the new era, but many within the movement are frustrated with his constant ideological compromises. Over the weekend, he was even booed as he made a speech at Turning Point\u2019s AmericaFest conference. To understand what is going on inside Maga right now, Kai Wright is joined by The Bulwark\u2019s Will Sommer to talk about the names young conservatives are getting excited about for 2028, and why the battle for the soul of Maga comes down to \u201cBoomercons\u201d v \u201cGroypers\u201d. Continue reading...",
+      "summary": "Memo acknowledges broad risks posed by AI yet underscores Trump’s belief that excessive regulation would hinder its potential military and financial upsides, the AP reports Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News reports . “This month, you decided to host the Group of 20 (G20) summit at your resort, the Trump National Doral Miami (Doral), in order to pocket payments from federal agencies, foreign governments, and perhaps even state and local authorities ,” Raskin, who will chair the House judiciary panel, wrote to the president. “Each of these payments represents a clear and blatant violation of either the Foreign or Domestic Emoluments Clause of the U.S. Constitution. Taxpayers will be footing these outrageous bills to benefit your pocketbook. This boondoggle will also cost taxpayers $14 million in local security expenses . You hosted 34 foreign delegations at your golf resort—including foreign heads of states with up to 100 staff members each—all paying for lodging, purchasing food, beverages, and other services. You have made no effort to obtain the constitutionally required congressional consent for these payments from foreign governments to yourself. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Operation under way to relocate more than 170 hikers and staff from fire-threatened park, while Launceston sresidents told to take shelter Get our breaking news email , free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Australia and Tasmania as millions of people across the three states faced soaring temperatures amid the third major heatwave of the summer. In Tasmania, an operation was launched on Tuesday evening to evacuate more than 170 bushwalkers and staff from a national park, and residents in some Launceston suburbs were told to take shelter. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Burnham says government may tighten law to prevent use of third-party consent as a defence in rape cases – UK politics live",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "PM pays tribute to ‘immense’ bravery of Joanne Young, and says notion that consent can be given on another’s behalf is ‘completely wrong’ Andy Burnham has said that he despises Westminster’s culture of unattributable briefings. He was speaking as he, again, condemned the briefing against Buckingham Palace from unnamed government sources quoted in a story in the Times on Saturday. The sources were critical of the king and his private secretary, Sir Clive Alderton, because of the statement released by Buckingham Palace implicitly challenging Burnham’s plan for Lords reform. I have made it very clear that the briefings are unacceptable. I despise this unattributable Westminster briefing culture. I want no part of it whatsoever, and I don’t want anyone in my government to take part in anything like that. Joanne’s bravery is just immense and I think we all pay tribute to her. But it’s not enough for somebody like me just to say that and not hear what she’s saying, and I do hear what she’s saying. She’s made a call for the consent laws to be strengthened and I’m ready, absolutely, to look at that with her and see if we can get in place a law that prevents the notion of third-party consent, which obviously is completely wrong. [Young] also talked about images circulating on social media and I think the social media companies need to step up here again and take more responsibility. More broadly, she makes the justified call for male allies to step forward and speak out more, and I guess that falls to me more than anybody else in the country. And I’m ready to do it. I said in the 10-year plan last week that in the new year I will personally lead a national drive around culture change. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
+      "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Delays of up to five weeks to receive post reported despite company being repeatedly fined and told to improve Royal Mail bosses are being summoned before MPs to address a “national scandal” that is leaving some people waiting five weeks to receive post. Liam Byrne, the chair of the business select committee, which has called the new chief executive in for questioning on 5 January, said repeated Ofcom fines and demands for an improvement in delivery service had had little visible impact. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -163,53 +155,44 @@
       "alsoReportedBy": []
     },
     {
-      "title": "\u2018Scrooges\u2019 cancel Hampstead\u2019s mixed Christmas Day swim",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/22/scrooges-cancel-hampstead-london-mixed-christmas-swim",
+      "title": "‘Cultural vandalism’: anger at Reform plan to shut town’s museum and gallery",
+      "url": "https://www.theguardian.com/politics/2026/dec/22/cultural-vandalism-anger-reform-plan-shut-hartlepool-museum-gallery",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Pond devotees condemn City of London\u2019s decision to end \u2018a beloved tradition for countless families\u2019 The City of London Corporation has been compared to Scrooge for cancelling a \u201cbeloved\u201d mixed Christmas swim in the ponds on Hampstead Heath. Swimmers at the famed ladies\u2019 pond in the north London park, which has attracted celebrities including Helena Bonham Carter, Emma Thompson and Kate Moss for a dip, also branded the corporation \u201cridiculous\u201d for banning nudity in the showers. Continue reading...",
+      "summary": "Hartlepool council’s money-saving measures could also close a cafe run by young people with special needs A Reform UK council has been accused of “cultural vandalism” after it set in motion plans to shut a town’s museum, art gallery and a cafe run by young people with special needs. The executive members of Hartlepool council in north-east England met on Tuesday to consider a package of proposed money-saving measures drawn up by officials . Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "Wessex Water faces prosecution over alleged illegal sewage discharges",
-      "url": "https://www.theguardian.com/environment/2026/dec/22/wessex-water-prosecution-alleged-sewage-discharges",
+      "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Case is the first to come from criminal investigation into suspected widespread sewage dumping by water firms The Environment Agency is prosecuting Wessex Water for alleged illegal sewage discharges, in the first case arising from a criminal investigation into suspicions of widespread sewage dumping by the privatised water companies. The EA, which has its own independent prosecuting powers, said Wessex Water was being prosecuted for alleged breaches to its permits. Permits are issued by the EA to allow the discharge of wastewater, including treated and untreated sewage into rivers and seas. Continue reading...",
+      "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the Senate , even as some analysts warned that it could usher in a new era of tensions with Beijing, as well as with the European Union. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines\u2019 alleged attack",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb",
+      "title": "‘Mr SantaCon’ accused of $1.4m fraud expected to plead guilty on tax charge",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/santacon-stefan-pildes-tax-guilty-plea",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Australian politicians face \u2018monumentally increased\u2019 abuse and death threats since independent MP for Indi lost both her legs Get our daily political email , free app or daily news podcast Every politician in Australia\u2019s parliament will be issued with mobile duress alarms registered with triple zero as security is ramped up following the alleged attack on Victorian MP Helen Haines . Two months after the alleged attack, the government has announced several new security measures for MPs, including mobile duress alarms, after some MPs expressed frustration that changes to security processes have not been updated fast enough, leaving them and their staff feeling vulnerable. Sign up for Guardian Australia\u2019s Politics, really newsletter here Continue reading...",
+      "summary": "Man behind New York City’s festive bar crawl is expected to place himself on the naughty list by admitting lesser charge The man behind New York City’s drunken, debauched SantaCon bar crawl is getting ready to tell a federal judge he’s been a naughty boy in a case that began with allegations that he pilfered $1.4m in donations. Stefan Pildes, the former organizer and promoter of the annual Big Apple booze fest, is expected to plead guilty on Tuesday to filing a false tax return after originally being accused of embezzling more than half of the $2.7m the Santa Claus-themed charitable event raised from 2019 to 2024. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "source": "Hacker News",
+      "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+      "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+      "source": "Pragmatic Engineer",
       "category": "engineering",
       "categoryLabel": "Engineering",
-      "summary": "",
-      "alsoReportedBy": []
+      "summary": "Building software factories, organizational change from the inside, & reflections from veteran software engineers &#8211; plus links to 36 more essays by hands-on software professionals",
+      "alsoReportedBy": ["Pragmatic Engineer"]
     },
     {
-      "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
-      "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
-      "source": "Lobsters",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "url": "https://news.ycombinator.com/item?id=51004044",
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -226,8 +209,17 @@
       "alsoReportedBy": []
     },
     {
-      "title": "The Death of Flash",
-      "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
+      "title": "Endometriosis: A Cancer-Like Phenomenon",
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "source": "Hacker News",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
+      "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
       "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -235,9 +227,18 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Bosch launches official heat pump APIs for local and remote access",
-      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "source": "Hacker News",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "The Death of Flash",
+      "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
+      "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
@@ -262,21 +263,21 @@
       "alsoReportedBy": []
     },
     {
-      "title": "One dev, a new language, three months: the story of Exact",
-      "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
-      "source": "Pragmatic Engineer",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "The creator of Expo built a new &#8220;AI-native&#8221; language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "\"I can't give you that tokenizer\"",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "source": "Latent Space",
+      "category": "ai",
+      "categoryLabel": "AI & Agents",
+      "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
       "alsoReportedBy": []
     },
     {
@@ -285,7 +286,7 @@
       "source": "Simon Willison",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). \u2014 Artificial Analysis Tags: anthropic , claude , artificial-analysis , llm-pricing , generative-ai , ai , llms",
+      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic , claude , artificial-analysis , llm-pricing , generative-ai , ai , llms",
       "alsoReportedBy": []
     },
     {
@@ -295,9 +296,7 @@
       "category": "ai",
       "categoryLabel": "AI & Agents",
       "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
-      "alsoReportedBy": [
-        "Latent Space"
-      ]
+      "alsoReportedBy": ["Latent Space"]
     },
     {
       "title": "Datasette Files (Datasette Advent Day 21)",
@@ -306,9 +305,7 @@
       "category": "ai",
       "categoryLabel": "AI & Agents",
       "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite",
-      "alsoReportedBy": [
-        "Simon Willison"
-      ]
+      "alsoReportedBy": ["Simon Willison"]
     },
     {
       "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
@@ -316,7 +313,7 @@
       "source": "Latent Space",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "December 18, 2026 \u2014 OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+      "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
       "alsoReportedBy": []
     },
     {
@@ -347,12 +344,12 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Quoting Maciej Ceg\u0142owski",
+      "title": "Quoting Maciej Cegłowski",
       "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
       "source": "Simon Willison",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. \u2014 Maciej Ceg\u0142owski , Notes From Atop the AI Summit Tags: maciej-ceglowski , coding-agents , generative-ai , ai , llms",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski , Notes From Atop the AI Summit Tags: maciej-ceglowski , coding-agents , generative-ai , ai , llms",
       "alsoReportedBy": []
     },
     {
@@ -361,19 +358,8 @@
       "source": "Latent Space",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "Databricks continues to evolve its \u2018Data + AI\u2019 platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Dark Factories Are Total Bullshit \u2014 Atlassian CEO Mike Cannon-Brookes",
-      "url": "https://latent.space/p/atlassian/",
-      "source": "Latent Space",
-      "category": "ai",
-      "categoryLabel": "AI & Agents",
-      "summary": "Watch the annotated episode on YouTube: \ud83d\udcfa When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+      "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
       "alsoReportedBy": []
     }
-  ],
-  "durationSeconds": 205.6,
-  "voice": "af_heart"
+  ]
 }

@@ -1,6 +1,81 @@
 {
-  "generated": "2026-12-22T13:43:16.277008Z",
+  "generated": "2026-12-22T15:42:01.357522Z",
   "summaries": [
+    {
+      "summary": "Chilean police used water cannons against protesters demanding accountability over river pollution.",
+      "significance": "The use of water cannons against protesters highlights escalating tensions over environmental accountability in Chile.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters?traffic_source=rss",
+      "points": [
+        "Police action targeted protesters concerned about pollution from Anglo American\u2019s Los Bronces copper mine.",
+        "Pollution discharges earlier this month affected the Mapocho River's water quality.",
+        "Authorities suspended mine operations for 10 days in response to the pollution."
+      ]
+    },
+    {
+      "summary": "Ultrarunner Dag Aabye, 85, enters hospice care in Canada, sharing stories after a life of extreme endurance.",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/ultrarunner-dag-aabye-85-hospice-care-canada",
+      "points": [
+        "Dag Aabye ran nearly 5,000 miles annually in his 70s.",
+        "Known for spending winters alone in a forest in a converted school bus.",
+        "Now in hospice care, visitors share in his stories and legacy."
+      ]
+    },
+    {
+      "summary": "Harry Potter fans debate watching a new HBO Max series despite J.K. Rowling's controversial views on transgender issues.",
+      "url": "https://www.theguardian.com/books/2026/dec/22/harry-potter-show-jk-rowling-controversy-fans",
+      "points": [
+        "Some fans, like Ashika Davechand, are disillusioned by Rowling's stances.",
+        "Davechand, a 40-year-old corporate advisory firm founder, bought a serpent keyring at the Wizarding World of Harry Potter in 2019.",
+        "The new series aims to attract fans back to the Harry Potter universe despite the author's controversial opinions."
+      ]
+    },
+    {
+      "summary": "Royal Mail bosses are summoned by MPs to address severe delivery delays, termed a \"national scandal.\"",
+      "significance": "MPs intervene over prolonged postal delays, impacting citizens and businesses nationwide, despite regulatory fines and warnings.",
+      "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+      "points": [
+        "MPs call for questioning of Royal Mail CEO on 5 January.",
+        "Some customers wait up to five weeks for post delivery.",
+        "Ofcom has repeatedly fined Royal Mail with no visible improvement."
+      ]
+    },
+    {
+      "summary": "Hartlepool council faces backlash for plans to close a museum, art gallery, and a cafe run by young people with special needs.",
+      "url": "https://www.theguardian.com/politics/2026/dec/22/cultural-vandalism-anger-reform-plan-shut-hartlepool-museum-gallery",
+      "points": [
+        "Plans accused of being \"cultural vandalism\" by critics.",
+        "Measures proposed as part of money-saving efforts by Hartlepool council.",
+        "Cafe supports young individuals with special needs."
+      ]
+    },
+    {
+      "summary": "Organizer of New York City's SantaCon, Stefan Pildes, expected to plead guilty to tax fraud instead of embezzling $1.4m.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/santacon-stefan-pildes-tax-guilty-plea",
+      "points": [
+        "Stefan Pildes, former SantaCon organizer, to plead guilty to false tax return.",
+        "Initially accused of embezzling over $1.4m from $2.7m raised between 2019-2024.",
+        "Plead guilty date set for Tuesday."
+      ]
+    },
+    {
+      "summary": "Aurora Silicon develops Linux installers for Apple Silicon Macs, including M1 to M6 models.",
+      "significance": "Aurora Silicon enables Linux distributions, including Omarchy, Fedora, Arch Linux ARM, Debian, and NixOS, to run on Apple Silicon Macs, expanding operating system choices for Mac users.",
+      "url": "https://aurorasilicon.org/",
+      "points": [
+        "Aurora Silicon supports Linux distributions like Omarchy, Fedora, Arch Linux ARM, Debian, and NixOS.",
+        "The installer offers desktop environments such as KDE Plasma, GNOME, or a minimal shell.",
+        "Development of drivers for direct Windows boot on Apple Silicon is underway."
+      ]
+    },
+    {
+      "summary": "Endometriosis, affecting about 10% of the population, shares characteristics with malignant tumors despite being benign, including decreased apoptosis and higher proliferative activity.",
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "points": [
+        "Endometriosis affects approximately 10% of the population.",
+        "The disease shares characteristics with malignant tumors, such as decreased apoptosis and higher proliferative activity.",
+        "Deep endometriosis is defined as lesions with penetration >5 mm into the peritoneum."
+      ]
+    },
     {
       "summary": "Ollie Watkins, Al-Hilal forward, dismisses reports of a return to the Premier League despite interest from Manchester United and Tottenham.",
       "significance": "Watkins' statement clarifies his contentment at Al-Hilal, dismissing speculation about a return to the Premier League and interest from Manchester United.",
@@ -3674,81 +3749,6 @@
         "The binary size increased by 75 MB solely due to the SDKs.",
         "Go's dead-code elimination did not help because of the use of reflection in the HTML templating library.",
         "The author replaced SDK usage with direct HTTP calls to reduce the binary size."
-      ]
-    },
-    {
-      "summary": "New Israeli foreign minister Yair Lapid condemns settler violence in the West Bank while aiming to rebuild ties with the EU.",
-      "significance": "The story matters as it signals a potential shift in Israel's diplomatic approach under the new foreign minister, Yair Lapid, aiming to address settler violence and mend ties with the EU.",
-      "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
-      "points": [
-        "Yair Lapid criticizes settler violence, stating it \"brings shame on us.\"",
-        "EU's foreign policy chief Kaja Kallas visited Israel, first since new government.",
-        "Lapid aims to address militant Israeli extremists without opposing expanding settlements."
-      ]
-    },
-    {
-      "summary": "Rescue efforts for 50 trapped miners in an Indian coal mine are halted due to toxic gas levels.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss",
-      "points": [
-        "At least 50 miners are trapped underground in eastern India.",
-        "Methane and carbon dioxide levels are too high for rescue teams to proceed safely.",
-        "Five rescuers have been injured attempting to reach the trapped miners."
-      ]
-    },
-    {
-      "summary": "Trump announces Turkey's purchase of F-35 and F-16 fighter jets is set to proceed after Turkey agrees to dispose of Russian S-400 missile systems.",
-      "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to-go?traffic_source=rss",
-      "points": [
-        "Trump stated the deal is \"all set to go\" during a G20 meeting.",
-        "Turkey will transfer Russian S-400 systems, reportedly to Indonesia.",
-        "US Secretary of State Marco Rubio needs to certify Turkey no longer possesses S-400s for F-35 sales to proceed."
-      ]
-    },
-    {
-      "summary": "Trump asserts US opposition to AI over-regulation at G20, amid tensions over Ukraine.",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-      "points": [
-        "Trump states it \"takes two to tango\" regarding Ukraine war, implicating both Ukraine and Russia.",
-        "European leaders criticize Trump for hosting G20 at his own resorts in Florida.",
-        "British PM Andy Burnham asserts only Putin can end the war, contradicting Trump's stance."
-      ]
-    },
-    {
-      "summary": "UK ambassador warns Trump's relationship with Putin hinders Ukraine progress and predicts Trump will be combative post-midterms.",
-      "significance": "Trump's relationship with Putin may hinder Ukraine's progress, according to the UK ambassador's memo to the prime minister.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/15/trump-friendship-putin-ukraine-uk-ambassador",
-      "points": [
-        "UK ambassador Christian Turner expressed concerns in a memo to Prime Minister Andy Burnham.",
-        "Turner described Trump as \"more angry bird than lame duck\" post-midterms.",
-        "Memo highlights Trump's stalemate in Ukraine and Iran conflicts due to his \"friendship\" with Putin."
-      ]
-    },
-    {
-      "summary": "Florida couple running unlicensed daycare arrested after baby fatally mauled by raccoon they kept.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/15/unlicensed-daycare-baby-mauled-raccoon",
-      "points": [
-        "Cynthia Marie Roe, 43, and Robert Roe, 42, charged with child neglect and manslaughter.",
-        "Authorities found 13 other children under four with only one adult supervising.",
-        "Incident occurred in Florida, leading to the baby's death."
-      ]
-    },
-    {
-      "summary": "A researcher released an iOS zero-day exploit named Hotd0g after Apple failed to respond to the reported vulnerability.",
-      "significance": "A researcher released an unpatched iOS security flaw, affecting device security, after Apple did not respond, highlighting issues in tech giant's vulnerability response process.",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "points": [
-        "The exploit, Hotd0g, affects iOS versions 15.0 to 27.3.",
-        "The researcher reported the vulnerability on 24/07/2026, receiving no response from Apple.",
-        "The researcher released the exploit due to Apple's inaction, despite the risks involved."
-      ]
-    },
-    {
-      "summary": "A junior developer seeks advice on staying knowledgeable and skilled amid rapid AI advancements.",
-      "url": "https://news.ycombinator.com/item?id=50906074",
-      "points": [
-        "Brad Fitzpatrick advised learning lower layers of the tech stack for optimization.",
-        "Interactive explainers from AI can aid understanding but daily practice is essential for skill retention.",
-        "Advent of Code challenges are suggested for hands-on coding practice without AI assistance."
       ]
     }
   ]
