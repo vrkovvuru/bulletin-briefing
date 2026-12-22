@@ -1,6 +1,125 @@
 {
-  "generated": "2026-12-22T05:42:23.556132Z",
+  "generated": "2026-12-22T13:43:16.277008Z",
   "summaries": [
+    {
+      "summary": "Ollie Watkins, Al-Hilal forward, dismisses reports of a return to the Premier League despite interest from Manchester United and Tottenham.",
+      "significance": "Watkins' statement clarifies his contentment at Al-Hilal, dismissing speculation about a return to the Premier League and interest from Manchester United.",
+      "url": "https://www.aljazeera.com/sports/2026/12/22/al-hilals-watkins-dismisses-premier-league-return-amid-man-united-link?traffic_source=rss",
+      "points": [
+        "Watkins has scored 16 goals and provided seven assists in 18 appearances for Al-Hilal since August.",
+        "Manchester United is particularly interested in a striker due to Benjamin Sesko's injury.",
+        "The next transfer window opens on January 1 and closes on January 31."
+      ]
+    },
+    {
+      "summary": "Ugandan refugees, including Simba Rwanika, face severe shortages as aid diminishes.",
+      "url": "https://www.theguardian.com/global-development/2026/dec/22/life-on-3-a-month-ugandas-refugees-describe-daily-struggle-as-aid-runs-dry",
+      "points": [
+        "Simba Rwanika fled DRC in 2024 with his wife and six children after family members were killed.",
+        "Uganda hosts 2 million refugees but can only provide dwindling assistance.",
+        "Refugees receive little food, soap, sugar, or cooking oil, surviving on $3 monthly."
+      ]
+    },
+    {
+      "summary": "Suspected Chinese spies hijacked a confidential tip line of a US national security news site, raising concerns over cyber espionage threats to journalism.",
+      "significance": "The story highlights growing cyber espionage threats to journalism, specifically targeting sensitive national security reporting.",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
+      "points": [
+        "Investigation by Hewa Network linked the attack to Chinese hacking tools.",
+        "The compromised account was on the encrypted messaging app Signal.",
+        "The incident occurred in July, affecting The Intercept, a New York-based outlet."
+      ]
+    },
+    {
+      "summary": "Iran vows revenge after a US strike killed three Iranians and one Iraqi militant in Iraq, escalating tensions.",
+      "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+      "points": [
+        "Iran accused the US of terrorism and violating Iraqi sovereignty over the Monday attack.",
+        "Iraq\u2019s prime minister called the US strike a \u2018blatant violation of international law\u2019.",
+        "Iran attacked a US airbase in Kuwait with missiles, citing a separate US airspace violation."
+      ]
+    },
+    {
+      "summary": "UK PM expresses willingness to consider new laws to prevent third-party consent in response to Joanne Young's advocacy.",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
+      "points": [
+        "PM praises Joanne Young's bravery and supports strengthening consent laws.",
+        "Andy Burnham criticizes Westminster\u2019s culture of unattributable briefings.",
+        "PM plans to lead a national cultural change drive in the new year."
+      ]
+    },
+    {
+      "summary": "Democrat Greg Meeks criticizes Trump administration for prioritizing profits over national interests post-House vote on AI chip export controls.",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+      "points": [
+        "House unanimously passes Export Controls Modernization Act.",
+        "New York representative Greg Meeks states \"status quo has failed.\"",
+        "Attention shifts to potential successors for Trump, with JD Vance facing criticism."
+      ]
+    },
+    {
+      "summary": "City of London Corporation cancels mixed Christmas swim at Hampstead Heath, drawing criticism.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/22/scrooges-cancel-hampstead-london-mixed-christmas-swim",
+      "points": [
+        "Swimmers compare decision to Scrooge's actions.",
+        "Famous celebrities like Helena Bonham Carter have participated in the dip.",
+        "Corporation also banned nudity in showers, deemed \"ridiculous\" by swimmers."
+      ]
+    },
+    {
+      "summary": "Wessex Water is being prosecuted for alleged illegal sewage discharges, marking the first case from a criminal investigation into water firms.",
+      "url": "https://www.theguardian.com/environment/2026/dec/22/wessex-water-prosecution-alleged-sewage-discharges",
+      "points": [
+        "Environment Agency is prosecuting Wessex Water for permit breaches.",
+        "Case is the first from an investigation into widespread sewage dumping by water companies.",
+        "Permits issued by the Environment Agency regulate wastewater discharges into rivers and seas."
+      ]
+    },
+    {
+      "summary": "Australian parliament introduces security measures like mobile alarms for MPs following the alleged attack on Helen Haines.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb",
+      "points": [
+        "MPs to receive mobile duress alarms registered with emergency services.",
+        "New security measures announced two months after the alleged attack on Haines.",
+        "Some MPs previously expressed frustration over delayed security updates."
+      ]
+    },
+    {
+      "summary": "Claude refuses to complete an XSS audit on a user's website without \"Defense Access.\"",
+      "significance": "The story highlights limitations in AI-assisted security audits due to access restrictions, affecting users' ability to fully assess their website's vulnerabilities.",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "points": [
+        "Claude can identify vulnerable code areas but won't generate exploit scripts.",
+        "Locally hosting the website's source code may convince Claude of ownership.",
+        "Users are advised to apply for \"Defense Access\" and provide honest reasons."
+      ]
+    },
+    {
+      "summary": "Users on Hacker News discuss the overwhelming presence of AI-related content and the desire for a non-AI frontpage.",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "points": [
+        "Some users find AI discussions doomerist and depressing compared to past tech trends like crypto and NFTs.",
+        "The site has previously resisted filtering out specific topics like AI to maintain a broad discussion."
+      ]
+    },
+    {
+      "summary": "The article discusses the demise of Adobe Flash, attributing its death to Steve Jobs while highlighting the broader web standards movement's role.",
+      "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
+      "points": [
+        "Apple's iPhone, released in 2007, did not support Flash plugins, limiting website functionality on the device.",
+        "Steve Jobs is criticized for taking credit for Flash's demise, overshadowing the efforts of web developers pushing for browser standards.",
+        "Flash's decline was also due to security issues and the rise of more capable web technologies like JavaScript and HTML5."
+      ]
+    },
+    {
+      "summary": "Bosch introduces APIs for local and remote control of heat pumps and boilers.",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "points": [
+        "APIs enable reading live data and adjusting settings from applications.",
+        "Supports remote control and early error action for heat pumps and boilers.",
+        "Compliant with §14a EnWG for power data sharing and limitation."
+      ]
+    },
     {
       "summary": "UN appoints Catherine Pollard as caretaker chief due to stalled search for Antonio Guterres' successor.",
       "significance": "The appointment of a caretaker chief signals ongoing discord within the Security Council, potentially disrupting UN leadership continuity.",
@@ -3630,129 +3749,6 @@
         "Brad Fitzpatrick advised learning lower layers of the tech stack for optimization.",
         "Interactive explainers from AI can aid understanding but daily practice is essential for skill retention.",
         "Advent of Code challenges are suggested for hands-on coding practice without AI assistance."
-      ]
-    },
-    {
-      "summary": "Fibmalloc, a new memory allocator, promises faster performance for systems with predictable memory demand.",
-      "url": "https://github.com/rfgplk/fibmalloc",
-      "points": [
-        "Fibmalloc uses per-worker size-class runs for small objects and a Fibonacci buddy allocator for larger blocks.",
-        "Installation requires a C++23 compiler, GNU binutils, Python 3.12 or newer, and Git.",
-        "The allocator supports both header-only and full library builds, with examples using GCC."
-      ]
-    },
-    {
-      "summary": "ChatGPT introduces new features including email integration for dots, unified chat and work experience, and GPT-6.3 Astra model.",
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "points": [
-        "ChatGPT Plus, Pro, and Business users can now use dots to manage emails and tasks.",
-        "The separate Chat and Work tabs are removed, allowing all tasks in one conversation.",
-        "GPT-6.3 Astra model improves coding, visual design, and analysis capabilities, rolling out to eligible accounts."
-      ]
-    },
-    {
-      "summary": "The second season of \"Rivals\" tops the list of best TV shows in 2026 with dramatic plot twists and intense character dynamics.",
-      "significance": "The darker second season of \"Rivals\" upends expectations with dramatic deaths and heightened drama, solidifying its unique place in television.",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/15/the-50-best-tv-shows-of-2026-no-5-rivals",
-      "points": [
-        "Monica Baddingham's death during the Great Storm of 1987 upends Rutshire's social dynamics.",
-        "Tony Baddingham chases mourners out of his house with a shotgun, yelling profanely.",
-        "Rupert Campbell-Black suffers most, having been with Monica during her death."
-      ]
-    },
-    {
-      "summary": "AfD leader in Saxony-Anhalt plans to establish a 'remigration' unit and a mandatory work requirement for asylum seekers.",
-      "significance": "AfD leader's plans for 'remigration' unit and work requirement for asylum seekers highlight far-right influence in German politics.",
-      "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
-      "points": [
-        "Ulrich Siegmund aims to create a 'remigration' unit in Saxony-Anhalt.",
-        "Mandatory work requirement for asylum seekers is planned.",
-        "AfD's media plans, including exiting public broadcaster Rise, will be discussed."
-      ]
-    },
-    {
-      "summary": "California's supreme court suggests it may block Governor Newsom's plan to commute over 500 death sentences.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/15/california-supreme-court-death-sentence-commutations",
-      "points": [
-        "Governor Newsom's proposal is one vote short of approval.",
-        "Chief Justice Patricia Guerrero gave Newsom until Friday for additional details.",
-        "Three justices support, two oppose the universal commutation plan."
-      ]
-    },
-    {
-      "summary": "Financial watchdog scraps £9.1bn car finance compensation scheme due to errors in its figures.",
-      "url": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca",
-      "points": [
-        "FCA admits to inconsistencies in data used for determining consumer payouts.",
-        "Scheme's abandonment labeled a \"total embarrassment\" for the financial watchdog.",
-        "Initial compensation amount for the car finance scandal was £9.1bn."
-      ]
-    },
-    {
-      "summary": "The article distinguishes between skilled programmers and \"vibecoders,\" who rely heavily on AI without understanding underlying principles.",
-      "significance": "The story clarifies the distinction between skilled programmers who use AI as a tool and vibecoders who rely solely on AI without understanding underlying principles.",
-      "url": "https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/",
-      "points": [
-        "Skilled programmers use AI as a tool for learning and acceleration, not just a shortcut.",
-        "Vibecoding involves wishful thinking and iterating with prompts without deep understanding.",
-        "A vibecoder might request \"make it faster, fix all bugs\" without profiling or understanding issues."
-      ]
-    },
-    {
-      "summary": "MNT Research outlines its policy against using GenAI in contributions and communications, emphasizing human trust and understanding.",
-      "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
-      "points": [
-        "MNT prohibits GenAI/LLMs from generating contributions to their open-source software or hardware.",
-        "Use of GenAI for text or image communication on MNT platforms will be flagged, deleted, and repeat offenders banned.",
-        "Despite restrictions, LLM-generated code has already infiltrated parts of MNT's software stack, such as the Linux kernel."
-      ]
-    },
-    {
-      "summary": "The article discusses the versatile uses of OpenSSH beyond just logging into servers, highlighting its role in managing various network tasks securely.",
-      "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
-      "points": [
-        "OpenSSH 10.6 supports hybrid post-quantum key exchange and hybrid authentication keys.",
-        "OpenBSD's proactive security measures, such as work done in 2001, protected against a 2024 Qualys-reported bug.",
-        "SSH port forwarding examples show how to securely access services on remote servers without exposing them publicly."
-      ]
-    },
-    {
-      "summary": "Far-right politicians in Europe are pushing a policy called 'remigration', advocating for the deportation of migrants, gaining political traction.",
-      "significance": "The story matters because it highlights the rising political acceptance of extreme anti-immigration policies in Europe, potentially impacting migrant communities' rights and safety.",
-      "url": "https://www.theguardian.com/news/video/2026/dec/15/send-them-back-how-remigration-entered-the-political-mainstream-video",
-      "points": [
-        "Germany elected its first far-right state premier since WWII, Ulrich Siegmund, who campaigned on 'remigration'.",
-        "The policy, also promoted by Austrian extremist Martin Sellner, is criticized as a euphemism for ethnic cleansing.",
-        "Spain\u2019s Vox party, also campaigning on remigration, is preparing to enter government."
-      ]
-    },
-    {
-      "summary": "UK Prime Minister discusses relations with China, while insisting UK supports Ukraine joining NATO despite recent comments.",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-      "points": [
-        "Andy Burnham met Chinese President Xi Jinping at the G20 summit.",
-        "UK and China aim to strengthen ties on 55th anniversary of ambassadorial relations.",
-        "UK Prime Minister affirms support for Ukraine joining NATO, despite recent remarks."
-      ]
-    },
-    {
-      "summary": "Sainsbury\u2019s, UK\u2019s second biggest supermarket, reports a cyber-attack that accessed customers\u2019 personal data from its food pre-ordering site.",
-      "significance": "The story matters as it highlights a significant cyber-attack on Sainsbury\u2019s, affecting thousands of customers\u2019 personal data, emphasizing ongoing cybersecurity risks in major retail.",
-      "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
-      "points": [
-        "Cyber-attack compromised names and addresses of thousands of customers.",
-        "Affected site is used for pre-ordering Christmas food items like sandwiches and cakes.",
-        "Sainsbury\u2019s is the UK\u2019s second largest supermarket chain impacted by such an attack."
-      ]
-    },
-    {
-      "summary": "Loop Engineering focuses on designing adaptable AI loops that autonomously work, evaluate, and correct themselves towards a measurable goal.",
-      "significance": "The story matters because it outlines principles for creating adaptable and efficient AI-driven loops, affecting software development and maintenance processes.",
-      "url": "https://jonathannen.com/principles-of-loop-engineering/",
-      "points": [
-        "Each loop has one measurable purpose and a limit (L) for open PRs to prevent backlog jams.",
-        "Automerge increases throughput; 77 manually merged PRs out of 100 indicates a 23% automerge ratio.",
-        "Loops should have distinct ownership to avoid oscillation and should be directed acyclic graphs (DAGs)."
       ]
     }
   ]
