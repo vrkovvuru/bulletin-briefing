@@ -1,6 +1,62 @@
 {
-  "generated": "2026-12-22T21:42:09.275119Z",
+  "generated": "2026-12-22T23:41:41.005395Z",
   "summaries": [
+    {
+      "summary": "A 17-year-old boy found dead with stab wounds after a car crash in Eltham, London.",
+      "significance": "Police investigating teenager's death as murder after he was found with fatal stab wounds following a car crash in London.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Teenager died at the scene on Eltham Road, Greenwich, around 00:35 GMT on Tuesday.",
+        "Police investigating as murder, no other vehicles involved in the crash.",
+        "Metropolitan Police seeking information, increased presence in the area."
+      ]
+    },
+    {
+      "summary": "Russian attacks on Zaporizhzhia and Kyiv have killed at least six people and injured nine.",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "points": [
+        "At least six killed and nine injured in Zaporizhzhia during a three-hour Russian bombardment.",
+        "Zaporizhzhia, with a prewar population of 700,000, is near the frontline and on the Dnipro River.",
+        "Zelenskyy claims the attacks aim to split the city by destroying its bridges."
+      ]
+    },
+    {
+      "summary": "A medication for managing missed miscarriages may soon be PBS-subsidised, reducing costs for thousands of women.",
+      "significance": "The story matters because it indicates potential PBS listing for medication managing missed miscarriages, making treatment more affordable for thousands of women.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
+      "points": [
+        "The Pharmaceutical Benefits Advisory Committee recommended MS-2 Step for PBS subsidy in November.",
+        "MS-2 Step combines mifepristone and misoprostol for at-home treatment.",
+        "Women could pay as little as $25 for the medication if listed on the PBS."
+      ]
+    },
+    {
+      "summary": "Trump warmly welcomes new Israeli PM Eisenkot to Mar-a-Lago for talks on Iran and regional tensions.",
+      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+      "points": [
+        "Trump and Eisenkot meet at Mar-a-Lago for first discussions since Netanyahu's ouster.",
+        "Talks likely to focus on preventing Iran from acquiring nuclear weapons.",
+        "Trump signals unwillingness to support Netanyahu\u2019s protest campaign against new government."
+      ]
+    },
+    {
+      "summary": "Egyptian singer Mohamed Mounir, known for blending Nubian melodies with pop and other genres, died at 72.",
+      "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+      "points": [
+        "Egypt\u2019s culture ministry called Mounir a unique artist.",
+        "Mounir's music combined Nubian melodies with pop, jazz, and reggae.",
+        "He died on Monday at the age of 72."
+      ]
+    },
+    {
+      "summary": "Spritely Goblins v0.19.0 introduces an end-to-end encrypted relay system called \"prelay\".",
+      "url": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
+      "points": [
+        "Introduces \"prelay\" system for encrypted relays, allowing users on different servers to communicate.",
+        "Relay system requires minimal resources, deployable on cheap VPS or home computers.",
+        "Racket version of Goblins not updated yet, causing interoperability issues with Guile Goblins."
+      ]
+    },
     {
       "summary": "Anthony Barry, England's assistant manager, is close to becoming Ipswich's new manager after Gary O\u2019Neil's sacking.",
       "significance": "Anthony Barry's potential appointment as Ipswich manager marks his first senior managerial role, following Gary O\u2019Neil's sacking and aiming to improve Ipswich's Premier League standing.",
@@ -3692,62 +3748,6 @@
         "The study tested 8 AI models on 70 paired Chest and Abdominal CTs, finding that even the best model failed 81% of the time.",
         "AI models performed well on narrow tasks like detecting pleural effusion but struggled with comprehensive clinical reports.",
         "The study also found that increasing reasoning effort had minimal impact on improving report accuracy."
-      ]
-    },
-    {
-      "summary": "Old CPUs can handle strong cryptography efficiently, challenging the notion that cryptography is inherently expensive.",
-      "url": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/",
-      "points": [
-        "Xeon Gold 6134, released in 2017, achieves nearly 3.7 gigabytes of authenticated encryption per second.",
-        "P-521 elliptic curve cryptography outperforms P-384 on the tested machine, offering more security with faster operation.",
-        "ML-KEM, a post-quantum cryptography method, outperforms traditional ECDH methods on the same hardware."
-      ]
-    },
-    {
-      "summary": "Datasette 1.0a49 introduces column extraction, a new API explorer, and improved permission debugging.",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
-      "points": [
-        "Column extraction allows selecting and extracting columns to another table with a foreign key.",
-        "New API explorer added for better navigation and interaction.",
-        "Tracks 200 most recent permission checks for debugging by users with permissions-debug permission."
-      ]
-    },
-    {
-      "summary": "A new plugin for Datasette Agent uses Fly.io's Sprites 2.0 for sandboxed code execution.",
-      "significance": "The story matters as it introduces a new plugin enabling sandboxed code execution in Datasette Agent, enhancing data import and cleanup capabilities beyond SQL.",
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-      "points": [
-        "Released Sprites 2.0 today by Fly.io for sandboxed code execution.",
-        "Plugin named datasette-agent-sandbox-sprites demonstrates new capabilities.",
-        "No compensation received for the video despite past sponsorship from Fly.io."
-      ]
-    },
-    {
-      "summary": "A man faces 29 manslaughter charges in connection with the 2010 Pike River mine disaster in New Zealand.",
-      "significance": "The arrest marks a significant legal step for the families of the 29 victims, 16 years after the Pike River mine disaster, transforming the tragedy into a criminal case.",
-      "url": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
-      "points": [
-        "The man was arrested abroad and awaits extradition to New Zealand.",
-        "Families of the 29 victims have waited 16 years for charges to be filed.",
-        "The disaster occurred in November 2010, caused by methane gas explosions."
-      ]
-    },
-    {
-      "summary": "Europe's protected areas face increased wildfire risk, with a significant rise in affected conservation zones over two decades.",
-      "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
-      "points": [
-        "Protected areas are more than twice as likely to burn now compared to two decades ago.",
-        "Nearly a third of the area burned between 2020 and 2025 was within Europe\u2019s conservation areas.",
-        "Between 2002 and 2006, only 13% of the burned area was inside protected regions."
-      ]
-    },
-    {
-      "summary": "James Logan, a chemical ecologist, discusses how understanding olfaction could revolutionize health and longevity.",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/16/how-smell-could-transform-health-diagnosis-james-logan",
-      "points": [
-        "Logan compares insects' smelling abilities to \"Transformers,\" highlighting their extraordinary sensory capabilities.",
-        "Insects can detect smells over vast distances; moths can sense others from two kilometers away.",
-        "Logan suggests that comprehending olfaction could accelerate disease diagnosis and improve quality of life."
       ]
     }
   ]
