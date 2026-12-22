@@ -1,6 +1,72 @@
 {
-  "generated": "2026-12-22T19:44:08.605847Z",
+  "generated": "2026-12-22T21:42:09.275119Z",
   "summaries": [
+    {
+      "summary": "Anthony Barry, England's assistant manager, is close to becoming Ipswich's new manager after Gary O\u2019Neil's sacking.",
+      "significance": "Anthony Barry's potential appointment as Ipswich manager marks his first senior managerial role, following Gary O\u2019Neil's sacking and aiming to improve Ipswich's Premier League standing.",
+      "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
+      "points": [
+        "Gary O\u2019Neil sacked following Ipswich\u2019s 4-0 loss to Brighton.",
+        "Barry, 40, seeks his first senior managerial role at Ipswich.",
+        "Ipswich currently 19th in Premier League, near relegation zone."
+      ]
+    },
+    {
+      "summary": "Australia's south-east to experience a significant temperature drop and cooler conditions on Christmas Day, offering relief from bushfires.",
+      "significance": "Cooler weather provides relief for firefighters battling bushfires in Australia's southeast.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+      "points": [
+        "Temperature forecast to drop by up to 20C across south-east Australia.",
+        "Cooler conditions aiding firefighters in Victoria and Tasmania.",
+        "Bushfires near Launceston, Ballarat, and South Australia\u2019s Riverland downgraded."
+      ]
+    },
+    {
+      "summary": "Family and supporters of Nolan Wells demand a congressional investigation into his death, six months after his body was found on a Mississippi island.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/nolan-wells-congressional-investigation",
+      "points": [
+        "Bernice King and NAACP members joined the Wells family at a press conference in Atlanta.",
+        "Mississippi grand jury declined to bring charges in Wells\u2019s case in September.",
+        "Two autopsies concluded the cause and manner of Wells\u2019s death were undetermined."
+      ]
+    },
+    {
+      "summary": "UK's power grid operator, Neso, may need additional funding due to rising costs of maintaining power balance.",
+      "url": "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
+      "points": [
+        "Neso anticipates needing extra liquidity before April.",
+        "The need arises from increased costs of balancing the power grid.",
+        "Claims of cover-ups and poor governance accompany the financial concerns."
+      ]
+    },
+    {
+      "summary": "OpenRouter launches \"Verified ZDR,\" a new tier ensuring higher data retention standards for providers.",
+      "significance": "OpenRouter's Verified ZDR program introduces stricter data retention standards and independent audits, affecting how user data is handled by AI providers.",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "points": [
+        "Modal is the first provider to join Verified ZDR, passing quarterly independent audits.",
+        "Providers must meet strict criteria, including not writing data to persistent storage or logs.",
+        "Audits are conducted by approved security firms every three months to maintain Verified status."
+      ]
+    },
+    {
+      "summary": "Users reminded to upvote interesting stories on Hacker News' /newest page to influence front page content.",
+      "url": "https://news.ycombinator.com/item?id=51008888",
+      "points": [
+        "Upvoting boosts points of stories on the /newest page.",
+        "/pool offers an alternative front page for those unsatisfied with the official one.",
+        "Users with 31 karma can flag content that breaks site rules."
+      ]
+    },
+    {
+      "summary": "Studies reveal that AI's impact on climate change is worse than previously understood, potentially increasing global emissions significantly.",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "points": [
+        "AI could increase global climate pollution by up to 11% over the next 15 years if not regulated.",
+        "Data centers could increase U.S. climate pollution by over 10% if they rely on off-grid gas power.",
+        "AI is boosting the oil and gas industry, potentially enhancing fossil fuel extraction and increasing emissions."
+      ]
+    },
     {
       "summary": "UN claims Israel hasn't eased Gaza aid blockade despite new government's apparent softening, as winter cold claims fifth child.",
       "significance": "UN official states Israel has not eased Gaza aid blockade, highlighting ongoing crisis as winter deaths mount.",
@@ -3682,73 +3748,6 @@
         "Logan compares insects' smelling abilities to \"Transformers,\" highlighting their extraordinary sensory capabilities.",
         "Insects can detect smells over vast distances; moths can sense others from two kilometers away.",
         "Logan suggests that comprehending olfaction could accelerate disease diagnosis and improve quality of life."
-      ]
-    },
-    {
-      "summary": "Researchers warn that heatwaves can make male zebrafish sterile, signaling potential human fertility issues in a warming climate.",
-      "url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
-      "points": [
-        "Study shows male zebrafish can become sterile during heatwaves.",
-        "Global human sperm counts have crashed in recent decades.",
-        "Plastics, forever chemicals, air pollution, and unhealthy lifestyles are also linked to declining fertility."
-      ]
-    },
-    {
-      "summary": "Trump indicates US AI regulation stance hinges on China's actions, discussing the issue with Xi at the G20 summit.",
-      "significance": "The story matters because it indicates the US's willingness to follow China's lead on AI regulation, potentially shaping global AI policy directions.",
-      "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
-      "points": [
-        "Trump suggests US will implement AI guardrails if China does.",
-        "Discussion took place during dinner at the G20 summit in Miami.",
-        "Trump previously opposed global AI regulation but is open to a US-China led approach."
-      ]
-    },
-    {
-      "summary": "Richard Coles discusses his transition from being a member of the band Communards to becoming a vicar.",
-      "url": "https://www.theguardian.com/lifeandstyle/audio/2026/dec/16/richard-coles-vicar-and-broadcaster-podcast",
-      "points": [
-        "Coles was part of the Communards, which had a No 1 hit in the UK.",
-        "Before joining the church, Coles was openly gay and left school at 16.",
-        "He now appears on the podcast \"Comfort Eating\" with Siobhán McSweeney."
-      ]
-    },
-    {
-      "summary": "Australian band Temper Trap criticizes PM Albanese for using their song without permission in a video promoting AI.",
-      "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
-      "points": [
-        "Band expresses disappointment over uncredited use of their song Sweet Disposition.",
-        "Video featured Albanese's meeting with OpenAI CEO Sam Altman at G20 in Miami.",
-        "Song was used to promote an AI agenda that the band believes undermines creators' rights."
-      ]
-    },
-    {
-      "summary": "AI-based cyberattack tools like ARTEX are exploiting tech debt, leading to numerous data breaches and outages in the U.S.",
-      "significance": "The story highlights how AI-based attack tools exploit existing security weaknesses, underscoring the urgent need to address tech debt in organizations.",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "points": [
-        "ARTEX, an AI penetration testing tool, was taken offline in October 2026 but had already been forked into dozens of variants.",
-        "ARTEX and similar tools exploit low-level misconfigurations and vulnerabilities, requiring minimal technical skill from attackers.",
-        "The FBI warns that these tools automate vulnerability exploitation, enabling small groups to conduct large-scale attacks."
-      ]
-    },
-    {
-      "summary": "Indigenous artist and healer Kunmanara (Betty) Muffler, known for her monochromatic paintings, has passed away at 82.",
-      "significance": "Muffler's death marks the loss of a significant Indigenous voice in art and healing, affecting cultural preservation and activism.",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82",
-      "points": [
-        "Muffler was displaced as a child due to British nuclear testing at Maralinga.",
-        "She began her artistic career in her seventies, focusing on healing Country.",
-        "Muffler held the titles of senior artist and ngangkari (traditional healer)."
-      ]
-    },
-    {
-      "summary": "Zelenskyy offers to step down to end the war, while Putin demands a legitimate government for peace talks.",
-      "significance": "Zelenskyy's willingness to step down highlights the complex political dynamics and challenges in ending the war with Russia.",
-      "url": "https://www.theguardian.com/world/2026/dec/16/ukraine-war-briefing-zelenskyy-step-down-president-to-end-conflict",
-      "points": [
-        "Zelenskyy's term officially ended in 2024, but martial law prevents elections.",
-        "Trump urged Zelenskyy to hold elections, despite the logistical challenges.",
-        "A Russian missile attack on Kyiv killed at least seven people and caused heating outages."
       ]
     }
   ]
