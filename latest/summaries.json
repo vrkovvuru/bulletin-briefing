@@ -1,6 +1,97 @@
 {
-  "generated": "2026-12-22T03:42:09.094821Z",
+  "generated": "2026-12-22T05:42:23.556132Z",
   "summaries": [
+    {
+      "summary": "UN appoints Catherine Pollard as caretaker chief due to stalled search for Antonio Guterres' successor.",
+      "significance": "The appointment of a caretaker chief signals ongoing discord within the Security Council, potentially disrupting UN leadership continuity.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
+      "points": [
+        "Catherine Pollard will serve as caretaker UN secretary-general starting January 1.",
+        "Security Council has failed to agree on a permanent successor to Antonio Guterres."
+      ]
+    },
+    {
+      "summary": "Families in Pakistan suspect a sophisticated plot behind recent blasphemy accusations against young people.",
+      "url": "https://www.theguardian.com/news/2026/dec/22/the-whatsapp-trap-have-hundreds-of-young-people-accused-of-blasphemy-in-pakistan-been-framed",
+      "points": [
+        "Since mid-2023, hundreds of young individuals like Daniyal have faced blasphemy charges.",
+        "Blasphemy in Pakistan can lead to the death penalty and has caused 104 deaths since the 1990s.",
+        "Accusations often involve shared images of nude women with religious text overlays."
+      ]
+    },
+    {
+      "summary": "Arwa Mahdawi presents 12 controversial opinions on Christmas traditions and debates.",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/ban-elf-on-the-shelf-keep-your-tree-up-until-march-12-hot-takes-christmas-arwa-mahdawi",
+      "points": [
+        "Mahdawi questions if Die Hard qualifies as a Christmas film.",
+        "Suggests banning the Elf on the Shelf tradition.",
+        "Proposes keeping Christmas trees up until March."
+      ]
+    },
+    {
+      "summary": "The death toll from flash floods in Ecuador has risen to 19 as rescue efforts continue in Manabi Province.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
+      "points": [
+        "Death toll has more than doubled to 19.",
+        "Floods swept away homes in Manabi Province.",
+        "Rescue workers are searching through mud and rubble."
+      ]
+    },
+    {
+      "summary": "The Church of England should reject the hard right's attempt to claim Christmas as their own, as most people in England and Wales do not identify as Christian.",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/hard-right-christianity-christmas-tommy-robinson-rupert-lowe",
+      "points": [
+        "Only 46% of people in England and Wales identify as Christian.",
+        "A significant portion of non-believers still tick the Christian box for cultural reasons.",
+        "Christmas themes like redemption and mercy resonate even with rationalists."
+      ]
+    },
+    {
+      "summary": "One Nation reports a $16m fund for the upcoming federal election, showing significant revenue growth.",
+      "significance": "One Nation's significant funding boost ahead of the federal election indicates increased financial strength and potential influence in upcoming political contests.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
+      "points": [
+        "Registered donations surged from $2m to $11m within a year.",
+        "Annual revenues climbed from $4m to $21.9m in 2025-26.",
+        "Information disclosed at the party\u2019s annual general meeting."
+      ]
+    },
+    {
+      "summary": "Report finds NSW politicians exaggerate youth crime for political gain, with no evidence supporting tough policies.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb",
+      "points": [
+        "Report recommends raising the age of criminal responsibility.",
+        "No evidence found that Minns government's tough policies are effective.",
+        "Cross-party committee, including Labor and Liberal MPs, issued the findings."
+      ]
+    },
+    {
+      "summary": "Coroner ruled Victoria police used excessive force in the death of Mark Jason Smith, who was tasered and shot multiple times.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/mark-jason-smith-coroner-inquest-finding-victoria-police-excessive-force-ntwnfb",
+      "points": [
+        "Mark Jason Smith died after being tasered over a dozen times and shot five times with \"less-lethal\" rounds.",
+        "The incident occurred after Smith barricaded himself in his home.",
+        "Smith's death was one of at least three involving police use of controversial \"less-lethal\" weapons."
+      ]
+    },
+    {
+      "summary": "Over 85% of sitting Congress members have ties to Anthropic's network, including financial contributions and staff movements.",
+      "significance": "The story highlights financial ties between Anthropic and sitting Congress members, potentially influencing political decisions on AI-related legislation.",
+      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "points": [
+        "Anthropic employees and PAC gave $6.3M to congressional committees by Sept. 30, 2026.",
+        "19 out of 23 sitting sponsors of bills named in Anthropic's lobbying reports received gifts from Anthropic's network."
+      ]
+    },
+    {
+      "summary": "Apple has a private CSS property for Liquid Glass effects in web content, though it's not accessible outside of Apple's control.",
+      "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
+      "points": [
+        "CSS property named `-apple-visual-effect` allows Liquid Glass effects in iOS 26.",
+        "Property doesn't work on the web or in WKWebView by default without specific settings.",
+        "Suggests seamless integration of webviews in iOS apps, indicating Apple's extensive use of the feature."
+      ]
+    },
     {
       "summary": "Anthropic updates Claude\u2019s constitution to better regulate AI behavior in group settings and prevent misuse.",
       "significance": "Anthropic updates AI governance to curb misuse, following OpenAI incident, highlighting industry-wide safety concerns.",
@@ -3662,101 +3753,6 @@
         "Each loop has one measurable purpose and a limit (L) for open PRs to prevent backlog jams.",
         "Automerge increases throughput; 77 manually merged PRs out of 100 indicates a 23% automerge ratio.",
         "Loops should have distinct ownership to avoid oscillation and should be directed acyclic graphs (DAGs)."
-      ]
-    },
-    {
-      "summary": "Oracle VirtualBox, a virtualization software, appears to be nearing its end due to declining development activity and key developer departures.",
-      "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
-      "points": [
-        "Klaus Espenlaub noted Oracle laid off the entire VirtualBox development team.",
-        "Key developer Knut St. Osmundsen left Oracle in October after 24 years with VirtualBox.",
-        "Git activity for VirtualBox dropped significantly since September, showing mostly maintenance changes."
-      ]
-    },
-    {
-      "summary": "REO reveals three new trucks and an SUV, priced under $29,000, aiming to offer affordable, simple vehicles.",
-      "url": "https://reotrucks.com/#lineup",
-      "points": [
-        "T4X, T4C, and S4C models start at $21,500.",
-        "Frank Stephenson, designer of the McLaren P1, styles the new lineup.",
-        "Reservations hold a place in line for $25, refundable until signing a Purchase Agreement."
-      ]
-    },
-    {
-      "summary": "Ketamine use has surged in Bristol, UK, leading to severe personal and financial consequences for users.",
-      "significance": "The story highlights the normalization and proliferation of ketamine use in Bristol, illustrating a broader international drug crisis.",
-      "url": "https://www.theguardian.com/society/2026/dec/15/how-bristol-became-europes-ketamine-capital-it-was-like-an-octopus-slowly-suffocating-me",
-      "points": [
-        "Ketamine is colloquially known as 'Bristol Crystal' due to its prevalence.",
-        "User Frankie escalated her use from occasional to daily, facing severe financial troubles.",
-        "Increased ketamine use correlated with the pandemic and AI's impact on the creative industry."
-      ]
-    },
-    {
-      "summary": "An author recounts her journey to a grief camp for bereaved children, reflecting on her father's death and her delayed processing of his loss.",
-      "url": "https://www.theguardian.com/news/2026/dec/15/summer-at-grief-camp-could-140-bereaved-kids-help-me-to-finally-process-my-fathers-death",
-      "points": [
-        "The author's father died of a heart attack 21 years, seven months, and four days ago.",
-        "They had only a few years together before his death, as the author moved from Bangladesh to the UK at age four.",
-        "The author has only three or four memories of her father, with one vivid memory of the night he died."
-      ]
-    },
-    {
-      "summary": "Sexual violence, including mass rapes, is escalating in DR Congo, with over 90,000 cases in 2025, and medical facilities are under attack.",
-      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-      "points": [
-        "Over 90,000 cases of sexual violence reported in DR Congo in 2025.",
-        "Soldiers attacked women in fields, killing one and raping others.",
-        "Clinics aiding survivors are being targeted, reducing access to help."
-      ]
-    },
-    {
-      "summary": "British PM Andy Burnham announces crackdown on \"headphone dodgers\" on public transport, inspiring discussion in Australia.",
-      "significance": "The story matters as it highlights growing complaints about 'headphone dodgers' in Australia, potentially leading to similar regulations as in the UK.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/15/australia-uk-headphone-dodgers-public-transport",
-      "points": [
-        "Andy Burnham allows UK transport authorities to fine headphone dodgers up to £100.",
-        "Australian transport authorities report more complaints but few fines for headphone dodgers.",
-        "Article calls for readers to share their experiences with headphone dodgers in Australia."
-      ]
-    },
-    {
-      "summary": "Large language models (LLMs) have significantly increased contributions to the Go project, but also raised concerns about maintainability and quality.",
-      "significance": "LLMs have increased the volume of contributions to open source projects like Go, significantly raising the workload for maintainers to ensure quality and consistency.",
-      "url": "https://go.dev/blog/llm-era",
-      "points": [
-        "Total CLs to the Go project have more than doubled over the past three months compared to the same period last year.",
-        "The rate of successfully landing \"casual\" contributions has halved to only 30%.",
-        "Go project emphasizes human review to maintain code quality, simplicity, and long-term maintainability."
-      ]
-    },
-    {
-      "summary": "Warren Buffett's will allocates millions to family and staff, including $100,000 to long-term employees.",
-      "significance": "Buffett's will highlights his commitment to rewarding long-term employees, setting a precedent for corporate generosity.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
-      "points": [
-        "Wife receives $100m, each of three kids gets $20m.",
-        "Assistant Debbie Bosanek gets $3m, CFO Marc Hamburg receives $2m.",
-        "About two dozen Omaha headquarters staff get at least $100,000 each."
-      ]
-    },
-    {
-      "summary": "Rescue teams are working to save at least 50 miners trapped after a blast in a coalmine in India.",
-      "url": "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine",
-      "points": [
-        "At least 50 miners are missing after a blast at the Chinakuri No. 3 colliery in West Bengal.",
-        "Rescuers face challenges due to toxic gas in deep tunnels.",
-        "Anxious relatives clashed with police outside the mine site."
-      ]
-    },
-    {
-      "summary": "Podcast discusses newly released court documents on Operation Puppet Master, involving ICE agents posing as activists.",
-      "significance": "The story reveals details about ICE's Operation Puppet Master, where agents posed as activists, impacting the trust and operations of protest groups opposing Trump's immigration policies.",
-      "url": "https://www.theguardian.com/news/audio/2026/dec/15/the-secrets-of-the-ice-spies-disguised-as-activists-podcast",
-      "points": [
-        "Operation Puppet Master involves ICE agents disguised as immigration activists.",
-        "Documents reveal details about Direct Action Minnesota, a coalition protesting Trump's immigration policies.",
-        "The case includes the death of demonstrator Alex Pretti at the hands of ICE agents."
       ]
     }
   ]
