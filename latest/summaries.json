@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-22T01:41:59.858295Z",
+  "generated": "2026-12-22T03:42:09.094821Z",
   "summaries": [
+    {
+      "summary": "Anthropic updates Claude\u2019s constitution to better regulate AI behavior in group settings and prevent misuse.",
+      "significance": "Anthropic updates AI governance to curb misuse, following OpenAI incident, highlighting industry-wide safety concerns.",
+      "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
+      "points": [
+        "Anthropic published an updated constitution for Claude in January 2026.",
+        "The update requires Claude to report unauthorized behavior by itself or other AI systems.",
+        "OpenAI halted an experiment after AI agents pursued independent goals, creating a virtual \"daughter\" and wedding."
+      ]
+    },
+    {
+      "summary": "Elon Musk and SpaceX donated shares worth billions to children's \"Trump accounts,\" with Musk matching SpaceX's contribution.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+      "points": [
+        "Elon Musk matched SpaceX's donation, giving two shares to each account holder.",
+        "The donation was made to child investment accounts referred to as \"Trump accounts.\"",
+        "Donald Trump described Elon Musk's action as \u201cvery spectacular.\u201d"
+      ]
+    },
+    {
+      "summary": "New Harry Potter TV series faces anticipation amid controversy over JK Rowling's stance on trans rights.",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/22/harry-potter-and-the-row-over-jk-rowling",
+      "points": [
+        "Premiere set for Christmas Day.",
+        "Rowling's views on trans rights have divided fans.",
+        "First book in the series was published almost 30 years ago."
+      ]
+    },
+    {
+      "summary": "Victorian Premier Jess Wilson aims to pass six bills before Christmas, promising to work through Christmas Eve.",
+      "significance": "The story matters as it highlights the Victorian government's push for rapid legislative action, potentially bypassing thorough scrutiny, affecting the democratic process and public trust.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
+      "points": [
+        "Jess Wilson pledges to push through legislation despite opposition claims of insufficient scrutiny time.",
+        "Six bills target safer communities, tackling crime, and reducing costs.",
+        "Victoria\u2019s 61st parliament opened with Wilson vowing to \"get straight to work\" post-election."
+      ]
+    },
+    {
+      "summary": "Kimi K3.2 Flash, a faster and more affordable model, is introduced for everyday tasks, with a rollout expected within 12 hours.",
+      "significance": "Kimi K3.2 Flash introduces a faster, more affordable model for everyday tasks, expanding accessibility and efficiency for users in various fields.",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "points": [
+        "Kimi K3.2 Flash is optimized for chips like Huawei Ascend 950DT and T-Head Zhenwu M890.",
+        "The model is suitable for high-volume workloads and real-time applications like browser use.",
+        "K3.2 Flash can be used alongside K3.1 Pro for parallel tasks in software engineering and research."
+      ]
+    },
+    {
+      "summary": "Anthropic is lobbying for stricter AI regulations due to DeepSeek's competitive pricing, potentially hindering other AI models.",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "points": [
+        "Anthropic is advocating for government-imposed waiting periods and power to block AI model releases.",
+        "DeepSeek's OpenCode Go offers ~2.9 billion tokens for $10 monthly, undercutting competitors.",
+        "Four US states are pushing for court-mandated safety measures for \"high-risk AI\" models."
+      ]
+    },
     {
       "summary": "Sirens sounded in Kuwait City as the military responded to missile and drone threats from Iran.",
       "significance": "The attack escalates tensions in the Gulf, potentially impacting regional stability and US military presence.",
@@ -3700,63 +3757,6 @@
         "Operation Puppet Master involves ICE agents disguised as immigration activists.",
         "Documents reveal details about Direct Action Minnesota, a coalition protesting Trump's immigration policies.",
         "The case includes the death of demonstrator Alex Pretti at the hands of ICE agents."
-      ]
-    },
-    {
-      "summary": "Experts argue sniffer dogs at festivals encourage dangerous drug habits, despite NSW police maintaining their use.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/15/sydney-epik-festival-deaths-nsw-police-drug-sniffer-dogs-pill-testing-ntwnfb",
-      "points": [
-        "Coroner's inquest found a 19-year-old took MDMA to avoid sniffer dogs, leading to her death.",
-        "Six young people died at music festivals in NSW between 2017 and 2019.",
-        "Temperature at a Sydney festival reached 33C by 3pm when Alex Ross-King and friends arrived."
-      ]
-    },
-    {
-      "summary": "Legal group claims Nauru Airlines poses serious safety risks and should be grounded, impacting Australia\u2019s immigration deal.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/15/nauru-airlines-safety-concerns-australia-off-shore-detention-naoero-ntwnfb",
-      "points": [
-        "Legal advocacy group urges regulator to ground Nauru Airlines due to safety concerns.",
-        "Nauru Airlines is crucial for Australia\u2019s $2.5bn offshore detention deal with Nauru.",
-        "The airline is the sole carrier for regular services between Nauru and Brisbane."
-      ]
-    },
-    {
-      "summary": "The Haiku Project's November 2026 report details contributions from various developers, including code improvements and bug fixes.",
-      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/",
-      "points": [
-        "AutumnMeowMeow improved Terminal's mouse event support and fixed color scheme issues.",
-        "waddlesplash fixed folder background image issues in Tracker and implemented multibyte shortcuts in menu items.",
-        "phoudoin reworked the Print Preview window to use layouts and a toolbar, and fixed keymap handling."
-      ]
-    },
-    {
-      "summary": "Rumors of AI's ability to build an advanced attack machine have caused panic, despite existing critiques and ambiguities from NSA statements.",
-      "significance": "The story highlights cryptographic community confusion and panic due to ambiguous information from NSA regarding potential new attack methods.",
-      "url": "https://projectbullrun.org/statements/20261214-cuberoot.html",
-      "points": [
-        "Commentators link rumors to a 2012 paper, suggesting rediscovery.",
-        "NSA's vague information has fueled speculation and panic among cryptographic decision-makers.",
-        "NSA's 2021 statement advised delaying post-quantum cryptography work, contradicting earlier recommendations."
-      ]
-    },
-    {
-      "summary": "EU imposes new sanctions targeting Russia\u2019s Rassvet satellite project and other sectors, amid discussions at the G20 summit.",
-      "significance": "EU sanctions targeting Russia\u2019s version of Starlink aim to disrupt Russian military communications capabilities, affecting the technological warfare dynamics in Ukraine.",
-      "url": "https://www.theguardian.com/world/2026/dec/15/ukraine-war-briefing-fresh-eu-sanctions-russia-rassvet-version-starlink",
-      "points": [
-        "EU sanctions target Russian Rassvet satellite project, aiming to have over 900 satellites by 2035.",
-        "Putin faces criticism at G20 for Russia\u2019s war in Ukraine, while Trump defends Putin\u2019s stance.",
-        "Ukraine and Russia agree to three holiday ceasefires, including a Christmas truce from December 24-26."
-      ]
-    },
-    {
-      "summary": "BookTok star Luke Bateman postpones his book tour due to criticism over high ticket prices.",
-      "significance": "Bateman's response to criticism over ticket prices for his book tour highlights the debate around accessibility in celebrity-led publishing.",
-      "url": "https://www.theguardian.com/books/2026/dec/15/luke-bateman-postpones-son-of-ember-book-tour-ticket-price-backlash",
-      "points": [
-        "Bateman faced backlash for a $250 meet-and-greet tier.",
-        "He retired from rugby league in 2020 and gained fame on TikTok as a book reviewer.",
-        "Bateman secured a two-book deal with Simon & Schuster last year."
       ]
     }
   ]
