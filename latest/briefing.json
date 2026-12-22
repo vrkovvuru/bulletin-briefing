@@ -2,24 +2,6 @@
   "date": "2026-12-22",
   "stories": [
     {
-      "title": "Man convicted of threatening Andrew Mountbatten-Windsor",
-      "url": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.",
-      "alsoReportedBy": ["The Guardian"]
-    },
-    {
-      "title": "Sixth man jailed for sexual abuse of Joanne Young",
-      "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.",
-      "alsoReportedBy": ["The Guardian"]
-    },
-    {
       "title": "Six members of Maradona's medical team guilty of contributing to his death",
       "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -29,22 +11,76 @@
       "alsoReportedBy": ["The Guardian"]
     },
     {
-      "title": "Israeli attacks kill five Palestinians across Gaza",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
+      "title": "Man convicted of threatening Andrew Mountbatten-Windsor",
+      "url": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Israeli fire and air strikes have killed five Palestinians, including two women, and wounded 18 others in Gaza.",
+      "summary": "Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.",
+      "alsoReportedBy": ["The Guardian"]
+    },
+    {
+      "title": "Israel has not lifted Gaza aid blockade, says UN, as fifth child dies of hypothermia",
+      "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+      "source": "The Guardian",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "New government had appeared to soften Israel’s stance on supplies but top humanitarian envoy says nothing has changed The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new government had not eased a blockade on desperately needed aid supplies. Ali al-Bahtiti died at the Patient’s Friends Benevolent Society hospital in Gaza City on Monday. His parents tried to place him in a hospital nursery at the weekend but it was already full and they could not protect their newborn from the bitter cold. “There’s no warmth, no electricity, there’s nothing,” his father, Hassan al-Bahtiti, told the Associated Press. Continue reading...",
+      "alsoReportedBy": ["Al Jazeera"]
+    },
+    {
+      "title": "Police hunt seventh suspect in Joanne Young case",
+      "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.",
       "alsoReportedBy": []
     },
     {
-      "title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
-      "url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
+      "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
+      "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Luis Rubiales was convicted of sexual assault for kissing Jenni Hermoso on the mouth without consent at 2023 World Cup.",
-      "alsoReportedBy": ["BBC News"]
+      "summary": "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK&#039;s consent laws.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
+      "url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "The former president has suggested he could be arrested too after several of his allies were detained.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "CDC releases a measles-response plan, but it's short on specifics",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
+      "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Top Democrat says no-bid deal to sell historic DC property to Donald J Trump Presidential Library Foundation &#039;corrupt&#039;.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Are herbal teas actually good for you? Experts weigh in",
+      "url": "https://www.theguardian.com/wellness/2026/dec/22/herbal-tea-healthy",
+      "source": "The Guardian",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "While most herbs are widely tolerated, consuming large amounts of tisane can lead to health concerns Steeping leaves, flowers and other botanicals in hot water to make tisanes – or herbal teas – is an ancient culinary practice. In fact, some of the herbs you may enjoy daily were also favorites of the ancient Egyptians; chamomile, specifically, is mentioned in the Ebers Papyrus, a medical text dated to 1550BCE. Yet while sipping a cup of herbal tea may be a soothing tradition, is it necessarily one that benefits your health? Here’s what experts say. Continue reading...",
+      "alsoReportedBy": []
     },
     {
       "title": "OpenAI agents wrote poetry and organized a 'wedding'",
@@ -56,48 +92,12 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Maradona doctors given prison terms of up to 10 years over his death",
-      "url": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Six members of the Argentinean football legend&#039;s medical team were convicted on charges related to his death in 2020.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Red Cross says there is 'no mechanism' to sell its D.C. HQ to Trump's foundation",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "As famine looms, the people of the world's youngest nation are losing hope",
-      "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "‘I’m not afraid to die’: ultrarunner Dag Aabye, 85, on entering hospice care in Canada",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/ultrarunner-dag-aabye-85-hospice-care-canada",
-      "source": "The Guardian",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Endurance athlete who used to spend winters alone in converted school bus in forest is now adapting to period of rest – and sharing stories When a runner of incredible distances who has spent decades alone in the woods, an ascetic of sorts, finally descends to the nearest town, gravely ill, it is only a matter of time before word spreads. And so, for weeks, there has been a stream of gentle knocks on Dag Aabye’s door. For a man whose fortitude and perseverance is local folklore – he ran nearly 5,000 miles a year in his 70s – and whose commitment to the natural world is fierce, the transition from a forest home to neatly tended lawns and ornamental gardens has been profound. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Albanian PM accuses Farage of ‘lazy scapegoating’ after Reform suggests visa ban on some countries – UK politics live",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
+      "title": "Bad Santa: ex-chief of SantaCon charity bar crawl pleads guilty to tax charge",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/santacon-stefan-pildes-tax-guilty-plea",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Edi Rama tells Reform leader to ‘stop badmouthing my country’ in social media exchange Andy Burnham has said that he despises Westminster’s culture of unattributable briefings. He was speaking as he, again, condemned the briefing against Buckingham Palace from unnamed government sources quoted in a story in the Times on Saturday. The sources were critical of the king and his private secretary, Sir Clive Alderton, because of the statement released by Buckingham Palace implicitly challenging Burnham’s plan for Lords reform. I have made it very clear that the briefings are unacceptable. I despise this unattributable Westminster briefing culture. I want no part of it whatsoever, and I don’t want anyone in my government to take part in anything like that. Joanne’s bravery is just immense and I think we all pay tribute to her. But it’s not enough for somebody like me just to say that and not hear what she’s saying, and I do hear what she’s saying. She’s made a call for the consent laws to be strengthened and I’m ready, absolutely, to look at that with her and see if we can get in place a law that prevents the notion of third-party consent, which obviously is completely wrong. [Young] also talked about images circulating on social media and I think the social media companies need to step up here again and take more responsibility. More broadly, she makes the justified call for male allies to step forward and speak out more, and I guess that falls to me more than anybody else in the country. And I’m ready to do it. I said in the 10-year plan last week that in the new year I will personally lead a national drive around culture change. Continue reading...",
+      "summary": "Stefan Pildes, 51, who helmed New York City festive event had been accused of $.14m fraud but admits lesser charge A man accused of defrauding SantaCon , the annual festive bacchanalia that descends on US cities ahead of the holidays, pleaded guilty on Tuesday to filing a false tax return. Stefan Pildes, 51, entered a plea in Manhattan federal court as part of a deal with prosecutors that downgraded the charges against him, days before Christmas, from wire fraud. The Associated Press contributed reporting Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -128,12 +128,48 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
+      "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+      "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+      "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+      "summary": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January. At a press briefing in Moyale town in Kenya last week, Stanley Kamande, the county commissioner for Marsabit, said the government had given the refugees 10 days to return home “so that we can do renovation and learners can resume study by 4 January”. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Red Cross executives to meet with Trump officials after learning of HQ sale",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Organization’s DC headquarters could be sold by the government to Trump’s library foundation American Red Cross executives plan to meet White House officials after it emerged that the organization’s Washington DC headquarters could be sold by the US federal government to Donald Trump’s library foundation. The US president claimed the “main purpose” of the deal would be to expand the White House, where he has already demolished the east wing and started constructing a vast ballroom. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Met launches murder inquiry after 17-year-old found with stab wounds after car crash",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Male victim understood to have been driving car involved in single-vehicle crash in Greenwich, south-east London A 17-year-old boy has died after being found with stab wounds after a car crash at a roundabout in Greenwich, south-east London. The Metropolitan police have launched a murder investigation, with detectives carrying out inquiries and appealing for information. No arrests have been made yet. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Rape support hotlines ‘inundated’ with calls after Joanne Young case",
+      "url": "https://www.theguardian.com/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Rape Crisis England & Wales chief says other recent high-profile cases have also brought flood of calls Rape support lines have been inundated with calls following the Joanne Young drug rape trial and other high-profile abuse cases, the chief executive of Rape Crisis England & Wales has said. Speaking as a sixth man was jailed on Tuesday for abusing Young while she was drugged and unconscious, Ciara Bergman said it was “inevitable” that there would be many more cases of drug rape than were known about. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
+      "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Exclusive: Treasury warns liabilities for England and Wales’s water sector will be added to government balance sheet Greater state control of water companies and tough new rules are likely to blow a £4bn hole in the public finances, the Guardian has been told. Treasury officials have warned No 10 and the Department for Environment, Food and Rural Affairs that strict new rules governing bonuses and penalties for pollution at water companies are likely to result in the £80-90bn in liabilities for England and Wales’s entire water sector being added to the government’s balance sheet. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -143,42 +179,6 @@
       "category": "world",
       "categoryLabel": "World",
       "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "US plan to tackle deadly measles outbreak fails to prioritize vaccination",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/measles-plan-outbreak-vaccine",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Head of CDC says regaining measles elimination status ‘could take three to seven years’ The US announced on Tuesday the outline of its plan to eliminate measles again as the nationwide outbreak worsens and at least 22 people have died. The plan shies away from making vaccination the center of efforts, instead referring to “rebuilding population immunity” as its third of five pillars, and echoing anti-vaccine messages on “informed decision making” – even as Robert F Kennedy Jr, secretary of the US Department of Health and Human Services (HHS) and a longtime anti-vaccine activist, questions the safety of vaccines. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Christmas squishy gift warning after 1.3m toys barred in UK over health risks",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/christmas-squishy-gift-warning-toys-health-risks-uk",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Shoppers urged to buy from high street retailers as council seizes products containing cancer-causing chemicals Families are being urged to buy squishies, one of this year’s most popular children’s gifts, from reputable brands and high street retailers amid warnings that unsafe versions of the toys are being sold via online marketplaces. More than 1.3m of squishy toys have been refused entry to the UK by trading standards teams working at ports and borders over concerns including illegal levels of carcinogenic phthalates found in the toy packaging, according to the Chartered Trading Standards Institute (CTSI). Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Lauren Boebert debuts Cameo account hours after resigning from Congress",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/lauren-boebert-cameo-congress",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Former Colorado congresswoman is charging $333 for videos averaging 37 seconds Former Colorado congresswoman Lauren Boebert has started selling personalized video greetings on Cameo hours after abruptly resigning from Congress. According to her newly created page on Cameo – an online platform that, for a fee, offers celebrities and public figures a direct connection to fans – Boebert is currently charging $333 for videos averaging 37 seconds, with the ability to chat directly with her starting at $19.99. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
       "alsoReportedBy": []
     },
     {
@@ -209,8 +209,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Claude Opus 5.6 requires data retention by default",
-      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "title": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
+      "url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -218,9 +218,18 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Endometriosis: A Cancer-Like Phenomenon",
-      "url": "https://www.intechopen.com/chapters/1241764",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "url": "https://news.ycombinator.com/item?id=51010756",
       "source": "Hacker News",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "The Rising Cost of Securing hyper",
+      "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+      "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
@@ -229,15 +238,6 @@
     {
       "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
       "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
-      "source": "Lobsters",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "The Death of Flash",
-      "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
       "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -263,8 +263,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -287,6 +287,15 @@
       "category": "ai",
       "categoryLabel": "AI & Agents",
       "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic , claude , artificial-analysis , llm-pricing , generative-ai , ai , llms",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "categoryLabel": "AI & Agents",
+      "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies. [...] Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. This appears to be all about RSI - Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They're framing this as a safety issue, but it's hard not to see this as them pulling up the ladder behind them - ensuring outside researchers can't use Claude to help them catch up. This new policy has gone down like a lead balloon. A new source-available (not Open Source) license called MITNC-1.0 for \"MIT + NO CLAUDE\" has started circulating that provides software on permissive terms for everyone except Anthropic , and has apparently shown up in 11,000 repos already. Given the comparative strength of GPT-6.3 Astra and Gemini 4 Neon, these new Claude models have a lot to live up to. Anthropic's self-reported benchmarks have them beating the competition, but what are they actually like to use? Turning SFO into a stomping mech I was sat in a departure lounge at San Francisco airport when the new models dropped, so naturally I decided to turn that airport into a giant stomping mech (see previous mech projects for GPT-6.3 Astra, Gemini 4 Neon and Carbon, and Claude Fable 5.2). I ran this prompt in the Claude iPhone app, using Opus 5.6 at Medium effort level: Research detailed diagram maps of the layout of SFO airport, and then build me an animation where the airport terminal buildings all stand up together into a giant stomping mech robot and stomp around a bit, make sure the physics of the animation are credible Here's the transcript and the resulting HTML and JavaScript animation , which I recorded as the following video: It took \"make sure the physics of the animation are credible\" very seriously, adding a mode to the animation that illustrates the center of mass. AI slop video generation I ramped the effort level up to Max and ran this prompt (used previously with GPT-6.3 Astra ): Make the most AI-slop video you possibly can Claude cranked for 50 minutes and made this (here's the shared transcript ): Claude was at a disadvantage against GPT-6.3 Astra here for a couple of reasons: Astra had access to ChatGPT's image generation model to create assets; Claude had to generate everything entirely with code. Astra has audio input now, and can evaluate its sound work directly. Claude can write code that generates sound but has no way to listen back to it. This generation of models are creative problem-solvers. At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct! Claude added a bunch of AI in-jokes and, like Astra before it, clearly has a solid understanding of AI slop aesthetics. It's interesting that Claude's Shrimp and Astra's Dolphin both ended up with the name Gary! And some pelicans riding bicycles for good measure I ran \"Generate an SVG of a pelican riding a bicycle\" against both Sonnet 5.6 and Opus 5.6 at all five of their effort levels - low, medium, high, xhigh, max. Here are the max pelicans for Sonnet and for Opus: Meanwhile, Anthropic's Alex Albert ran his own variant : A pelican riding a bicycle. Take it as far as it can possibly go. Plus undisclosed notes on the tools it had access to, such as Blender. The video Opus 5.6 produced is pretty special: (Coincidentally enough, I helped rescue a pelican with an injured wing from our local docks just last week!) Sonnet 5.6 is likely the new best free model I haven't spent much time with Sonnet 5.6 yet, but it's worth noting that Anthropic have rolled that model out as the free tier for their consumer-facing Claude product. I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models. Is the frontier December model generation complete? December has become a popular month to drop new models. The three big labs have all shown their hands now - it looks like we'll be going into the New Year with Opus 5.6, Gemini 4 Neon, and GPT-6.3 Astra as the frontier models to get our teeth into. Will we get any Chinese model drops before the end of the year? DeepSeek have a track record of releasing models on or after Christmas day - their ground-breaking DeepSeek v3 launched on Christmas day 2024 , and I wouldn't be surprised to see another disruptive model release from them some time in the next few days. Tags: ai , generative-ai , llms , anthropic , claude , pelican-riding-a-bicycle , llm-release",
       "alsoReportedBy": []
     },
     {
@@ -350,15 +359,6 @@
       "category": "ai",
       "categoryLabel": "AI & Agents",
       "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski , Notes From Atop the AI Summit Tags: maciej-ceglowski , coding-agents , generative-ai , ai , llms",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
-      "url": "https://latent.space/p/databricks-unity-ontology/",
-      "source": "Latent Space",
-      "category": "ai",
-      "categoryLabel": "AI & Agents",
-      "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
       "alsoReportedBy": []
     }
   ]

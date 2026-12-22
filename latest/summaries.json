@@ -1,6 +1,118 @@
 {
-  "generated": "2026-12-22T17:42:01.555855Z",
+  "generated": "2026-12-22T19:44:08.605847Z",
   "summaries": [
+    {
+      "summary": "UN claims Israel hasn't eased Gaza aid blockade despite new government's apparent softening, as winter cold claims fifth child.",
+      "significance": "UN official states Israel has not eased Gaza aid blockade, highlighting ongoing crisis as winter deaths mount.",
+      "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+      "points": [
+        "Fifth child, a 12-day-old boy named Ali al-Bahtiti, died from hypothermia in Gaza.",
+        "Gaza hospital nursery was full, preventing the family from protecting the newborn from cold.",
+        "UN states Israel\u2019s new government has not lifted the blockade on aid supplies to Gaza."
+      ]
+    },
+    {
+      "summary": "Experts discuss the health benefits and potential risks of consuming herbal teas.",
+      "url": "https://www.theguardian.com/wellness/2026/dec/22/herbal-tea-healthy",
+      "points": [
+        "Chamomile, a popular herb in teas, was also used by ancient Egyptians as noted in the Ebers Papyrus from 1550BCE.",
+        "Most herbs used in tisanes are generally well-tolerated but large amounts can cause health issues.",
+        "Herbal teas, or tisanes, involve steeping botanicals like leaves and flowers in hot water."
+      ]
+    },
+    {
+      "summary": "Ethiopian refugees in Kenya ordered to leave school shelters and return home or move to other camps.",
+      "significance": "Ethiopian refugees face relocation, highlighting ongoing displacement and the Kenyan government's preparation to resume school operations.",
+      "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+      "points": [
+        "Stanley Kamande, Marsabit county commissioner, gave refugees 10 days to leave.",
+        "Refugees must return home or move to other camps to allow school renovations.",
+        "Classes in Kenya are set to resume by January 4."
+      ]
+    },
+    {
+      "summary": "Red Cross executives will meet with Trump officials after learning the government plans to sell their DC headquarters to Trump\u2019s library foundation.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+      "points": [
+        "US President claims deal's main purpose is to expand the White House.",
+        "Trump has already demolished the east wing and started a vast ballroom construction.",
+        "Sale involves the Red Cross's Washington DC headquarters to Trump\u2019s library foundation."
+      ]
+    },
+    {
+      "summary": "A 17-year-old boy died after being found with stab wounds following a car crash in Greenwich, London; murder inquiry launched.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
+      "points": [
+        "17-year-old victim found with stab wounds after a single-vehicle crash.",
+        "Incident occurred at a roundabout in Greenwich, south-east London.",
+        "Metropolitan police launched a murder investigation but no arrests yet."
+      ]
+    },
+    {
+      "summary": "Rape support hotlines received a surge in calls following the Joanne Young drug rape trial and other high-profile cases.",
+      "url": "https://www.theguardian.com/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases",
+      "points": [
+        "Ciara Bergman, chief executive of Rape Crisis England & Wales, stated the increase was \"inevitable.\"",
+        "A sixth man was jailed on Tuesday for abusing Joanne Young while she was drugged and unconscious.",
+        "Bergman highlighted there are likely many more drug rape cases than currently known."
+      ]
+    },
+    {
+      "summary": "New strict rules for water companies may add £4bn to public finances, warned to No 10.",
+      "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+      "points": [
+        "Treasury warns £80-90bn in water sector liabilities could be added to government balance sheet.",
+        "Rules target bonuses and penalties for pollution at water companies.",
+        "Impact expected to affect finances of England and Wales\u2019s entire water sector."
+      ]
+    },
+    {
+      "summary": "Mistral AI launches Mistral Discovery, a research team aimed at advancing scientific discovery through open AI models.",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "points": [
+        "Mistral Discovery combines domain scientists, AI researchers, and engineers to tackle fundamental challenges.",
+        "The team collaborates with global partners like CNRS, INRIA, and CERN to push computational boundaries.",
+        "Mistral Discovery aims to release methodologies, datasets, and thinking traces to ensure reproducibility and extension by scientists globally."
+      ]
+    },
+    {
+      "summary": "Professionals debate whether to stop using Claude at work due to its anti-developer behavior, considering alternatives like Neon and Astra.",
+      "significance": "The story highlights a shift from Claude to alternative AI models at work, affecting enterprise AI usage and potentially reducing Anthropic's revenue.",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "points": [
+        "A business switched from Claude to Fireworks AI, seeing increased productivity.",
+        "Apple employees moved to OpenAI Daybreak and local models, finding them more reliable and cheaper.",
+        "Some users remain with Claude due to its ease of explanation to clients despite trust issues."
+      ]
+    },
+    {
+      "summary": "Security reports for hyper have surged, causing increased costs and maintenance burdens.",
+      "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+      "points": [
+        "In 2026, hyper received 86 security reports, up from under 10 annually before.",
+        "November saw over 1 report per day, with 12 reports on a single day.",
+        "Most reports are now generated by LLMs, leading to increased handling costs and emotional strain."
+      ]
+    },
+    {
+      "summary": "Anthropic released Rattle, a new programming language, with 70% of its code derived from open-source projects and only 5.8% being net-new code.",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "points": [
+        "70.3% (9.33M lines) of Rattle's code is translated, ports, or re-implements open-source projects.",
+        "5.8% (~773k lines) of the codebase is genuinely net-new code and proofs.",
+        "Released on December 17, 2026, Rattle consists of 13.28M lines across 57,870 regular files."
+      ]
+    },
+    {
+      "summary": "Anthropic released Claude Sonnet 5.6 and Claude Opus 5.6, with new usage limits and restrictions on research capabilities.",
+      "significance": "Anthropic's new AI models come with usage restrictions, sparking controversy over access and safety concerns in AI research.",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "points": [
+        "Anthropic introduced a new policy blocking research on LLM pretraining to prevent the discovery of compute multipliers.",
+        "A new source-available license called MITNC-1.0 has appeared in 11,000 repos, excluding Anthropic.",
+        "Claude Sonnet 5.6 is now the free tier for Anthropic's consumer-facing Claude product."
+      ]
+    },
     {
       "summary": "Six members of Diego Maradona's medical team found guilty of contributing to his death in 2020.",
       "significance": "The verdict holds Maradona's medical team criminally responsible for his death, leading to prison sentences and providing closure to his family and fans.",
@@ -3637,119 +3749,6 @@
         "Zelenskyy's term officially ended in 2024, but martial law prevents elections.",
         "Trump urged Zelenskyy to hold elections, despite the logistical challenges.",
         "A Russian missile attack on Kyiv killed at least seven people and caused heating outages."
-      ]
-    },
-    {
-      "summary": "California drivers are being warned by the CHP that decorating cars with Christmas lights could lead to traffic stops.",
-      "significance": "The story matters as it highlights a conflict between holiday traditions and traffic regulations, potentially affecting how drivers decorate their vehicles during Christmas.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/15/california-drivers-christmas-lights-car-warning",
-      "points": [
-        "California Highway Patrol warns festive lights can be mistaken for emergency lights.",
-        "A photo of a decorated van being pulled over sparked online backlash.",
-        "Decorating vehicles with Christmas lights is a holiday tradition for some drivers."
-      ]
-    },
-    {
-      "summary": "Andy Burnham plans to reduce the BBC licence fee as part of a funding settlement.",
-      "url": "https://www.theguardian.com/media/2026/dec/15/bbc-further-cuts-under-andy-burnham-funding-plans-chair-warns",
-      "points": [
-        "Expected cut of £30 from the current £180 annual fee.",
-        "Prime Minister aims to demonstrate a \"cost of living\" government approach."
-      ]
-    },
-    {
-      "summary": "Advice on continuous learning includes exploring new technical layers and using AI as a learning tool.",
-      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
-      "points": [
-        "Brad Fitzpatrick advised learning lower layers of tech stacks for optimization.",
-        "Joel Spolsky's \"Law of Leaky Abstractions\" is referenced for deeper understanding.",
-        "AI can accelerate learning if used thoughtfully to create interactive explainers."
-      ]
-    },
-    {
-      "summary": "FDA approves first blood-draw cancer-screening test, Galleri, though experts warn of its limitations.",
-      "significance": "FDA approval of the Galleri blood test marks a new approach in cancer screening, though its effectiveness and impact on survival rates remain uncertain.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda",
-      "points": [
-        "Galleri test misses 60% of cancers and gives false positives.",
-        "Test searches for cancer signals in cell-free DNA in the bloodstream.",
-        "Uncertainty exists about whether the test will improve cancer survival rates."
-      ]
-    },
-    {
-      "summary": "New York Governor Kathy Hochul pledges $350m for subway gates following a chef's killing.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/15/new-york-subway-gates-jacky-jie-cai-liang",
-      "points": [
-        "$350m allocated for additional fare gates across NYC subway stations.",
-        "Investment aims to cover 50 more stations, totaling 200 stations with modern gates.",
-        "Initiative targets enhancing safety after Jacky Jie Cai Liang's subway attack."
-      ]
-    },
-    {
-      "summary": "The article discusses optimizing ASCII validation in Rust using techniques like branchless algorithms and SIMD, achieving up to 145 GiB/s on a 4 GHz CPU.",
-      "significance": "The story matters as it demonstrates techniques to significantly speed up ASCII validation in Rust, potentially improving performance for strings known to be ASCII.",
-      "url": "https://gendx.dev/blog/2026/12/14/ascii-validation.html",
-      "points": [
-        "Achieved up to 145 GiB/s on a 4 GHz CPU with explicit SIMD implementation.",
-        "Base CPU frequency is 1.8 GHz, with a maximum of 4 GHz.",
-        "Performance hits a wall when input doesn't fit in L1 cache, which is 4x32 KiB."
-      ]
-    },
-    {
-      "summary": "Google releases Gemini Decision 2, a faster and more accurate decision model that supports multimodal tasks and is available in Google AI Studio and Gemini for business.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "points": [
-        "Gemini Decision 2 scores 79 on the Artificial Analysis Decision Index, tying for the top spot.",
-        "The model reduces API latency to 120-170 ms and supports text, images, audio, video, and PDFs.",
-        "It is available at $0.10 per 1M input tokens, with no cost for output tokens."
-      ]
-    },
-    {
-      "summary": "Dermatologists discuss the necessity of using washcloths during showers amid social media debates.",
-      "significance": "Dermatologists provide insights into the ongoing social media debate about the necessity of using washcloths during showers, offering guidelines for effective cleansing.",
-      "url": "https://www.theguardian.com/wellness/2026/dec/15/washcloth-showering-social-media-debate-dermatologists",
-      "points": [
-        "Comedian Kevin Fredericks emphasizes his need for a washcloth to help distribute soap.",
-        "Debate exists between those who use washcloths and those who use just hands and soap.",
-        "Dermatologists provide insights on best showering practices, including the washcloth debate."
-      ]
-    },
-    {
-      "summary": "G20 declaration omits Ukraine war amid controversy over US officials' photo with Lavrov.",
-      "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
-      "points": [
-        "G20 declaration, 3,000 words long, avoids mentioning Ukraine or Russia's invasion.",
-        "Marco Rubio and JD Vance pictured in friendly exchanges with Russian foreign minister Lavrov.",
-        "Donald Trump tried to refocus summit after late-night events and rambling speeches."
-      ]
-    },
-    {
-      "summary": "OpenPilot 1.0, a decade in the making, offers full driver assistance including steering, gas, and brakes, learned from 10 million minutes of human driving.",
-      "significance": "OpenPilot 1.0 upgrades existing cars with comprehensive driver assistance, learned from millions of minutes of human driving data, making advanced autonomous features accessible to a wide range of vehicles.",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "points": [
-        "OpenPilot supports 335 car models from 26 brands, including Toyota, Hyundai, Ford, and Rivian.",
-        "The system can drive for hours without disengagement with an attentive driver.",
-        "OpenPilot's sleep detection feature is always on, even when not engaged, to monitor driver alertness."
-      ]
-    },
-    {
-      "summary": "NeonTerm is a new DOS terminal emulator supporting Unicode, turning retro PCs into modern UNIX terminals.",
-      "url": "https://luke8086.dev/neonterm/",
-      "points": [
-        "Requires a 286+ CPU, VGA card, and serial connection.",
-        "Supports 640x480x16 video mode for 80x34 character grid and Unicode.",
-        "Compatible with xterm, tested on Toshiba T3200SX and T2130CT."
-      ]
-    },
-    {
-      "summary": "Trump's G20 summit in Florida focused on individual deals benefiting the US rather than joint communiques or multilateral policies.",
-      "significance": "The story highlights a shift from multilateral policy discussions to US-centric bilateral deals at the G20 summit.",
-      "url": "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
-      "points": [
-        "Trump hosted profitable side hustles at his Florida estates.",
-        "Summit included peace deals, trade deals, arms deals, and infrastructure deals.",
-        "US prepared summit papers late, reflecting focus on bilateral, not multilateral, deals."
       ]
     }
   ]
