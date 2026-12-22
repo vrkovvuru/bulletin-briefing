@@ -1,6 +1,54 @@
 {
-  "generated": "2026-12-22T15:42:01.357522Z",
+  "generated": "2026-12-22T17:42:01.555855Z",
   "summaries": [
+    {
+      "summary": "Six members of Diego Maradona's medical team found guilty of contributing to his death in 2020.",
+      "significance": "The verdict holds Maradona's medical team criminally responsible for his death, leading to prison sentences and providing closure to his family and fans.",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Leopoldo Luque, Maradona's neurosurgeon, sentenced to 10 years in prison.",
+        "Verónica Ojeda, Maradona's former partner, stated that justice had been done.",
+        "The medical team was accused of failing to provide proper care post-surgery, leading to Maradona's death on November 25, 2020."
+      ]
+    },
+    {
+      "summary": "US outlines measles elimination plan that downplays vaccination amid worsening outbreak and deaths.",
+      "significance": "The US measles elimination plan's failure to prioritize vaccination could prolong the outbreak and recovery period, potentially lasting three to seven years.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/measles-plan-outbreak-vaccine",
+      "points": [
+        "CDC predicts regaining measles elimination status could take three to seven years.",
+        "Plan lists \"rebuilding population immunity\" as its third priority out of five.",
+        "HHS Secretary Robert F Kennedy Jr, an anti-vaccine activist, questions vaccine safety."
+      ]
+    },
+    {
+      "summary": "Over 1.3m squishy toys were barred from the UK due to health risks, prompting warnings about unsafe versions sold online.",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/christmas-squishy-gift-warning-toys-health-risks-uk",
+      "points": [
+        "More than 1.3m squishy toys refused entry to the UK over health concerns.",
+        "Unsafe squishies contain illegal levels of carcinogenic phthalates in packaging.",
+        "Families advised to purchase from reputable brands and high street retailers."
+      ]
+    },
+    {
+      "summary": "Former Colorado congresswoman Lauren Boebert started a Cameo account to sell personalized videos for $333 each, averaging 37 seconds, shortly after resigning.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/lauren-boebert-cameo-congress",
+      "points": [
+        "Boebert charges $333 for videos averaging 37 seconds.",
+        "She resigned from Congress abruptly.",
+        "Chat sessions with Boebert start at $19.99."
+      ]
+    },
+    {
+      "summary": "Claude Opus 5.6 mandates data retention by default, affecting API users and cloud providers.",
+      "significance": "Claude Opus 5.6 mandates data retention by default, affecting users and cloud providers who previously utilized zero data retention.",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "points": [
+        "Users with zero data retention (ZDR) must check eligibility before switching.",
+        "Structured outputs no longer guarantee a schema match on Opus 5.6 and Sonnet 5.6.",
+        "Thinking summaries are no longer streamed but arrive all at once on Opus 5.6 and Sonnet 5.6."
+      ]
+    },
     {
       "summary": "Chilean police used water cannons against protesters demanding accountability over river pollution.",
       "significance": "The use of water cannons against protesters highlights escalating tensions over environmental accountability in Chile.",
@@ -3702,53 +3750,6 @@
         "Trump hosted profitable side hustles at his Florida estates.",
         "Summit included peace deals, trade deals, arms deals, and infrastructure deals.",
         "US prepared summit papers late, reflecting focus on bilateral, not multilateral, deals."
-      ]
-    },
-    {
-      "summary": "Kiran Kaur, mother of Henry Nowak's killer, is set to be deported to India on January 9.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Kiran Kaur was jailed for three years in July for hiding the murder weapon.",
-        "Kaur's deportation hearing will be considered by the Upper Tribunal Immigration and Asylum Chamber.",
-        "Kaur's lawyers have until 16:00 GMT on Wednesday to file an application to prioritize the case."
-      ]
-    },
-    {
-      "summary": "The Eskimo curlew, once abundant in western Canada and Alaska, has been declared globally extinct by Canadian authorities.",
-      "significance": "The declaration marks a significant loss in Canadian wildlife, highlighting the long-term impacts of human activities on migratory bird populations.",
-      "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
-      "points": [
-        "Last reliably seen in 1963 in Barbados, where it was mistakenly shot.",
-        "Once numbered in the hundreds of thousands across its habitat.",
-        "First Canadian bird to be declared extinct in over a century."
-      ]
-    },
-    {
-      "summary": "UK drug advisers warn that privately prescribed cannabis products may pose greater risks than illicit drugs.",
-      "url": "https://www.theguardian.com/society/2026/dec/15/privately-prescribed-cannabis-risk-illicit-drug-advisers-warn",
-      "points": [
-        "Advisory Council on the Misuse of Drugs raises concerns over the strength and safety of millions of cannabis products.",
-        "Dozens of private clinics offer cannabis products for conditions like anxiety and chronic pain with little evidence of effectiveness.",
-        "Concerns include prescribing practices and the lack of evidence supporting the safety and efficacy of these products."
-      ]
-    },
-    {
-      "summary": "The Scottish government opposes UK's plan to lower electric vehicle sales targets, blocking Andy Burnham's proposal.",
-      "url": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
-      "points": [
-        "Stephen Flynn, Scotland\u2019s economy and transport secretary, deems the UK's proposal \"not credible.\"",
-        "The UK government aims to reduce EV sales target from 80% to 53% by 2030.",
-        "Scottish government refuses to introduce necessary legislation, potentially blocking the change."
-      ]
-    },
-    {
-      "summary": "The author's Go project's binary size ballooned to over 100 MB due to the inclusion of Anthropic and OpenAI SDKs.",
-      "significance": "The story highlights how Anthropic and OpenAI SDKs significantly increase Go binary sizes, affecting developers using these SDKs for simple API calls.",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "points": [
-        "The binary size increased by 75 MB solely due to the SDKs.",
-        "Go's dead-code elimination did not help because of the use of reflection in the HTML templating library.",
-        "The author replaced SDK usage with direct HTTP calls to reduce the binary size."
       ]
     }
   ]
