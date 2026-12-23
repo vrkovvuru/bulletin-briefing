@@ -1,6 +1,52 @@
 {
-  "generated": "2026-12-23T19:43:10.605613Z",
+  "generated": "2026-12-23T21:41:57.558388Z",
   "summaries": [
+    {
+      "summary": "US judge temporarily halted the Trump administration's plan to deport over 4,400 Somali refugees.",
+      "significance": "A federal judge's temporary block halts the deportation of over 4,400 Somali refugees, responding to a legal challenge by advocacy groups.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+      "points": [
+        "Judge Myong Joun in Boston issued a temporary block.",
+        "The halt is in place until January 8th.",
+        "The decision affects more than 4,400 Somali immigrants admitted as refugees."
+      ]
+    },
+    {
+      "summary": "Over 20 Democratic senators urge Israel's PM Eisenkot to lift a ban preventing critically ill Gazan Palestinians from accessing East Jerusalem and West Bank hospitals.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
+      "points": [
+        "Letter led by Senator Peter Welch targets Israel\u2019s new prime minister.",
+        "Request made less than two weeks into Eisenkot\u2019s tenure.",
+        "Delivered a day after Eisenkot met with Donald Trump."
+      ]
+    },
+    {
+      "summary": "ICE officer fired after fatally shooting a Colombian man in Maine in July.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/ice-fires-agent-fatally-shot-colombian-maine",
+      "points": [
+        "David Brouillette dismissed for improperly using a database.",
+        "Johan Sebastián Durán Guerrero, 25, was shot on July 13 in Biddeford.",
+        "Durán Guerrero was not the intended target and lacked a removal order."
+      ]
+    },
+    {
+      "summary": "UAE official's entity donates 49% stake in Trump family's crypto venture to a charitable trust.",
+      "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
+      "points": [
+        "Entity backed by UAE's national security adviser, Sheikh Tahnoon bin Zayed al-Nahyan, made the donation.",
+        "Stake was gifted to a charitable trust overseen by a former Democratic US senator.",
+        "Donation occurred weeks before Democrats are set to take control of the US Congress."
+      ]
+    },
+    {
+      "summary": "A 1980s UM66T chip that plays Christmas melodies was reverse-engineered to reveal its internal structure and functionality.",
+      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "points": [
+        "The UM66T chip plays three Christmas songs: \"Jingle Bells,\" \"Santa Claus is Coming to Town,\" and \"We Wish You a Merry Christmas.\"",
+        "The chip is 1.8mm x 1.8mm in size and packaged in a 3-pin package resembling a transistor.",
+        "Reverse-engineering involved dissolving the epoxy package in boiling sulfuric acid to expose the silicon die."
+      ]
+    },
     {
       "summary": "SpaceX slowed Starlink speeds in Ukraine due to unauthorized drone use, disrupting military operations.",
       "significance": "SpaceX's action highlights the tension between commercial and military uses of its technology, impacting Ukraine's military operations against Russia.",
@@ -3701,53 +3747,6 @@
         "Taiwan's foreign ministry claims Beijing is misleading on US policy.",
         "China stated the US does not support Taiwan's leader's views and actions.",
         "Comments follow Trump's meeting with Xi in Miami."
-      ]
-    },
-    {
-      "summary": "US House rejects defense policy bill, potentially leading to its first-ever failure since 1961.",
-      "significance": "The rejection of the NDAA by the US House threatens a continuous 61-year tradition of annual defense policy legislation passage.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure",
-      "points": [
-        "Vote was 216 to 205 against the National Defense Authorization Act (NDAA).",
-        "Bill, worth $1.15tn, faces opposition from Democrats and conservative Republicans.",
-        "NDAA has passed every year since 1961, making this year's failure a historic possibility."
-      ]
-    },
-    {
-      "summary": "UK mosques cautioned to remain alert following receipt of emailed bomb threats.",
-      "url": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
-      "points": [
-        "Threats cited recent failed mass shooting at a Milwaukee mosque.",
-        "At least one mosque in West Yorkshire visited by police.",
-        "Dozens of threatening emails were sent to mosques and Muslim organizations."
-      ]
-    },
-    {
-      "summary": "Queensland health officials apologize and order investigation after a mix-up at a hospital led to the wrong body being buried.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/17/queensland-health-service-apologises-after-wrong-body-buried-due-to-hospital-mix-up",
-      "points": [
-        "Health minister ordered an urgent review into the Logan hospital incident.",
-        "Metro South hospital and health service chief executive Noelle Cridland announced a comprehensive external review.",
-        "The mix-up occurred at Logan hospital where a deceased patient was incorrectly identified."
-      ]
-    },
-    {
-      "summary": "Victorian Labor faces criticism for excluding members in choosing a new leader post-election loss.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/17/victorian-labor-election-defeat-new-leadership-vote-uncontested",
-      "points": [
-        "Labor's new leader will be selected by remaining MPs on Friday.",
-        "Greens will become the official state opposition for the first time.",
-        "Party members are denied a say in the leader selection process."
-      ]
-    },
-    {
-      "summary": "UK diplomats urge release of UN report accusing UAE of violating Sudan's arms embargo.",
-      "significance": "The story matters as it highlights potential UN inaction and the UK's push for transparency regarding the UAE's alleged violations of the Sudan arms embargo.",
-      "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-      "points": [
-        "Report completed in August details UAE's arming of factions despite embargo.",
-        "Document includes accounts of Rapid Support Forces' brutality in El Fasher in October 2025.",
-        "Report highlights use of rape as a tactic of war by UAE-backed forces."
       ]
     }
   ]
