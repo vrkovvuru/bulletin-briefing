@@ -1,6 +1,53 @@
 {
-  "generated": "2026-12-23T03:41:47.833805Z",
+  "generated": "2026-12-23T05:41:43.627998Z",
   "summaries": [
+    {
+      "summary": "Anne Hathaway faced online accusations of faking her pregnancy after revealing her bump at a movie premiere.",
+      "significance": "The article highlights the persistent scrutiny and disbelief directed at pregnant women, particularly celebrities, questioning the authenticity of their pregnancies.",
+      "url": "https://www.theguardian.com/film/2026/dec/23/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory",
+      "points": [
+        "Accusations involved Hathaway, 43, potentially using a prosthetic bump.",
+        "Similar scrutiny faced by Beyoncé and Meghan, Duchess of Sussex.",
+        "Social media saw hundreds of comments质疑哈特怀的是假孕肚。"
+      ]
+    },
+    {
+      "summary": "Clint Eastwood, a towering figure in American cinema known for his roles in westerns, comedies, and thrillers, has passed away at 96.",
+      "url": "https://www.theguardian.com/film/gallery/2026/dec/23/clint-eastwood-photos-gallery-life-in-pictures",
+      "points": [
+        "Clint Eastwood's career spanned eight decades, showcasing versatility across genres.",
+        "Known for iconic elements like \"The poncho, The cigar, The squint.\"",
+        "Arnold Schwarzenegger led tributes to Eastwood, highlighting his cinematic impact."
+      ]
+    },
+    {
+      "summary": "North Korea criticizes Japan's new security strategy, calling it reckless and warning it could turn Japan into a war state.",
+      "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
+      "points": [
+        "North Korea claims Japan's military buildup diversifies its capability for preemptive strikes.",
+        "Japan recently announced a national security overhaul and increased its defense budget.",
+        "Pyongyang warns Japan's actions could make it a target."
+      ]
+    },
+    {
+      "summary": "WLBR, a non-profit supporting GIMP development, was founded by twelve members to ensure sustainable, community-driven software development.",
+      "significance": "WLBR, a non-profit supporting GIMP development, aims to sustain creative Free Software and its community-driven model, ensuring continued access to artistic tools.",
+      "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
+      "points": [
+        "Founded by twelve members, including Michael Natterer and Jehan, to support GIMP.",
+        "Aims to provide development grants and fund community events.",
+        "WLBR is an EU entity, with most contributors based in Europe."
+      ]
+    },
+    {
+      "summary": "UTM 5 introduces new features for Apple Virtualization, including snapshots, disposable VMs, and improved graphics support.",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "points": [
+        "Vulkan 1.3 and OpenGL 4.1 support added for Linux guests with VirtIO Venus drivers and Apple Core OpenGL backend.",
+        "Snapshots feature allows saving and restoring VM states, compatible with QEMU VMs on macOS and iOS 26, and Apple VMs on macOS 27.",
+        "Enhanced iPhone Duo support with a new laptop mode that turns the bottom half of the folded screen into a keyboard or touchpad."
+      ]
+    },
     {
       "summary": "Yemen\u2019s Houthis blame Saudi Arabia for a strike that killed at least 19 civilians, including children, and announce retaliatory attacks.",
       "significance": "The story highlights the escalating conflict's impact on civilian casualties and potential retaliatory attacks, affecting regional stability and oil prices.",
@@ -3705,52 +3752,6 @@
         "Macron asserts Ukraine's desire for peace in response to Trump's comments.",
         "Romanian F-16 fighter jets shot down an object that entered the country\u2019s airspace.",
         "Initially, the object was thought to resemble a weather balloon by Romanian pilots."
-      ]
-    },
-    {
-      "summary": "Four US states sued major AI companies, comparing AI risks to nuclear weapons and demanding safety oversight.",
-      "significance": "Four states seek to regulate AI companies, comparing AI risks to nuclear weapons, aiming to protect public safety, especially children.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-      "points": [
-        "States allege AI dangers are akin to nuclear weapons, seeking federal court protection.",
-        "Lawsuit targets OpenAI, Anthropic, Meta, Google, and other American and Chinese firms.",
-        "Complaint claims defendants are \"playing Russian roulette with the lives\" of residents."
-      ]
-    },
-    {
-      "summary": "Europe's proposed datacentre expansion faces backlash due to high social and environmental costs.",
-      "url": "https://www.theguardian.com/world/2026/dec/16/the-environmental-impact-of-the-proposed-datacentre-boom-is-creating-a-fierce-backlash",
-      "points": [
-        "Investigation by multiple European media outlets mapped datacentre pipeline.",
-        "Datacentres' environmental impact raises concerns among the public.",
-        "AI-assistant frustrations highlight broader tech expansion issues."
-      ]
-    },
-    {
-      "summary": "Welsh health board criticized for serious failings linked to two patient deaths.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/16/welsh-health-board-criticised-over-serious-failings-contributed-to-two-deaths",
-      "points": [
-        "Public services ombudsman report highlights failings at Betsi Cadwaladr University health board.",
-        "Health board serves about a quarter of north Wales' population.",
-        "Report published on Wednesday identifies issues in patient care."
-      ]
-    },
-    {
-      "summary": "Far-right figure Tommy Robinson, real name Stephen Yaxley-Lennon, intimidates individuals, forcing them into hiding or to flee the country.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/16/tommy-robinson-far-right-intimidation-playbook",
-      "points": [
-        "Tommy Robinson given suspended sentence for harassing journalists.",
-        "Incident on 11 July 2026, in Glasgow\u2019s Gorbals park, where far-right activists threatened residents.",
-        "Victims like Quroum Beg faced intimidation, with some neighbors fleeing."
-      ]
-    },
-    {
-      "summary": "Rapper Doechii faces a $10m lawsuit from Gotye over an uncleared sample in her hit \"Anxiety.\"",
-      "url": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
-      "points": [
-        "Gotye claims he never approved the use of his song \"Somebody That I Used to Know.\"",
-        "Doechii asserts her record label was \"solely responsible\" for clearing the sample.",
-        "The sampled song, \"Somebody That I Used to Know,\" was a chart-topping hit in 2011."
       ]
     }
   ]
