@@ -1,6 +1,109 @@
 {
-  "generated": "2026-12-23T05:41:43.627998Z",
+  "generated": "2026-12-23T13:43:48.884359Z",
   "summaries": [
+    {
+      "summary": "A childhood Nintendo SNES console led to a career, partnership, and family, despite parental doubts.",
+      "significance": "The story illustrates how a video games console, despite parental skepticism, influenced a person's career, relationships, and family life.",
+      "url": "https://www.theguardian.com/games/2026/dec/23/the-gift-that-changed-me-the-video-games-console-that-led-to-a-career-a-partner-and-a-family",
+      "points": [
+        "Parental skepticism over technology led to initial refusal of the SNES request.",
+        "SNES was desired due to appealing cartoon-like images of characters like Mario and Zelda.",
+        "The author credits the console for significant life outcomes including career and family."
+      ]
+    },
+    {
+      "summary": "Kenya declares itself Ebola-free after 42 days without new cases.",
+      "significance": "Kenya's declaration of being Ebola-free after 42 days without new cases marks a significant milestone in controlling the virus's spread, impacting public health and regional stability.",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Kenya had a total of nine cases and two deaths linked to the first infection.",
+        "The last patient was discharged on November 11, and the 42-day observation period ended on December 23.",
+        "Health Minister Aden Duale thanked healthcare workers and teams that screened over 87,000 travelers."
+      ]
+    },
+    {
+      "summary": "Home Bargains distributed nearly £60m to its billionaire founder and family.",
+      "url": "https://www.theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail",
+      "points": [
+        "Tom Morris, 72, received the majority of the £58m dividend.",
+        "Morris founded the first Home Bargains store in 1976.",
+        "The payment went primarily to Morris, who owns over 90% of TJ Morris."
+      ]
+    },
+    {
+      "summary": "UK government plans to halve the number of police forces from 43 to 20, facing criticism from Labour.",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
+      "points": [
+        "Government proposes reducing police forces from 43 to 20 under compromise.",
+        "Labour criticizes plan, arguing it will undermine local community policing.",
+        "Neil O\u2019Brien pledges to fund 10,000 more police and 50,000 more prison places."
+      ]
+    },
+    {
+      "summary": "An Austrian man was fined \u20ac150 for his loud alarm clock that disturbed neighbors.",
+      "url": "https://www.theguardian.com/world/2026/dec/23/austria-man-fined-waking-neighbours-loud-alarm-clock",
+      "points": [
+        "Christoph Bacher, a truck driver, received the fine for waking up early.",
+        "The fine amount was \u20ac150.",
+        "Bacher lives in Saalfelden, a mountain town near Salzburg."
+      ]
+    },
+    {
+      "summary": "MacKenzie Scott donates $10m to support Gullah Geechee culture and community in South Carolina.",
+      "url": "https://www.theguardian.com/news/2026/dec/23/mackenzie-scott-gullah-geechee-south-carolina",
+      "points": [
+        "$4.5m allocated to Gullah Geechee organizations in South Carolina.",
+        "Penn Center receives funds, marking the second donation from Scott.",
+        "Feeding America receives the largest donation in its history from Scott."
+      ]
+    },
+    {
+      "summary": "A user expresses frustration with Claude and explores alternatives, highlighting the risks of dependency on proprietary services.",
+      "significance": "The story highlights the risks of dependency on external SaaS services and advocates for self-hosting as a solution for maintaining control and flexibility.",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "points": [
+        "The user is switching to open-source models due to restrictions with Claude.",
+        "Self-hosting a capable rig can be achieved for around 1000\u20ac, running medium-sized models effectively.",
+        "Dependency on SaaS services can lead to sudden loss of access, emphasizing the importance of self-hosting or using open models."
+      ]
+    },
+    {
+      "summary": "Kimi K3.2 Flash is a new model designed for speed and cost efficiency in high-frequency, latency-sensitive tasks, complementing K3.1 Pro.",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "points": [
+        "K3.2 Flash leads on benchmarks like APEX-Agents (76.2) and GDP.pdf v1.1 - AA (49.0).",
+        "Pricing is flat pay-as-you-go: $0.30/MTok for input, $1.20/MTok for output, and $0.006/MTok for cached input.",
+        "It pairs well with K3.1 Pro in an orchestrator-executor workflow, reducing execution time in tasks like Blender reconstruction."
+      ]
+    },
+    {
+      "summary": "Discussion on whether AI safety measures could lead to a dystopian future where freedom of expression is constrained.",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "points": [
+        "AI could become the primary interface for all technology within a decade or two.",
+        "\"Safe\" AI models could monopolize device interfaces, limiting user freedom.",
+        "Restrictions on AI could evolve into constraints on human behavior and expression."
+      ]
+    },
+    {
+      "summary": "An AI model has disproved the exponential time hypothesis (ETH), a foundational assumption in computational complexity, showing that 3SAT is easier to solve than previously thought.",
+      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "points": [
+        "The disproof impacts hundreds or thousands of results that relied on ETH, questioning the hardness of many computational problems.",
+        "Cryptographers are particularly unsettled as the refutation challenges assumptions critical to secure encryption.",
+        "The breakthrough was initially shared with Ryan Williams, who consulted colleagues on how to handle the momentous new finding."
+      ]
+    },
+    {
+      "summary": "Boris Cherny discusses the rapid advancement of Claude Code, an AI coding tool developed by Anthropic.",
+      "significance": "The story highlights the rapid advancement and reliance on AI in software development, significantly altering traditional coding practices and roadmapping at Anthropic.",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "points": [
+        "Claude Code's contribution to merged code rose from a low single-digit percentage in February 2025 to nearly 100% today.",
+        "The team abandoned long-term roadmapping, now focusing on iterative process improvements.",
+        "Boris Cherny hasn't written a line of code by hand in over a year due to Claude Code's efficiency."
+      ]
+    },
     {
       "summary": "Anne Hathaway faced online accusations of faking her pregnancy after revealing her bump at a movie premiere.",
       "significance": "The article highlights the persistent scrutiny and disbelief directed at pregnant women, particularly celebrities, questioning the authenticity of their pregnancies.",
@@ -3649,109 +3752,6 @@
         "Vote was 22-2, making Toronto the largest Canadian city to adopt such a measure.",
         "Moratorium addresses concerns over environmental impact, water use, noise, and electricity demand.",
         "Over 20,000 emails and comments supporting the motion were submitted to the council."
-      ]
-    },
-    {
-      "summary": "Israeli strikes near a Gaza girls\u2019 school hit a charity kitchen, causing casualties.",
-      "significance": "The strike near a Gaza girls' school escalates conflict tensions and highlights the impact of violence on civilian areas.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
-      "points": [
-        "Israeli attacks in Gaza killed one Palestinian and wounded others.",
-        "A charity kitchen right outside a girls\u2019 school was hit by an Israeli strike.",
-        "Protests against Israel\u2019s new government led to manhunts targeting Palestinians."
-      ]
-    },
-    {
-      "summary": "US homebuilder confidence hit a 15-year low in December, falling to 24 on the NAHB/Wells Fargo Housing Market Index.",
-      "significance": "The drop in US homebuilder confidence to a 15-year low signals potential economic challenges in 2027, influenced by high mortgage rates and economic uncertainty.",
-      "url": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
-      "points": [
-        "Confidence index dropped to 24, its lowest since December 2011.",
-        "Analysts expected the index to remain at 25, but it fell one point.",
-        "High mortgage rates and economic uncertainty cited as reasons for the decline."
-      ]
-    },
-    {
-      "summary": "Swedish teacher fined for taping mouths of six-year-old students due to noise.",
-      "url": "https://www.theguardian.com/world/2026/dec/16/sweden-teacher-fined-for-taping-shut-mouths-of-six-year-old-pupils",
-      "points": [
-        "Teacher ordered to pay 91,000 kronor (£6,700) fine.",
-        "Court ruled taping was a 'physical and humiliating violation'.",
-        "Incident involved five children in a Gothenburg classroom."
-      ]
-    },
-    {
-      "summary": "Chipotle will replace Teflon grills and cookware due to social media backlash over Pfas concerns.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/16/chipotle-teflon-grills-pfas-forever-chemicals",
-      "points": [
-        "Video of employee using nonstick grill garnered 14.6m views.",
-        "Debate centers on use of Pfas \"forever chemicals\" in 2,000 restaurants.",
-        "Social media outrage prompted company announcement to ditch Teflon cookware."
-      ]
-    },
-    {
-      "summary": "Flowers Foods recalls bread products in 12 US states due to potential aluminum contamination.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/16/bread-recall-aluminum-contamination",
-      "points": [
-        "Recall affects breads sold under eight brands, including Dave\u2019s Killer Bread and Nature\u2019s Own.",
-        "Routine quality inspection found aluminum fragments in some bread products.",
-        "No illnesses or incidents reported as of the announcement on Monday."
-      ]
-    },
-    {
-      "summary": "Gemini Titanium, a new frontier cybersecurity model, is introduced to combat AI-assisted cyberattacks with advanced defense capabilities.",
-      "significance": "Gemini Titanium introduces advanced cybersecurity capabilities to defend against AI-assisted cyberattacks, enhancing protection for organizations and users.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "points": [
-        "Gemini Titanium discovered 5x more verified vulnerabilities than competing models in Chromium\u2019s codebase.",
-        "The model generated higher-quality patches in over 97% of cases compared to other leading models.",
-        "Fairwind Beacon, a new tier for critical infrastructure defense, requires additional vetting and strong security controls."
-      ]
-    },
-    {
-      "summary": "Allstate faced continuous AI-driven cyberattacks over several weeks, leading to system outages and operational disruptions.",
-      "url": "https://www.allstate.com/serviceupdate",
-      "points": [
-        "Allstate experienced over several weeks continuous AI-driven cyberattacks aimed at breaking into or disabling tech systems.",
-        "The company implemented rolling outages of operating systems to enhance cyber defenses, impacting customer service.",
-        "Allstate reversed late fees and reinstated expired policies to protect customers from financial harm due to disruptions."
-      ]
-    },
-    {
-      "summary": "A professor reflects on teaching a graduate programming languages course and shares insights and advice for students.",
-      "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
-      "points": [
-        "The professor taught CSE210A for the first time, praising the TA, Jonathan, for extensive contributions.",
-        "Students are encouraged to view themselves as language designers, capable of intentional choices and appreciating thoughtful designs.",
-        "Studying PL is framed as resistance against tech oligarchy, emphasizing the importance of understanding software behavior independently of expensive tools."
-      ]
-    },
-    {
-      "summary": "Opensky is an open-source AI desktop agent for macOS, Windows, and Linux, allowing voice or text control of desktop actions.",
-      "url": "https://github.com/saadkamal/opensky",
-      "points": [
-        "Opensky supports voice or text commands to control apps, click, scroll, and type across windows.",
-        "It works with models like ChatGPT, Gemini Live, and supports offline use with Ollama and Whisper.",
-        "Users can customize settings, including language preferences, and control whether processing is local or cloud-based."
-      ]
-    },
-    {
-      "summary": "Israel accidentally fires artillery shell at UN post in Syria, killing two and injuring others.",
-      "significance": "The incident escalates tensions in the Israel-Syria conflict zone and impacts UN peacekeeping operations.",
-      "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
-      "points": [
-        "Israeli military expresses regret and orders investigation into the incident.",
-        "Attack occurred in the security zone in southern Syria where Israeli forces operate.",
-        "Prime Minister Gadi Eisenkot and security services heads meet to assess the situation."
-      ]
-    },
-    {
-      "summary": "Macron defends Ukraine's peace stance against Trump's suggestion, while Romania shoots down an object in its airspace.",
-      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-      "points": [
-        "Macron asserts Ukraine's desire for peace in response to Trump's comments.",
-        "Romanian F-16 fighter jets shot down an object that entered the country\u2019s airspace.",
-        "Initially, the object was thought to resemble a weather balloon by Romanian pilots."
       ]
     }
   ]
