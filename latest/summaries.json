@@ -1,6 +1,98 @@
 {
-  "generated": "2026-12-23T17:42:57.770848Z",
+  "generated": "2026-12-23T19:43:10.605613Z",
   "summaries": [
+    {
+      "summary": "SpaceX slowed Starlink speeds in Ukraine due to unauthorized drone use, disrupting military operations.",
+      "significance": "SpaceX's action highlights the tension between commercial and military uses of its technology, impacting Ukraine's military operations against Russia.",
+      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+      "points": [
+        "SpaceX imposed speed limits on Starlink in Ukraine in October.",
+        "Action taken after discovering US Air Force contract misuse for drone warfare.",
+        "Ukrainian officials stated this move disrupted military operations against Russia."
+      ]
+    },
+    {
+      "summary": "A winter storm over 1,000 miles wide is intensifying, causing tornadoes, blizzard warnings, and power outages across the US.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-winter-storms-christmas",
+      "points": [
+        "At least one person died in Texas due to tornadoes.",
+        "26,106 homes and businesses in Texas were without power as of 12pm.",
+        "The storm is expected to strengthen on Wednesday as holiday travel begins."
+      ]
+    },
+    {
+      "summary": "Labour MP Al Carns urges thieves to return his military medals stolen in a Dorset burglary.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset",
+      "points": [
+        "Thieves stole all medals from Carns's 24 years of military service.",
+        "Carns served with Royal Marines commandos and the Special Boat Service.",
+        "He posted images of the stolen medals on social media to recover them."
+      ]
+    },
+    {
+      "summary": "Former Labour aide Matthew Torbitt sentenced for fraud related to parliamentary expenses.",
+      "url": "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
+      "points": [
+        "Matthew Torbitt admitted to two counts of fraud by false representation.",
+        "Torbitt, a former Labour aide, was sentenced on Wednesday.",
+        "He is a political commentator who appears on GB News."
+      ]
+    },
+    {
+      "summary": "Over 100 MPs earned a total of £8m from second jobs and freelance work, raising calls for income restrictions.",
+      "url": "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m",
+      "points": [
+        "Labour promised to ban MPs from paid advisory roles but dozens still work for multiple companies.",
+        "Kemi Badenoch\u2019s senior team includes members earning from lobbying, financial services, and AI firms.",
+        "Campaigners are advocating for curbs on MPs' outside income following the disclosure."
+      ]
+    },
+    {
+      "summary": "A 24-year-old woman was arrested for allegedly attacking two women with bleach powder on New York's subway.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/new-york-subway-bleach-attacks-arrest",
+      "points": [
+        "Davina Baldwin, 24, targeted a pregnant reality TV star and another woman.",
+        "The attacks occurred hours apart at different subway locations.",
+        "Recent incidents have heightened safety concerns on New York\u2019s subway system."
+      ]
+    },
+    {
+      "summary": "An investigation into IP address transfers revealed details about SkyMall's 2,048 IP addresses and their movement to Starlink.",
+      "url": "https://quin.fyi/posts/skymall.html",
+      "points": [
+        "SkyMall's 2,048 IP addresses were transferred to Starlink in May 2021.",
+        "Oak Point Partners briefly held Enron's IP addresses for 51 days before transferring them.",
+        "American Airlines transferred 65,536 IP addresses to Sabre, three and a half months before receiving US Airways' addresses."
+      ]
+    },
+    {
+      "summary": "Sentiment analysis of AI labs and models on Hacker News reveals varying public opinions over time.",
+      "significance": "This story matters as it provides a sentiment analysis tool for tracking public opinion on AI labs and their models specifically on Hacker News.",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "points": [
+        "22,066 comments rated models, with larger dots indicating more ratings.",
+        "14 out of 23 models scored lower in their latest month compared to launch.",
+        "Opus 4.6 experienced a dip in its third month due to complaints of being nerfed."
+      ]
+    },
+    {
+      "summary": "Radicle 1.11.0 release fixes security flaws in Collaborative Objects and improves network defenses.",
+      "url": "https://radicle.dev/2026/12/23/radicle-1.11.0.html",
+      "points": [
+        "Release includes 207 commits by 12 contributors.",
+        "Fixes serious flaws in COBs, crucial for storing issues, patches, and repository identities.",
+        "Requires Git 2.47 and OpenSSH 9.5, refusing operation with older versions."
+      ]
+    },
+    {
+      "summary": "A security bounty of $10k remains unclaimed despite being offered for 500 days.",
+      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+      "points": [
+        "The bounty challenges hackers to break into a publicly exposed database.",
+        "The core of the security system, named Chelonia, was hand-written without AI assistance.",
+        "Multiple attempts have been made using AI, but the bounty remains unclaimed."
+      ]
+    },
     {
       "summary": "Former UK armed forces minister Al Carns reports theft of his military medals from his partner's home in Dorset.",
       "significance": "The theft of a veteran MP's medals highlights the desecration of military honors and personal loss during the holiday season.",
@@ -3656,100 +3748,6 @@
         "Report completed in August details UAE's arming of factions despite embargo.",
         "Document includes accounts of Rapid Support Forces' brutality in El Fasher in October 2025.",
         "Report highlights use of rape as a tactic of war by UAE-backed forces."
-      ]
-    },
-    {
-      "summary": "Woolworths lost over $7bn in market value due to cyber-attacks, impacting customer records and operations.",
-      "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
-      "points": [
-        "Cyber-attacks compromised millions of customer records and crippled Woolworths' systems.",
-        "Online shopping services will remain offline until 2027.",
-        "Attacks are part of a broader wave hitting dozens of businesses, prompting leaders to advise stockpiling essentials."
-      ]
-    },
-    {
-      "summary": "A Linux vulnerability, \"Dirty Wrap,\" allows unprivileged users to escalate privileges to root across multiple kernels.",
-      "significance": "This vulnerability allows unprivileged users to escalate to root on Linux kernels from v4.20 to v7.4-rc6, affecting major distributions.",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "points": [
-        "Affects kernels from v4.20 (2018) to v7.4-rc6, impacting at least Ubuntu 22.04, 24.04, and SLES 16.1.",
-        "Exploit confirmed effective in 6 major distributions with default configurations.",
-        "Fixed in v7.4-rc6 (2026-12-06) with commit 80a141905909ae1f46938180e7fb8c7291363c9a."
-      ]
-    },
-    {
-      "summary": "Sam Wood, former Bachelor star, pleads guilty to assaulting and strangling his wife Snezana during a holiday.",
-      "significance": "Wood's guilty plea highlights ongoing issues of domestic violence within public figures, affecting public perception and legal precedents for celebrity cases.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/17/sam-wood-pleads-guilty-to-strangling-and-assaulting-his-wife-ntwnfb",
-      "points": [
-        "Wood was charged on October 4 with assault and strangulation.",
-        "The incidents occurred while the couple was on holiday in Noosa, Queensland.",
-        "Wood has been in custody since his October 4th arrest."
-      ]
-    },
-    {
-      "summary": "Multiple Australian businesses and government agencies have been targeted in a series of cyber-attacks.",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
-      "points": [
-        "Woolworths and Bunnings are among the affected companies.",
-        "Government agencies have also fallen victim to the cyber-attacks.",
-        "Readers are invited to share their experiences with the online outages."
-      ]
-    },
-    {
-      "summary": "Australia's unemployment rate fell to 4.8% in November, signaling potential labor market stability.",
-      "url": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
-      "points": [
-        "Unemployment rate decreased from 4.9% to 4.8% in November.",
-        "Full-time employment dropped by 41,800 people.",
-        "Part-time employment increased by 59,700 people."
-      ]
-    },
-    {
-      "summary": "Author expresses frustration with overreliance on AI-generated content, particularly from Claude, and its impact on workplace culture and communication.",
-      "significance": "The story highlights the disruptive impact of LLM outputs in professional communication, affecting workplace culture and human interaction.",
-      "url": "https://news.ycombinator.com/item?id=50927814",
-      "points": [
-        "Author criticizes the disrespectful use of AI-generated content in workplace communication.",
-        "Use of AI like Claude in workplace communication has a chilling effect, discouraging human interaction.",
-        "Leadership's promotion of AI in communication may lead to cultural toxicity and job displacement concerns."
-      ]
-    },
-    {
-      "summary": "Canada passed Bill C-22, allowing government surveillance without judicial authorization, prompting some companies to leave.",
-      "url": "https://news.ycombinator.com/item?id=50927980",
-      "points": [
-        "Canadian companies like Windscribe are leaving due to privacy concerns.",
-        "Bill C-22 allows government to order digital services to build surveillance tools.",
-        "The bill was opposed by all opposition parties in Canada\u2019s legislature."
-      ]
-    },
-    {
-      "summary": "Datasette Enrichments allows row-by-row data transformations and now supports Datasette Agent for suggestions and configurations.",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "points": [
-        "Supports transformations like geocoding and data extraction via regular expressions",
-        "Latest update integrates Datasette Agent for enrichment suggestions and configurations",
-        "Tags include youtube, datasette, enrichments, and datasette-agent"
-      ]
-    },
-    {
-      "summary": "Visitors can now carry firearms in public areas of federal buildings within US national parks.",
-      "significance": "The rule change expands gun rights in national park federal buildings, following legal opinion under the Trump administration.",
-      "url": "https://www.theguardian.com/environment/2026/dec/16/national-park-service-visitors-firearms",
-      "points": [
-        "National Park Service announced the rule change effective immediately.",
-        "Change follows a legal opinion from the US Department of Justice\u2019s office of legal counsel.",
-        "Policy expands gun rights under the Trump administration."
-      ]
-    },
-    {
-      "summary": "The Great Barrier Reef is at risk of severe coral bleaching due to a fifth global heat stress event.",
-      "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
-      "points": [
-        "30% of Australia\u2019s Great Barrier Reef, a world heritage site, is under threat.",
-        "This event marks the fifth global heat stress on corals worldwide, driven by climate change.",
-        "The reef faces severe bleaching risk, less than two years after the fourth global event."
       ]
     }
   ]
