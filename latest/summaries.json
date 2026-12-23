@@ -1,6 +1,64 @@
 {
-  "generated": "2026-12-23T01:41:52.966151Z",
+  "generated": "2026-12-23T03:41:47.833805Z",
   "summaries": [
+    {
+      "summary": "Yemen\u2019s Houthis blame Saudi Arabia for a strike that killed at least 19 civilians, including children, and announce retaliatory attacks.",
+      "significance": "The story highlights the escalating conflict's impact on civilian casualties and potential retaliatory attacks, affecting regional stability and oil prices.",
+      "url": "https://www.theguardian.com/world/2026/dec/23/yemens-houthis-blame-saudi-strike-oil-prices-rise",
+      "points": [
+        "Houthis claim Saudi strike killed 19 civilians, including 12 children and three women, at a camp outside Sana\u2019a.",
+        "At least 35 people were also wounded in the attack on the minority group\u2019s encampment.",
+        "Houthis announced three retaliatory strikes on Saudi energy facilities in response to the incident."
+      ]
+    },
+    {
+      "summary": "Protest laws aimed at controlling Invasion Day rally were delayed due to opposition from Greens, Labor, and One Nation.",
+      "significance": "The story matters because it shows political opposition delaying controversial protest laws intended for Invasion Day, affecting potential regulations on public gatherings.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
+      "points": [
+        "Debate on move-on laws delayed until February.",
+        "Coalition government planned to pass six pieces of legislation before Christmas.",
+        "Laws intended for managing protests on January 26 Invasion Day rally."
+      ]
+    },
+    {
+      "summary": "Australian government bodies, including Asic, are shutting down online services during the Christmas break due to a series of cyber-attacks.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+      "points": [
+        "Corporate regulator Asic apologizes for the disruption to businesses.",
+        "Medical records of blood donors at a research institute were exposed.",
+        "State Trustees Victoria faced a hack where people\u2019s bank details were accessed."
+      ]
+    },
+    {
+      "summary": "Legendary actor and director Clint Eastwood, known for his roles in Westerns and thrillers, has died at 96.",
+      "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
+      "points": [
+        "Eastwood's career in Hollywood lasted over eight decades.",
+        "He died on his ranch in Carmel, California.",
+        "Susie Arons, a family spokesperson, announced his death."
+      ]
+    },
+    {
+      "summary": "Cloudflare removed a statement from their Responsible AI page that they don't train LLMs on user data.",
+      "significance": "Cloudflare's update reflects their shift in AI practices, removing a statement that became factually inaccurate after they began training their own models.",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "points": [
+        "Cloudflare released models Clef and Clef-flash in October, which are fine-tuned versions of Qwen.",
+        "The statement was removed by December 15, as it became factually inaccurate when they started training their own models.",
+        "There is concern about potential legal implications of training on data obtained from sources like Common Crawl."
+      ]
+    },
+    {
+      "summary": "Alex Garcia uses OpenTelemetry Traces in Datasette to identify and fix a slow SQL query in a dashboard.",
+      "significance": "The story demonstrates how OpenTelemetry Traces can identify and resolve performance issues in Datasette, improving SQL query efficiency.",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "points": [
+        "Alex Garcia added OpenTelemetry support to Datasette earlier this year.",
+        "The slow SQL query was found in a dashboard built on 7 million flights data.",
+        "Fixes were applied using indexes, with plugins like datasette-otel-viewer for local debugging."
+      ]
+    },
     {
       "summary": "SpaceX achieved the first full recovery of an orbital rocket system by catching the Starship spacecraft.",
       "significance": "SpaceX's double-catch of its Starship spacecraft marks the first full recovery of an orbital rocket system, advancing reusable rocket technology.",
@@ -3693,62 +3751,6 @@
         "Gotye claims he never approved the use of his song \"Somebody That I Used to Know.\"",
         "Doechii asserts her record label was \"solely responsible\" for clearing the sample.",
         "The sampled song, \"Somebody That I Used to Know,\" was a chart-topping hit in 2011."
-      ]
-    },
-    {
-      "summary": "Two staff members at courier firm Evri were arrested for allegedly misclassifying parcels to reduce driver payments.",
-      "url": "https://www.theguardian.com/business/2026/dec/16/two-arrests-leeds-serious-fraud-office-investigates-courier-firm-evri",
-      "points": [
-        "Two male staff arrested in Leeds.",
-        "Accused of misclassifying parcels to cut driver payments.",
-        "Investigation launched by the Serious Fraud Office."
-      ]
-    },
-    {
-      "summary": "Residents near a NSW goldmine have elevated metal levels in their blood, prompting calls for an investigation.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
-      "points": [
-        "Voluntary tests found raised levels of nickel and molybdenum in residents.",
-        "The Cadia Community Sustainability Network is seeking an independent investigation.",
-        "Concerns are over potential pollution from the Cadia goldmine near Orange."
-      ]
-    },
-    {
-      "summary": "Researchers propose separating Unix dynamic linker from C library to reduce maintenance burden and encourage innovation.",
-      "significance": "The decoupling enables independent innovation in Unix dynamic linkers without altering C libraries, reducing maintenance burdens for developers.",
-      "url": "https://arxiv.org/abs/2612.23815",
-      "points": [
-        "Rui Ueyama and another author define a small public interface between loader and libc.",
-        "The separation allows writing a new loader that works with glibc, musl, and FreeBSD's libc.",
-        "New loader features can be added with minimal changes, enhancing control-flow protection."
-      ]
-    },
-    {
-      "summary": "Micron and Apple expand their partnership to produce advanced American-made memory for Apple's 5G modems.",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "points": [
-        "$8.5 billion in direct financial commitments for memory product purchases from Micron\u2019s Virginia facility.",
-        "Production of LPDDR5X, the most advanced low-power DRAM in the U.S., starts in 2028 and extends beyond 2030.",
-        "Micron invests over $1 billion to expand capacity in Manassas, Virginia, supporting over 3,100 jobs."
-      ]
-    },
-    {
-      "summary": "Ubiquiti launches UniFi Remote, integrating screen sharing, remote desktop, and hardware KVM into a single, license-free platform.",
-      "url": "https://blog.ui.com/article/introducing-unifi-remote",
-      "points": [
-        "UniFi Remote allows secure screen sharing and remote desktop access without additional licensing.",
-        "The platform supports Mac and Windows computers, accessible directly from UniFi Site Manager.",
-        "UniFi's KVM offers 4K video and BIOS-level control, expandable with features like remote power control and USB file sharing."
-      ]
-    },
-    {
-      "summary": "A Christian tech community in LA aims to reindustrialize America with US-made drones.",
-      "significance": "A community backed by a controversial pastor is working to reindustrialize America using US-made technology, aiming for 'superabundance'.",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/drones-rainmaking-and-christian-nationalism-inside-las-rightwing-hard-tech-hub",
-      "points": [
-        "Neros produced 5,200 drones in October, planning to increase to 100,000 in a few months.",
-        "The company avoids Chinese-made parts, emphasizing US manufacturing.",
-        "The warehouse features a large US flag, reflecting patriotic and nationalist sentiments."
       ]
     }
   ]
