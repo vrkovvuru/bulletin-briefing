@@ -1,6 +1,80 @@
 {
-  "generated": "2026-12-23T13:43:48.884359Z",
+  "generated": "2026-12-23T15:42:55.739275Z",
   "summaries": [
+    {
+      "summary": "Floods trap Bolivian miners, Paraguay declares climate disaster amid strong El Niño.",
+      "significance": "Floods trap Bolivian miners, Paraguay declares disaster, highlighting the devastating impact of the powerful El Niño on Latin America.",
+      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+      "points": [
+        "Thirty-six miners trapped in Bolivian goldmine, two reported dead.",
+        "Disaster declared in Paraguay due to displacement of tens of thousands.",
+        "Events occur as Latin America faces an unusually powerful El Niño."
+      ]
+    },
+    {
+      "summary": "US military killed two people in a strike on a suspected drug boat in the Caribbean, part of a campaign against \"narco-terrorists.\"",
+      "significance": "The story highlights the ongoing US military campaign against alleged drug traffickers, which has resulted in at least 259 deaths since 2025.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
+      "points": [
+        "At least 259 people have been killed in boat strikes since September 2025.",
+        "The campaign targets individuals labeled as \"narco-terrorists\" in Latin America.",
+        "The latest strike occurred on a small boat in the Caribbean Sea."
+      ]
+    },
+    {
+      "summary": "Private equity firms are acquiring a majority of top US fertility clinics, potentially leading to unnecessary medical procedures for profit.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/fertility-clinics-private-equity",
+      "points": [
+        "Seven out of ten top fertility networks are now backed by private equity.",
+        "Alease Daniel Barnes left her clinic this summer due to concerns over profit-driven practices.",
+        "Private equity backing may incentivize recommending unnecessary tests and treatments to boost profits."
+      ]
+    },
+    {
+      "summary": "A former Kansas mayor, Joe Ceballos, was pardoned for voting illegally as a non-citizen.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/republican-kansas-mayor-joe-ceballos-pardoned-non-citizen-voting",
+      "points": [
+        "Joe Ceballos, a two-time Republican mayor of Coldwater, Kansas, voted unknowingly.",
+        "Laura Kelly, the outgoing Democratic governor of Kansas, granted the pardon.",
+        "Ceballos, a legal permanent resident born in Mexico, claimed he was unaware voting was illegal."
+      ]
+    },
+    {
+      "summary": "French professor Florent Montaclair to stand trial for allegedly伪造奖项和欺诈行为。",
+      "url": "https://www.theguardian.com/world/2026/dec/23/florent-montaclair-professor-accused-nobel-style-medal-hoax-trial-france",
+      "points": [
+        "蒙塔克莱尔被控伪造类似诺贝尔奖的奖项以提升学术生涯。",
+        "他被指控发明了一个不存在的美国大学的博士学位。",
+        "该颁奖典礼在法国国民议会举行，有高级政客和顶尖科学家参加。"
+      ]
+    },
+    {
+      "summary": "A GitHub repository lists undocumented features and norms of Hacker News, a tech community site.",
+      "significance": "The story highlights undocumented features and norms on Hacker News, affecting user engagement and content visibility without official documentation.",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "points": [
+        "Users gain downvoting ability after reaching 200 Karma.",
+        "Comments start with a score of 1 point and can go as low as -4."
+      ]
+    },
+    {
+      "summary": "Inferrax, a Rust and Metal 4.1 LLM engine, runs 95B MoE models in about 23 GiB RAM on Apple Silicon.",
+      "url": "https://github.com/erfanzar/inferrex",
+      "points": [
+        "Inferrax hosts 95B-A7B MoE models using ~23 GiB of unified memory.",
+        "The engine supports serving Qwen4-35B-A3B with MXFP4 DFlash2 decoding at 275 tokens per second.",
+        "It operates on Apple M5 Max with 40-core GPU and 64 GiB unified memory, running macOS 27.3."
+      ]
+    },
+    {
+      "summary": "The article explores whether technological stagnation is the reason for poor productivity in the construction industry.",
+      "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+      "points": [
+        "Tedd Benson claims 1.5 million houses built annually use outdated methods.",
+        "McKinsey notes construction methods in Europe and the US are similar to those from 100 years ago.",
+        "Construction productivity stagnated around the 1960s, according to Goolsbee and Syverson\u2019s study."
+      ]
+    },
     {
       "summary": "A childhood Nintendo SNES console led to a career, partnership, and family, despite parental doubts.",
       "significance": "The story illustrates how a video games console, despite parental skepticism, influenced a person's career, relationships, and family life.",
@@ -3677,81 +3751,6 @@
         "Gemini Live Duplex 1 supports full-duplex communication, allowing simultaneous talking, listening, and seeing.",
         "Both models are available in Google AI Studio; Gemini Live 1 is also accessible via the Gemini app on mobile.",
         "Gemini Live Duplex 1 ranks #1 on the Artificial Analysis Speech-to-Speech Index, leading in task completion and human preference."
-      ]
-    },
-    {
-      "summary": "A humorous xkcd comic mocks outdated technology and internet practices.",
-      "url": "https://xkcd.com/3338/",
-      "points": [
-        "Best viewed with Netscape Navigator 4.0 or below on emulated Pentium 3 hardware.",
-        "Requires a screen resolution of 1024x1 and caps lock to be on.",
-        "Encourages sharing comics but prohibits selling them."
-      ]
-    },
-    {
-      "summary": "A proof-of-concept app demonstrated that iOS allowed unauthorized access to camera feeds despite user permissions.",
-      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "points": [
-        "Apple fixed the vulnerability (CVE-2026-86990) on 26 October 2026 across multiple OS versions.",
-        "The PoC app exploited Measure's camera permission to access live camera frames without its own permission.",
-        "The camera daemon did not verify the requesting app's ownership, only the owner's permission."
-      ]
-    },
-    {
-      "summary": "British Prime Minister Andy Burnham's 10-year plan, focusing heavily on AI, concerns Britons amid rising costs.",
-      "significance": "Britons worry the plan will exacerbate economic pressures by focusing heavily on AI, ignoring public concerns over costs and infrastructure.",
-      "url": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
-      "points": [
-        "The plan will treat AI as foundational to the economy and public services.",
-        "Residents in Slough complain about noise and disruption from data centers.",
-        "A YouGov poll shows the economy as the top concern for British voters."
-      ]
-    },
-    {
-      "summary": "Israel approves thousands of new homes in West Bank and grants official status to three outposts.",
-      "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
-      "points": [
-        "Defence Minister Avidgor Lieberman, a settler, welcomed the expansion.",
-        "Plan includes construction of thousands of homes in the occupied West Bank.",
-        "Three 'outposts', linked to extremist violence, gain official status."
-      ]
-    },
-    {
-      "summary": "Cybersecurity incident hits The Range, Homebase, and Wilko, leading to customer data access.",
-      "significance": "Customers of The Range, Homebase, and Wilko affected by data breach, advised to change passwords and monitor accounts.",
-      "url": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
-      "points": [
-        "CDS Superstores, owner of affected brands, reported unauthorized access to customer data.",
-        "Affected customers advised to change passwords after payment card details were accessed.",
-        "Names, email addresses, and phone numbers of shoppers at The Range, Homebase, and Wilko accessed."
-      ]
-    },
-    {
-      "summary": "Israel accidentally killed two UN peacekeepers and injured ten others in a strike on a UN post in southern Syria.",
-      "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
-      "points": [
-        "Israeli military struck a UN post while conducting operations in Israeli-occupied southern Syria.",
-        "Victims were part of the UN disengagement observer force stationed since the 1970s.",
-        "New Israeli PM ordered an investigation into the incident."
-      ]
-    },
-    {
-      "summary": "Anna's Archive is shutting down due to a server lockout, likely ending operations.",
-      "significance": "The shutdown of Anna's Archive affects data preservation efforts and impacts volunteers and donors reliant on the service.",
-      "url": "https://annas-archive.gl/",
-      "points": [
-        "Data backed up by volunteers and companies.",
-        "Unable to refund donations or access monthly funds.",
-        "Team will use savings for long-term preservation efforts."
-      ]
-    },
-    {
-      "summary": "Toronto City Council votes to introduce a one-year moratorium on new hyperscale data centres.",
-      "url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
-      "points": [
-        "Vote was 22-2, making Toronto the largest Canadian city to adopt such a measure.",
-        "Moratorium addresses concerns over environmental impact, water use, noise, and electricity demand.",
-        "Over 20,000 emails and comments supporting the motion were submitted to the council."
       ]
     }
   ]

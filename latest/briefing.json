@@ -2,56 +2,76 @@
   "date": "2026-12-23",
   "stories": [
     {
-      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "alsoReportedBy": [
-        "The Guardian",
-        "Al Jazeera"
-      ]
-    },
-    {
-      "title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
+      "title": "Man United’s Lammens says Forest game is ‘most important of our lives’",
+      "url": "https://www.aljazeera.com/sports/2026/12/23/man-uniteds-lammens-says-forest-game-is-most-important-of-our-lives?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Beirut is gripped by mounting unrest, with roadblocks, burning tires and escalating political tensions",
+      "summary": "Manchester United goalkeeper Senne Lammens supercharges Sunday&#039;s Premier League relegation scrap with Nottingham Forest.",
+      "alsoReportedBy": ["The Guardian"]
+    },
+    {
+      "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
       "alsoReportedBy": []
     },
     {
-      "title": "Kenya\u2019s all-female biker group raise road safety awareness",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/kenyas-all-female-biker-group-raise-road-safety-awareness?traffic_source=rss",
+      "title": "England cricketer Carse reprimanded over nightclub incident but escapes ban",
+      "url": "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "An all-female biker group in Kenya is challenging stereotypes that only men enjoy motorcycles.",
+      "summary": "Reprimand follows incident in which fast bowler was handcuffed by police on suspicion of being drunk and disorderly.",
       "alsoReportedBy": []
     },
     {
-      "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
-      "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
+      "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
+      "url": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.",
-      "alsoReportedBy": [
-        "BBC News"
-      ]
+      "summary": "Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.",
+      "alsoReportedBy": []
     },
     {
-      "title": "Why sale of US Red Cross building to Trump foundation prompted backlash",
-      "url": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
+      "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
+      "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "In a career that spanned seven decades, William Kennedy put his hometown of Albany, N.Y., on the literary map. The author of Legs and Ironweed said the strength of his writing was rooted in his city.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "The government says the $25m deal is a cost-saving measure but critics question the sale to a private foundation.",
-      "alsoReportedBy": [
-        "BBC News"
-      ]
+      "summary": "Footage shows Ukrainians taking shelter in a Kyiv metro station during an air raid alert on Wednesday",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
+      "alsoReportedBy": []
     },
     {
       "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
@@ -63,48 +83,39 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Joanne Young praised for 'remarkable' volunteering during court case",
-      "url": "https://www.bbc.co.uk/news/articles/cqy00g67lxndo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Wiltshire Search and Rescue says it \"could not be prouder\" of her strength, courage and determination.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Trump upended education in America. What can a new Congress do about it?",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can \u2014 and in some cases can't \u2014 do about it.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "The gift that changed me: the video games console that led to a career, a partner and a family",
-      "url": "https://www.theguardian.com/games/2026/dec/23/the-gift-that-changed-me-the-video-games-console-that-led-to-a-career-a-partner-and-a-family",
+      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
       "source": "The Guardian",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "My parents had their doubts about buying me a Nintendo SNES. Decades later, I think it\u2019s fair to say I\u2019ve proved them wrong My boomer parents were somewhat suspicious of technology. We didn\u2019t have a computer in our house until the late 1990s, and the sudden flood of toylike electronic gizmos that went on the market that decade caused them immense annoyance. When I was very little, I had a robot that asked me trivia questions, which my mother hated; later, Tamagotchis and Furbies both put her teeth on edge. So they were not the most receptive when, aged six, I started begging for a video games console. I knew nothing about video games except what I had read in colourful magazines in the local big Sainsbury\u2019s, which I treated like a library whenever one of my parents did the weekly shop. In those pages, games seemed like the most amazing, magical things. From tiny screenshots of the pixellated creations of the early 90s, with their sprite graphics and anime-inspired promotional artwork, my imagination conjured virtual worlds and stories of limitless possibility. It was 1995 and I wanted a Super Nintendo Entertainment System (SNES), because the cartoon-like images of Mario and Zelda and Donkey Kong Country appealed to me the most, but my parents made it clear that they did not approve. Continue reading...",
+      "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of a an unusually powerful El Niño. In Bolivia, thirty-six workers are believed to have been trapped, and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the capital La Paz. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "Before patients can get psychedelics, the DEA has to relax its regulations",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "alsoReportedBy": ["Guardian World", "NPR World"]
+    },
+    {
+      "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
+      "source": "NPR World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Latest attack brings number of people killed in boat strikes to at least 259 since Trump administration began targeting ‘narco-terrorists’ in 2025 The US military said it killed two people in a strike Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged drug traffickers in Latin America. The latest attack brings the number of people who have been killed in such boat strikes to at least 259 since the administration began targeting those it calls “narco-terrorists” in September 2025. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -117,12 +128,21 @@
       "alsoReportedBy": []
     },
     {
-      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-      "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-      "source": "NPR World",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
+      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Private equity sweeps up US fertility clinics – and may push unproven tests for profit",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/fertility-clinics-private-equity",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Seven out of 10 top fertility networks backed by private equity as patients see some unnecessary tests, report finds Alease Daniel Barnes was excited when she first learned the fertility clinic where she had worked since 2022 was being acquired by private equity. The physician who had nurtured relationships in the rural southern town for decades would eventually be able to retire without having to close the facility, and the new backers really seemed to understand reproductive health. But she left the clinic this summer after coming to believe private equity backing of fertility clinics has created incentives for recommending tests and treatments that might not benefit patients, in order to increase profits. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -135,57 +155,39 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Ni\u00f1o phenomenon.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vu\u010di\u0107",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "As former governor of the National Bank of Serbia, Dejan \u0160o\u0161ki\u0107 is one of very few from the Student List with experience of running a major state institution.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Home Bargains pays out nearly \u00a360m to one of wealthiest families in Britain",
-      "url": "https://www.theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail",
+      "title": "Former Republican Kansas mayor pardoned for voting as a non-citizen",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/republican-kansas-mayor-joe-ceballos-pardoned-non-citizen-voting",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Majority of \u00a358m went to its billionaire founder Tom Morris, who set up first store in 1976 One of Britain\u2019s richest families has received a near \u00a360m dividend from Home Bargains, the Liverpool-based budget retailer which has thrived while rivals such as Poundland struggled. The vast majority of the payment from TJ Morris, the company behind the chain, went to Tom Morris, the 72-year-old billionaire founder who controls more than 90% of its shares. The rest is owned by family trusts. Continue reading...",
+      "summary": "A legal permanent resident who was born in Mexico, Joe Ceballos said he didn’t realize he wasn’t supposed to vote A two-time Republican mayor of a small city in south-western Kansas has been pardoned for voting as a non-citizen after saying he cast election ballots without knowing it was illegal. Joe Ceballos, formerly mayor of Coldwater, Kansas, was pardoned on Tuesday by Laura Kelly, the outgoing Democratic governor, who said that he “is deserving of executive discretion to grant a full and unconditional pardon”. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "Labour defends police cuts plan, amid reports number of forces will be halved \u2013 UK politics live",
+      "title": "Andy Sparrow answers readers questions on Burnham, Reform and more – UK politics live",
       "url": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Forces may be reduced from 43 to 20 under compromise option agreed by Downing Street, the Home Office and police leaders Chris Philp , the shadow home secretary, has been tweeting this morning about migrants. He has not said anything about the government\u2019s plans to reorganise police forces in England and Wales (see 9.22am ). But Neil O\u2019Brien , the shadow minister for policy renewal and development, has commented. He posted this on social media . We\u2019ve set out plans to fund 10,000 more police and 50,000 more prison places. Burnham offers only more distracting chaos - this will be just like Labour\u2019s botched reorganisation of the NHS \u201cWe will replace the mismatched set of confused and overlapping services of the present and make sure health, policing, fire, resilience, housing and transport services map on to consistent boundaries\u201d So said Andy Burnham in his Ten Year Plan less than a week ago. Burnham\u2019s government is destroying policing across England and Wales. His abolition of local police forces will destroy local community policing and remove police officers from the towns and communities they serve. Under Labour the number of police officers have fallen and his reduction in police forces only reinforces Labour\u2019s soft on crime agenda. We understand that Reform Senedd member Joshua Kim has fired most of his staff and replaced them with ChatGPT. He seemingly plans for the AI to respond to constituents\u2019 concerns and manage his research for Senedd debates and committees. Continue reading...",
+      "summary": "Guardian political correspondent Andrew Sparrow is answering your questions Chris Philp , the shadow home secretary, has been tweeting this morning about migrants. He has not said anything about the government’s plans to reorganise police forces in England and Wales (see 9.22am ). But Neil O’Brien , the shadow minister for policy renewal and development, has commented. He posted this on social media . We’ve set out plans to fund 10,000 more police and 50,000 more prison places. Burnham offers only more distracting chaos - this will be just like Labour’s botched reorganisation of the NHS “We will replace the mismatched set of confused and overlapping services of the present and make sure health, policing, fire, resilience, housing and transport services map on to consistent boundaries” So said Andy Burnham in his Ten Year Plan less than a week ago. Burnham’s government is destroying policing across England and Wales. His abolition of local police forces will destroy local community policing and remove police officers from the towns and communities they serve. Under Labour the number of police officers have fallen and his reduction in police forces only reinforces Labour’s soft on crime agenda. We understand that Reform Senedd member Joshua Kim has fired most of his staff and replaced them with ChatGPT. He seemingly plans for the AI to respond to constituents’ concerns and manage his research for Senedd debates and committees. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "Rude awakening: Austrian man fined \u20ac150 for loud alarm clock",
-      "url": "https://www.theguardian.com/world/2026/dec/23/austria-man-fined-waking-neighbours-loud-alarm-clock",
+      "title": "Professor accused of ‘Nobel-style’ medal hoax to stand trial in France",
+      "url": "https://www.theguardian.com/world/2026/dec/23/florent-montaclair-professor-accused-nobel-style-medal-hoax-trial-france",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Truck driver says he thought fine was a joke but officials cite complaint and reports by neighbours A man in rural Austria has been fined \u20ac150 after his loud alarm clock repeatedly disturbed neighbours. Christoph Bacher, who lives in a flat in the mountain town of Saalfelden near Salzburg, often had to wake up as early as 5am owing to his job driving a cement mixer truck, he told the newspaper Kronen Zeitung. Continue reading...",
+      "summary": "Florent Montaclair arranged prize-giving ceremony at French national assembly attended by senior politicians and top scientists A French professor who awarded himself a medal in what prosecutors claim was a “gigantic hoax” to advance his academic career is to go on trial for alleged forgery and fraud. Florent Montaclair, 56, is accused of creating the seemingly prestigious but fake award likened to a Nobel prize, and inventing a doctorate from an American university that did not exist. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "MacKenzie Scott gives $4.5m to Gullah Geechee organizations in South Carolina",
-      "url": "https://www.theguardian.com/news/2026/dec/23/mackenzie-scott-gullah-geechee-south-carolina",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Billionaire and ex-partner of Amazon\u2019s Jeff Bezos gifts $10m total to support culture, education and food security in area Organizations across the South Carolina Lowcountry, including the Penn Center, a historic Gullah Geechee cultural and educational non-profit, have received a total of nearly $10m from the philanthropist MacKenzie Scott. The donations mark the second time Scott has gifted funds to the Penn Center, one of the first schools established for formerly enslaved people in the US south, and the largest gift in Feeding America\u2019s history. The Gullah Geechee are the descendants of people who were formerly enslaved on plantations on the Sea Islands along the south-east US. They created and maintained a distinct language , foodways and culture . The nationally recognized Gullah Geechee corridor spans from North Carolina to Florida. Cotton Capital: The Long Shadow is a new, six-part podcast that explores whether some of the major crises facing the world today are unresolved legacies of transatlantic enslavement. Listen here or sign up wherever you get your podcasts Continue reading...",
+      "title": "Undocumented Hacker News Features",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "source": "Hacker News",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "",
       "alsoReportedBy": []
     },
     {
@@ -195,22 +197,20 @@
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "This year&#8217;s most popular articles and podcast episodes &#8211; plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech",
-      "alsoReportedBy": [
-        "Pragmatic Engineer"
-      ]
+      "alsoReportedBy": ["Pragmatic Engineer"]
     },
     {
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "source": "Hacker News",
+      "title": "Please just email me security reports",
+      "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
+      "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
-      "summary": "",
+      "summary": "Quick reminder. My profile and our repo's SECURITY.txt have said for years to email me to report potential security problems. Like every open source maintainer, I've seen a sharp increase in reports this year. I take security reports seriously, I try to give credit how people prefer (not at all, in the commit message, with a hatted comment on their blog post submitted to the site, in a reference letter). I'm not any kind of security expert (obvious from the commit log) or especially familiar with security culture norms, but please don't do whatever this is. Because Lobsters is an entirely noncommercial hobby project I can post about this and as promised get blacklisted, even get 0-days dumped or sold. But please just talk to me instead. From: KVC Onboarding kvc-onboarding@kohirc.com To: peter@push.cx Subject: [Kohi Vulnerability Coordination] 55 validated security finding(s) in Lobsters: one in full, the rest when you join KVC Date: Wed, 23 Dec 2026 08:28:19 -0000 Message-ID: 179801449961.1.15554910020805703304@kohirc.com Auto-Submitted: auto-generated X-KVC-Outbox: 147 List-Unsubscribe: https://kvc.bspider.io/onboarding/stop/[redacted] MIME-Version: 1.0 Content-Type: multipart/alternative; boundary=\"===============1631897850369701923==\" Lines: 2203 Tags: $HasAttachment KVC Kohi Vulnerability Coordination Validated findings for Lobsters Hello Lobsters, Blue Spider, an automated source-code auditor, found and proved 55 validated finding(s) in Lobsters 9a4b9e7, pinned to commit 9a4b9e74b291, filed as KVC-2026-01161 to KVC-2026-01215. We coordinate the disclosure, free of charge, so you can fix it before it is public. New to KVC? The Guide ( https://kvc.bspider.io/guide ) walks through every step, from this email to publication, with the dates. High: 2 Medium: 38 Low: 14 One finding in full This first email shows one finding in full, handpicked by KRC to show that the findings are real: Unused ActiveStorage routes let anonymous visitors write arbitrary files into the volume that holds the SQLite databases (High, CWE-770, KVC-2026-01162). Its write-up, the working proof of concept, the exact request and response and the evidence are in one password-protected zip held on KVC. We send the link, never the file. Download the evidence (.zip) ( https://kvc.bspider.io/bundle/[redacted] ) Password: [redacted] The other 54 findings What they are, by class of weakness. No title and no detail of them is given before Lobsters has joined; each opens on your KVC dashboard once it has. Weakness Severity Found CWE-407 Inefficient Algorithmic Complexity High 1 CWE-863 Incorrect Authorization Medium 4 Low 1 5 CWE-200 Information Disclosure Medium 4 CWE-602 Client-Side Enforcement of Server-Side Security Medium 1 Low 2 Unrated 1 4 CWE-770 Allocation of Resources Without Limits or Throttling Medium 4 CWE-841 Improper Enforcement of Behavioral Workflow Medium 3 CWE-345 Insufficient Verification of Data Authenticity Medium 2 CWE-672 Operation on a Resource after Expiration or Release Medium 2 CWE-799 Improper Control of Interaction Frequency Medium 2 CWE-1462 Improper Session Management Medium 1 Low 1 2 CWE-201 Insertion of Sensitive Information Into Sent Data Medium 1 CWE-204 Observable Response Discrepancy Medium 1 CWE-213 Exposure of Sensitive Information Due to Incompatible Policies Medium 1 CWE-294 Authentication Bypass by Capture-replay Medium 1 CWE-319 Cleartext Transmission of Sensitive Information Medium 1 CWE-349 Acceptance of Extraneous Untrusted Data With Trusted Data Medium 1 CWE-352 Cross-Site Request Forgery (CSRF) Medium 1 CWE-598 Use of HTTP Request With Sensitive Query String Medium 1 CWE-620 Unverified Password Change Medium 1 CWE-640 Weak Password Recovery Mechanism for Forgotten Password Medium 1 CWE-650 Trusting HTTP Permission Methods on the Server Side Medium 1 CWE-703 Improper Check or Handling of Exceptional Conditions Medium 1 CWE-807 Reliance on Untrusted Inputs in a Security Decision Medium 1 CWE-918 Server-Side Request Forgery (SSRF) Medium 1 CWE-1188 Initialization of a Resource with an Insecure Default Medium 1 CWE-367 Time-of-check Time-of-use (TOCTOU) Race Condition Low 2 CWE-93 Improper Neutralization of CRLF Sequences Low 1 CWE-223 Omission of Security-relevant Information Low 1 CWE-288 Authentication Bypass Using an Alternate Path or Channel Low 1 CWE-359 Exposure of Private Personal Information to an Unauthorized Actor Low 1 CWE-451 User Interface (UI) Misrepresentation of Critical Information Low 1 CWE-697 Incorrect Comparison Low 1 CWE-837 Improper Enforcement of a Single, Unique Action Low 1 CWE-1220 Insufficient Granularity of Access Control Low 1 Answer each finding, report the fix and reach disclosure in your KVC dashboard, with the people of your organisation you invite. One place for every finding about your software, now and later. Join KVC ( https://kvc.bspider.io/invite/[redacted] ) 21 days to join, then 45 days for each finding Lobsters has 21 days from this email to join KVC: the last day is 13 January 2027. That time is for joining, not for fixing. Each finding's 45 days start the moment someone from Lobsters joins through the link in this email, the finding shown in full included; when they end, a finding not fixed is published in full with its proof of concept. Nothing extends either clock. A finding you report fixed before then is published with your fix. What not joining costs A blacklist, and full disclosure. If nobody from Lobsters has joined by 13 January 2027, Lobsters is blacklisted on KVC and every finding in github.com/lobsters/lobsters is published in full, with its proof of concept. A vendor with reputation on KVC is first restricted, as a warning. Your whole software line. A blacklist is the vendor's, not one product's: it covers every software Lobsters publishes, also what it releases later. Each is rated \"Acted in bad faith\" on KVC, the blacklist has no end date, and the operators of that software are warned. Mothra. A finding that leaves coordination may be sold on the Mothra marketplace instead of being coordinated with you. What joining gives A public ranking that speaks for you. KVC ranks vendors by how they answer and fix. Every answer and every fix earns Lobsters points, and the people who run your software see them. A free full audit. Fix 70 percent of an audit's findings through Mutual Coordination (your fix, confirmed by both sides and signed off by you by email) and Lobsters earns one full Blue Spider audit of any codebase it owns, free of charge. Where coordination happens On KVC, and nowhere else. Kohi Research Collective coordinates every finding on KVC. It does not move a case to Lobsters's own ticketing system, to HackerOne, Bugcrowd or any other bug-bounty or vendor platform, and files no report there. Replies to this email are not read: once Lobsters has joined, every finding is answered on KVC, in its own thread. Paid work. Coordination costs nothing. If Lobsters wants Kohi Research Collective's paid work, an audit of another codebase, a re-test of a fix or ongoing auditing, write to kvc@kohirc.com . Reminders, and opting out Until someone from Lobsters has joined, KVC writes to this address again on day 7 (30 December 2026), day 14 (06 January 2027) and day 19 (11 January 2027). The reminders stop the moment someone joins. Opt out of onboarding ( https://kvc.bspider.io/onboarding/stop/[redacted] ) only to refuse coordination: Lobsters is then blacklisted on KVC at once and cannot join afterwards, the links to join in KVC's emails stop working, and on 13 January 2027 every finding is published in full, with its proof of concept, or sold on the Mothra marketplace. The emails stop with it. Replies to this email are not read. Answer in KVC, under Threads: every question, dispute or fix notice is a numbered thread there, and KRC answers within two working days. KVC is not offered in every country. If its pages do not open from your network, ask for an exception at ban.kohirc.com ( https://ban.kohirc.com ). The Guide: how coordination on KVC works, step by step ( https://kvc.bspider.io/guide ) Our vulnerability coordination guidelines ( https://kvc.bspider.io/policy/coordination ) Our privacy policy ( https://kvc.bspider.io/policy/privacy ) Scanned by Blue Spider This audit was produced by Blue Spider, Kohi Research Collective's zero-day engine. KVC, Kohi Vulnerability Coordination, run by Kohi Research Collective. You received this because validated findings about your software were filed with us.",
       "alsoReportedBy": []
     },
     {
-      "title": "Moonshot Kimi 3.2 Flash",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -227,18 +227,9 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
       "source": "Hacker News",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "AI in programming languages theory: a position paper",
-      "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
-      "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
@@ -272,12 +263,21 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-      "source": "Lobsters",
+      "title": "Is Technological Stagnation Behind Construction's Poor Productivity?",
+      "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+      "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "url": "https://latent.space/p/openai-agentic-modes/",
+      "source": "Latent Space",
+      "category": "ai",
+      "categoryLabel": "AI & Agents",
+      "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
       "alsoReportedBy": []
     },
     {
@@ -286,7 +286,7 @@
       "source": "Simon Willison",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it\u2019s nearly 100% , and I haven\u2019t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next. \u2014 Boris Cherny , We are entering the software singularity Tags: coding-agents , anthropic , claude , generative-ai , boris-cherny , ai , llms , ai-assisted-programming",
+      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next. — Boris Cherny , We are entering the software singularity Tags: coding-agents , anthropic , claude , generative-ai , boris-cherny , ai , llms , ai-assisted-programming",
       "alsoReportedBy": []
     },
     {
@@ -295,7 +295,7 @@
       "source": "Latent Space",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "December 22, 2026 \u2014 A founder got $25K for his codebase. One of OpenHands\u2019 biggest customers wants the whole company.",
+      "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
       "alsoReportedBy": []
     },
     {
@@ -305,9 +305,7 @@
       "category": "ai",
       "categoryLabel": "AI & Agents",
       "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags: youtube , datasette , alex-garcia , opentelemetry",
-      "alsoReportedBy": [
-        "Simon Willison"
-      ]
+      "alsoReportedBy": ["Simon Willison"]
     },
     {
       "title": "datasette-export-database 0.3a3",
@@ -324,19 +322,8 @@
       "source": "Latent Space",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "December 21, 2026 \u2014 Opus leads on intelligence and cost efficiency as developers push back on Anthropic\u2019s pretraining safeguards.",
+      "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
       "alsoReportedBy": []
-    },
-    {
-      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
-      "source": "Latent Space",
-      "category": "ai",
-      "categoryLabel": "AI & Agents",
-      "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
-      "alsoReportedBy": [
-        "Latent Space"
-      ]
     },
     {
       "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
@@ -374,7 +361,5 @@
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
       "alsoReportedBy": []
     }
-  ],
-  "durationSeconds": 217.2,
-  "voice": "af_heart"
+  ]
 }
