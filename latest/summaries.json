@@ -1,6 +1,35 @@
 {
-  "generated": "2026-12-23T21:41:57.558388Z",
+  "generated": "2026-12-23T23:41:36.266015Z",
   "summaries": [
+    {
+      "summary": "Ohio governor calls for major reforms in child protection services after a family of 16 siblings was found in poor conditions.",
+      "significance": "Governor DeWine's call for changes follows a review of the failure to properly handle complaints about a family of 16 siblings, indicating systemic issues in Ohio\u2019s child protective services.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/ohio-governor-child-protection-services-reform",
+      "points": [
+        "Governor Mike DeWine recommended sweeping changes following a review.",
+        "Report found over a dozen complaints were mishandled in three counties.",
+        "State guidelines for child abuse cases were not adhered to, according to DeWine."
+      ]
+    },
+    {
+      "summary": "Sydney faces its coolest Christmas in 14 years, with temperatures 4.3C below average, following severe heatwaves.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
+      "points": [
+        "Sydney's Christmas Day max temp forecast at 21C, 4.3C below December average.",
+        "Cool change brings rain and thunderstorms to eastern Australia coasts.",
+        "Hazardous surf conditions warned along NSW coast by Bureau of Meteorology."
+      ]
+    },
+    {
+      "summary": "A Gmail user migrates to mailbox.org due to Google deprecating an essential feature.",
+      "significance": "The story matters as it provides a detailed guide for users migrating from Gmail to alternative email services, addressing technical challenges and solutions.",
+      "url": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
+      "points": [
+        "Migrated in November 2026, costing 3\u20ac/month for 20GB of mail space.",
+        "Chose mailbox.org for its good IMAP support despite web mailer limitations.",
+        "Migration involved setting up MX, DKIM, DMARC records and enabling mail forwarding."
+      ]
+    },
     {
       "summary": "US judge temporarily halted the Trump administration's plan to deport over 4,400 Somali refugees.",
       "significance": "A federal judge's temporary block halts the deportation of over 4,400 Somali refugees, responding to a legal challenge by advocacy groups.",
@@ -3719,34 +3748,6 @@
         "HSBC warns autonomous assistants could \"go astray\".",
         "Bank seeks a \"safe route\" before embracing AI fully.",
         "HSBC has 41 million global customers."
-      ]
-    },
-    {
-      "summary": "Prime Minister Burnham proposes replacing the House of Lords with an elected senate as part of his 10-year plan.",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-      "points": [
-        "Burnham's plan includes reforms for the upper chamber, to be replaced by an elected senate.",
-        "A decade-long social care worker from Angola emphasizes the need for respect and recognition in the profession.",
-        "The prime minister highlighted the importance of maintaining the dignity and identity of dementia patients."
-      ]
-    },
-    {
-      "summary": "User complains about Opus5.5 safeguards triggering when inquiring about Huawei GPUs and local models, leading to dissatisfaction with the service.",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "points": [
-        "User will not renew Claude subscription due to perceived bait and switch.",
-        "User regrets paying upfront for a year, citing hidden thinking tokens and API usage removal.",
-        "User finds DeepSeek more favorable, noting its pay-as-you-go model and better value."
-      ]
-    },
-    {
-      "summary": "Taiwan accuses Beijing of distorting US stance on Taiwan after Trump-Xi meeting.",
-      "significance": "Taiwan accuses Beijing of misrepresenting US policy on Taiwan after a meeting between Trump and Xi, highlighting tensions in US-China-Taiwan relations.",
-      "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
-      "points": [
-        "Taiwan's foreign ministry claims Beijing is misleading on US policy.",
-        "China stated the US does not support Taiwan's leader's views and actions.",
-        "Comments follow Trump's meeting with Xi in Miami."
       ]
     }
   ]
