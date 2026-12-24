@@ -1,6 +1,62 @@
 {
-  "generated": "2026-12-24T13:44:57.682401Z",
+  "generated": "2026-12-24T15:41:46.367866Z",
   "summaries": [
+    {
+      "summary": "A Christmas Eve storm disrupts travel with heavy rain and snow affecting the US.",
+      "significance": "The story matters as it highlights disruptions to holiday travel plans due to severe weather conditions, affecting thousands of travelers across the US.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+      "points": [
+        "Over 2,000 flights delayed due to storm conditions.",
+        "Heavy rain from New York to Maine risks flooding.",
+        "Blizzard-like conditions reported in the Midwest."
+      ]
+    },
+    {
+      "summary": "A Melbourne developer's game offers a detailed virtual reconstruction of Melbourne, hinting at a potential Grand Theft Auto setting.",
+      "url": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
+      "points": [
+        "Bryce Adams created a GTA-like game set in Melbourne without missions or story.",
+        "The game provides a detailed virtual reconstruction of Melbourne.",
+        "Latest GTA series installment is set in a fictional Florida-like state."
+      ]
+    },
+    {
+      "summary": "UK government faces legal challenge over exempting most brownfield sites from biodiversity rules.",
+      "url": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
+      "points": [
+        "Conservation group claims the UK government's decision is unlawful.",
+        "Chancellor John Healey announced exemption for brownfield sites under 1.5 hectares.",
+        "Government data shows 86% of registered brownfield sites are 1.5 hectares or under."
+      ]
+    },
+    {
+      "summary": "Australian property prices are forecast to continue falling into 2027 before stabilizing.",
+      "url": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
+      "points": [
+        "Prices are expected to drop further in most capital cities until mid-2027.",
+        "A mid-year interest rate cut from the Reserve Bank is anticipated to halt the downturn.",
+        "The decline offers hope to first home buyers but provides little relief to current owners and renters."
+      ]
+    },
+    {
+      "summary": "Puli 1.5, a ternary AI model, is built on Muse Glimmer 1.5 30B, offering local personal assistant capabilities with reduced precision weights.",
+      "significance": "Puli 1.5 enables running advanced AI locally, enhancing privacy and accessibility for personal assistants.",
+      "url": "https://loyal.ai/puli1.5",
+      "points": [
+        "Puli 1.5 scores 82.4 on τ²-bench, compared to 91.0 for the full model.",
+        "It achieves 66.3 on τ³-bench, which includes banking tasks.",
+        "The model uses weights stored as −1, 0, or +1, reducing size for local use."
+      ]
+    },
+    {
+      "summary": "Gram 3.8.0 release includes over 400 changes, with key updates and fixes across multiple platforms.",
+      "url": "https://gram-editor.com/posts/release-3.8.0/",
+      "points": [
+        "Over 400 changes since version 3.7.0.",
+        "Removed mermaid diagram support due to maintenance concerns.",
+        "Swapped 'q' and 'Q' keybindings in Helix mode to match Helix."
+      ]
+    },
     {
       "summary": "Football experts answer questions about the criteria used for ranking the top 100 male and female footballers of 2026.",
       "significance": "The story matters as it reveals how the World Cup impacts rankings of top footballers, influencing perceptions of player performance and career significance.",
@@ -3693,63 +3749,6 @@
         "Duggan faces up to 65 years in prison.",
         "He became an Australian citizen in 2012.",
         "US charges include arms trafficking and money laundering."
-      ]
-    },
-    {
-      "summary": "Burnham's welfare plan offers higher benefits to unemployed individuals who previously paid into the system.",
-      "url": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
-      "points": [
-        "Prime Minister Andy Burnham proposes higher benefits for the unemployed who have paid into the system.",
-        "New benefit type will temporarily top up payments for those previously in employment.",
-        "Plan aims to differentiate待遇于从未工作过的人。"
-      ]
-    },
-    {
-      "summary": "Former VirtualBox developers are considering creating a new fork of the software to prevent its decline.",
-      "significance": "Former VirtualBox developers aiming to create a fork ensures the software's continuation, affecting users dependent on VirtualBox who fear its demise under Oracle.",
-      "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
-      "points": [
-        "Alexander Eichner, a former VirtualBox developer, made a personal statement about the potential fork.",
-        "The proprietary extension pack now only contains the Intel PXE ROM and OCI integration.",
-        "Andreas Loffler and Klaus Espenlaub are among the developers supporting the community fork initiative."
-      ]
-    },
-    {
-      "summary": "A comparison using AI shows UK's Brecon Beacons could fit into the Grand Canyon if inverted.",
-      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-      "points": [
-        "AI model GPT-6.3 used to visualize the comparison.",
-        "Brecon Beacons, a mountain range near Gloucestershire, UK, was the focus.",
-        "Visualization required flipping the mountain range upside down to fit."
-      ]
-    },
-    {
-      "summary": "FDA's acting head, Sara Brenner, faces tough questions from staff about vaccines and peptides amid agency turmoil.",
-      "significance": "The story highlights internal FDA tensions over vaccine policies and regulatory decisions, affecting public health trust and agency morale.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/sara-brenner-fda-vaccines-measles-staff-meeting",
-      "points": [
-        "Staff questions Brenner on her history with vaccines and peptides.",
-        "Measles spreading globally, not just in the US, according to Brenner.",
-        "FDA faces low morale due to layoffs and forced in-person work."
-      ]
-    },
-    {
-      "summary": "Burnham unveils 10-year plan for UK, including abolishing the Lords and implementing a national care service.",
-      "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace",
-      "points": [
-        "Plan includes abolishing House of Lords and establishing a senate of nations and regions.",
-        "Proposes a £60bn fund for council house construction and stricter rental property regulations.",
-        "Introduces free-at-point-of-use national care service and European-style employment insurance."
-      ]
-    },
-    {
-      "summary": "A new free post-quantum certification authority called Magnolia is being developed in Europe to support the transition to post-quantum cryptography.",
-      "significance": "Magnolia, a free post-quantum CA, facilitates the transition to post-quantum cryptography, affecting developers and website operators by offering necessary tools and certificates.",
-      "url": "https://blog.magnolia-ca.eu/hello/",
-      "points": [
-        "Magnolia will issue free certificates designed for post-quantum algorithms, aiming to be integrated into ACME clients.",
-        "Merkle Tree Certificates, used by Magnolia, can reduce certificate sizes from 13.3 kB to as small as 2,300 bytes.",
-        "Geomys, the company behind Magnolia, has a team of WebPKI and internet infrastructure experts, including Filippo Valsorda and Daniel Migault."
       ]
     }
   ]
