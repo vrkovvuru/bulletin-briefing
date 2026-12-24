@@ -1,6 +1,53 @@
 {
-  "generated": "2026-12-24T19:42:00.014027Z",
+  "generated": "2026-12-24T21:41:43.616563Z",
   "summaries": [
+    {
+      "summary": "Palestinians observe a subdued Christmas Eve amid ongoing conflict and recent Israeli strike.",
+      "significance": "The story highlights the ongoing impact of the Israel-Palestine conflict on daily life, marked by violence and political turmoil.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+      "points": [
+        "Israeli strike in Khan Younis kills two parents.",
+        "Chaos in Israel\u2019s Knesset over Ahmad Tibi\u2019s approval to chair health committee.",
+        "Palestinians mark Christmas Eve under occupation constraints."
+      ]
+    },
+    {
+      "summary": "A Dutch court banned the sale of Meta smart glasses due to privacy concerns.",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+      "points": [
+        "Court ruled smart glasses lead to \"large-scale and structural\" privacy breaches.",
+        "Meta sold over 7m AI-powered smart glasses globally last year.",
+        "Company disagrees with the ruling and plans to appeal the decision."
+      ]
+    },
+    {
+      "summary": "An 18-year-old pedestrian died after being hit by a police car in south London.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
+      "points": [
+        "Incident occurred on December 23 at around 6pm.",
+        "Collision happened on Hayes Lane in Bromley.",
+        "Police watchdog launched an investigation into the collision."
+      ]
+    },
+    {
+      "summary": "OpenAI Codex now refuses to generate original music as MIDI, notation, or code, limiting user workflows.",
+      "significance": "Codex's refusal to compose original music directly impacts users reliant on MIDI and notation workflows, limiting creative and technical music production processes.",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "points": [
+        "Users cannot compose music directly through MIDI or notation without using the \"sound\" plugin.",
+        "The change affects various projects, from game development to electronic music production, where editable MIDI is critical.",
+        "The Sound plugin generates audio files, which are not suitable replacements for MIDI or notation in many workflows."
+      ]
+    },
+    {
+      "summary": "A backdoor in anacron versions 2.3-46 through 2.3-53 allows attackers to run a 4KB payload as root.",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "points": [
+        "The backdoor checks for a specific 4KB file in /tmp with a known hash.",
+        "The payload, matching hash d7f2db3b224f3a5fe4365534d3c64bbf893f5329beabd698d3c65fb93964d01d, is unknown but likely a stager.",
+        "The issue was reported to security@debian.org on December 23, 2026."
+      ]
+    },
     {
       "summary": "Index on Censorship faced blocks and threats after naming political figures in its \"tyrant of the year\" list.",
       "significance": "The story highlights the immediate backlash faced by Index on Censorship after publishing its \"tyrant of the year\" list, indicating the sensitivity and impact of such designations on listed countries.",
@@ -3702,53 +3749,6 @@
         "Almost 25m cars expected on UK roads.",
         "Motorways, trains, and airports anticipated to be heavily congested.",
         "Friday predicted to be the busiest day of the Christmas season on British roads."
-      ]
-    },
-    {
-      "summary": "Victoria police are investigating a newly elected Liberal MP over allegations of grooming a teenager nearly two decades ago.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
-      "points": [
-        "Allegations involve historical sexual assault from almost two decades ago.",
-        "The MP in question has not been named in the investigation.",
-        "The case was first reported by the Herald Sun."
-      ]
-    },
-    {
-      "summary": "Federal opposition criticizes antisemitism royal commission report, while Jewish groups welcome findings.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/18/angus-taylor-royal-commission-report-antisemitism-social-cohesion-bondi-attack-ntwnfb",
-      "points": [
-        "Opposition argues report doesn't address Islamic extremism specifically.",
-        "Critics say the report fails to take a tougher stance on universities.",
-        "Jewish groups see the report as a vindication and a step to reduce antisemitism."
-      ]
-    },
-    {
-      "summary": "Woman accused of shooting at Rihanna\u2019s home consulted ChatGPT for advice before the incident.",
-      "url": "https://www.theguardian.com/music/2026/dec/17/rihanna-asap-rocky-home-shooting-chatgpt",
-      "points": [
-        "Ivanna Ortiz, 36, deemed mentally competent to stand trial for shooting at Rihanna\u2019s Los Angeles home.",
-        "Ortiz asked ChatGPT for tips on surviving a gun battle and hiding spots in her Tesla.",
-        "ChatGPT declined to provide Rihanna\u2019s address for \"safety reasons\" as per unsealed court records."
-      ]
-    },
-    {
-      "summary": "Zimbabwe\u2019s diamond industry struggles with unpaid wages and job losses, affecting workers and their families.",
-      "significance": "Zimbabwe\u2019s diamond crisis, marked by unpaid wages and job losses, is straining workers and their families, highlighting the industry's vulnerability to market pressures and competition.",
-      "url": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
-      "points": [
-        "Mhofu, a ZCDC worker, has gone nearly nine months without pay.",
-        "Clever Mutswarai, a former Anjin Investments employee, is owed around $8,000 in unpaid salary and benefits.",
-        "Murowa Diamond Mine workers face job cuts and have been owed three months\u2019 salary."
-      ]
-    },
-    {
-      "summary": "Woolworths' online services remain down a week after a second cyber-attack, amid a wave affecting over 60 Australian entities.",
-      "significance": "The story highlights the severe impact of cyber-attacks on essential services, affecting customers and operations at a major retailer during the holiday season.",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
-      "points": [
-        "Woolworths offline for over a week due to hacking.",
-        "Over 60 Australian companies and agencies hit by cyber-attacks in December.",
-        "Woolworths is the only business to take down services for an extended period."
       ]
     }
   ]
