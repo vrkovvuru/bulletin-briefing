@@ -1,6 +1,16 @@
 {
-  "generated": "2026-12-24T03:42:23.546226Z",
+  "generated": "2026-12-24T05:40:58.482049Z",
   "summaries": [
+    {
+      "summary": "Hackers breached Matchworks, an Australian employment services provider, obtaining sensitive data of jobseekers including medical information.",
+      "significance": "The story matters because it reveals a significant cyber breach affecting sensitive personal data of jobseekers, including medical information, from a government-contracted provider in Australia.",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
+      "points": [
+        "Matchworks provides services for Workforce Australia and Inclusive Employment programs.",
+        "Breach includes data on disability, homelessness, refugee status, and criminal history.",
+        "Incident reported on Thursday, with \"a number of files\" accessed by hackers."
+      ]
+    },
     {
       "summary": "Bangladesh's ousted PM Sheikh Hasina plans to return home from exile on Saturday despite a death sentence.",
       "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
@@ -3742,16 +3752,6 @@
         "Two orcas were filmed 16 nautical miles off Bardsey Island on 4 December.",
         "Five to six orcas were seen near Pwllheli on 11 December.",
         "Marine experts think the orcas came from waters off Spain and Portugal."
-      ]
-    },
-    {
-      "summary": "Mistral AI released Mistral 5 Flash and Nano models with a 1M token context window.",
-      "significance": "Mistral AI releases new models with expanded capabilities, including a 1M context window, without formal announcements, changing typical release practices.",
-      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "points": [
-        "Flash model has 422B parameters with 24B active.",
-        "Nano model has 95B parameters with 7B active.",
-        "Models distributed via torrent links without formal announcement."
       ]
     }
   ]
