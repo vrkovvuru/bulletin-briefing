@@ -1,6 +1,44 @@
 {
-  "generated": "2026-12-24T21:41:43.616563Z",
+  "generated": "2026-12-24T23:41:23.750483Z",
   "summaries": [
+    {
+      "summary": "Princess of Wales emphasizes the importance of human connection in her Christmas message.",
+      "significance": "Princess of Wales highlights increasing importance of human connection during Christmas message.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/24/kate-princess-wales-need-connection-never-greater-christmas-message",
+      "points": [
+        "Catherine highlights the universal impact of grief, illness, loneliness, and anxiety.",
+        "The message was delivered during her annual televised carol service.",
+        "She refers to supporting others as the \u201cgreatest gift.\u201d"
+      ]
+    },
+    {
+      "summary": "US Defense Secretary Pete Hegseth reportedly approves Pentagon support for ICE deportation flights.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
+      "points": [
+        "Pentagon memo approves 800 flight mission hours for ICE support next year.",
+        "Support involves aviation transportation for deportations from the US."
+      ]
+    },
+    {
+      "summary": "Researchers discovered a 0-click AirDrop attack chain exploiting a TLS bug, allowing intercept of network traffic even with strict security settings.",
+      "significance": "The story matters because it reveals a significant security vulnerability in iOS that allows for 0-click attacks via AirDrop, even when security settings are restricted to \"Contacts Only.",
+      "url": "https://calif.io/research/airdrop",
+      "points": [
+        "Attack works on iOS 27.3, even when AirDrop is set to \"Contacts Only\".",
+        "Researchers from Substrate, OpenAI, Anthropic, and Katherine Joan Leaver identified the vulnerability.",
+        "The exploit involves a malformed certificate that tricks the system into accepting a different certificate."
+      ]
+    },
+    {
+      "summary": "Alex Garcia's dbshare.town project allows sharing SQLite databases using the AT Protocol.",
+      "significance": "It enables users to share SQLite databases without hosting, leveraging AT Protocol and Datasette Lite for easier data dissemination.",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "points": [
+        "Uses AT Protocol backing Bluesky for database sharing.",
+        "Alex demonstrates integration with Datasette Lite in a video.",
+        "Alex doesn't host shared files due to AT Protocol usage."
+      ]
+    },
     {
       "summary": "Palestinians observe a subdued Christmas Eve amid ongoing conflict and recent Israeli strike.",
       "significance": "The story highlights the ongoing impact of the Israel-Palestine conflict on daily life, marked by violence and political turmoil.",
@@ -3712,43 +3750,6 @@
         "Marine Le Pen called for an alliance at an event in Rome, suggesting a new direction for the EU.",
         "Santiago Abascal of Spain\u2019s Vox party also attended, indicating broader far-right coordination.",
         "Potential 2027 French presidential frontrunner Le Pen could drive a wedge between France and Germany, impacting EU integration."
-      ]
-    },
-    {
-      "summary": "A man shares his experience of attending the world\u2019s oldest Santa school in 1974 to fulfill his dream of becoming Santa for his children.",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/18/experience-run-worlds-oldest-santa-school",
-      "points": [
-        "Founded in Michigan, Charles W Howard Santa Claus School is the world\u2019s oldest Santa school.",
-        "Decision to become Santa was made in 1974 when the man\u2019s wife, named Holly, was pregnant.",
-        "The man grew up in New York state, where he believed his neighbor Bill was Santa Claus."
-      ]
-    },
-    {
-      "summary": "Congress overrode Trump's veto of the Epstein bill, compelling the release of more records on Jeffrey Epstein.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/trump-epstein-files-transparency-bill-explained-what-happens-now",
-      "points": [
-        "House and Senate joined forces to override Trump's veto.",
-        "Trump and Epstein socialized in the 1990s and 2000s.",
-        "Justice department could challenge the decision in court."
-      ]
-    },
-    {
-      "summary": "John Leguizamo discusses his roles in the successful video game GTA VI and the film The Odyssey.",
-      "url": "https://www.theguardian.com/film/2026/dec/18/john-leguizamo-the-odyssey-oscars-boycotting-you-can-see-everything",
-      "points": [
-        "GTA VI made $3.8bn on its first day, with Leguizamo voicing a radio agony uncle.",
-        "Leguizamo considers his role as Eumaeus in The Odyssey, which has grossed $1.8bn, the most important of his life.",
-        "Born in Bogotá, Colombia, and raised in Queens, New York City, Leguizamo is 66 years old."
-      ]
-    },
-    {
-      "summary": "UK roads expected to peak with traffic on Friday due to the Christmas getaway coinciding with the last big commute.",
-      "significance": "The story matters as it warns of severe traffic delays on Friday, affecting millions of drivers combining Christmas travel with the last big commute.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/18/traffic-britain-motorways-peak-christmas",
-      "points": [
-        "Almost 25m cars expected on UK roads.",
-        "Motorways, trains, and airports anticipated to be heavily congested.",
-        "Friday predicted to be the busiest day of the Christmas season on British roads."
       ]
     }
   ]
