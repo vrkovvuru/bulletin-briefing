@@ -1,6 +1,72 @@
 {
-  "generated": "2026-12-24T15:41:46.367866Z",
+  "generated": "2026-12-24T17:42:36.264835Z",
   "summaries": [
+    {
+      "summary": "Dutch court orders Meta to halt smart glasses sales due to privacy concerns.",
+      "significance": "The ruling sets a precedent for stricter privacy enforcement on smart glasses, potentially influencing regulations across Europe.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+      "points": [
+        "Meta faces daily penalties of up to 100,000 euros starting January 18 for non-compliance.",
+        "Court prohibits Meta from using Dutch recordings to train AI models.",
+        "Over seven million pairs of Meta's AI-powered glasses were sold last year globally."
+      ]
+    },
+    {
+      "summary": "Puritans in colonial Massachusetts banned Christmas for two decades and fined those who celebrated.",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/24/colonial-massachusetts-christmas-ban-history",
+      "points": [
+        "Ban enacted in 1659 by the Massachusetts Bay Colony\u2019s general court.",
+        "Celebrating Christmas resulted in a five-shilling fine.",
+        "The ban persisted until 1681, lasting 22 years."
+      ]
+    },
+    {
+      "summary": "UK mental health charity Mind calls for a public health campaign to warn about the dangers of AI chatbots.",
+      "significance": "Mind calls for public health campaign to warn of dangers of AI chatbots, as vulnerable individuals increasingly rely on them for emotional support.",
+      "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+      "points": [
+        "Dr Sarah Hughes, chief executive of Mind, highlights the 'existential' danger of technology.",
+        "Vulnerable people are increasingly turning to chatbots due to scarce professional help.",
+        "Some individuals are putting themselves at risk by building relationships with AI programs instead of people."
+      ]
+    },
+    {
+      "summary": "Australia's mainland could see its first white Christmas in 20 years due to unexpected snowfall.",
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Snow briefly fell heavily in New South Wales' Snowy Mountains on Thursday.",
+        "If it continues, it would be the first white Christmas since 2006 on the mainland.",
+        "Sydney might experience one of its coldest Christmases, with hazardous swimming conditions."
+      ]
+    },
+    {
+      "summary": "A Thelio Astra running an Ampere Altra Max CPU and custom Metal drivers for AMD GPUs successfully boots macOS, creating a new Arm-based Hackintosh.",
+      "significance": "The Hackintosh Is Back introduces an Arm-based system running macOS with custom drivers, offering tinkerers a high-core-count alternative to Apple's hardware, though with performance limitations.",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "points": [
+        "Thelio Astra uses a 128-core Ampere Altra Max CPU with 8x DDR4 RAM slots and NVMe expansion.",
+        "Custom Metal drivers enable support for AMD GPUs, including RDNA3 and RDNA4 generations.",
+        "System performs well in parallel workloads but faces limitations with CPU core speed and PCIe bandwidth on Raspberry Pi."
+      ]
+    },
+    {
+      "summary": "Rust 1.101.0 introduces new optimization controls and stabilizes APIs in const contexts.",
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "points": [
+        "Rust 1.101.0 stabilizes per-function controls for optimization strategy.",
+        "Cargo now sanitizes absolute paths in build outputs to prevent leaking user details.",
+        "Previously stable APIs are now usable in const contexts."
+      ]
+    },
+    {
+      "summary": "A user on Hacker News is considering leasing an Apple Studio M5 Ultra 256GB RAM for AI tasks and seeks community advice.",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "points": [
+        "The lease costs $224.16 monthly for 36 months, with an option to buy the hardware for around $3000 more after the lease.",
+        "The setup can run 4-7 1M context Muse Spark Glimmer models concurrently and is suitable for fine-tuning smaller models.",
+        "Leasing is less cost-effective than subscriptions unless used 24/7 for about 4-5 years, and renting a cluster is faster for model training."
+      ]
+    },
     {
       "summary": "A Christmas Eve storm disrupts travel with heavy rain and snow affecting the US.",
       "significance": "The story matters as it highlights disruptions to holiday travel plans due to severe weather conditions, affecting thousands of travelers across the US.",
@@ -3682,73 +3748,6 @@
         "Maj Gen Iván Rafael Hernández Dala and Col Alexander Enrique Granko Arteaga are accused.",
         "Crimes include imprisonment, torture, rape, and persecution from March 2017 to May 2020.",
         "Warrants were issued last year before the US military operation that deposed Maduro."
-      ]
-    },
-    {
-      "summary": "California's Governor Gavin Newsom plans to commute 166 death sentences to life in prison despite state supreme court opposition.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/gavin-newsom-commute-166-death-sentences",
-      "points": [
-        "Gavin Newsom aims to commute over 500 death row sentences.",
-        "State supreme court retains final say on 382 cases involving multiple felonies.",
-        "Newsom's move adheres to his opposition to the death penalty."
-      ]
-    },
-    {
-      "summary": "Coles urges Christmas shopping by Monday due to stretched supply lines exacerbated by Woolworths' cyber-attack recovery.",
-      "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
-      "points": [
-        "Coles pushing 30% more milk, bread, and fresh produce into stores.",
-        "Pre-Christmas weekend is traditionally one of the busiest shopping periods.",
-        "Woolworths is still recovering from recent cyber-attacks."
-      ]
-    },
-    {
-      "summary": "Tracker lists the resolution status of the top 100 most-studied open math problems as of January 2026.",
-      "significance": "The story tracks significant progress in solving top math problems, highlighting human and AI contributions to mathematical proofs since 2026.",
-      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-      "points": [
-        "100 most-studied math problems ranked by mentions in papers from 1996 to 2025.",
-        "Problems are considered solved once a public proof is released, with AI and human contributions noted.",
-        "Four unnamed problems included, identified through AI analysis of abstracts."
-      ]
-    },
-    {
-      "summary": "Writer Gilad Edelman discusses how AI-generated content harms genuine writers, readers, and the literary establishment.",
-      "significance": "The story highlights how AI-generated content undermines writers' efforts and readers' trust, affecting the literary establishment's credibility.",
-      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-      "points": [
-        "Writers who craft original work face losing opportunities to AI-generated content.",
-        "Readers trust in literary gatekeepers may be undermined by AI misuse.",
-        "Literary establishment risks losing reader trust once it is undermined."
-      ]
-    },
-    {
-      "summary": "Judge orders release of 15-year-old girl accused in subway beating death of Jacky Liang.",
-      "significance": "The release of the accused teen on parole changes the conditions of her confinement and affects the ongoing legal process in the case of Jacky Liang's death.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/judge-release-teen-arrested-jacky-liang",
-      "points": [
-        "15-year-old girl released on parole to her mother\u2019s custody.",
-        "Girl ordered to stay home and attend home schooling until January court date.",
-        "Family forbidden from contacting victim\u2019s family."
-      ]
-    },
-    {
-      "summary": "Musicians like Olivia Rodrigo, Bad Bunny, Billie Eilish, and Macklemore used their platforms to address political issues, particularly immigration and civil rights, in 2026.",
-      "url": "https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music",
-      "points": [
-        "Billie Eilish used her Grammy acceptance speech to advocate against ICE, stating \"no one is illegal on stolen land.\"",
-        "Musicians highlighted the Trump administration's immigration policies and attacks on civil liberties.",
-        "The article discusses the role of celebrities in driving political conversations and change."
-      ]
-    },
-    {
-      "summary": "Former US marine pilot Daniel Duggan, accused of training Chinese pilots, is extradited from Australia to face charges in the US.",
-      "significance": "The extradition of Daniel Duggan highlights tensions between the US and China over military expertise transfer.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
-      "points": [
-        "Duggan faces up to 65 years in prison.",
-        "He became an Australian citizen in 2012.",
-        "US charges include arms trafficking and money laundering."
       ]
     }
   ]
