@@ -1,6 +1,64 @@
 {
-  "generated": "2026-12-23T23:41:36.266015Z",
+  "generated": "2026-12-24T01:42:41.654669Z",
   "summaries": [
+    {
+      "summary": "Venezuelan man shot by ICE agent during a September traffic stop in Texas was released from federal custody.",
+      "significance": "Release of Venezuelan man shot by ICE agent during traffic stop marks de-escalation in high-profile US immigration case.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/venezuelan-man-shot-by-ice-in-texas-released",
+      "points": [
+        "Wilber Rafael Garcés Pérez was shot during a traffic stop in north Austin, Texas.",
+        "His lawyer, Kate Lincoln-Goldfinch, announced his release on social media.",
+        "The incident occurred in September and has become a flashpoint in US immigration debates."
+      ]
+    },
+    {
+      "summary": "Victoria's Coalition government allows gas appliances in new homes, aiming to lower costs, despite experts' doubts on solving energy shortages.",
+      "significance": "The story matters because it shows a policy change that won't solve Victoria's energy shortage, despite claims of lowering costs.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
+      "points": [
+        "Wilson government mandates new homes can be gas-connected.",
+        "Planning minister Richard Riordan claims it's \"great news for households\".",
+        "Experts argue it won't address the energy shortage or reduce household bills."
+      ]
+    },
+    {
+      "summary": "Marat Ganiev, 55, admitted lying to police and hiding remains of Isla Bell in Melbourne.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/isla-bell-former-accused-killer-admits-hiding-remains-ntwnfb",
+      "points": [
+        "Ganiev pleaded guilty to attempting to pervert justice in Victorian supreme court.",
+        "Initial lie claimed 19-year-old Isla Bell had run off from his car.",
+        "Incident occurred in 2024, involving concealment of Bell's remains."
+      ]
+    },
+    {
+      "summary": "Opus 5.6 surpasses Opus 5.5 in condescension based on a limited set of comparisons.",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "points": [
+        "Opus 5.6 leads Opus 5.5 by −0.3 to +66.1 condescension Elo points in 71 battles.",
+        "OpenAI and Gemini are rated \"good and not condescending,\" while Anthropic is \"good and condescending.\"",
+        "Astra 6.3 agreed with Jev's condescension assessments 50 out of 60 times in a double-check."
+      ]
+    },
+    {
+      "summary": "Semiconductor experts issue an open letter supporting ASML against proposed export restrictions that could aid China's semiconductor capabilities.",
+      "significance": "The story highlights how restrictions on ASML's operations in China could inadvertently accelerate China's ability to develop its own advanced semiconductor technology, undermining the effectiveness of export controls.",
+      "url": "https://lithowar.com/stand-with-asml/",
+      "points": [
+        "Proposals to ban ASML's sale and servicing of immersion DUV scanners to China could expedite China's technological catch-up.",
+        "ASML has complied with all previous export restrictions, including halting EUV shipments to China since 2019.",
+        "Chinese fabs have the capability to maintain and potentially reverse-engineer ASML's 350 installed scanners without ASML's involvement."
+      ]
+    },
+    {
+      "summary": "Datasette Edit offers a browser-based tool for creating, modifying, and cleaning SQLite databases with optional AI support.",
+      "significance": "Datasette Edit introduces browser-based tools for creating and modifying SQLite databases, expanding on Datasette Lite with private file manipulation capabilities.",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "points": [
+        "Datasette Edit builds on Datasette Lite, using WebAssembly and Pyodide.",
+        "Tool supports private file manipulation entirely within the browser.",
+        "AI-powered features require an existing OpenRouter account for Datasette Agent backend."
+      ]
+    },
     {
       "summary": "Ohio governor calls for major reforms in child protection services after a family of 16 siblings was found in poor conditions.",
       "significance": "Governor DeWine's call for changes follows a review of the failure to properly handle complaints about a family of 16 siblings, indicating systemic issues in Ohio\u2019s child protective services.",
@@ -3692,62 +3750,6 @@
         "UK and New Zealand warn citizens to stockpile essentials due to potential cyber-attacks.",
         "Discussion at Canberra barbecue centered on AI-fueled hacking incidents targeting Australian businesses.",
         "Concerns raised about Labor's lack of warning to the public regarding potential service disruptions."
-      ]
-    },
-    {
-      "summary": "OpenCode switches from Electron to Rust, achieving significant performance improvements and memory reductions.",
-      "significance": "OpenCode's switch from Electron to native Rust significantly improves performance and reduces resource usage, affecting developers and users seeking faster, more efficient software.",
-      "url": "https://opencode.ai/changelog/v2.6.0",
-      "points": [
-        "Up to 100x faster performance and reduced RAM usage to as low as 40 MB.",
-        "Subagents can now delegate to their own subagents, with default nesting raised to 2."
-      ]
-    },
-    {
-      "summary": "A PHP shell escaping bypass vulnerability allows command injection through legacy charsets.",
-      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-      "points": [
-        "Vulnerability affects PHP versions 5.2.6 and later, enabling unauthenticated attackers to run arbitrary commands.",
-        "Issue arises from PHP failing to escape shell metacharacters in multibyte characters of certain locales.",
-        "Exploitation requires the use of specific multibyte charsets like GBK, GB18030, Big5, or Shift_JIS."
-      ]
-    },
-    {
-      "summary": "Luca Guadagnino's \"Artificial\" explores the AI revolution through a mix of dark humor and existential dread, starring Andrew Garfield as Sam Altman.",
-      "significance": "The film \"Artificial\" provokes mixed reactions, blending humor and dread about AI's rapid advancement and potential threats, reflecting societal anxieties.",
-      "url": "https://www.theguardian.com/film/2026/dec/17/best-movies-2026-us-no-2-artificial-garfield-luca-guadagnino",
-      "points": [
-        "Andrew Garfield portrays OpenAI founder Sam Altman in a scenery-chewing performance.",
-        "The film balances high farce with psychological thriller elements, addressing AI's impact.",
-        "Audience reactions ranged from gleeful laughter to paralysing terror post-screening."
-      ]
-    },
-    {
-      "summary": "A St. Lucian priest believes in and practices exorcisms, seeing demonic activity as a real threat.",
-      "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
-      "points": [
-        "Fr Lambert St Rose claims to have seen a woman transform into a pig during an exorcism.",
-        "The priest's rectory in Castries, St Lucia, serves as a site for deliverance from spiritual oppression.",
-        "St Rose views a growing conflict between divine and satanic forces as a reality."
-      ]
-    },
-    {
-      "summary": "Venezuela's former president Maduro and his wife face a US court over drug-trafficking and torture charges, claiming sovereign immunity.",
-      "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-      "points": [
-        "Maduro and Flores seized by US military from Caracas home in January.",
-        "Indictment updated in October to include state-sponsored repression and torture of victims.",
-        "Couple arguing for dismissal of charges based on sovereign immunity claim."
-      ]
-    },
-    {
-      "summary": "HSBC prohibits AI agents from accessing customer accounts, citing potential risks.",
-      "significance": "HSBC prevents AI from accessing customer accounts, citing need for safer technology implementation, affecting 41 million customers and setting a precedent for AI use in banking.",
-      "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-      "points": [
-        "HSBC warns autonomous assistants could \"go astray\".",
-        "Bank seeks a \"safe route\" before embracing AI fully.",
-        "HSBC has 41 million global customers."
       ]
     }
   ]
