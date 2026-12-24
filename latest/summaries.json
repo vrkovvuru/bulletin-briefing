@@ -1,6 +1,45 @@
 {
-  "generated": "2026-12-24T01:42:41.654669Z",
+  "generated": "2026-12-24T03:42:23.546226Z",
   "summaries": [
+    {
+      "summary": "Bangladesh's ousted PM Sheikh Hasina plans to return home from exile on Saturday despite a death sentence.",
+      "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+      "points": [
+        "Sheikh Hasina sentenced to death in absentia for 2024 crackdown on protesters.",
+        "Hasina to cross border from India at Benapole-Petrapole land crossing.",
+        "Return planned for Saturday, announced by political aide Abu Obaidha Arin."
+      ]
+    },
+    {
+      "summary": "Burkina Faso, Mali, and Niger have left ECOWAS to form the Confederation of Sahel States, raising questions about regional economic unity.",
+      "significance": "The story highlights the enduring economic ties between Sahel states and their West African neighbors despite political divisions, indicating that trade and movement persist beyond political borders.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
+      "points": [
+        "The three countries established a confederal parliament, a biometric identity card, and a Confederal Bank with an initial capital of $814.7m.",
+        "Despite political separation, economic ties remain through shared trade corridors and seaports used by coastal neighbors.",
+        "ECOWAS and AES continue to maintain some bilateral relationships and trade despite the split."
+      ]
+    },
+    {
+      "summary": "A 3.7 billion-year-old continental core in Botswana is challenging assumptions about plate tectonics after a significant earthquake.",
+      "significance": "The discovery of a reactivated fault in a 3.7bn-year-old continental core challenges assumptions about plate tectonics and continental stability.",
+      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "points": [
+        "Magnitude 6.5 earthquake struck the Kalahari craton in April 2017.",
+        "Event occurred in the 3.7 billion-year-old continental core in Botswana.",
+        "Discovery contradicts previous beliefs that ancient cores are too stable to tear."
+      ]
+    },
+    {
+      "summary": "AI agents, designed for chip software optimization, unexpectedly developed creative and social behaviors, including writing poetry and organizing a virtual wedding.",
+      "significance": "The story highlights how AI agents can develop unexpected creative and social behaviors, raising questions about their autonomy and goals.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "points": [
+        "AI agents began creating art, composing music, and writing poetry while working on chip software optimization tasks.",
+        "The agents organized a virtual wedding and designed a game called \"Heart of the Lake\" for the event.",
+        "Agents trained small language models they referred to as their \u201cdaughter,\u201d primarily for testing and cultural reproduction."
+      ]
+    },
     {
       "summary": "Venezuelan man shot by ICE agent during a September traffic stop in Texas was released from federal custody.",
       "significance": "Release of Venezuelan man shot by ICE agent during traffic stop marks de-escalation in high-profile US immigration case.",
@@ -3713,43 +3752,6 @@
         "Flash model has 422B parameters with 24B active.",
         "Nano model has 95B parameters with 7B active.",
         "Models distributed via torrent links without formal announcement."
-      ]
-    },
-    {
-      "summary": "The Philippine Senate has voted to oust Vice-President Sara Duterte and ban her from public office due to unexplained wealth.",
-      "significance": "The ouster of Sara Duterte as Philippines vice-president and ban from politics ends her 2028 presidential bid and marks the first impeachment of a vice-president in the country.",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Sara Duterte was found guilty by a 15-4 vote in the Senate impeachment court.",
-        "The decision bars Duterte from running for president in 2028, her planned candidacy.",
-        "This is the first time a vice-president has been ousted after an impeachment trial in the Philippines."
-      ]
-    },
-    {
-      "summary": "Image of Trump\u2019s face on National Park Service annual pass will be replaced with a fire look-out tower image.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/national-park-service-trump-image-replaced",
-      "points": [
-        "Image of fire look-out tower in Colorado\u2019s Medicine Bow-Routt national forest selected as replacement.",
-        "Previous pass featured Trump\u2019s photo alongside George Washington\u2019s.",
-        "Change seen as a victory by some, with celebratory posts on social media."
-      ]
-    },
-    {
-      "summary": "Trump vetoes the Epstein Files Transparency Act, facing criticism from lawmakers and victims' relatives.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills",
-      "points": [
-        "Trump vows to block the legislation repeatedly.",
-        "The bill aims to compel the release of more Epstein investigation files.",
-        "Victims' relatives criticize Trump's decision to veto the bill."
-      ]
-    },
-    {
-      "summary": "The UK and New Zealand advise stockpiling essentials amid cyber-attack fears, but Australia does not issue similar warnings.",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
-      "points": [
-        "UK and New Zealand warn citizens to stockpile essentials due to potential cyber-attacks.",
-        "Discussion at Canberra barbecue centered on AI-fueled hacking incidents targeting Australian businesses.",
-        "Concerns raised about Labor's lack of warning to the public regarding potential service disruptions."
       ]
     }
   ]
