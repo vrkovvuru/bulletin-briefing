@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-24T17:42:36.264835Z",
+  "generated": "2026-12-24T19:42:00.014027Z",
   "summaries": [
+    {
+      "summary": "Index on Censorship faced blocks and threats after naming political figures in its \"tyrant of the year\" list.",
+      "significance": "The story highlights the immediate backlash faced by Index on Censorship after publishing its \"tyrant of the year\" list, indicating the sensitivity and impact of such designations on listed countries.",
+      "url": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list",
+      "points": [
+        "Blocked in Vietnam and Turkey following the release of the list.",
+        "Vietnam\u2019s president Tô Lâm and Turkey\u2019s justice minister Akin Gürlek were named.",
+        "The organization reported threats to UK police."
+      ]
+    },
+    {
+      "summary": "The show \"Emily in Paris\" ends after six seasons, leaving a mix of nostalgia and criticism.",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/au-revoir-emily-in-paris-ending-comfort-tv",
+      "points": [
+        "Show ran for six seasons, featuring a Chicago marketing exec in Paris.",
+        "Emily, known for her bright red beret, faced derision from Parisians.",
+        "Despite criticism, the show gained unexpected popularity among viewers."
+      ]
+    },
+    {
+      "summary": "Several UK festive swims were cancelled due to new water safety guidelines.",
+      "significance": "New water safety guidelines following fatalities lead to cancellations of several UK festive swims.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
+      "points": [
+        "RNLI guidance changes cited as reason in Carmarthenshire, Cornwall, and Cumbria.",
+        "Cancellations follow fatalities at similar events last year.",
+        "Newquay and Cumbria among locations affected by the new guidelines."
+      ]
+    },
+    {
+      "summary": "Open-source AI advocates are forming a coalition in Washington to push back against restrictive AI legislation and promote their agenda.",
+      "significance": "Open-source AI backers are forming coalitions to influence Washington, aiming to educate Congress and counteract legislation they view as harmful to open-source AI development.",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "points": [
+        "Conner Brown of the Finney Foundation is leading coalition-building efforts.",
+        "The coalition opposes bills like the TRACE Act, which would restrict AI models from adversaries.",
+        "Supporters argue open-source AI enhances security and creates price competition for consumers."
+      ]
+    },
+    {
+      "summary": "The CIA continues to withhold details about its operations in Mexico, particularly concerning student groups before the 1968 Tlatelolco massacre.",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "points": [
+        "CIA refuses to declassify major portions of its Mexico City station history from 1947 to 1969.",
+        "Redacted pages detail operations against left-wing student groups leading up to the October 2, 1968 massacre.",
+        "CIA maintains secrecy on its liaison relationships with high-level PRI members for intelligence gathering."
+      ]
+    },
+    {
+      "summary": "The article argues for the benefits of using header files in programming languages like C and C++, despite their obsolescence in modern languages.",
+      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "points": [
+        "The author advocates for an updated version of header files to separate public API declarations from implementation details.",
+        "Header files help in managing software complexity by clearly defining the interface and implementation.",
+        "Modern languages lack a versioned record of the public API, unlike header files which can be easily diffed and reviewed."
+      ]
+    },
     {
       "summary": "Dutch court orders Meta to halt smart glasses sales due to privacy concerns.",
       "significance": "The ruling sets a precedent for stricter privacy enforcement on smart glasses, potentially influencing regulations across Europe.",
@@ -3692,62 +3749,6 @@
         "Woolworths offline for over a week due to hacking.",
         "Over 60 Australian companies and agencies hit by cyber-attacks in December.",
         "Woolworths is the only business to take down services for an extended period."
-      ]
-    },
-    {
-      "summary": "Gabrielle Williams elected as the new leader of the Victorian Labor Party after a significant election defeat.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/18/gabrielle-williams-elected-victorian-labor-leader-natalie-suleyman-deputy",
-      "points": [
-        "Gabrielle Williams, former deputy premier, elected as leader.",
-        "Natalie Suleyman named deputy leader alongside Williams.",
-        "Labor party now has only nine MPs following the election loss."
-      ]
-    },
-    {
-      "summary": "Uganda's army chief and potential presidential candidate calls for repeal of anti-gay laws.",
-      "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-      "points": [
-        "Gen Muhoozi Kainerugaba, son of President Yoweri Museveni, claims Jesus told him to remove legislation.",
-        "Critics suggest the move reflects presidential ambitions.",
-        "The Anti-Homosexuality Act (AHA) is described as impractical by Kainerugaba."
-      ]
-    },
-    {
-      "summary": "New Zealand sees a surge in the black market for injectable peptides due to body image concerns and healthcare gaps.",
-      "significance": "The story highlights the risks and motivations behind the surge in unregulated peptide use in New Zealand, driven by body image pressures and healthcare access issues.",
-      "url": "https://www.theguardian.com/world/2026/dec/18/black-market-illegal-peptides-retatrutide-health-nz-au",
-      "points": [
-        "Twenty-nine-year-old Alex injected illegal peptides five times daily for various benefits.",
-        "Peptides are pursued for weight loss, firmer skin, deeper tan, and more energy.",
-        "Social media and healthcare inequalities are driving people towards these dangerous, unregulated substances."
-      ]
-    },
-    {
-      "summary": "US-backed Palestinian administration and Egypt agree to train a new police force in Gaza to replace Hamas rule.",
-      "significance": "The agreement allows Egypt to train a new police force in Gaza, aiming to establish security arrangements to replace Hamas rule.",
-      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-      "points": [
-        "Egypt will train a new civilian police force for Gaza as per an agreement.",
-        "US-backed NCAG opened recruitment, receiving around 2,000 applications.",
-        "The move aims to establish new security arrangements to replace Hamas rule."
-      ]
-    },
-    {
-      "summary": "Two Iranian men were jailed for spying on UK-based journalists on behalf of Iran\u2019s Revolutionary Guards.",
-      "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
-      "points": [
-        "Mostafa Sepahvand received a nine-year sentence.",
-        "Farhad Javadi Manesh was sentenced to four years.",
-        "The spying occurred between August 2024 and March 2023."
-      ]
-    },
-    {
-      "summary": "ICC unseals warrants for two Venezuelan officials accused of crimes against humanity under Maduro's regime.",
-      "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-      "points": [
-        "Maj Gen Iván Rafael Hernández Dala and Col Alexander Enrique Granko Arteaga are accused.",
-        "Crimes include imprisonment, torture, rape, and persecution from March 2017 to May 2020.",
-        "Warrants were issued last year before the US military operation that deposed Maduro."
       ]
     }
   ]
