@@ -1,6 +1,44 @@
 {
-  "generated": "2026-12-25T13:41:47.771091Z",
+  "generated": "2026-12-25T15:42:01.509031Z",
   "summaries": [
+    {
+      "summary": "King Charles warns in his Christmas address about the potential harms of AI, emphasizing the importance of human values.",
+      "significance": "The king's address highlights the dual impact of AI, urging humanity to balance technological advancement with human values.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+      "points": [
+        "King Charles recorded his first seasonal broadcast at Highgrove House.",
+        "Queen Camilla did not attend the traditional Christmas Day service due to flu recovery.",
+        "Charles stresses that human compassion cannot be replicated by AI technology."
+      ]
+    },
+    {
+      "summary": "Australia's teen social media ban faces evasion issues as AI-driven cyber-attacks escalate.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+      "points": [
+        "Under 16s social media ban introduced in December 2025.",
+        "Many teens evading the ban by early 2026.",
+        "AI-fuelled cyber-attacks dominate end of 2026, signaling challenges for 2027."
+      ]
+    },
+    {
+      "summary": "A self-described \"grug brain developer\" shares insights on managing software development complexity through humorous anecdotes and practical advice.",
+      "url": "https://grugbrain.dev/",
+      "points": [
+        "The developer emphasizes the importance of saying \"no\" to unnecessary complexity.",
+        "The article suggests a \"80/20\" solution approach to avoid overcomplicating projects.",
+        "It advises against premature abstraction, recommending waiting until the system's shape is clearer."
+      ]
+    },
+    {
+      "summary": "A backdoor disguised as a \"nix-update\" service was found on a NixOS laptop, with connections to a flagged IP in Singapore.",
+      "significance": "The discovery of a sophisticated backdoor on a NixOS laptop highlights security vulnerabilities and potential silent installation methods, affecting users and security practices.",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "points": [
+        "The backdoor was installed silently on 2026-10-22, with no trace in bash history or logs.",
+        "The backdoor uses advanced features like file upload/download, remote execution, and port-forwarding.",
+        "The backdoor communicates with a Singapore Vultr IP (139.180.189.72) flagged as a C2 since 2025-01."
+      ]
+    },
     {
       "summary": "Catherine Pollard becomes the first female UN Secretary-General, but her term is limited to two months.",
       "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
@@ -3714,43 +3752,6 @@
         "PBAC did not recommend Novo Nordisk\u2019s revised proposal for Wegovy.",
         "Decision means Australians will continue to pay for the weight loss drug privately.",
         "Manufacturer described the rejection as \u2018disappointing\u2019."
-      ]
-    },
-    {
-      "summary": "Anna's Archive, a significant public library website, has been indefinitely taken down under anti-piracy measures.",
-      "significance": "The indefinite takedown of Anna's Archive, a significant public library, highlights disparities in how anti-piracy laws affect public access versus AI companies.",
-      "url": "https://murugappan.com/long-live-annas-archive/",
-      "points": [
-        "Anna's Archive, the largest public library site, was shut down indefinitely.",
-        "The creators were locked out of their servers due to anti-piracy actions.",
-        "In contrast, Anthropic faced minimal consequences for damaging rare books to train AI."
-      ]
-    },
-    {
-      "summary": "Anna's Archive, a free academic resource, shut down under mysterious circumstances, echoing the fate of Aaron Swartz.",
-      "url": "https://carette.xyz/posts/money_vs_justice/",
-      "points": [
-        "Aaron Swartz downloaded 4.8 million JSTOR articles, facing up to 35 years in prison.",
-        "Swartz committed suicide in January 2013 at age 26, before his trial.",
-        "Meta used data from similar sources like Anna's Archive to train AI models, facing legal challenges."
-      ]
-    },
-    {
-      "summary": "Contabo, a Munich-based hosting company, experienced a security breach in November, leaving uncertainty about the extent of the data compromise.",
-      "url": "https://chalmovsky.com/posts/contabo",
-      "points": [
-        "Breach occurred from November 13 to 14, with Contabo notified on November 14.",
-        "Contabo informed affected customers on December 17, 33 days after the breach was detected.",
-        "Contabo's incident response was criticized for lack of transparency and delayed communication."
-      ]
-    },
-    {
-      "summary": "Wolfram Community highlights the integration of Apple's foundation models into Wolfram Language sessions.",
-      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-      "points": [
-        "Wolfram Language now supports direct API access to GPT-4 features including vision, DALL-E, and TTS.",
-        "The contribution received a Staff-Pick badge for its significance in programming advancements.",
-        "Free LLMs can now be used locally on personal computers with Wolfram Language."
       ]
     }
   ]
