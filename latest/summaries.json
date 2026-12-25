@@ -1,6 +1,25 @@
 {
-  "generated": "2026-12-25T01:40:39.430778Z",
+  "generated": "2026-12-25T03:40:55.054320Z",
   "summaries": [
+    {
+      "summary": "Zelenskyy and European leaders advocate extending the Russia-Ukraine ceasefire for two weeks during Christmas.",
+      "significance": "The story matters as it highlights ongoing efforts for peace amid accusations of ceasefire violations between Ukraine and Russia.",
+      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "points": [
+        "Volodymyr Zelenskyy and European leaders propose a two-week ceasefire.",
+        "Initial 48-hour truce was violated by both Kyiv and Moscow within hours.",
+        "Three US-brokered ceasefires are set, starting at 11.01pm Kyiv time on Wednesday."
+      ]
+    },
+    {
+      "summary": "A cybersecurity engineer orders and modifies an e-ink keychain from a foreign site.",
+      "url": "https://abhi.now/blog/an-eink-keychain-thing/",
+      "points": [
+        "Ordered from Shellrus, a site selling e-ink tags and sapphire screen protectors",
+        "Keychain uses NFC signals from a phone to flash images on its e-ink screen",
+        "Engineer built a custom flashing app called Pinku after concerns over permissions"
+      ]
+    },
     {
       "summary": "Trump discusses increased communication with Cuba, calls it a \"failed nation,\" amid rising tensions.",
       "significance": "Trump's comments and actions raise concerns over potential US military action against Cuba, escalating tensions between the two nations.",
@@ -3731,25 +3750,6 @@
         "Gleam reached 2,000 community members and is now in production with paid work.",
         "The language hit 1.0 two years ago, attracting a significant influx of new users.",
         "Gleam is compared favorably to Rust, noted for its stability and productivity gains in startups."
-      ]
-    },
-    {
-      "summary": "Investigation reveals serious flaws in public AI benchmarks, impacting their reliability for decision-making.",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "points": [
-        "Researchers found issues like impossible tasks and grader errors in popular benchmarks.",
-        "Eugene highlighted how unstated requirements could raise model scores from 63% to 89%.",
-        "Sankalp Shubham discovered that removing images from a multimodal benchmark barely changed scores."
-      ]
-    },
-    {
-      "summary": "Al design tools start broad and complex, requiring designers to scale them down rather than build up from simple MVPs.",
-      "significance": "The story matters because it highlights a shift in design methodology, where designers now deconstruct complex AI-generated features rather than building from simple MVPs.",
-      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-      "points": [
-        "Designers will decide which AI-generated features to remove.",
-        "Designers shift from 'builders' to 'de-constructors' with AI tools.",
-        "Hang Xu highlights the irony in this new design approach."
       ]
     }
   ]
