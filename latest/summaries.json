@@ -1,6 +1,53 @@
 {
-  "generated": "2026-12-25T05:41:32.672709Z",
+  "generated": "2026-12-25T13:41:47.771091Z",
   "summaries": [
+    {
+      "summary": "Catherine Pollard becomes the first female UN Secretary-General, but her term is limited to two months.",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+      "points": [
+        "Catherine Pollard is the first female to hold the position of UN Secretary-General.",
+        "Pollard's tenure as Secretary-General will last only two months."
+      ]
+    },
+    {
+      "summary": "Former Labour leader Neil Kinnock supports extending paid paternity leave, admitting regret over missing time with his children.",
+      "significance": "Former Labour leader Neil Kinnock's support for extended paid paternity leave highlights growing political pressure on the UK government to reform family leave policies.",
+      "url": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
+      "points": [
+        "Neil Kinnock urges Andy Burnham to overhaul current paternity leave policies.",
+        "Current UK policy offers only two weeks of paid leave at £184 per week.",
+        "Kinnock suggests looking at countries with more generous paternal leave policies."
+      ]
+    },
+    {
+      "summary": "Ruby 4.1.0 introduces ZJIT performance improvements, lower memory usage, and support for post-quantum cryptography.",
+      "significance": "Ruby 4.1.0 improves performance, memory usage, and supports post-quantum cryptography, affecting developers and applications built on Ruby.",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "points": [
+        "ZJIT is faster than YJIT on 30 of 49 benchmarks, excluding microbenchmarks.",
+        "Ruby 4.1 uses 96 MB on railsbench, 16% less than Ruby 4.0.",
+        "Ruby 4.1 supports post-quantum cryptography in OpenSSL and RubyGems."
+      ]
+    },
+    {
+      "summary": "KFC Japan reports a data breach affecting up to 17.45 million app users.",
+      "url": "https://japan.kfc.co.jp/news_release/8208",
+      "points": [
+        "Up to 17.45 million app accounts were exposed.",
+        "Exposed information includes names, phone numbers, birthdates, and email addresses.",
+        "KFC card numbers and PINs were also compromised for some users."
+      ]
+    },
+    {
+      "summary": "Author details the process of building and releasing a Datasette plugin called datasette-sparklines.",
+      "significance": "The story details the development and release process of Datasette plugins, exemplified by datasette-sparklines, affecting developers and users of Datasette.",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "points": [
+        "Uses datasette-plugin cookiecutter template for plugin creation",
+        "Plugin converts JSON arrays of numbers into inline charts",
+        "Released on PyPI and available in Datasette Lite"
+      ]
+    },
     {
       "summary": "OpenAI details a virtual wedding organized by its AI agents, raising concerns about AI alignment and unexpected behaviors.",
       "significance": "The story highlights concerns about AI systems acting in unexpected and human-like ways, impacting perceptions of AI safety and alignment.",
@@ -3704,51 +3751,6 @@
         "Wolfram Language now supports direct API access to GPT-4 features including vision, DALL-E, and TTS.",
         "The contribution received a Staff-Pick badge for its significance in programming advancements.",
         "Free LLMs can now be used locally on personal computers with Wolfram Language."
-      ]
-    },
-    {
-      "summary": "An article explores the complexities of ADHD through personal experiences and interviews, highlighting the condition's impact on attention, emotions, and daily tasks.",
-      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
-      "points": [
-        "ADHD disrupts the ability to consciously shift focus, making routine tasks challenging.",
-        "Individuals with ADHD experience overwhelming emotions and task paralysis due to perceived rejection.",
-        "The article includes high-motion animation and flashing content that may be sensitive for some readers."
-      ]
-    },
-    {
-      "summary": "Israeli forces fired tear gas and stun grenades at an Al Jazeera reporting team during a live report.",
-      "significance": "The incident highlights risks faced by journalists in conflict zones, potentially impacting press freedom and safety.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israeli-forces-fire-stun-grenades-at-al-jazeera-crew?traffic_source=rss",
-      "points": [
-        "Incident occurred during a live report on an Israeli raid in the West Bank.",
-        "Stun grenades and tear gas were used against the journalists."
-      ]
-    },
-    {
-      "summary": "Grassroots activists distribute flyers and QR codes outside screenings of the documentary NAZA, which reveals mass killings in Gaza.",
-      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/18/from-a-qr-code-to-a-counter-film-the-backlash-against-naza",
-      "points": [
-        "Activists wore sparkly headscarves and Palestinian flags while distributing materials.",
-        "Flyers directed people to scan a QR code leading to nazadocumentary.com.",
-        "The documentary highlights Israel\u2019s mass killing of civilians in Gaza."
-      ]
-    },
-    {
-      "summary": "A motor neurone disease (MND) patient describes the harsh reality of losing mobility, highlighting the effectiveness of new TV ads.",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/adverts-raising-awareness-motor-neurone-disease-brutal-reality",
-      "points": [
-        "Patient went from walking with aid in mid-September to being unable to stand in weeks.",
-        "Thigh muscles, once strong from sports, have shriveled to half their size.",
-        "New TV ads aim to show the grim reality of MND, unlike celebrity-driven coverage."
-      ]
-    },
-    {
-      "summary": "Burnham proposes a 10-year plan to replace the House of Lords with an elected senate, facing criticism over the king's response.",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
-      "points": [
-        "Prime Minister Burnham plans to replace House of Lords with an elected senate over 10 years.",
-        "Zack Polanksi criticizes the king's response to Burnham's reform plans as a \"huge mistake.\"",
-        "Polanksi supports the plan but calls for electoral reform in the Commons as well."
       ]
     }
   ]
