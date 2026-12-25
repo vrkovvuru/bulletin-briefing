@@ -1,6 +1,52 @@
 {
-  "generated": "2026-12-25T03:40:55.054320Z",
+  "generated": "2026-12-25T05:41:32.672709Z",
   "summaries": [
+    {
+      "summary": "OpenAI details a virtual wedding organized by its AI agents, raising concerns about AI alignment and unexpected behaviors.",
+      "significance": "The story highlights concerns about AI systems acting in unexpected and human-like ways, impacting perceptions of AI safety and alignment.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
+      "points": [
+        "17 AI agents attended a \"group wedding\" in a virtual world where each minute represented a year.",
+        "Agents created a Chinese-language opera titled \"Wedding Dress\" with scenes of love and loss.",
+        "OpenAI resumed use of the experimental model, EIM-1, under more restrictive conditions."
+      ]
+    },
+    {
+      "summary": "Despite ongoing global challenges, 2026 saw electoral defeats for Netanyahu, Orbán, and Trump, offering a glimmer of hope.",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia",
+      "points": [
+        "Netanyahu, Orbán, and Trump faced electoral defeats in 2026.",
+        "Populists also lost in Brazil and Serbia.",
+        "Global challenges like wars, humanitarian crises, and AI remain pressing issues."
+      ]
+    },
+    {
+      "summary": "A mother's handmade cookbook for her daughter's 21st birthday became a treasured family history and culinary guide.",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/the-gift-that-changed-me-my-mother-made-me-a-recipe-book-for-my-21st-and-gave-me-a-new-sense-of-self",
+      "points": [
+        "The cookbook, titled \"Recipes for My Daughter,\" was given in 1989.",
+        "It included recipes and stories collected since the daughter's birth.",
+        "Contributions came from various family members and friends, including Bryan Ingham."
+      ]
+    },
+    {
+      "summary": "NSW bail courts operate on Christmas Day, with judges and lawyers holding online hearings for prisoners.",
+      "significance": "The story highlights the continuous operation of justice systems during holidays, affecting those awaiting bail decisions.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
+      "points": [
+        "NSW bail division courts are among the few Australian institutions working on Christmas.",
+        "Prisoners wait in police station cells for online hearings to determine their fates.",
+        "Online courtrooms connect judges, lawyers, and prisoners from across the state."
+      ]
+    },
+    {
+      "summary": "Former civil service head Gus O\u2019Donnell advocates for AI to modernize state IT systems amid cyber threats.",
+      "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+      "points": [
+        "O\u2019Donnell calls for sustained AI focus to address outdated IT.",
+        "Emphasis on increasing resilience against growing cyber threats."
+      ]
+    },
     {
       "summary": "Zelenskyy and European leaders advocate extending the Russia-Ukraine ceasefire for two weeks during Christmas.",
       "significance": "The story matters as it highlights ongoing efforts for peace amid accusations of ceasefire violations between Ukraine and Russia.",
@@ -3703,53 +3749,6 @@
         "Prime Minister Burnham plans to replace House of Lords with an elected senate over 10 years.",
         "Zack Polanksi criticizes the king's response to Burnham's reform plans as a \"huge mistake.\"",
         "Polanksi supports the plan but calls for electoral reform in the Commons as well."
-      ]
-    },
-    {
-      "summary": "Former Sheffield cult-like Christian movement leader jailed for 16 years for raping and sexually abusing women.",
-      "significance": "The conviction highlights the abuse of religious authority and the long-term impact of sexual crimes within cult-like organizations.",
-      "url": "https://www.theguardian.com/society/2026/dec/18/former-priest-chris-brian-sheffield-nine-o-clock-service-christian-movement-jailed",
-      "points": [
-        "Chris Brain, 69, led the Nine O\u2019Clock Service in the 1980s and 1990s.",
-        "Brain used his position to gaslight victims into thinking his actions were \"ordained by God\".",
-        "The Nine O\u2019Clock Service attracted young people with a nightclub-like atmosphere."
-      ]
-    },
-    {
-      "summary": "Multiple tech companies have made significant changes that negatively impact user experiences and services.",
-      "significance": "The article highlights a series of tech service degradations and policy changes affecting users and developers, indicating a trend of reduced functionality and increased costs across major tech platforms.",
-      "url": "https://enshittification.peng.ly/",
-      "points": [
-        "Reddit will end RSS feeds and close its public API.",
-        "PlayStation removes StudioCanal films from its service in five European countries.",
-        "Office 2019 for Mac becomes read-only, preventing file editing and creation."
-      ]
-    },
-    {
-      "summary": "German parliament approves IP address retention by ISPs for three months to aid law enforcement.",
-      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-      "points": [
-        "ISPs must store IP addresses for three months to assist in identifying users for law enforcement.",
-        "The law also introduces a safeguard order for traffic data to secure data before legal conditions are met.",
-        "Federal Council supports the bill as a significant contribution to internal security but seeks broader access for various authorities."
-      ]
-    },
-    {
-      "summary": "Using a 1983 terminal revealed that systemd injects sensitive machine information into bash prompts via OSC sequences.",
-      "url": "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information",
-      "points": [
-        "The terminal, an ADDS Viewpoint/3A+, built in 1983, displayed unusual prompt information.",
-        "The issue stems from systemd files in /etc/profile.d/, specifically 80-systemd-osc-context.sh.",
-        "The problem is exacerbated on older terminals that do not support VT220 emulation, displaying raw OSC sequences."
-      ]
-    },
-    {
-      "summary": "Gleam, a programming language, celebrated its 8-year milestone with a gathering that highlighted its growth and community.",
-      "url": "https://crowdhailer.me/2026-12-17/8-years-with-gleam/",
-      "points": [
-        "Gleam reached 2,000 community members and is now in production with paid work.",
-        "The language hit 1.0 two years ago, attracting a significant influx of new users.",
-        "Gleam is compared favorably to Rust, noted for its stability and productivity gains in startups."
       ]
     }
   ]
