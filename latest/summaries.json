@@ -1,6 +1,35 @@
 {
-  "generated": "2026-12-25T21:41:24.969439Z",
+  "generated": "2026-12-25T23:41:37.788841Z",
   "summaries": [
+    {
+      "summary": "Russia launches missile attack on Kyiv shortly after the Christmas ceasefire expires.",
+      "significance": "The story highlights the immediate resumption of hostilities following the expiration of a brief ceasefire, underscoring the ongoing volatility and continuous threat to civilians in Ukraine.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Mayor Vitaly Klitschko urged Kyiv residents to shelter after explosions were reported.",
+        "The ceasefire was the first of three brokered by the US, covering Christmas, New Year, and Orthodox Christmas.",
+        "Russia and Ukraine each reported over a thousand violations of the ceasefire by the other side."
+      ]
+    },
+    {
+      "summary": "NATO plans to enhance eastern defenses after Finland reported a likely Russian missile incursion.",
+      "significance": "NATO plans to enhance eastern defenses following a reported Russian missile interception over Finland, highlighting escalating tensions due to the Russia-Ukraine conflict.",
+      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+      "points": [
+        "NATO\u2019s secretary general Mark Rutte emphasized strengthening security along the eastern flank.",
+        "Finland reported an airspace violation, likely a Russian cruise missile, two days prior.",
+        "Finland\u2019s air force intercepted the threat safely and successfully."
+      ]
+    },
+    {
+      "summary": "IEEE commemorated the 150th anniversary of the telephone invention by Alexander Graham Bell with an event in Washington, D.C.",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "points": [
+        "Event featured replicas of Bell\u2019s 1876 patent and the experimental liquid transmitter.",
+        "Bell\u2019s great-granddaughter Sarah Grosvenor participated in discussions about her ancestor.",
+        "Virtual exhibits explored Bell\u2019s work beyond the telephone, including his research on visible speech."
+      ]
+    },
     {
       "summary": "Christmas gifts provided cheer to children undergoing Ebola treatment in eastern DR Congo.",
       "significance": "The story highlights how community support and small acts of kindness impact the well-being of those affected by the Ebola outbreak in DR Congo.",
@@ -3728,33 +3757,6 @@
         "Leader sentenced to 15 years in prison for hate crimes and planning a mass attack.",
         "Designation made seven months after leader's sentencing.",
         "Marco Rubio labeled the group as a \"transnational nihilistic violent extremist group\"."
-      ]
-    },
-    {
-      "summary": "Family of Olivia Kim Quinn, killed by an off-duty CBP officer, calls for manslaughter charges.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/olivia-kim-quinn-family-cbp",
-      "points": [
-        "Olivia Kim Quinn, a paraeducator and mother of two, was killed on December 11.",
-        "The shooting by a Customs and Border Protection officer has sparked protests.",
-        "Quinn's family is working with a civil rights lawyer to file a lawsuit."
-      ]
-    },
-    {
-      "summary": "Volunteers use torrent technology to prioritize and preserve digital archives based on available space.",
-      "url": "https://project-elyx.github.io/ATor/",
-      "points": [
-        "Uses formula: (seeders + 0.1 × leechers) × size_fraction + random(0, 2) to prioritize.",
-        "Data sourced from Anna's Archive combined torrent catalog (Dec 10 2026 baseline).",
-        "Users input available space to receive most critical torrents fitting the space."
-      ]
-    },
-    {
-      "summary": "Indiana appeals court overturns 130-year sentence and orders new trial for Richard Allen in teen murder case.",
-      "significance": "The overturning of Allen's conviction and sentence due to improper trial procedures affects his potential for a fair retrial and release.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction",
-      "points": [
-        "Court ruled Richard Allen did not receive a fair trial.",
-        "Richard Allen was sentenced to 130 years in prison two years ago."
       ]
     }
   ]
