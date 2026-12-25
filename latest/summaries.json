@@ -1,6 +1,35 @@
 {
-  "generated": "2026-12-25T15:42:01.509031Z",
+  "generated": "2026-12-25T17:41:06.214987Z",
   "summaries": [
+    {
+      "summary": "Wham!'s \"Last Christmas\" tops UK Christmas charts for third time on the 10th anniversary of George Michael's death.",
+      "significance": "Wham!'s \"Last Christmas\" achieves UK Christmas No. 1 for a third time, coinciding with the 10th anniversary of George Michael's death.",
+      "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+      "points": [
+        "Wham! achieved the UK Christmas No. 1 spot for the third time with \"Last Christmas.\"",
+        "George Michael's death anniversary coincides with the chart achievement.",
+        "Wham! is the first act to reach No. 1 three times with the same recording."
+      ]
+    },
+    {
+      "summary": "Inference Cooperative offers user-controlled ethical AI services through a member-governed model.",
+      "significance": "The Inference Cooperative offers users controlled, ethical AI access through member governance, changing how AI services are managed and accessed.",
+      "url": "https://docs.inference.coop/",
+      "points": [
+        "Members pay dues on a sliding scale for AI chat and API access.",
+        "The project uses shared, cooperatively governed infrastructure for its services.",
+        "Details include a federated Matrix server for connectivity."
+      ]
+    },
+    {
+      "summary": "Discussion on whether Anthropic uses opted-out user data for training AI models and if subscription plans are subsidized.",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "points": [
+        "Users can opt out of having their data used for model training.",
+        "Anthropic retains opted-out data for 30 days and uses it for service improvement and research, excluding model training.",
+        "There is speculation about subscription plans being subsidized, but no concrete evidence is provided."
+      ]
+    },
     {
       "summary": "King Charles warns in his Christmas address about the potential harms of AI, emphasizing the importance of human values.",
       "significance": "The king's address highlights the dual impact of AI, urging humanity to balance technological advancement with human values.",
@@ -3724,34 +3753,6 @@
         "32 of the 49 people aboard were rescued, with 15 confirmed dead and 2 missing.",
         "The victims included eight women and seven children, originating from countries like Ethiopia and Somalia.",
         "The incident occurred on International Migrants Day, with over 1,200 deaths or disappearances this year along the route."
-      ]
-    },
-    {
-      "summary": "Several UK peers were suspended or required to apologize for breaching lobbying rules and misusing their positions.",
-      "significance": "Recent suspensions highlight inadequate regulation of conflicts of interest among peers in the House of Lords.",
-      "url": "https://www.theguardian.com/politics/2026/dec/18/bans-lobbying-rules-behaviour-peers-heart-of-lords-debate",
-      "points": [
-        "Richard Dannatt suspended for four months for offering to secure meetings with ministers for payment.",
-        "Lord David Evans of Watford suspended for five months for offering introductions to parliamentarians.",
-        "Earl of Shrewsbury suspended for two weeks for fiddling expenses in an \"unacceptably casual\" manner."
-      ]
-    },
-    {
-      "summary": "Guardian reporter uncovers harsh working conditions at a Chinese-owned UK warehouse.",
-      "url": "https://www.theguardian.com/business/2026/dec/18/shifts-pay-uk-chinese-warehouses",
-      "points": [
-        "Workers report grueling 12-hour shifts with little rest.",
-        "Supervisor discourages sick leave, emphasizing tough working conditions.",
-        "Facility supplies for Shein and TikTok Shop, impacting UK agency workers' pay and rights."
-      ]
-    },
-    {
-      "summary": "Australia's PBAC rejected an attempt to subsidize the weight loss drug Wegovy for more patients.",
-      "url": "https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected",
-      "points": [
-        "PBAC did not recommend Novo Nordisk\u2019s revised proposal for Wegovy.",
-        "Decision means Australians will continue to pay for the weight loss drug privately.",
-        "Manufacturer described the rejection as \u2018disappointing\u2019."
       ]
     }
   ]
