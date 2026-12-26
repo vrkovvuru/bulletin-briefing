@@ -1,6 +1,26 @@
 {
-  "generated": "2026-12-26T17:43:03.875820Z",
+  "generated": "2026-12-26T19:41:11.846658Z",
   "summaries": [
+    {
+      "summary": "US plans to tighten controls on AI chip exports to China, prompting retaliation threats.",
+      "significance": "The US plans to tighten controls on AI chip exports to China, escalating tech rivalry and potentially disrupting global supply chains.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+      "points": [
+        "US Congress unanimously approved a bill to tighten AI chip exports to China.",
+        "China threatens retaliation, warning of potential supply chain chaos.",
+        "President Trump will sign legislation to implement the export controls."
+      ]
+    },
+    {
+      "summary": "A security flaw in Proxmox VE allows users with access to a container's console to run commands as root on the host.",
+      "significance": "The flaw allows container console users to run commands as root on the host, posing a significant security risk to Proxmox VE users.",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "points": [
+        "CVE-2026-157312 was discovered by John Jean and reported to Proxmox on December 17.",
+        "The flaw affects Proxmox VE versions 1.9.3 and earlier, with spiceterm 3.4.3 providing the fix.",
+        "The vulnerability has a CVSS 3.1 score of 9.9, classified as Critical."
+      ]
+    },
     {
       "summary": "CCTV footage shows a landslide hitting an Indonesian hillside on Christmas Day.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
@@ -3745,24 +3765,6 @@
         "AI system Claude provided makeup and lifestyle suggestions to look younger and healthier.",
         "Women on social media claim significant improvements following AI advice without surgery.",
         "The author was initially skeptical but found the AI's suggestions practical and achievable."
-      ]
-    },
-    {
-      "summary": "Dune apologises for costume designer's comments about the Dalai Lama, leading to the cancellation of the China premiere.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Costume designer Jacqueline West's comments about Timothée Chalamet's outfit inspired by the Dalai Lama led to the cancellation.",
-        "Cinemas in Beijing, Shanghai, and Shenzhen have pulled advance screenings of Dune: Part Three.",
-        "Legendary East apologised and stated they would handle the matter with \"utmost sincerity."
-      ]
-    },
-    {
-      "summary": "Governments advise citizens to prepare emergency kits for various disasters.",
-      "url": "https://www.theguardian.com/society/2026/dec/19/how-to-be-prepared-for-any-emergency-cyber-attacks-natural-disasters",
-      "points": [
-        "New Zealand recommends three days\u2019 worth of food, toilet paper, and cash.",
-        "Preparations are advised for both cyber-attacks and natural disasters.",
-        "The advice comes from national emergency management agencies globally."
       ]
     }
   ]
