@@ -1,6 +1,81 @@
 {
-  "generated": "2026-12-26T15:41:35.124806Z",
+  "generated": "2026-12-26T17:43:03.875820Z",
   "summaries": [
+    {
+      "summary": "CCTV footage shows a landslide hitting an Indonesian hillside on Christmas Day.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
+      "points": [
+        "CCTV captured the landslide on December 25.",
+        "The event occurred in an unspecified location in Indonesia.",
+        "No further details on casualties or damages were provided."
+      ]
+    },
+    {
+      "summary": "Despite AI's significant productivity improvements, mistrust in the technology hinders its widespread adoption.",
+      "significance": "The story highlights that despite AI's proven productivity benefits, a lack of trust hinders its widespread adoption.",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "points": [
+        "AI boosts legal tasks completion by 50% to 130%.",
+        "Productivity in professional writing increases by 40% to 60% with AI.",
+        "AI can double the productivity of code-writing workers."
+      ]
+    },
+    {
+      "summary": "Democrats pressure the Justice Department to release more documents related to Jeffrey Epstein.",
+      "significance": "Democrats increase pressure on DoJ to release Epstein documents, accusing the Trump administration of covering up information.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
+      "points": [
+        "Robert Garcia accuses Trump administration of illegal White House cover-up.",
+        "Garcia will head the House Oversight Committee starting 3 January.",
+        "Epstein Files Transparency Act II aims to force release of investigative files."
+      ]
+    },
+    {
+      "summary": "Open models small enough for a 48GB MacBook Pro have caught up to frontier models in capability, matching their performance from 11 months ago.",
+      "significance": "Laptop-sized AI models now match the capabilities of previous cloud-hosted large models from 11 months ago, making advanced AI more accessible to individual users.",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "points": [
+        "Models under 40 billion parameters now match the capabilities of larger cloud-hosted models from January 2024.",
+        "Meta\u2019s Muse Glimmer 1.5, released on December 18, 2026, set a new record with an ECI score of 156.3.",
+        "Small models lag behind in offline world knowledge by about 28 months but are closer in coding and STEM reasoning."
+      ]
+    },
+    {
+      "summary": "There is an excess of software projects being developed but a lack of users, leading to a supply and demand imbalance in the software industry.",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "points": [
+        "Thousands of non-trivial software projects are released daily but remain unused.",
+        "Niche community members are too busy creating their own projects to use others'.",
+        "The industry is in a novelty phase, similar to early phonograph recordings, focusing on testing capabilities rather than creativity."
+      ]
+    },
+    {
+      "summary": "The cube root function in Glibc does not maintain monotonicity, leading to unexpected sorting issues.",
+      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+      "points": [
+        "Glibc's cbrt function fails to preserve monotonicity for very close values, such as 3812728.8723485488 and 3812728.8723485493.",
+        "Glibc does not aim for functions to satisfy properties like monotonicity, focusing instead on accuracy requirements.",
+        "The issue affects sorting numerically, where the cube root of close values can appear out of order."
+      ]
+    },
+    {
+      "summary": "Blackboard LMS service is offline globally due to a security incident.",
+      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+      "points": [
+        "Service interruption is precautionary until the issue is resolved.",
+        "Next update expected by Noon EST, December 26, 2026.",
+        "Teams are working continuously to restore service safely."
+      ]
+    },
+    {
+      "summary": "Moonotype is a font that interprets Lua code through glyph substitution rules, displaying output directly in text.",
+      "url": "https://moonotype.jross.dev/",
+      "points": [
+        "Moonotype runs Lua code without JavaScript, using browser text layout.",
+        "The font can execute various Lua programs, including games and calculations.",
+        "Moonotype's Lua interpreter supports basic Lua features but limits recursion to 16 calls."
+      ]
+    },
     {
       "summary": "King Charles's Christmas address topped UK TV ratings on Christmas Day, narrowly beating Michael McIntyre's show.",
       "significance": "King Charles's Christmas address drew the most viewers, marking a close competition with popular entertainment shows.",
@@ -3688,82 +3763,6 @@
         "New Zealand recommends three days\u2019 worth of food, toilet paper, and cash.",
         "Preparations are advised for both cyber-attacks and natural disasters.",
         "The advice comes from national emergency management agencies globally."
-      ]
-    },
-    {
-      "summary": "Former Married at First Sight UK contestants demand a full investigation into welfare issues following allegations of rape and sexual misconduct.",
-      "significance": "Former contestants' demand for a welfare investigation follows allegations of rape and sexual misconduct, highlighting safety concerns in reality TV production.",
-      "url": "https://www.theguardian.com/media/2026/dec/19/married-at-first-sight-uk-contestants-demand-wider-investigation-into-welfare-on-show",
-      "points": [
-        "Channel 4 axed the reality show last month after abuse claims.",
-        "Contestants call for an independent investigation into the show's welfare practices.",
-        "Allegations include rape and sexual misconduct during production."
-      ]
-    },
-    {
-      "summary": "Trump administration's politicization of crises fuels misinformation and mistrust, exemplified by mishandled events in 2026.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/iowa-lead-bomb-analysis",
-      "points": [
-        "Hantavirus outbreak and rumors of Siberian plague spread panic in 2026.",
-        "Hasty detonation of lead azide in Iowa added to public mistrust and chaos.",
-        "Public trust in federal scientific agencies declines under Trump administration."
-      ]
-    },
-    {
-      "summary": "Actress Julie Walters criticizes Samaritans for closing 100 branches, urging the charity to publish evidence for their strategy.",
-      "url": "https://www.theguardian.com/culture/2026/dec/19/julie-walters-criticises-samaritans-decision-to-close-100-branches",
-      "points": [
-        "Julie Walters, Samaritans longtime ambassador, calls for evidence publication.",
-        "Samaritans plans to shut down 100 local branches, causing unrest among volunteers.",
-        "Walters warns of losing \"vital connections\" with volunteers and the public if plans proceed."
-      ]
-    },
-    {
-      "summary": "Wix refunded a domain transfer, locked the user's account, and claimed domain ownership.",
-      "significance": "This story highlights a significant dispute over domain ownership and registrar practices, potentially affecting users and businesses relying on domain transfers.",
-      "url": "https://news.ycombinator.com/item?id=50962809",
-      "points": [
-        "Wix requested ID and bank card photos through an insecure email channel.",
-        "User filed an ICANN complaint but receives responses only every two to three weeks.",
-        "Wix claims domain ownership because the transaction was refunded."
-      ]
-    },
-    {
-      "summary": "Rising tensions between Europe and Russia have brought the prospect of conflict to the forefront of political discussions.",
-      "significance": "The story highlights escalating tensions and fears of potential conflict between Europe and Russia, bringing the prospect of a broad European conflict to the forefront of political discussions.",
-      "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
-      "points": [
-        "Polish PM Donald Tusk cited intelligence reports in September, claiming Russia plans imminent missile attacks on NATO states.",
-        "British Defence Secretary Wes Streeting stated in October that the UK could face war by 2030.",
-        "The situation marks the first time since the Cold War that a broad European conflict with Russia is a top political concern."
-      ]
-    },
-    {
-      "summary": "Company expands safeguards on AI research to prevent advancements in large language models (LLMs) beyond Claude Opus 5.5.",
-      "significance": "The story matters as it details new safeguards implemented to restrict the advancement of AI research, particularly in large language models, to mitigate potential risks.",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "points": [
-        "Blocks pretraining work starting with the next Opus model release.",
-        "Changes training methods to slow improvements in LLM research and development.",
-        "Does not affect coding or machine-learning work on non-LLM models."
-      ]
-    },
-    {
-      "summary": "The MLS Cup match between Vancouver Whitecaps and New England Revolution is about to start at BC Place.",
-      "url": "https://www.theguardian.com/football/live/2026/dec/18/mls-cup-vancouver-whitecaps-new-england-revolution-live-updates-score",
-      "points": [
-        "Kickoff scheduled for 9pm ET/2am GMT.",
-        "Vancouver crowd enthusiastically singing Canadian anthem.",
-        "Players in tunnel, indicating imminent start of the game."
-      ]
-    },
-    {
-      "summary": "Australia leads New Zealand in the second men\u2019s Test cricket match at Adelaide Oval.",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/19/australia-v-new-zealand-second-test-day-three-cricket-adelaide-oval-live-updates",
-      "points": [
-        "Travis Head scored 74 runs for Australia.",
-        "Smith scored 39 runs for Australia.",
-        "Fisher bowled mostly short balls in the 45th over."
       ]
     }
   ]
