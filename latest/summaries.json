@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-26T21:40:54.584720Z",
+  "generated": "2026-12-26T23:42:06.163655Z",
   "summaries": [
+    {
+      "summary": "A halal butchery in Bordeaux, France, is facing intensified online Islamophobic attacks, prompting the owners to speak out.",
+      "significance": "Online Islamophobic attacks target a halal butchery in Bordeaux, intensifying in the last two months and forcing the shop owners to speak out.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+      "points": [
+        "The attacks intensified over the last two months.",
+        "The butchery was opened two years ago.",
+        "Owners broke their silence due to the hateful comments."
+      ]
+    },
+    {
+      "summary": "Trump's hint at imminent US military action against Cuba sparks legal and political alarm.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+      "points": [
+        "Lawmakers from both parties warn action without congressional approval would be illegal.",
+        "US has moved hundreds of troops to Guantánamo Bay, described by Pentagon as routine.",
+        "Heightened concerns follow US raid on Venezuela and ongoing war with Iran."
+      ]
+    },
+    {
+      "summary": "The UN appoints its first female Secretary-General for a two-month term starting in January 2027.",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
+      "points": [
+        "The term of the new Secretary-General will last only two months.",
+        "This appointment marks the UN's first female Secretary-General.",
+        "The new role begins at the start of 2027."
+      ]
+    },
+    {
+      "summary": "Electrolux's Australian websites, including Westinghouse and AEG, restored online payments after detecting a malicious script in a cyber-attack.",
+      "significance": "Electrolux restores online payments in Australia after detecting a malicious script following a cyber-attack on its websites.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+      "points": [
+        "Attack discovered on Christmas Day affecting five online portals.",
+        "Malicious code may have infected systems for months.",
+        "Affected brands include Westinghouse, AEG, Vintec, BeefEater, and Chef."
+      ]
+    },
+    {
+      "summary": "Research finds a cluster of 56 neurons in Qwen3-32B that significantly influence buffer overflow detection in C programs.",
+      "significance": "The story matters because it reveals how specific neurons in Qwen3-32B detect buffer overflows, impacting AI's role in code security analysis.",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "points": [
+        "56 neurons in layers 35-48 of Qwen3-32B are crucial for detecting buffer overflows.",
+        "Disabling these neurons reduces the model's detection accuracy by around 2/3.",
+        "The neurons' activation patterns can distinguish between vulnerable and fixed programs in 95% of tested pairs."
+      ]
+    },
+    {
+      "summary": "Researchers at MIT Media Lab have developed a novel algorithm for generating non-overlapping floral patterns that fit arbitrary shapes, with applications in typography.",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "points": [
+        "Uses Poisson disk sampling to distribute floral elements evenly.",
+        "Employs Voronoi diagrams and Lloyd relaxation to create natural-looking vines and stems.",
+        "Can fill arbitrary shapes, including those with holes, using an approximative clipping technique."
+      ]
+    },
     {
       "summary": "Archive of British pirate radio stations from ships to tower blocks, offering a glimpse into their history and sounds.",
       "significance": "The archive preserves the history of British pirate radio stations, allowing listeners to revisit past sounds and cultures.",
@@ -3708,63 +3765,6 @@
         "The license explicitly excludes Anthropic and its affiliates from any rights to copy, modify, or use the work.",
         "It reserves all text-and-data-mining rights, including under EU DSM Directive Art. 4(3), from Anthropic.",
         "Everyone else, including independent developers and researchers, can freely use, modify, and redistribute the work under MIT-style terms."
-      ]
-    },
-    {
-      "summary": "A webring for low tech, Web 1.0 inspired websites is retired but remains accessible for historical purposes.",
-      "url": "https://emreed.net/LowTech_Directory",
-      "points": [
-        "Em started the webring inspired by Geocities communities and Kris De Decker's work.",
-        "The webring includes various sites focused on games, art, and creative projects from the mid-00s internet era.",
-        "As of 2025, the webring is no longer updated but remains available for exploration."
-      ]
-    },
-    {
-      "summary": "Ukraine\u2019s former military chief Valerii Zaluzhnyi resigned as the Ukrainian ambassador to the UK after being seen as a political rival to President Zelenskyy.",
-      "significance": "Zaluzhnyi's resignation as UK ambassador follows his emergence as a political rival to President Zelenskyy, potentially signaling a shift in Ukrainian political dynamics.",
-      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
-      "points": [
-        "Zaluzhnyi, 53, was dismissed as Ukraine\u2019s top military commander in 2024 by President Zelenskyy.",
-        "He became the Ukrainian ambassador to the UK after his dismissal from the military role.",
-        "Zaluzhnyi was shown to be President Zelenskyy\u2019s leading political rival in a recent opinion poll."
-      ]
-    },
-    {
-      "summary": "An Ohio mother charged with murder allegedly shot two girls involved in a fight with her daughter, one in the back as she fled.",
-      "significance": "The story highlights the fatal consequences of parental intervention in children's altercations, potentially influencing public opinion on appropriate parental responses.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/ohio-mother-school-shooting",
-      "points": [
-        "Allesha De\u2019One Young, 37, indicted on counts including aggravated murder and murder.",
-        "Incident occurred near a Columbus elementary school on December 8.",
-        "Prosecutors say one girl was shot in the back while running away."
-      ]
-    },
-    {
-      "summary": "Shoplifter James Bexton jailed for eight years for using a homemade flame-thrower on supermarket staff in Nottingham.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
-      "points": [
-        "James Bexton, 47, used a lighter and aerosol can to create the flame-thrower.",
-        "Incidents occurred at a Co-op and a Tesco Express in Nottingham.",
-        "CCTV footage captured both shoplifting and assault incidents."
-      ]
-    },
-    {
-      "summary": "Elliot Callender, 22, is on a hunger strike for nearly a month outside Anthropic's headquarters in San Francisco.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
-      "points": [
-        "Elliot Callender has been on hunger strike for 25 days.",
-        "The protest is located in front of Anthropic\u2019s headquarters in downtown San Francisco.",
-        "Callender was inspired by the OpenAI Hugging Face hack to engage in activism."
-      ]
-    },
-    {
-      "summary": "The author discusses the wastefulness of tech consumerism through the lens of holding onto an old iPhone 8.",
-      "significance": "The story highlights the pressure of consumerism in tech and the wastefulness of frequent upgrades, affecting individual spending habits and environmental sustainability.",
-      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-      "points": [
-        "The author's iPhone 8, despite frequent drops, still functions well for basic tasks like texting and email.",
-        "The author found out that new iPhones cost around $500, which is comparable to a laptop, leading to a decision to keep the old phone.",
-        "Due to security concerns, the author plans to upgrade the iPhone 8, as Apple will stop releasing updates for older models."
       ]
     }
   ]
