@@ -1,6 +1,43 @@
 {
-  "generated": "2026-12-26T13:42:57.299247Z",
+  "generated": "2026-12-26T15:41:35.124806Z",
   "summaries": [
+    {
+      "summary": "King Charles's Christmas address topped UK TV ratings on Christmas Day, narrowly beating Michael McIntyre's show.",
+      "significance": "King Charles's Christmas address drew the most viewers, marking a close competition with popular entertainment shows.",
+      "url": "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle",
+      "points": [
+        "Michael McIntyre\u2019s Christmas Wheel came second with 3.5 million viewers.",
+        "The event marked a close competition for top Christmas Day viewing."
+      ]
+    },
+    {
+      "summary": "Gem platform is offline due to a security incident, affecting integrations and services.",
+      "url": "https://status.gem.com",
+      "points": [
+        "Gem services are offline as a precautionary measure.",
+        "Active sessions ended, API and integration credentials revoked.",
+        "Next update expected by 8:00 PM PT."
+      ]
+    },
+    {
+      "summary": "A developer moved their code from GitHub to a static site generator for better control and reduced reliance on US tech companies.",
+      "significance": "The story demonstrates an alternative to using GitHub for code hosting by showcasing a static site generator for Git repos, offering greater control and reducing dependency on third-party platforms.",
+      "url": "https://alexwlchan.net/2026/static-git/",
+      "points": [
+        "The developer uses a script to convert Git repos into static HTML pages hosted on their own domain.",
+        "The static site approach avoids the need for additional server software and reduces reliance on GitHub.",
+        "The developer prefers this method for its simplicity, control, and alignment with personal principles regarding tech independence."
+      ]
+    },
+    {
+      "summary": "Superintelligence 1, a 72.9M parameter model, sets a new SOTA in reasoning tasks under 100M parameters.",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "points": [
+        "The model outperforms larger models on GSM8K math reasoning.",
+        "It uses a deep-and-thin decoder-only transformer with 20 layers and 512 d_model.",
+        "Training involved a 20B token curriculum with a 70/30 split between general and specialized data."
+      ]
+    },
     {
       "summary": "Female therapists are grooming clients, leading to severe personal and psychological damage, amid a lack of oversight in the therapy industry.",
       "significance": "The story highlights the risks of unregulated therapy practices, leading to exploitation and harm of clients by unqualified practitioners.",
@@ -3727,43 +3764,6 @@
         "Travis Head scored 74 runs for Australia.",
         "Smith scored 39 runs for Australia.",
         "Fisher bowled mostly short balls in the 45th over."
-      ]
-    },
-    {
-      "summary": "Cyberpunk 2077 achieves 70fps on Linux and macOS on an M5 Max MacBook.",
-      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "points": [
-        "Linux version averaged 39.24 FPS, macOS version averaged 42.11 FPS at native resolution.",
-        "Experimental build reached 70.60 FPS on both Linux and macOS.",
-        "Performance tests included various settings and builds, with detailed frame time analysis."
-      ]
-    },
-    {
-      "summary": "Two prisoners escaped from Mons prison in Belgium by cutting cell bars and using bedsheets to scale walls.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
-      "points": [
-        "Escapees include an Albanian national and a French national.",
-        "Inmates cut through their cell bars to initiate the escape.",
-        "Police have launched a search operation for the fugitives."
-      ]
-    },
-    {
-      "summary": "Alpinist Jost Kobusch aims to become the first to climb Everest solo in winter without supplemental oxygen.",
-      "significance": "Kobusch's attempt marks a first-ever solo winter ascent of Everest without supplemental oxygen, highlighting extreme personal challenge and risk in mountaineering.",
-      "url": "https://www.theguardian.com/world/2026/dec/19/jost-kobusch-everest-climb-winter-solo-alpinist",
-      "points": [
-        "Jost Kobusch will climb Everest's 8,849 meters without supplemental oxygen.",
-        "Kobusch plans to use the rarely attempted and dangerous west ridge route.",
-        "Climbers are concerned about the risks of this perilous winter solo mission."
-      ]
-    },
-    {
-      "summary": "Trump threatened to withdraw US troops from South Korea unless trade deficit issues are addressed.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
-      "points": [
-        "Trump met South Korean leader Lee Jae Myung at Mar-a-Lago on Friday.",
-        "Nearly 30,000 US troops are currently stationed in South Korea.",
-        "Trump linked troop withdrawal to South Korea cutting the trade deficit with the US."
       ]
     }
   ]
