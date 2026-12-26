@@ -1,6 +1,90 @@
 {
-  "generated": "2026-12-26T05:42:05.482314Z",
+  "generated": "2026-12-26T13:42:57.299247Z",
   "summaries": [
+    {
+      "summary": "Female therapists are grooming clients, leading to severe personal and psychological damage, amid a lack of oversight in the therapy industry.",
+      "significance": "The story highlights the risks of unregulated therapy practices, leading to exploitation and harm of clients by unqualified practitioners.",
+      "url": "https://www.theguardian.com/society/2026/dec/26/she-said-your-eyes-just-took-my-breath-away-the-women-groomed-by-their-female-therapists",
+      "points": [
+        "Carla's therapist blurred professional boundaries, leading to family estrangement and a suicide attempt.",
+        "37% of Britons have sought therapy in their lifetime, highlighting the industry's growth.",
+        "Practitioners face no mandatory professional standards, allowing anyone to call themselves a therapist."
+      ]
+    },
+    {
+      "summary": "A Guardian article shares personal wellness hacks that worked for its writers and editors in 2026, including advice for \"full nesters.\"",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/26/what-guardian-journalists-learned-in-2026",
+      "points": [
+        "The article highlights \"full nesters,\" parents whose adult children returned home.",
+        "An editor shared personal experience living with her mum for three years post-divorce.",
+        "The writer resolved to improve family dynamics during Christmas visits."
+      ]
+    },
+    {
+      "summary": "Cuban exiles in Miami support Marco Rubio, hoping he can aid in toppling Cuba\u2019s government, despite potential risks to his presidential ambitions.",
+      "significance": "Miami's Cuban exiles see Marco Rubio as a potential catalyst for change in Cuba, though his intervention could risk his presidential aspirations.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+      "points": [
+        "Demonstrators outside a Miami restaurant protested against Trump\u2019s immigration restrictions on Cuban nationals.",
+        "Cuban exiles traditionally gather at the restaurant to denounce Havana\u2019s communist government.",
+        "Rubio\u2019s potential intervention in Cuba could risk his presidential ambitions for 2028."
+      ]
+    },
+    {
+      "summary": "Texas Muslim communities remain concerned about Islamophobia following recent mosque attacks and threats.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/texas-muslims-islamphobia",
+      "points": [
+        "Two mosques in Rio Grande Valley severely damaged by suspected arson.",
+        "Persistent threats and anti-Islam rhetoric faced by Muslim communities in Texas.",
+        "Texas Muslims question if political leaders are addressing Islamophobia seriously post-Democratic victories."
+      ]
+    },
+    {
+      "summary": "A powerful El Niño event, nicknamed \"Godzilla,\" could reignite US interest in addressing the climate crisis due to extreme weather impacts.",
+      "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+      "points": [
+        "California has experienced severe flooding and waves from the \"Godzilla\" El Niño.",
+        "The current El Niño may be the strongest in over 1,000 years.",
+        "Effects of the event will spread across the US in 2027, potentially reviving political interest in climate issues."
+      ]
+    },
+    {
+      "summary": "Heavy rain and flood warnings follow one of the UK\u2019s warmest Christmas Days on record.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
+      "points": [
+        "Met Office issued a yellow weather warning for parts of southern Scotland.",
+        "Warning includes risks of flooding and transport disruption on Boxing Day.",
+        "Christmas Day was one of the warmest on record in the UK."
+      ]
+    },
+    {
+      "summary": "Tessera, a project for affordable touch screens for Home Assistant, seeks funding to support its development and maintenance.",
+      "significance": "This story matters as it introduces affordable touch screen solutions for Home Assistant, expanding smart home control options for users.",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "points": [
+        "Tessera supports touch screens ranging from 2.8 to 10.1 inches from various manufacturers.",
+        "Users can manage screens via Tessera Screen Manager in Home Assistant without needing YAML or MQTT.",
+        "The project is seeking donations or offers to help sustain its development and maintenance efforts."
+      ]
+    },
+    {
+      "summary": "Nami offers a simplified alternative to Nix for managing packages, environment, and services in one file.",
+      "url": "https://namios.dev/#",
+      "points": [
+        "Nami installs nixpkgs' ready-built packages without needing Nix or its language.",
+        "Users can install Firefox 160.0 by adding it to their user.nami file.",
+        "Nami supports Linux (x86_64 and ARM) and Macs (preview), requiring macOS 14 or newer."
+      ]
+    },
+    {
+      "summary": "C3 0.8.7 introduces a static analyser, faster debug builds, and changes to how slices are passed.",
+      "url": "https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/",
+      "points": [
+        "Adds a static analyser pass that is on by default but can be disabled with a flag.",
+        "Splits large LLVM modules into several object files, potentially speeding up builds by 0-15%.",
+        "Changes how slices are passed, using a pointer and length on every target."
+      ]
+    },
     {
       "summary": "A Christmas party hosted by Murphy went wrong due to offensive costumes, objectionable opinions, and overly strong cocktails.",
       "significance": "The story highlights the potential for festive gatherings to spiral out of control due to poor planning and excessive alcohol, affecting guest experiences negatively.",
@@ -3680,90 +3764,6 @@
         "Trump met South Korean leader Lee Jae Myung at Mar-a-Lago on Friday.",
         "Nearly 30,000 US troops are currently stationed in South Korea.",
         "Trump linked troop withdrawal to South Korea cutting the trade deficit with the US."
-      ]
-    },
-    {
-      "summary": "Trump threatened to withdraw US troops from South Korea unless trade deficit issues are addressed and more financial burden is taken by Seoul.",
-      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-      "points": [
-        "Trump plans to meet with North Korea\u2019s Kim Jong-un sometime next year.",
-        "The meeting took place at Trump\u2019s Mar-a-Lago estate with South Korean president Lee Jae Myung.",
-        "Trump reiterated a threat to withdraw troops to negotiate trade deficit and financial burden sharing."
-      ]
-    },
-    {
-      "summary": "Luigi Mangione was sentenced to 35 years in prison for killing UnitedHealthcare CEO Brian Thompson.",
-      "significance": "Mangione's sentencing concludes a high-profile case that shocked America, impacting both the victim's family and public views on corporate crime.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
-      "points": [
-        "Mangione pleaded guilty to two stalking charges on August 14.",
-        "Judge Margaret Garnett sentenced Mangione to 35 years, rejecting both life and 25 years.",
-        "The case concluded a two-year saga that shocked America."
-      ]
-    },
-    {
-      "summary": "Anthropic's formally verified Rattle parser contains three bugs despite its correctness proof.",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "points": [
-        "Bugs arise from discrepancies between the parser's specification and intended design.",
-        "One bug involves hints before char literals breaking match statements.",
-        "Another bug occurs with supertraits named \"contract\" disrupting trait declarations."
-      ]
-    },
-    {
-      "summary": "A blind programmer describes how they perceive and work with code using screen readers and braille.",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "points": [
-        "Uses NVDA with a speech synthesizer at 910 words per minute on Windows.",
-        "Configures screen reader to read braces but not all punctuation for programming.",
-        "Visualizes code in a mix of Nemeth, EBAE, and UEB braille codes in their mind."
-      ]
-    },
-    {
-      "summary": "A new Datasette plugin, datasette-unsafe-root-for-all 0.1a0, was released for local development testing.",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-      "points": [
-        "The plugin provides a root session for all requests using a simple implementation.",
-        "It can be run with the command: uvx --with datasette-unsafe-root-for-all datasette",
-        "Tags associated with the release include datasette and uv."
-      ]
-    },
-    {
-      "summary": "Global study shows tree photosynthesis increased by 25% from 1901 to 2014, indicating forests are adapting to higher carbon levels.",
-      "significance": "The study shows forests have increased photosynthesis rates in response to higher carbon dioxide levels, indicating a potential boost in their ability to mitigate climate change.",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
-      "points": [
-        "Leaf photosynthesis increased 25% between 1901 and 2014.",
-        "Study analyzed tree rings from 144 species worldwide.",
-        "Trees are using water more efficiently due to increased photosynthesis."
-      ]
-    },
-    {
-      "summary": "Experts offer tips for mastering small talk during the holiday season as remote work has made socializing more challenging.",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/18/how-win-small-talk-party-sara-cox-philippa-perry-cariad-lloyd",
-      "points": [
-        "About 37% of UK employees now work remotely compared to 4.7% a decade ago.",
-        "Tips aim to help avoid awkward topics like nasal infections or AI diatribes.",
-        "The advice comes from figures like Sara Cox, Philippa Perry, and Cariad Lloyd."
-      ]
-    },
-    {
-      "summary": "UN warns Equatorial Guinea may deport an Eritrean man, Filimon Ghirmay, back to Eritrea despite US protection.",
-      "significance": "The story highlights risks of refugee deportation against UN and US court protections, affecting Filimon Ghirmay's safety and international refugee policies.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-      "points": [
-        "US judge ruled Filimon Ghirmay cannot be deported to Eritrea due to persecution fears.",
-        "Equatorial Guinea booked a flight to send Ghirmay back to Eritrea on Sunday.",
-        "Ghirmay was granted protection by the UN refugee agency before deportation to Equatorial Guinea."
-      ]
-    },
-    {
-      "summary": "Immigrant detainees sue CoreCivic for wage theft, alleging unpaid labor and violation of minimum wage laws.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft",
-      "points": [
-        "Detainees accuse CoreCivic of not paying wages as low as $3 per shift.",
-        "Lawsuit filed in Bernalillo county, New Mexico state court.",
-        "CoreCivic is one of the largest private prison operators in the US."
       ]
     }
   ]
