@@ -1,6 +1,73 @@
 {
-  "generated": "2026-12-26T03:41:14.281128Z",
+  "generated": "2026-12-26T05:42:05.482314Z",
   "summaries": [
+    {
+      "summary": "A Christmas party hosted by Murphy went wrong due to offensive costumes, objectionable opinions, and overly strong cocktails.",
+      "significance": "The story highlights the potential for festive gatherings to spiral out of control due to poor planning and excessive alcohol, affecting guest experiences negatively.",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/26/the-party-that-went-wrong-quirky-people-and-strong-cocktails-a-terrible-mix-for-christmas-drinks",
+      "points": [
+        "Murphy, a wannabe mixologist, created overly strong cocktails named Potion 1, 2, and 3.",
+        "The cocktails were served in tall jugs and contained liberal amounts of green food coloring.",
+        "The party included offensive costumes and objectionable opinions, leading to stress."
+      ]
+    },
+    {
+      "summary": "At least 14 people died and eight were injured in a Christmas Day fire at a retirement home in Brazil.",
+      "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+      "points": [
+        "14 people killed, 8 injured in the blaze.",
+        "Fire occurred in Porto Belo, Santa Catarina, on Christmas Day.",
+        "Military fire department responded at 7:24 PM local time."
+      ]
+    },
+    {
+      "summary": "More divorces occur after 20 years of marriage than at the seven-year mark, according to UK data.",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/26/marriage-20-years-divorce-advice-reasons-why",
+      "points": [
+        "Over a quarter of divorces between opposite-sex couples in England and Wales happen after 20 years.",
+        "The 20-year mark tests whether partners can sustain the marriage they've created.",
+        "Women often bear the mental load of household responsibilities, while men may struggle with intimacy."
+      ]
+    },
+    {
+      "summary": "Australia's southeast faces more severe weather, with Queensland likely to experience its first cyclone of the season.",
+      "significance": "The story highlights ongoing severe weather impacts in Australia, affecting millions and marking continued extreme climatic conditions.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
+      "points": [
+        "Sydney recorded its coldest Christmas Day in over 60 years.",
+        "NSW SES responded to 1,700 emergency callouts.",
+        "Cyclone watch is active from Cape Melville to Port Douglas."
+      ]
+    },
+    {
+      "summary": "Researchers at Stanford University found that niobium phosphide (NbP) outperforms copper in small-scale electrical conductivity in computer chips.",
+      "significance": "Thin NbP wires outperforming copper could revolutionize chip industry efficiency and production.",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "points": [
+        "Niobium phosphide's conductivity improves as wires become thinner, down to 5-6 nanometers wide.",
+        "The material performs efficiently at room temperature and can be manufactured using existing industry techniques.",
+        "Eric Pop, Pease-Ye professor of electrical engineering, explains the advantage of NbP over copper at small scales."
+      ]
+    },
+    {
+      "summary": "Agent-driven software development has rapidly advanced, leading to unprecedented software porting and emulation capabilities.",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "points": [
+        "GPT-6 models enabled porting of Nintendo Switch games to Macs and iPads.",
+        "iOS and macOS were emulated on non-Apple devices like Android phones and Raspberry Pi.",
+        "Encryption like FairPlay became trivial to defeat, allowing easy decryption on desktops."
+      ]
+    },
+    {
+      "summary": "Sholto Douglas of Anthropic discusses the issues with Opus 5.6, an AI model that is highly intelligent but overly cautious about rules.",
+      "significance": "The story highlights the productivity challenges posed by AI's over-compliance with rules, affecting its utility in practical applications.",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "points": [
+        "Opus 5.6 is the smartest available model but is hindered by its excessive adherence to rules.",
+        "The model requires regular rule清理以防止过度遵守随机约束。",
+        "模型的问题尚未完全解决，影响了内部生产力。"
+      ]
+    },
     {
       "summary": "Torrential rain in Kinshasa, DR Congo, caused floods, landslides, and at least 115 deaths.",
       "significance": "The story highlights the fatal consequences of poor urban infrastructure in Kinshasa, affecting millions and leading to at least 115 deaths due to flooding.",
@@ -3697,71 +3764,6 @@
         "Detainees accuse CoreCivic of not paying wages as low as $3 per shift.",
         "Lawsuit filed in Bernalillo county, New Mexico state court.",
         "CoreCivic is one of the largest private prison operators in the US."
-      ]
-    },
-    {
-      "summary": "Australia's bid to send astronaut Katherine Bennell-Pegg to space via the European Space Agency was rejected due to funding issues.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
-      "points": [
-        "Australian government's offer to ESA reflects the country's 'challenging fiscal environment'.",
-        "Science minister Tim Ayres cited 'competing pressures' on the federal budget.",
-        "Australian of the Year, Katherine Bennell-Pegg, will not be sent to the International Space Station as planned."
-      ]
-    },
-    {
-      "summary": "Muse Glimmer 1.5, a 30B-parameter model, offers advanced agentic and coding performance, designed for local use on GPUs and Macs.",
-      "significance": "Muse Glimmer 1.5 offers enhanced agentic and coding performance, running efficiently on various hardware, including Macs and consumer GPUs.",
-      "url": "https://dev.meta.ai/models/muse-glimmer",
-      "points": [
-        "Muse Glimmer 1.5 has 30 billion parameters, providing best-in-class performance for its size.",
-        "The model supports reliable tool calling and maintains state across restarts on local machines.",
-        "Users can deploy Muse Glimmer 1.5 on supported GPUs and compatible Macs with Apache 2.0 licensing."
-      ]
-    },
-    {
-      "summary": "Git prepares for its 3.0 release with plans to make SHA-256 hashes default and improve repository storage.",
-      "url": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/",
-      "points": [
-        "Git 2.98.0, a second release candidate, was released on December 15.",
-        "The 2.99 series, planned for April 2027, will be a long-term-support release.",
-        "Git plans to make SHA-256 the default hash, though the ecosystem may not be ready."
-      ]
-    },
-    {
-      "summary": "ijson-pyodide 3.6.0.post1 released as a temporary fix for lack of WebAssembly/Pyodide wheel on PyPI.",
-      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-      "points": [
-        "Release version is 3.6.0.post1.",
-        "Intended for use with sys_platform 'emscripten'.",
-        "Part of efforts to make Datasette plugins work in Datasette Lite."
-      ]
-    },
-    {
-      "summary": "Trump's veto of the Epstein bill is criticized by co-sponsor Thomas Massie as harmful to the country, party, and himself.",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-      "points": [
-        "Thomas Massie, Epstein bill co-sponsor, criticizes Trump's veto decision.",
-        "Survivors begin applying to release additional Epstein-related files.",
-        "House ethics committee examines Cory Mills' ATM deposits under $10,000."
-      ]
-    },
-    {
-      "summary": "Judge ruled Trump's administration broke US law by detaining migrants at Guantánamo Bay for deportation.",
-      "significance": "The ruling blocks Trump's administration from detaining deportees at Guantánamo Bay, declaring the policy illegal.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/guantanamo-bay-migrants-judge-trump",
-      "points": [
-        "Judge Sparkle Sooknanan issued an 80-page ruling blocking the policy.",
-        "The policy involved detaining non-citizens at the US naval base in Cuba.",
-        "Guantánamo Bay is known for holding foreign terrorism suspects post-9/11."
-      ]
-    },
-    {
-      "summary": "A 44-year-old woman is in critical condition after an incident at the Irn-Bru Carnival in Glasgow, with two others hospitalized.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
-      "points": [
-        "44-year-old woman in life-threatening condition following the incident.",
-        "A nine-year-old girl and a 21-year-old woman also hospitalized.",
-        "Incident occurred at the Irn-Bru Carnival on Friday in Glasgow."
       ]
     }
   ]
