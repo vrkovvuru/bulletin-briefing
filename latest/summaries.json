@@ -1,6 +1,56 @@
 {
-  "generated": "2026-12-25T23:41:37.788841Z",
+  "generated": "2026-12-26T01:42:18.269909Z",
   "summaries": [
+    {
+      "summary": "A UK player won a £44.8m EuroMillions jackpot on Christmas Day.",
+      "significance": "UK player wins fourth EuroMillions jackpot of the year, creating eleven millionaires on Christmas Day.",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "UK player won £44.8m in the Christmas Day EuroMillions draw.",
+        "10 other UK players became millionaires on the same day.",
+        "The winning numbers were 07, 16, 27, 39, 41."
+      ]
+    },
+    {
+      "summary": "South African influencer Sbahle Mpisane, known as FitnessBunnie, was found dead at 33 in Johannesburg.",
+      "significance": "The death of influential fitness star Sbahle Mpisane investigates a potential murder, impacting her large social media following and family, including businesswoman Shauwn Mkhize.",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Police are interrogating a \"person of interest\" over Mpisane's stabbing.",
+        "Her body was discovered by a passer-by in the suburb of Brixton.",
+        "Mpisane had a following of about 2.4 million on Instagram and appeared in a reality TV series."
+      ]
+    },
+    {
+      "summary": "Tests show modern coding models can complete tasks effectively using only bash, without needing separate read, write, and edit tools.",
+      "significance": "The story demonstrates that advanced coding models can efficiently perform tasks using only bash, potentially reducing complexity and cost in coding environments.",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "points": [
+        "Models passed 240 tasks using only bash, matching performance with all four tools.",
+        "Bash performed well on historically challenging tasks like nested quotes and Makefile tabs.",
+        "In real-world usage, models predominantly used bash for file edits over dedicated tools."
+      ]
+    },
+    {
+      "summary": "A Hacker News post asks about fiction books read in 2026, eliciting a variety of recommendations and personal reading experiences.",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "points": [
+        "A Tale of Two Cities by Charles Dickens was finally read by the poster.",
+        "The Cartel series by Don Winslow, including The Power of the Dog, The Cartel, and The Border, was enjoyed as a thriller/crime series.",
+        "The Red and the Black by Stendhal was unexpectedly enjoyed by the poster.",
+        "The Suneater Series by Christopher Ruocchio was binged during house renovation, praised for its spectacular prose.",
+        "Malazan (Gardens of the Moon) by Steven Erikson was found to be an epic fantasy that the reader wishes they had started sooner."
+      ]
+    },
+    {
+      "summary": "Developer details the journey of adding WiFi support to gokrazy, a Go-based OS for Raspberry Pi and other devices.",
+      "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+      "points": [
+        "March 2017: Project gokrazy started without WiFi support due to reliance on Go language.",
+        "March 1st 2022: WiFi support for open networks implemented, enhancing gokrazy's versatility.",
+        "November 2026: Raspberry Pi kernel update broke WiFi functionality, necessitating a temporary patch."
+      ]
+    },
     {
       "summary": "Russia launches missile attack on Kyiv shortly after the Christmas ceasefire expires.",
       "significance": "The story highlights the immediate resumption of hostilities following the expiration of a brief ceasefire, underscoring the ongoing volatility and continuous threat to civilians in Ukraine.",
@@ -3711,52 +3761,6 @@
         "New versions of CockroachDB and Pebble will be developed in private repositories starting in 2024.",
         "Existing open-source repositories will remain available but will not be updated.",
         "Decision is driven by risks associated with AI-assisted code analysis and reproduction."
-      ]
-    },
-    {
-      "summary": "Two new plugins for Datasette allow users to search and import open data directly into the database.",
-      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-      "points": [
-        "datasette-import-from-url lets users paste URLs to CSV, TSV, and JSON data for import.",
-        "datasette-open-data-search finds URLs to data on Socrata portals and pre-fills the import form.",
-        "Both plugins are available for testing in Datasette Lite within browsers."
-      ]
-    },
-    {
-      "summary": "Sports broadcasters turn fans' private moments into entertainment, as seen with Georgia Tech students on ESPN.",
-      "significance": "The story highlights how sports broadcasts are now focusing on speculating about fans' private lives, turning spectator interactions into entertainment content.",
-      "url": "https://www.theguardian.com/sport/2026/dec/18/sports-tv-viral-couples-kiss-cam-fan-privacy",
-      "points": [
-        "Jesse Palmer, former QB and Bachelor host, analyzed their interaction.",
-        "The game was nearly over with Georgia Tech trailing by 28 points."
-      ]
-    },
-    {
-      "summary": "El Niño causes a landslide in Peru, killing over 20, and displaces over 30,000 households in Paraguay.",
-      "significance": "The story highlights the devastating impact of an historic El Niño on Latin America, causing fatalities and displacing thousands.",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-      "points": [
-        "Over 20 people died in a landslide in Peru.",
-        "More than 30,000 households displaced in Paraguay.",
-        "Current El Niño is possibly the strongest in centuries."
-      ]
-    },
-    {
-      "summary": "Eleven former officials, mostly ex-CIA, sue Trump administration for revoking their security clearances due to alleged political retribution.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/trump-administration-security-clearances-lawsuit",
-      "points": [
-        "Lawsuit claims revocation of clearances violated first and fifth amendments.",
-        "Former secretary of the US air force is among the eleven suing.",
-        "Security clearances were cancelled after Trump's return to office in January 2025."
-      ]
-    },
-    {
-      "summary": "US designates neo-Nazi group Manic Murder Cult as a foreign terrorist organization.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/manic-murder-cult-foreign-terrorist-organization",
-      "points": [
-        "Leader sentenced to 15 years in prison for hate crimes and planning a mass attack.",
-        "Designation made seven months after leader's sentencing.",
-        "Marco Rubio labeled the group as a \"transnational nihilistic violent extremist group\"."
       ]
     }
   ]
