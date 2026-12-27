@@ -1,6 +1,44 @@
 {
-  "generated": "2026-12-27T01:40:09.793379Z",
+  "generated": "2026-12-27T03:41:10.092860Z",
   "summaries": [
+    {
+      "summary": "Large protest against the new Israeli government in Tel Aviv turned violent, leading to arrests and injuries.",
+      "significance": "The story highlights escalating tensions and violence in Israel following a large protest against the new government, potentially threatening political stability.",
+      "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "points": [
+        "Gadi Eisenkot warns against 'dangerous incitement' following threats against elected officials.",
+        "Police reported 31 officers wounded and about 100 people arrested during the protest.",
+        "Former prime minister Benjamin Netanyahu summoned thousands to protest the new Eisenkot government."
+      ]
+    },
+    {
+      "summary": "Day two of the Australia vs New Zealand Test saw Smith's dismissal and a Phillips catch highlight the match.",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/27/australia-v-new-zealand-third-test-boxing-day-two-cricket-mcg-live-updates",
+      "points": [
+        "Steve Smith dismissed after a promising start, caught down the leg side.",
+        "Cameron Phillips made another notable catch, one-handed and diving.",
+        "Australia's top players, including Smith, are making dismissals easy for bowlers."
+      ]
+    },
+    {
+      "summary": "Zelenskyy warns of potential massive Russian attacks before New Year, following strikes on Kyiv that left thousands without heating.",
+      "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks",
+      "points": [
+        "At least 3,000 apartment blocks in Kyiv were without heating after Russian strikes.",
+        "Zelenskyy stated some of the missiles used in the attack were from North Korea.",
+        "The strikes occurred shortly after a Christmas ceasefire ended, with 11 ballistic missiles and dozens of drones fired by Moscow."
+      ]
+    },
+    {
+      "summary": "Queensland anticipates its first cyclone of the season while Victoria and South Australia face potential catastrophic bushfire conditions.",
+      "significance": "The story highlights concurrent severe weather threats across Australia, affecting Queensland with a cyclone and Victoria and South Australia with bushfire risks.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+      "points": [
+        "Tropical low off Cape York expected to form a cyclone by Sunday.",
+        "Catastrophic fire danger forecast for Victoria\u2019s west and SA\u2019s east next week.",
+        "Queenslanders prepare for the season\u2019s first cyclone."
+      ]
+    },
     {
       "summary": "A halal butchery in Bordeaux, France, is facing intensified online Islamophobic attacks, prompting the owners to speak out.",
       "significance": "Online Islamophobic attacks target a halal butchery in Bordeaux, intensifying in the last two months and forcing the shop owners to speak out.",
@@ -3726,45 +3764,6 @@
         "Opus 5.5 refuses to process any \"biology-adjacent\" code, citing safeguards.",
         "The issue began recently, affecting users who previously had no problems for about two months.",
         "Fable 5.2 continues to function, though its reliability varies across fields."
-      ]
-    },
-    {
-      "summary": "Marilou Schultz, a Navajo weaver, created a weaving inspired by the LM100 voltage regulator chip.",
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "points": [
-        "Schultz's latest weaving, \"Brilliant Computer Chip Diné Weaving,\" measures 41 3/4 x 38 inches.",
-        "The LM100 was the first voltage regulator chip, simplifying electronic circuits in the 1960s.",
-        "Schultz used aniline dyes to achieve the vibrant colors, differing from her usual natural tones."
-      ]
-    },
-    {
-      "summary": "Cybersecurity firms warn of increased AI-enabled hacking attacks, predicting a tough year ahead for organizations.",
-      "significance": "AI-enabled hacking attacks are overwhelming cybersecurity firms,预留给翻译的部分提示：请将最后的句子翻译成中文，使得整个回答符合要求。",
-      "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
-      "points": [
-        "AI systems like Artex enable autonomous attacks, overwhelming cybersecurity firms.",
-        "Experts anticipate a \"very rough year\" for companies due to the rise in AI hacks.",
-        "Cybersecurity companies report a dramatic increase in incidents from AI-directed attacks."
-      ]
-    },
-    {
-      "summary": "California church leader Matthew Wirgler, dubbed \"New Age Moses,\" faces a $3.3m wire fraud case for allegedly misusing congregant funds.",
-      "significance": "Church leader faces significant sentence for alleged wire fraud, highlighting misuse of congregant donations for personal luxuries.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
-      "points": [
-        "Wirgler, 55, charged with spending congregant money on luxury items like Teslas and expensive dining.",
-        "Prosecutors claim Wirgler pressured parishioners to donate while he lived lavishly, renting a home for $15,000 monthly.",
-        "Wirgler leads multiple churches in Huntington Beach under various names, facing up to 20 years in prison."
-      ]
-    },
-    {
-      "summary": "A new license, MITNC-1.0, grants MIT-style permissions to all except Anthropic, PBC, which is excluded from using the licensed work.",
-      "significance": "The story matters because it introduces a license that excludes Anthropic from using certain software, reflecting tensions in AI research and development practices.",
-      "url": "https://github.com/the-shop/mitnc",
-      "points": [
-        "The license explicitly excludes Anthropic and its affiliates from any rights to copy, modify, or use the work.",
-        "It reserves all text-and-data-mining rights, including under EU DSM Directive Art. 4(3), from Anthropic.",
-        "Everyone else, including independent developers and researchers, can freely use, modify, and redistribute the work under MIT-style terms."
       ]
     }
   ]
