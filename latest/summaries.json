@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-27T03:41:10.092860Z",
+  "generated": "2026-12-27T05:42:18.964156Z",
   "summaries": [
+    {
+      "summary": "A teenager hosts a party in their absence, leading to theft and regret.",
+      "significance": "The story highlights the consequences of teenage partying, emphasizing the loss of personal items and the need to report the incident to the police.",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-party-that-went-wrong-i-was-16-my-parents-were-away-and-drinking-was-only-my-first-mistake",
+      "points": [
+        "Parents were away during Melbourne summer holidays.",
+        "Allowed friends to invite others, leading to loss of phone, laptop, wallet, and TV.",
+        "Teenager drank alcohol and used marijuana before the party began."
+      ]
+    },
+    {
+      "summary": "Sister Ranit and fellow nuns run a clothing business after Bishop Mulakkal's acquittal in her rape case.",
+      "url": "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
+      "points": [
+        "Bishop Franco Mulakkal was acquitted in 2022 of raping Sister Ranit.",
+        "Sister Ranit and nuns make clothes in a crumbling convent's backroom.",
+        "Their clothing enterprise symbolizes survival and resistance against injustice."
+      ]
+    },
+    {
+      "summary": "Victorian council considers closing or scaling back public pools due to high costs, amid a national issue.",
+      "significance": "The story highlights the financial strain on public swimming infrastructure in Australia, potentially affecting community access and safety.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost",
+      "points": [
+        "Loddon Shire council accepted recommendations to potentially close five public pools.",
+        "Royal Life Saving Australia estimates $13.4bn needed to repair or replace 500 aging public pools.",
+        "Threat of closure affects small towns including Boort, Inglewood, Mitiamo, Pyramid Hill, and Wedderburn."
+      ]
+    },
+    {
+      "summary": "The article discusses the rapid rise and fall of AI models, tracking their usage over time and identifying a pattern of \"new model decay.\"",
+      "significance": "This story highlights the rapid turnover and diminishing usage of AI models over time, affecting users' reliance and choice in AI tools.",
+      "url": "https://jeremycai.com/writing/new-model-decay",
+      "points": [
+        "18 major AI models were used between late April and late November, with only five still doing at least 20% of the work by their fourth week.",
+        "Opus 5.5, Hydrogen, and Neon maintained 42% to 100% of the work in their fourth week, while others dropped to 3% or less.",
+        "The share of work a model does in its second week strongly correlates (0.90) with its share in the fourth week, indicating early reliability."
+      ]
+    },
+    {
+      "summary": "A meta-review identifies 11 strategies with strong evidence of reducing crime and violence, emphasizing a multi-factored approach over punishment alone.",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "points": [
+        "11 strategies earned the top \"high-positive\" rating for reducing crime or violence.",
+        "Four strategies showed moderate evidence of no effect or harm, including custodial sanctions and stand-your-ground laws.",
+        "The study, published in Campbell Systematic Reviews, analyzed 169 systematic reviews from 1990 to 2023."
+      ]
+    },
+    {
+      "summary": "OSAI Defense advocates for open-source AI to prevent surveillance, deception, and sabotage by remotely controlled AI.",
+      "url": "https://osaidefense.org/",
+      "points": [
+        "OSAI Defense forum engages developers, small business owners, and others in AI policy discussions.",
+        "Open-source models act as a competitive floor against market power and lock-in issues in AI.",
+        "Users can find lawmakers by ZIP code to advocate for open AI policies."
+      ]
+    },
     {
       "summary": "Large protest against the new Israeli government in Tel Aviv turned violent, leading to arrests and injuries.",
       "significance": "The story highlights escalating tensions and violence in Israel following a large protest against the new government, potentially threatening political stability.",
@@ -3704,66 +3761,6 @@
         "\"Boy kibble\" refers to breakfast cereal.",
         "Being \"404-coded\" means not understanding something.",
         "\"Chopped chud\" describes someone who is clueless or out of touch."
-      ]
-    },
-    {
-      "summary": "Various tech companies are exploring alternatives to Electron for their desktop applications, with some already making the switch to other technologies like WebView2 and Rust.",
-      "significance": "The story highlights a shift away from Electron in favor of more efficient technologies like WebView2, Rust, and React Native, affecting the performance and resource usage of desktop applications.",
-      "url": "https://areweoverelectronyet.com",
-      "points": [
-        "WhatsApp switched to a native Mac app from Electron, which previously ran through Rosetta on Apple silicon.",
-        "Microsoft\u2019s Teams for Windows now uses Edge WebView2, reducing dependency on Electron.",
-        "Discord\u2019s Rust and GPUI rewrite, Phoenix, is available to Nitro members on multiple platforms but hasn\u2019t set a rollout date.",
-        "Notion rebuilt parts of its mobile app in SwiftUI, achieving faster launch times, but its desktop app still relies on Electron.",
-        "Dropbox\u2019s desktop app uses Electron, embedding React components and pages from dropbox.com, indicating a continued reliance on the framework."
-      ]
-    },
-    {
-      "summary": "At least 12 people died in Ecuador due to catastrophic rains and flash flooding linked to El Niño.",
-      "significance": "The story highlights the deadly impact of extreme weather events exacerbated by El Niño, affecting Ecuadorian communities and leading to significant loss of life.",
-      "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-      "points": [
-        "At least nine people died in San Vicente, a coastal town in Manabí province.",
-        "Three additional deaths occurred in the nearby port city of Manta.",
-        "Ecuador\u2019s president, Daniel Noboa, addressed the situation caused by heavy rains."
-      ]
-    },
-    {
-      "summary": "US plans to sell $7.8bn in weapons to four countries, including $6bn to Israel, drawing criticism from top Democrats.",
-      "significance": "The story highlights political tension over US arms sales to Israel, with Democrats criticizing the timing and potential misuse of weapons.",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Senator Jeanne Shaheen criticized the deal, calling it a lack of transparency.",
-        "Congressman Gregory Meeks expressed concern over potential violations of international law.",
-        "The shipment includes 40,000 2,000lb bombs and 20,000 bunker-penetrating warheads for Israel."
-      ]
-    },
-    {
-      "summary": "French authorities used court bans and increased police presence to curb pre-Christmas protests, leading to clashes and arrests.",
-      "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
-      "points": [
-        "Courts banned a planned march through Paris.",
-        "Police arrested 370 people nationwide.",
-        "Protest turnout was 73,000, lower than previous weekends."
-      ]
-    },
-    {
-      "summary": "Ukraine charges a Russian-born man over a Kyiv car bomb that killed a military commander and three others.",
-      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
-      "points": [
-        "Suspect is a 66-year-old who fled to Belarus after the bombing.",
-        "Bombing occurred in central Kyiv earlier this month.",
-        "Ukrainian Security Service (SBU) alleges Russian intelligence involvement."
-      ]
-    },
-    {
-      "summary": "Opus 5.5, an AI tool, has stopped working on \"biology-adjacent\" code, impacting biomedical researchers.",
-      "significance": "Opus 5.5's refusal to process \"biology-adjacent\" code disrupts biomedical research and highlights unreliability in AI tooling for scientific fields.",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "points": [
-        "Opus 5.5 refuses to process any \"biology-adjacent\" code, citing safeguards.",
-        "The issue began recently, affecting users who previously had no problems for about two months.",
-        "Fable 5.2 continues to function, though its reliability varies across fields."
       ]
     }
   ]
