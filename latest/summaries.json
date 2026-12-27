@@ -1,6 +1,53 @@
 {
-  "generated": "2026-12-27T17:42:06.861330Z",
+  "generated": "2026-12-27T19:41:57.368479Z",
   "summaries": [
+    {
+      "summary": "At least 21 people died in a crush at a stadium in Yaoundé, Cameroon, as fans queued for a concert by Tiakola.",
+      "significance": "The story highlights fatal consequences of poor crowd management at a concert in Cameroon, affecting at least 52 individuals.",
+      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+      "points": [
+        "At least 21 killed and 31 injured in the crush.",
+        "Incident occurred at a military stadium in Yaoundé.",
+        "Crush happened as thousands tried to enter through small entrances."
+      ]
+    },
+    {
+      "summary": "A Minnesota man was arrested for a fatal road-rage shooting that killed a 19-year-old, with his mother accused of aiding his evasion.",
+      "significance": "The arrest highlights the deadly consequences of road rage, a national issue leading to fatal shootings approximately every 18 hours.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting",
+      "points": [
+        "Richard Earl Leary, 32, faces a second-degree murder charge.",
+        "The victim, Oliver Veiths, was 19 years old.",
+        "Leary's mother is accused of helping him avoid police."
+      ]
+    },
+    {
+      "summary": "A man was charged with racially aggravated criminal damage for incidents at an east London mosque.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/27/man-charged-racially-aggravated-criminal-damage-east-london-mosque-stratford",
+      "points": [
+        "Vasile Batiu, 40, was arrested on December 24.",
+        "Incidents involved a 60cm metal projectile entering Hasanah Centre during prayer.",
+        "Events occurred at the Hasanah Centre mosque in Stratford, east London."
+      ]
+    },
+    {
+      "summary": "JSON Huang discusses an algorithm for parsing JSON on GPUs, aiming to outperform simdjson in throughput and energy efficiency.",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "points": [
+        "The algorithm divides JSON parsing into 6 steps, starting with identifying tokens.",
+        "Each step aims to parallelize tasks traditionally seen as sequential."
+      ]
+    },
+    {
+      "summary": "The article discusses how large tech companies are restricting access to AI models, potentially leading to an unequal distribution of technological power.",
+      "significance": "The story highlights how AI technology is becoming increasingly restricted by major companies, limiting accessibility and potential competition.",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "points": [
+        "Large tech companies are limiting use of AI models under the guise of safety.",
+        "Cybersecurity firms have special access to less-restricted AI models.",
+        "The author fears this could lead to an authoritarian dystopian future with restricted AI access."
+      ]
+    },
     {
       "summary": "A couple shaped their garden like a vulva for inspiration after multiple miscarriages.",
       "url": "https://www.theguardian.com/wellness/2026/dec/28/vulva-garden-well-actually",
@@ -3716,51 +3763,6 @@
         "Data breaches affected customers of various entities, including toilet paper brands and football clubs.",
         "Individuals might be unaware their data is still held by companies they no longer engage with.",
         "Recent hacks have reminded people their information could be stored and at risk for years."
-      ]
-    },
-    {
-      "summary": "Animal welfare campaigners criticize APHA for not inspecting Scottish salmon farms where over 2.6 million fish died.",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/animal-health-regulator-refused-to-visit-salmon-farms-where-26m-fish-died",
-      "points": [
-        "APHA deemed disease deaths as not a welfare issue, avoiding inspections.",
-        "Over 2.6 million fish died at two Scottish salmon farms in a year.",
-        "Animal Equality UK obtained records showing APHA's stance."
-      ]
-    },
-    {
-      "summary": "Health experts warn of an early flu season in the UK, urging vaccinations amid a case of a Santa figure contracting flu.",
-      "url": "https://www.theguardian.com/society/2026/dec/20/health-experts-christmas-warning-uk-flu",
-      "points": [
-        "UK health experts warn of an early flu season, urging vaccinations.",
-        "Nick Brown, 68, contracted flu after playing Santa at a UK primary school.",
-        "Brown experienced violent coughing, shortness of breath, and lost his voice."
-      ]
-    },
-    {
-      "summary": "Israeli PM Eisenkot condemns violence during rightwing protests, with 29 police injured.",
-      "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
-      "points": [
-        "PM Eisenkot vows not to surrender to violence.",
-        "Netanyahu pledges to fight the government \"in the streets and everywhere\".",
-        "29 police officers were injured during the mass protests."
-      ]
-    },
-    {
-      "summary": "Instructions provided to block traffic from Anthropic's networks on websites using nftables or Cloudflare.",
-      "url": "https://github.com/LEXUGE/robotic",
-      "points": [
-        "GitHub project offers methods to block traffic from Anthropic's registered ASNs and crawler/service addresses.",
-        "Anthropic will block public users from conducting LLM pretraining research with its next Opus model.",
-        "Blocking method filters all host-input ports/protocols and can be integrated into existing nftables configuration."
-      ]
-    },
-    {
-      "summary": "A new experimental web browser uses an infinite canvas for browsing, allowing users to open webpages next to each other and move them around.",
-      "url": "https://news.ycombinator.com/item?id=50975131",
-      "points": [
-        "The browser is currently free and available only on macOS 15+ with Apple silicon.",
-        "It uses Swift for the macOS app, Rust for the canvas engine, and Chromium for web rendering.",
-        "Users can open webpages by Option+clicking links and can resize, move, and zoom out to view their browsing \"rabbit hole."
       ]
     }
   ]
