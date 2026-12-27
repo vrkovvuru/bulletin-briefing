@@ -1,6 +1,64 @@
 {
-  "generated": "2026-12-27T15:42:10.716118Z",
+  "generated": "2026-12-27T17:42:06.861330Z",
   "summaries": [
+    {
+      "summary": "A couple shaped their garden like a vulva for inspiration after multiple miscarriages.",
+      "url": "https://www.theguardian.com/wellness/2026/dec/28/vulva-garden-well-actually",
+      "points": [
+        "The garden is 40ft in size.",
+        "The couple had three miscarriages before designing the garden.",
+        "They reside in New Mexico and created the garden in 2020."
+      ]
+    },
+    {
+      "summary": "Gavin Newsom, outgoing California governor, hints at 2028 presidential run, planning to announce plans in January.",
+      "significance": "Newsom's potential 2028 presidential run could revitalize Democrats with his liberal policies, though his housing record may undermine his agenda.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/gavin-newsom-california-politics-democrats",
+      "points": [
+        "Newsom known for socially liberal agenda but faces criticism over housing record.",
+        "Announced plans for 2028 presidential run announcement in January.",
+        "Visited Texas recently, playfully challenging local pride with a \"don't poke the bear\" remark."
+      ]
+    },
+    {
+      "summary": "Michigan's outgoing governor Gretchen Whitmer expresses willingness to meet the men who plotted her kidnapping in 2020.",
+      "significance": "Whitmer's desire to meet her would-be kidnappers offers insight into her perspective on understanding radicalization and political extremism.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/gretchen-whitmer-michigan-governor-kidnap-plot",
+      "points": [
+        "Whitmer wants to understand the mindset behind the plot involving a dozen rightwing militia members.",
+        "She has been advised against meeting the convicted plotters until their appeals process is complete.",
+        "The kidnapping plot also involved plans for her murder."
+      ]
+    },
+    {
+      "summary": "Nvidia's AI chips now use 6\u20139% of global EUV capacity, up from 1% in 2023.",
+      "significance": "Nvidia's increased use of EUV capacity highlights the growing demand for advanced chip technology in AI, potentially straining global semiconductor production resources.",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "points": [
+        "Nvidia's AI chip production increased from 0.7 million EUV exposures in 2023 to 13 million in 2026.",
+        "About 60% of the increase in EUV use is attributed to high-bandwidth memory (HBM).",
+        "Growth in Nvidia's EUV use has slowed from over 4x in 2024 to 1.7x in 2026, still outpacing global EUV capacity growth."
+      ]
+    },
+    {
+      "summary": "The 40th Chaos Communication Congress offers comprehensive resources for attendees including a digital map, schedule, and accessibility information.",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "points": [
+        "c3nav provides a constantly updated digital map of the venue.",
+        "Attendees can find and contribute to the aggregated schedule of events.",
+        "Detailed accessibility information and points of contact are available for all attendees."
+      ]
+    },
+    {
+      "summary": "Armin Ronacher discusses the impact of large language models on open-source communities and calls for broader participation.",
+      "significance": "The story highlights the risk of losing valuable perspectives from those opting out of AI discussions, affecting the future direction of technology communities.",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "points": [
+        "Armin expresses concern over voices opting out of the AI conversation.",
+        "He notes the shift from freely available software to closed large language models.",
+        "The change is seen as a threat to the existence of many open-source communities."
+      ]
+    },
     {
       "summary": "UK government denies majority in Northern Ireland want to leave UK, in response to incoming Irish taoiseach's push for reunification planning.",
       "significance": "The UK government counters Ireland\u2019s push for reunification planning by asserting no majority in Northern Ireland wants to leave the UK.",
@@ -3703,61 +3761,6 @@
         "The browser is currently free and available only on macOS 15+ with Apple silicon.",
         "It uses Swift for the macOS app, Rust for the canvas engine, and Chromium for web rendering.",
         "Users can open webpages by Option+clicking links and can resize, move, and zoom out to view their browsing \"rabbit hole."
-      ]
-    },
-    {
-      "summary": "TypeScript introduces a new Content Mapper API, enabling integration of external tools directly into TypeScript projects without relying on LSP hacks.",
-      "significance": "The new Content Mapper API allows direct integration of external tools into TypeScript projects, enhancing development tool integration and functionality.",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "points": [
-        "Content Mappers allow importing non-TypeScript files like SQL with full type information.",
-        "Developers can now create custom file formats and integrate them directly into TypeScript projects."
-      ]
-    },
-    {
-      "summary": "Turkeys, a festive staple since at least the 16th century in Britain, are more complex than commonly thought, with interesting behaviors and history.",
-      "significance": "The story highlights the historical and cultural significance of turkeys in Britain, marking 500 years since their arrival.",
-      "url": "https://www.theguardian.com/food/2026/dec/20/20-fascinating-facts-about-turkeys-tiny-boots-sperm-storage-and-secrets-in-their-droppings",
-      "points": [
-        "Turkeys arrived in Britain around 1526, possibly brought by William Strickland.",
-        "Charles Dickens popularized turkeys in \"A Christmas Carol\" in 1843.",
-        "Turkeys were first domesticated 2,000 years ago in the Americas."
-      ]
-    },
-    {
-      "summary": "Australia\u2019s Department of Home Affairs遭受了网络攻击，这是持续数周的攻击浪潮中的最高级别目标。",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-      "points": [
-        "攻击导致供应链混乱和数百万美元的损失。",
-        "遭攻击的部门是澳大利亚最有影响力的政府机构之一。"
-      ]
-    },
-    {
-      "summary": "DeepSeek V4.1 Flash uncensored API pricing details released.",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "points": [
-        "Input costs $0.0938 per million tokens.",
-        "Output costs $0.375 per million tokens.",
-        "Cached input costs only $0.003 per million tokens."
-      ]
-    },
-    {
-      "summary": "OpenAI presents a proof for the Birch and Swinnerton-Dyer conjecture, a significant achievement in mathematics.",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "points": [
-        "Proof added to repository on December 19, 2026 (Pacific time).",
-        "Conjecture is one of the Clay Mathematics Institute\u2019s seven Millennium Prize Problems.",
-        "Original manuscript expanded from 893 to 896 pages."
-      ]
-    },
-    {
-      "summary": "AMD's Venice SoC introduces significant improvements in memory bandwidth and performance over its predecessor, Turin.",
-      "significance": "AMD's Venice SoC significantly increases memory bandwidth, surpassing competitors and enhancing data processing capabilities in server environments.",
-      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-      "points": [
-        "Venice doubles the socket-level memory bandwidth compared to Turin, reaching up to 1.6 TB/s.",
-        "The 9996 model reads approximately 1.42 TB/s from a single socket, achieving 86% of theoretical bandwidth.",
-        "Venice features two IO dies, each handling about 800 GB/s of memory bandwidth, compared to Turin\u2019s single IO die."
       ]
     }
   ]
