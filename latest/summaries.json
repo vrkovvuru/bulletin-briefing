@@ -1,6 +1,108 @@
 {
-  "generated": "2026-12-27T05:42:18.964156Z",
+  "generated": "2026-12-27T13:43:14.547542Z",
   "summaries": [
+    {
+      "summary": "John Harris recommends listening to German kosmische musik to get into the Christmas spirit.",
+      "significance": "The article suggests an unconventional method for getting into the Christmas spirit through listening to German kosmische musik, offering readers a unique cultural and musical experience.",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/27/secret-tip-christmas-spirit-german-kosmische-music",
+      "points": [
+        "Harris buys music from Raves From the Grave in Frome and Piccadilly Records in Manchester.",
+        "Piccadilly Records' top compilation is \"Kosmische Psychédélique,\" featuring 20 tracks.",
+        "The recommended album spans music from 1970 to 2025, labeled as Motorik, Astral, and Avant-Garde."
+      ]
+    },
+    {
+      "summary": "Nostalgia for the 90s and 00s is popular, but the author finds reminiscing painful and linked to mental health struggles.",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/nostalgia-is-in-but-constantly-hankering-for-the-past-has-made-me-miserable",
+      "points": [
+        "Author had a meltdown on their fourth birthday in November 1988, missing being three.",
+        "Childhood memories include a lobster named Robbie the Lobbie and a kitten named Jellicle.",
+        "The tendency to look back is connected to lifelong mental health issues."
+      ]
+    },
+    {
+      "summary": "Rail passengers in northern England and Scotland advised not to travel due to expected severe disruption on Sunday.",
+      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "LNER services expected to be exceptionally busy, with 14 services already delayed Sunday morning.",
+        "Disruption caused by staffing shortages, engineering works, and industrial action.",
+        "Tickets for LNER dated 27 December can be used until and including 30 December."
+      ]
+    },
+    {
+      "summary": "Boko Haram attacked a Chadian military patrol, killing 56 soldiers and wounding 145 in the Lake Chad region.",
+      "significance": "The surge in Boko Haram violence and high casualty rates among Chadian forces highlight the escalating conflict's impact on regional stability.",
+      "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+      "points": [
+        "Attack resulted in 56 deaths and 145 wounded soldiers.",
+        "Clash occurred in the Lake Chad area between Nigeria, Cameroon, Niger, and Chad.",
+        "Army claims over 200 Boko Haram fighters were killed in the same clash."
+      ]
+    },
+    {
+      "summary": "UK Boxing Day shoppers decreased almost 10% compared to 2025 due to tight budgets and bad weather.",
+      "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
+      "points": [
+        "Shoppers down 9.4% in 2026 compared to 2025.",
+        "By midday, footfall was only down 2% across all retail locations.",
+        "MRI Software provided the retail footfall data."
+      ]
+    },
+    {
+      "summary": "UK to experience a cold end to 2027 with possible snow, following one of the mildest Christmas Days on record.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/27/cold-end-2026-expected-uk-weather-snow-possible",
+      "points": [
+        "Temperatures are expected to drop with colder air arriving from Wednesday.",
+        "Blustery showers and colder weather likely to set in next week.",
+        "This cold spell follows one of the mildest Christmas Days on record."
+      ]
+    },
+    {
+      "summary": "Rail passengers advised to avoid Sunday travel in northern England and to Scotland due to expected disruptions.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
+      "points": [
+        "East coast mainline between Doncaster, York, Darlington, Newcastle, and Edinburgh most affected.",
+        "Disruptions caused by strike action and train crew shortages.",
+        "Advice applies to routes across northern England and into Scotland."
+      ]
+    },
+    {
+      "summary": "Researchers have achieved the first practical collision attacks on 37- and 38-step SHA-512, along with an improved theoretical attack on 39-step SHA-512.",
+      "significance": "The story matters because it details the first practical collision attacks on 37- and 38-step SHA-512, advancing understanding of its security vulnerabilities.",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "points": [
+        "Collision search complexity for 37-step SHA-512 reduced to $2^{52.39}$ compressions.",
+        "Collision search complexity for 38-step SHA-512 reduced to $2^{53.58}$ compressions.",
+        "Theoretical collision attack on 39-step SHA-512 complexity reduced to $2^{93.01}$ compressions."
+      ]
+    },
+    {
+      "summary": "Linux 7.4 release includes progress on device support and audio enhancements for Apple M1 and M2 machines.",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "points": [
+        "Initial DeviceTrees for M5 family devices submitted by Yureka.",
+        "Playback support for up to 96 kHz on speakers and 192 kHz on headset jack improved audio quality.",
+        "Patch to configure transmit clock edge on TAS2770 merged to fix speakersafetyd crashes."
+      ]
+    },
+    {
+      "summary": "Developers and artists reject capitalist-driven AI advancements, citing societal and cultural harm.",
+      "url": "https://conflagrate.software",
+      "points": [
+        "Artists and developers vow to rebuild their community against capitalist exploitation.",
+        "AI is criticized for causing environmental, financial, and societal disaster.",
+        "The group refuses participation in what they see as the mutilation of culture by AI."
+      ]
+    },
+    {
+      "summary": "Dav1d 1.6.0 update improves threading and memory management, enhancing decoding speed and efficiency.",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "points": [
+        "Decoding speed now continues to grow beyond 12 threads, previously it plateaued and decreased after 32 threads.",
+        "Memory usage reduced by 6% to 17% in 1080p, leading to 2 to 3% faster decoding on Ryzen 7950X.",
+        "Loop filter masks moved from the first to the second pass in frame threading, allowing the next frame to start earlier."
+      ]
+    },
     {
       "summary": "A teenager hosts a party in their absence, leading to theft and regret.",
       "significance": "The story highlights the consequences of teenage partying, emphasizing the loss of personal items and the need to report the incident to the police.",
@@ -3657,110 +3759,6 @@
         "DavisWiki had 25,000 contributors, a quarter of the city's population.",
         "Wikipedia has a 2% participation rate compared to its readership.",
         "Cities offer numerous niche topics, like local history and quirky maps, ideal for wiki content."
-      ]
-    },
-    {
-      "summary": "A behind-the-scenes look at the technical setup of datasette.io and its Advent calendar.",
-      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-      "points": [
-        "Datasette.io operates using Datasette, featuring an Advent calendar and video transcript pages.",
-        "Video transcript pages are built with tools like MacWhisper and Claude Code.",
-        "The project uses the Baked Data architectural pattern and is hosted on GitHub."
-      ]
-    },
-    {
-      "summary": "The article discusses advancements in AI for robotics and autonomous scientific experiments, highlighting limitations and potential future impacts.",
-      "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
-      "points": [
-        "WorldLeague benchmark shows top AI systems like Claude Fable 5.2 achieving a success score of 21.67% in simulated robot tasks.",
-        "MatScope tests reveal AI systems struggle with fully autonomous science experiments, with success rates ranging from 13.5% to 19%.",
-        "Despite improvements, AI systems still face challenges in transferring knowledge and updating predictions based on new experimental data."
-      ]
-    },
-    {
-      "summary": "Six Israeli police officers were injured during protests in Tel Aviv by Netanyahu supporters against the new government.",
-      "significance": "The story highlights escalating tensions and violence in Israel as Netanyahu's supporters protest against Eisenkot's new government.",
-      "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
-      "points": [
-        "Gadi Eisenkot, the new prime minister, called for calm.",
-        "Protesters threw rocks and used pyrotechnic devices against police.",
-        "Netanyahu urged his supporters to fight against the new government."
-      ]
-    },
-    {
-      "summary": "US military strikes alleged drug vessel in Pacific, leaving three survivors.",
-      "significance": "The attack marks another strike in the Trump administration\u2019s campaign against alleged drug traffickers in Latin America.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
-      "points": [
-        "Strike occurred in eastern Pacific Ocean, part of Trump administration's anti-drug campaign.",
-        "US Southern Command stated vessel was on known narco trafficking routes.",
-        "US Coast Guard was notified to rescue three survivors from Friday\u2019s strike."
-      ]
-    },
-    {
-      "summary": "The article discusses the high costs of using Anthropic's Claude API compared to alternatives like OpenAI's models, suggesting more cost-effective options.",
-      "significance": "The story highlights the high cost of Anthropic's Claude API compared to alternatives, potentially influencing developers to reconsider their choices for cost-efficiency.",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "points": [
-        "Anthropic\u2019s models are expensive; only Fable 5.2 sits on the Pareto frontier.",
-        "OpenAI\u2019s models offer better cost-per-task value, ranging from $0.25 to $25.00.",
-        "Anthropic models use more tokens, driving up the cost-per-task significantly."
-      ]
-    },
-    {
-      "summary": "Mateo Flórez, a 90-year-old retired electromedicine technician, has gained viral fame for his unique art technique called 'grapel', which involves scratching X-ray films to create realistic images.",
-      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "points": [
-        "Flórez invented 'grapel' by chance while working at Madrid's 12 de Octubre Hospital in 1973.",
-        "He spends between 100 to 150 hours on a single 30 by 40 cm X-ray painting.",
-        "Flórez has created over 600 works and turned 90 on May 24th, encouraged by his grandson to share his art on social media."
-      ]
-    },
-    {
-      "summary": "Participants using AI in coding found it transformative, while those in humanities dismissed it as overhyped.",
-      "significance": "The story highlights the differing perceptions of AI's impact between technical users who find it transformative and humanities participants who view it skeptically.",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "points": [
-        "Coding participants were fully convinced of AI's transformative impact.",
-        "Humanities participants dismissed AI as overhyped for causing bad student writing.",
-        "Bridging the \"code/text divide\" on AI's impact proved challenging."
-      ]
-    },
-    {
-      "summary": "Cuba\u2019s president warns of severe consequences if attacked by the US, amid rising tensions.",
-      "significance": "Cuba\u2019s president warns of severe consequences if attacked, escalating tensions with the US and highlighting the fragile state of Cuban-US relations.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-      "points": [
-        "Miguel Diaz-Canel stated Cuba would defend itself and create \u201chell on earth\u201d if attacked.",
-        "US President Donald Trump hinted at significant changes in Cuba within two years.",
-        "Cuba\u2019s GDP is projected to shrink by 12 percent due to US sanctions and pressure."
-      ]
-    },
-    {
-      "summary": "Tina Troberg, after moving to Istria, fell unexpectedly in love with Mikael despite her initial resistance.",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/20/the-moment-i-knew-i-insisted-we-should-just-be-friends-then-at-the-airport-i-realised-i-didnt-want-to-leave",
-      "points": [
-        "Tina, 62, moved to Istria, Croatia, in 2018, originally planning to settle in Italy.",
-        "Tina initially insisted on remaining just friends with Mikael, finding him extremely charming.",
-        "At the airport, Tina realized she didn\u2019t want to leave Mikael, marking a shift in her feelings."
-      ]
-    },
-    {
-      "summary": "Burnham demands immediate halt to anonymous briefings against King Charles amid Lords reform controversy.",
-      "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
-      "points": [
-        "Burnham calls for stop to unauthorised briefings against King Charles.",
-        "Opposition demands a \"leak inquiry\" following critical anonymous sources.",
-        "Controversy deepens over King Charles\u2019s intervention in Lords reform proposals."
-      ]
-    },
-    {
-      "summary": "A guide to UK gen-Z slang helps older generations understand terms like \"boy kibble\" and \"404-coded.\"",
-      "url": "https://www.theguardian.com/society/2026/dec/19/christmas-guide-gen-z-slang",
-      "points": [
-        "\"Boy kibble\" refers to breakfast cereal.",
-        "Being \"404-coded\" means not understanding something.",
-        "\"Chopped chud\" describes someone who is clueless or out of touch."
       ]
     }
   ]
