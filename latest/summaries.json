@@ -1,6 +1,26 @@
 {
-  "generated": "2026-12-27T19:41:57.368479Z",
+  "generated": "2026-12-27T21:41:09.160504Z",
   "summaries": [
+    {
+      "summary": "Economic hardships like cost of living, security issues, and power cuts frustrate Nigerian voters as President Bola Tinubu seeks re-election.",
+      "significance": "Nigeria's economic struggles, including cost of living increases and unpaid salaries, frustrate voters as President Bola Tinubu seeks re-election.",
+      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+      "points": [
+        "Sgt Sunday, a police officer, couldn't afford to charge torches for duty due to low salary and high fuel costs.",
+        "Christmas was near, yet officers hadn't been paid their salaries as of December 22.",
+        "Nigeria, facing economic struggles, is Africa's third-largest economy."
+      ]
+    },
+    {
+      "summary": "The source code for Windows 3.1, specifically the version included in OS/2 2.x, was leaked to archive.org.",
+      "significance": "The leak of Windows 3.1 source code could provide insights and aid in the development of open-source projects related to Windows API.",
+      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+      "points": [
+        "The leak includes source code for both the OS and applications.",
+        "OS/2 2.x allowed running multiple copies of Windows 3.x and MS-DOS.",
+        "The leak could complicate open-source projects like OSFree Janus."
+      ]
+    },
     {
       "summary": "At least 21 people died in a crush at a stadium in Yaoundé, Cameroon, as fans queued for a concert by Tiakola.",
       "significance": "The story highlights fatal consequences of poor crowd management at a concert in Cameroon, affecting at least 52 individuals.",
@@ -3744,25 +3764,6 @@
       "points": [
         "Ella Bruccoleri, the lead actor, initially underestimated the show's potential success.",
         "The series is set to air a three-part Christmas special."
-      ]
-    },
-    {
-      "summary": "Scientists warn that a proposed federal ban on five lesser-known psychedelics could hinder new psychiatric treatments.",
-      "significance": "Ban on lesser-known psychedelics could hinder development of new psychiatric treatments, warn researchers.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/dea-psychedelics-schedule-i-medical-research",
-      "points": [
-        "DEA moved to classify five psychedelics as Schedule I substances in September.",
-        "Ban justified due to hallucinogenic properties posing a risk to public health.",
-        "Research suggests these substances could aid in treating psychiatric conditions and auditory disorders."
-      ]
-    },
-    {
-      "summary": "Personal data can be retained by organizations long after customer relationships end, posing potential security risks.",
-      "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
-      "points": [
-        "Data breaches affected customers of various entities, including toilet paper brands and football clubs.",
-        "Individuals might be unaware their data is still held by companies they no longer engage with.",
-        "Recent hacks have reminded people their information could be stored and at risk for years."
       ]
     }
   ]
