@@ -1,6 +1,62 @@
 {
-  "generated": "2026-12-27T13:43:14.547542Z",
+  "generated": "2026-12-27T15:42:10.716118Z",
   "summaries": [
+    {
+      "summary": "UK government denies majority in Northern Ireland want to leave UK, in response to incoming Irish taoiseach's push for reunification planning.",
+      "significance": "The UK government counters Ireland\u2019s push for reunification planning by asserting no majority in Northern Ireland wants to leave the UK.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
+      "points": [
+        "UK government states no basis for majority support to leave UK.",
+        "Incoming Irish taoiseach, Simon Harris, sees momentum towards reunification.",
+        "New proposals for constitutional change to be presented by Irish cabinet early next year."
+      ]
+    },
+    {
+      "summary": "Vodafone reports a cyber-attack on its systems that affected less than 25,000 customers.",
+      "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+      "points": [
+        "Attack occurred on December 22, impacting \"limited information\" of some customers.",
+        "Vodafone, the UK's largest mobile network, has approximately 30 million customers.",
+        "The breach affected fewer than 25,000 customers, classified as \"limited parts\" of systems."
+      ]
+    },
+    {
+      "summary": "Oregon police confirm video exists of an officer shooting a woman dead in a grocery store parking lot.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/oregon-police-fatally-shot-woman-video",
+      "points": [
+        "Police officer who shot Katie Timmerman, 26, is on leave.",
+        "Incident occurred in the parking lot of a grocery store.",
+        "Police chief Robby Tiller confirmed the existence of video footage."
+      ]
+    },
+    {
+      "summary": "Google DeepMind implements safeguards on Gemini to prevent its use in breaking widely used cryptographic schemes.",
+      "significance": "The story matters because it highlights new AI safeguards to protect widely used cryptography from potential AI and quantum computing threats, affecting cybersecurity and internet security practices.",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "points": [
+        "Google DeepMind updated its Generative AI Prohibited Use Policy to prohibit using models to reduce widely used cryptography security.",
+        "Safeguards are rolled out on Gemini models (Carbon and Neon) to prevent breaking cryptographic schemes.",
+        "The policy update aims to minimize impact on defensive security and educational use of Gemini."
+      ]
+    },
+    {
+      "summary": "A symbolic funeral for coding rituals was held on the banks of The Thames, marking the end of coding projects and the future coders once envisioned.",
+      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+      "points": [
+        "Held on the banks of The Thames with a choir and mourners.",
+        "Participants brought significant pieces of code from their careers.",
+        "Print-outs of code were laid into the Thames, dissolving instantly in the water."
+      ]
+    },
+    {
+      "summary": "The article discusses advancements in AI for robotics and autonomous scientific experiments, highlighting limitations and potential future impacts.",
+      "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+      "points": [
+        "WorldLeague benchmark shows top AI system Claude Fable 5.2 achieving a 21.67% success rate in simulated robot tasks.",
+        "MatScope tests reveal AI systems like Fable 5.1 and Astra have success rates between 13.5% to 19% in materials science tasks, indicating limitations in autonomous scientific capabilities.",
+        "The research underscores that while AI models are improving, they still struggle with transferring knowledge and updating predictions based on new data in scientific experiments."
+      ]
+    },
     {
       "summary": "John Harris recommends listening to German kosmische musik to get into the Christmas spirit.",
       "significance": "The article suggests an unconventional method for getting into the Christmas spirit through listening to German kosmische musik, offering readers a unique cultural and musical experience.",
@@ -3702,63 +3758,6 @@
         "Venice doubles the socket-level memory bandwidth compared to Turin, reaching up to 1.6 TB/s.",
         "The 9996 model reads approximately 1.42 TB/s from a single socket, achieving 86% of theoretical bandwidth.",
         "Venice features two IO dies, each handling about 800 GB/s of memory bandwidth, compared to Turin\u2019s single IO die."
-      ]
-    },
-    {
-      "summary": "Day four of the second men\u2019s Test between Australia and New Zealand continues at Adelaide Oval.",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/20/australia-v-new-zealand-second-test-day-four-cricket-adelaide-oval-live-updates",
-      "points": [
-        "New Zealand 36-1 after 13th over with Conway on 14, Nicholls on 5.",
-        "Australia's Neser appeals for LBW against Nicholls, but ball-tracking shows it's going over.",
-        "Nicholls scores a boundary by deflecting Starc's pace ball through square."
-      ]
-    },
-    {
-      "summary": "Qantas cancels Christmas flights due to a pay and conditions dispute with regional pilots.",
-      "significance": "The industrial dispute between Qantas and its regional pilots leads to Christmas flight cancellations, impacting travelers to 12% of Qantas\u2019s domestic destinations.",
-      "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
-      "points": [
-        "Affects QantasLink\u2019s 18 Airbus A220 aircraft.",
-        "Impacts about 12% of Qantas\u2019s domestic flights.",
-        "Dispute is long-running and involves regional pilots' pay and conditions."
-      ]
-    },
-    {
-      "summary": "Australians face ongoing AI-fuelled cyber-attacks affecting numerous businesses and millions of customers.",
-      "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
-      "points": [
-        "Scores of businesses have reported cyber-attacks, compromising customer data.",
-        "The attacks are expected to continue as December progresses.",
-        "Comparisons are made to an advent calendar, with daily breach notifications."
-      ]
-    },
-    {
-      "summary": "US servicemen, including Airforce pilot Alejandro Muniz, are quitting over the war on Iran.",
-      "significance": "The story highlights a growing crisis of conscience among US servicemen, influenced by opposition to potential conflicts like the war on Iran.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
-      "points": [
-        "Alejandro Muniz, a US Airforce pilot, quit due to the war on Iran.",
-        "The article highlights a growing crisis of conscience within the US military."
-      ]
-    },
-    {
-      "summary": "Australian home affairs, Aldi, and Kmart are among entities hit by ongoing cyber-attacks, leading to service disruptions.",
-      "significance": "The story highlights ongoing cybersecurity vulnerabilities affecting Australian businesses and government services, causing service disruptions.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-      "points": [
-        "Home Affairs took some online forms and portals offline in response to the cyber incident.",
-        "Kmart and Aldi are also reported to be affected by the widespread hacks.",
-        "The government apologised for inconvenience caused by the disruptions."
-      ]
-    },
-    {
-      "summary": "City Wikis, exemplified by DavisWiki, could revitalize community engagement online by focusing on local, niche content.",
-      "significance": "City Wikis could increase local community engagement and collaboration, as seen in DavisWiki's success where it was frequently used by the city's residents.",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "points": [
-        "DavisWiki had 25,000 contributors, a quarter of the city's population.",
-        "Wikipedia has a 2% participation rate compared to its readership.",
-        "Cities offer numerous niche topics, like local history and quirky maps, ideal for wiki content."
       ]
     }
   ]
