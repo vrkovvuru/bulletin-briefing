@@ -2,39 +2,21 @@
   "date": "2026-12-26",
   "stories": [
     {
+      "title": "Arab bus driver attacked by group of yeshiva Jews",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
+      "alsoReportedBy": []
+    },
+    {
       "title": "Nor'easter could disrupt travel as millions head home after Christmas",
       "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
       "source": "NPR",
       "category": "top",
       "categoryLabel": "Top Stories",
       "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "How Europe’s security organisation narrowly avoided a breakdown",
-      "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Who are Manchester United’s top five January transfer window targets?",
-      "url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Man Utd are being heavily linked with Jean-Philippe Matata and Ivan Toney, while Lewis Hall is a long-term target.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Halal butchery in France faces online Islamophobic attacks",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
       "alsoReportedBy": []
     },
     {
@@ -47,12 +29,21 @@
       "alsoReportedBy": []
     },
     {
-      "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
-      "source": "The Guardian",
+      "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+      "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+      "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Republicans and Democrats warn that war without congressional approval would be illegal as country poses no threat After Donald Trump hinted on Christmas Eve that US military action against Cuba could be imminent, the specter of another foreign conflict has drawn backlash from legislators in both major parties. The US has deployed hundreds of troops to Guantánamo Bay, a military base at the south-east end of Cuba. The Pentagon described the troop movements as routine, but the move has heightened concerns about another US military intervention, 12 months after the US raid on Venezuela and 10 months into its war on Iran. Continue reading...",
+      "summary": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Israel&#039;s military claims killing Hezbollah chief of staff as the group&#039;s supporters resume protests in Beirut.",
       "alsoReportedBy": []
     },
     {
@@ -65,12 +56,12 @@
       "alsoReportedBy": ["The Guardian"]
     },
     {
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
+      "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+      "source": "The Guardian",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "summary": "Republicans and Democrats warn that war without congressional approval would be illegal as country poses no threat After Donald Trump hinted on Christmas Eve that US military action against Cuba could be imminent, the specter of another foreign conflict has drawn backlash from legislators in both major parties. The US has deployed hundreds of troops to Guantánamo Bay, a military base at the south-east end of Cuba. The Pentagon described the troop movements as routine, but the move has heightened concerns about another US military intervention, 12 months after the US raid on Venezuela and 10 months into its war on Iran. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -83,6 +74,15 @@
       "alsoReportedBy": []
     },
     {
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "alsoReportedBy": []
+    },
+    {
       "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
       "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -92,21 +92,21 @@
       "alsoReportedBy": []
     },
     {
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "alsoReportedBy": []
+    },
+    {
       "title": "A temporary Secretary-General to lead the U.N. at the start of 2027",
       "url": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
       "source": "NPR World",
       "category": "world",
       "categoryLabel": "World",
       "summary": "The UN names its first female Secretary-General — but only for two months.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
       "alsoReportedBy": []
     },
     {
@@ -128,30 +128,21 @@
       "alsoReportedBy": ["BBC World"]
     },
     {
-      "title": "Electrolux online payments restored on Australian websites after ‘malicious script’ discovered in cyber-attack",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Swedish manufacturer markets appliances in Australia under Westinghouse, AEG, Vintec, BeefEater and Chef brands Get our breaking news email , free app or daily news podcast Five Australian retail websites of appliance giant Electrolux are back online and “operating normally” after the company discovered malicious code may have infected its systems for months. The company had been made aware on Christmas Day that a “potential breach was located” on five of its online portals, including the main e-commerce portals of its most high-profile brands. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Korean food is having a global moment - but is struggling at home",
-      "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
-      "alsoReportedBy": []
-    },
-    {
       "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
       "url": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
       "source": "NPR World",
       "category": "world",
       "categoryLabel": "World",
       "summary": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Electrolux online payments restored on Australian websites after ‘malicious script’ discovered in cyber-attack",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Swedish manufacturer markets appliances in Australia under Westinghouse, AEG, Vintec, BeefEater and Chef brands Get our breaking news email , free app or daily news podcast Five Australian retail websites of appliance giant Electrolux are back online and “operating normally” after the company discovered malicious code may have infected its systems for months. The company had been made aware on Christmas Day that a “potential breach was located” on five of its online portals, including the main e-commerce portals of its most high-profile brands. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -164,6 +155,15 @@
       "alsoReportedBy": []
     },
     {
+      "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation. In an order issued on Wednesday, US district Judge Myong Joun in Boston halted the move until 8 January while he considers a legal challenge. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -173,12 +173,12 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+      "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation. In an order issued on Wednesday, US district Judge Myong Joun in Boston halted the move until 8 January while he considers a legal challenge. Continue reading...",
+      "summary": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists and is challenging assumptions about how plate tectonics works. In April 2017, a magnitude 6.5 earthquake shook the 3.7bn-year-old Kalahari craton in eastern Botswana. Geologists have long considered these ancient continental cores too cold, too thick and too rigid to tear apart, so what is happening? Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -209,8 +209,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Glibc cbrt is not monotonic",
-      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+      "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
       "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -227,8 +227,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "title": "Glibc cbrt is not monotonic",
+      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
       "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -269,6 +269,15 @@
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "url": "https://latent.space/p/goodfire-2/",
+      "source": "Latent Space",
+      "category": "ai",
+      "categoryLabel": "AI & Agents",
+      "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
       "alsoReportedBy": []
     },
     {
@@ -314,15 +323,6 @@
       "category": "ai",
       "categoryLabel": "AI & Agents",
       "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
-      "url": "https://latent.space/p/openai-agentic-modes/",
-      "source": "Latent Space",
-      "category": "ai",
-      "categoryLabel": "AI & Agents",
-      "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
       "alsoReportedBy": []
     },
     {
