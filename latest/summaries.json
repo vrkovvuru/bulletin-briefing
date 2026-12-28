@@ -1,6 +1,72 @@
 {
-  "generated": "2026-12-28T19:41:49.551954Z",
+  "generated": "2026-12-28T21:42:47.514682Z",
   "summaries": [
+    {
+      "summary": "Sheikh Hasina, Bangladesh's ousted prime minister facing a death sentence, attempts to return from India, causing clashes.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
+      "points": [
+        "Seven killed in clashes between Hasina\u2019s supporters and Bangladeshi security forces.",
+        "Hasina, despite a death sentence, vows to return to Bangladesh.",
+        "Experts from international relations institutions analyze the geopolitical implications for Bangladesh and India."
+      ]
+    },
+    {
+      "summary": "Trump signals potential for more US military action against Cuba, despite global condemnation.",
+      "significance": "Trump's threat of further military action against Cuba escalates tensions and could lead to a significant shift in the island's government, despite global condemnation.",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "points": [
+        "Trump warns US \"may go all the way\" in response to Monday's airstrikes.",
+        "Strikes targeted Cuba\u2019s alleged \"significant\" drone and missile programme.",
+        "World leaders condemn Trump\u2019s unilateral military action against Cuba."
+      ]
+    },
+    {
+      "summary": "Man charged with domestic violence murder after 92-year-old's body found in freezer in Cooma, NSW.",
+      "significance": "A man faces domestic violence murder charges following the discovery of a 92-year-old man's body in a freezer, highlighting severe cases of elder abuse.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
+      "points": [
+        "Body of 92-year-old man found in freezer during welfare check on Sunday.",
+        "Police forced entry into home in Cooma at approximately 6:30pm.",
+        "Suspect charged with domestic violence murder by NSW police."
+      ]
+    },
+    {
+      "summary": "DeClaude movement emerges as users criticize Claude's new restrictions and explore alternatives.",
+      "url": "https://de-claude.net/",
+      "points": [
+        "Anthropic introduced cross-project messaging with permission controls on December 22 for paid users.",
+        "Opus 5.6 and Sonnet 5.6 no longer stream incremental thinking summaries, delivering summaries only after completion.",
+        "A legal AI lab switched to Gemini 4 Neon and Astra 6.3 after encountering issues with Opus 5.6."
+      ]
+    },
+    {
+      "summary": "Running a newer OS on a phone is complex due to device-specific hardware configurations and drivers.",
+      "significance": "The story explains the technical barriers preventing phones from easily running newer or alternative operating systems, affecting user choice and device longevity.",
+      "url": "https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/",
+      "points": [
+        "Device trees and specific drivers make it difficult to port newer OSes to existing phones.",
+        "PCs use standards like UEFI and ACPI, allowing easier OS porting across different hardware.",
+        "Google's GSI initiative aims to separate generic Android from hardware-specific parts to improve updates."
+      ]
+    },
+    {
+      "summary": "A script checks if Claude Desktop's hidden device inspection module, Umber Finch, ran on your computer.",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "points": [
+        "The module was a test to catch account farms and was removed in version 20.3155.2.",
+        "The script examines logs to determine if the module started, activated, or if the server accepted the report.",
+        "It checks for specific records in the data folder and logs, indicating different stages of the module's operation."
+      ]
+    },
+    {
+      "summary": "Works published in 1931 in the U.S. and by creators who died in 1956 or earlier globally will enter the public domain in 2027.",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "points": [
+        "Works published in 1931 in the U.S. become public domain.",
+        "Creations by individuals who died in 1956 or earlier enter public domain in countries with \"life plus 70 years\" copyright terms.",
+        "Countdown calendar highlights one of thirty-one creators or works each day in December leading to January 1st."
+      ]
+    },
     {
       "summary": "Trump administration pressures Cuba with military threats, aiming for US control similar to Venezuela.",
       "significance": "The story highlights the risky US attempt to exert control over Cuba, drawing parallels to the failed Venezuela intervention.",
@@ -3693,71 +3759,6 @@
         "Pi Roam can be accessed on any device with a browser, allowing users to pick up where they left off.",
         "The platform supports multiplayer applications with built-in features for shared state and permissions.",
         "Users can customize views and roles, from Viewer to Admin, ensuring secure collaboration."
-      ]
-    },
-    {
-      "summary": "A massive campaign uses over 4,000 malicious skills on skills.sh to deliver a Windows infostealer.",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "points": [
-        "Over 4,000 malicious skills were used in the campaign.",
-        "The campaign targets the skills.sh directory, pushing malicious skills to the top of the \"Hot\" list.",
-        "Malicious skills were found in 106 GitHub repositories, with at least 1,270 skills involved."
-      ]
-    },
-    {
-      "summary": "An article criticizes the use of AI models in theoretical physics, suggesting they produce worthless pseudo-science.",
-      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
-      "points": [
-        "The author argues that AI-generated results in theoretical physics are part of a pseudo-scientific research program.",
-        "OpenAI launched a publicity campaign for its GPT-Ada product and OpenAI Voyager program.",
-        "The article mentions a preprint claiming to find a consistent M-theory in de Sitter spacetime, highlighting issues with dynamical spacetime backgrounds."
-      ]
-    },
-    {
-      "summary": "Frankie Valli's collaboration with Bob Crewe and Bob Gaudio led to defining hits in the 1960s and 70s, starting with \"Sherry.\"",
-      "significance": "Valli\u2019s recordings with the Four Seasons defined 1960s and 70s music, establishing him as an enduring star.",
-      "url": "https://www.theguardian.com/music/2026/dec/21/under-our-skin-frankie-vallis-10-greatest-recordings",
-      "points": [
-        "Frankie Valli achieved his first major hit with \"Sherry\" eight years after his debut.",
-        "Sherry\" was the first of three consecutive US No 1s, followed by \"Big Girls Don't Cry\" and \"Walk Like a Man.",
-        "Valli's voice contrasted with Nick Massi\u2019s bass, creating a lasting radio staple."
-      ]
-    },
-    {
-      "summary": "Emmy Rossum stars in and produces the hit TV thriller Furious, playing an FBI agent hunting a female serial killer.",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/emmy-rossum-furious-smash-hit-tv-thriller",
-      "points": [
-        "Rossum, 40, from New York, previously starred in Shameless for 11 seasons.",
-        "Furious was renewed for a second season after its August finale.",
-        "Her character Alice Black is a victim of domestic violence with complex PTSD."
-      ]
-    },
-    {
-      "summary": "Imperial Brands rejects a £29bn takeover bid from Altria and Japan Tobacco, deeming it undervalued.",
-      "significance": "Imperial Brands' rejection of a £29bn bid highlights ongoing tensions in the tobacco industry's consolidation efforts.",
-      "url": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
-      "points": [
-        "Imperial Brands, owning Davidoff and Blu, rejects fourth bid.",
-        "Previous three takeover offers were also rejected by Imperial Brands.",
-        "Altria and Japan Tobacco's bid is seen as significantly undervaluing Imperial Brands."
-      ]
-    },
-    {
-      "summary": "Ohio man rescued alive after being trapped in a silo for nine hours.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/ohio-man-rescued-silo",
-      "points": [
-        "Rescue occurred on December 17.",
-        "Man was buried up to his chin in a sand-like substance.",
-        "Silo was approximately 70-80 feet tall."
-      ]
-    },
-    {
-      "summary": "Australia experiences a third summer heatwave, leading to catastrophic bushfire conditions and total fire bans in multiple states.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-      "points": [
-        "Total fire bans in Victoria, South Australia, and Tasmania due to expected 40+ degree temperatures.",
-        "South Australia mobilized 40 firefighting aircraft in anticipation of severe conditions.",
-        "Conditions could be the worst since the catastrophic 2019-20 black summer bushfires."
       ]
     }
   ]
