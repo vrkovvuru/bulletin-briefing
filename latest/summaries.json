@@ -1,6 +1,34 @@
 {
-  "generated": "2026-12-28T03:40:48.414885Z",
+  "generated": "2026-12-28T05:41:04.709945Z",
   "summaries": [
+    {
+      "summary": "Trump criticizes the Federal Reserve as a more dangerous enemy than China or Russia, demanding lower interest rates.",
+      "significance": "Trump's criticism escalates pressure on the Federal Reserve, raising concerns over the central bank's independence and its ability to make unbiased monetary policy decisions.",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+      "points": [
+        "Trump claims the US should have the lowest interest rates globally, arguing lower rates subsidize other economies.",
+        "Interest payments on the US national debt were the third-largest federal expenditure in 2026, totaling $1.1 trillion.",
+        "Trump ordered the removal of Fed board member Lisa Cook in 2025, leading to a legal battle over his authority to fire Fed appointees."
+      ]
+    },
+    {
+      "summary": "Mandatory suicide prevention training for England\u2019s social workers is being considered following the death of a parent-carer.",
+      "url": "https://www.theguardian.com/society/2026/dec/28/england-social-workers-mandatory-suicide-prevention-training-matilda-davis",
+      "points": [
+        "Matilda Davis, 36, killed herself after a crisis meeting with social workers.",
+        "Davis was caring for two children, one with disabilities, and felt exhausted and failed by the system.",
+        "The training could affect 100,000 social workers in England."
+      ]
+    },
+    {
+      "summary": "Australia faces extreme heat and fire danger, with Melbourne forecast to reach 40C, leading to event cancellations.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+      "points": [
+        "Beyond the Valley festival in Victoria cancels first two days due to extreme conditions.",
+        "Victoria and South Australia under extreme to catastrophic fire danger.",
+        "Melbourne expected to hit 40C, while Sydney anticipates stormy New Year\u2019s Eve."
+      ]
+    },
     {
       "summary": "New Zealand trails in the third men\u2019s Test against Australia on Boxing Day at the MCG.",
       "url": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
@@ -3736,35 +3764,6 @@
         "Ruby 4.1.0-preview2 uses 96MB on railsbench, making it the most memory-efficient version since Ruby 3.2.",
         "Memory improvements include reducing instruction sequence size by 13MB and optimizing hash memory usage by 0.25MB.",
         "Ruby 4.1 introduces 12 different slot sizes for object allocation, ranging from 32 to 1024 bytes, to minimize memory waste."
-      ]
-    },
-    {
-      "summary": "News on AI advancements includes Huawei's AscendGYM benchmark for chip optimization, Lawrence Livermore's SciResearch-Eval for AI scientific judgment, and a mention of a new AI startup from Stanford professors.",
-      "significance": "AscendGYM enables Chinese researchers to optimize Huawei's chip performance independently, mitigating the impact of Western semiconductor export controls.",
-      "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-      "points": [
-        "Chinese researchers release AscendGYM, a benchmark for optimizing Huawei's Ascend NPUs, with Opus 5 performing best in tests.",
-        "Lawrence Livermore National Laboratory introduces SciResearch-Eval, testing AI's ability to handle uncertainty in scientific experiments; GPT-6 Astra and Claude Fable 5.2 show reliability.",
-        "Stanford professors are launching a new AI startup aimed at defining the future with thousands of advanced models."
-      ]
-    },
-    {
-      "summary": "Jordan executed nine individuals convicted of terrorism-related crimes, including perpetrators of the Karak church attack.",
-      "significance": "The executions in Jordan provide closure to families affected by terrorism but highlight the ongoing struggle with extremist violence.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
-      "points": [
-        "Nine individuals were executed for terrorism-related crimes.",
-        "Executions included three men responsible for the Karak church attack.",
-        "Families of victims found some relief but acknowledged it cannot bring back their loved ones."
-      ]
-    },
-    {
-      "summary": "Premier League leaders Arsenal face last-place Manchester United in a significant match.",
-      "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
-      "points": [
-        "This is the 44th time the league leaders play the last-place team.",
-        "Leaders have 31 wins, 8 draws, and 4 losses in previous encounters.",
-        "Wolverhampton Wanderers upset Manchester United twice in those 4 losses."
       ]
     }
   ]
