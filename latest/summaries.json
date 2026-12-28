@@ -1,6 +1,172 @@
 {
-  "generated": "2026-12-28T05:41:04.709945Z",
+  "generated": "2026-12-28T13:44:52.879566Z",
   "summaries": [
+    {
+      "summary": "US conducts a precision strike on Cuba to dismantle its drone and missile program, according to Trump.",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+      "points": [
+        "Trump announced the successful precision strike against Cuba.",
+        "Attack targets Cuba\u2019s drone and missile program.",
+        "Trump warns of severe consequences for any Cuban retaliation."
+      ]
+    },
+    {
+      "summary": "Trump escalates conflict with Cuba, signaling readiness for broader intervention post-Havana strikes.",
+      "significance": "Trump's aggressive stance and direct military action against Cuba signal a potential escalation in US foreign policy, defying voter sentiment against ongoing conflicts.",
+      "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
+      "points": [
+        "Trump states US is \"locked and loaded\" after attacking Havana port.",
+        "Strikes represent the most direct US action against Cuba since the 1961 Bay of Pigs invasion.",
+        "Trump reaffirms aggressive foreign policy despite voter discontent over Iran war."
+      ]
+    },
+    {
+      "summary": "UK expresses concern over US strike on Cuba but avoids condemning Trump.",
+      "significance": "The UK's measured response to the US strike on Cuba highlights diplomatic tensions and differing international reactions to US foreign policy actions.",
+      "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+      "points": [
+        "UK stops short of accusing Trump of violating international law.",
+        "French president Emmanuel Macron has criticized the US actions.",
+        "Labour MPs and Lib Dem leader Ed Davey urge PM Andy Burnham to condemn the attacks."
+      ]
+    },
+    {
+      "summary": "London has the biggest exodus of residents among global capitals since 2006, losing 1.8 million to other UK areas.",
+      "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+      "points": [
+        "OECD report shows London lost 1.8 million residents to other UK areas between 2006 and 2025.",
+        "Over 130,000 London residents moved away in the year to mid-2025.",
+        "High housing costs in London outweigh the benefits of higher average income."
+      ]
+    },
+    {
+      "summary": "Israeli court allows Palestinian peace activist Mahdi Tounsi to remain detained without trial.",
+      "url": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
+      "points": [
+        "Judge rejected appeal to overturn six-month administrative detention order.",
+        "Tounsi, a Palestinian student, will remain in harsh conditions without charges.",
+        "Civil society groups protested, claiming the detention is part of an anti-Arab crackdown."
+      ]
+    },
+    {
+      "summary": "Labour MP Phil Brickell criticizes Parliament\u2019s lobbying and second job rules as inadequate and in need of reform.",
+      "url": "https://www.theguardian.com/politics/2026/dec/28/parliaments-rules-on-lobbying-and-second-jobs-still-fail-sniff-test-says-top-labour-mp",
+      "points": [
+        "Phil Brickell, chair of all-party anti-corruption group, urges faster action on reforms.",
+        "Keir Starmer promised an overhaul of ethical standards at the start of the Labour government in 2024.",
+        "Current regimes for the House of Commons and Lords are described as \"lax\" and failing public trust."
+      ]
+    },
+    {
+      "summary": "British steel industry urges Labour government to use £2.5bn promised for decarbonization and competitiveness.",
+      "url": "https://www.theguardian.com/business/2026/dec/28/steel-industry-government-promised-investment",
+      "points": [
+        "£2.5bn investment promised in Labour\u2019s manifesto to rebuild steel industry.",
+        "Steel sector faces high energy costs and trade disruptions.",
+        "Two steel plants are now under government control."
+      ]
+    },
+    {
+      "summary": "2026 saw record-breaking extreme weather events leading to tens of thousands of deaths globally.",
+      "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+      "points": [
+        "2026 experienced the hottest summer since records began in 1850.",
+        "Extreme weather events in 2026 caused over 50,000 fatalities.",
+        "Scientists predict 2027 will be even hotter, warning of continued climate catastrophe."
+      ]
+    },
+    {
+      "summary": "Pro-Cuba rallies are planned in Australian cities following US strikes on Havana, with politicians criticizing the US action.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+      "points": [
+        "David Shoebridge, Greens leader, calls US strikes \"criminal.\"",
+        "Rallies are planned in Sydney, Melbourne, Brisbane, and Perth.",
+        "US President Donald Trump announced \"precision strikes\" on Cuba's drone and missile program."
+      ]
+    },
+    {
+      "summary": "Two swimmers died after being hit by a jetski at a Melbourne beach, leading to a potential crackdown on jetski use.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
+      "points": [
+        "Premier Jess Wilson promises to review restrictions on jetski use.",
+        "Incident occurred at Altona pier near Melbourne at around 5:30pm on Monday.",
+        "Two individuals, a man and a girl, died after being struck by the jetski."
+      ]
+    },
+    {
+      "summary": "UK ministers are encouraged to support a climate and nature service to address youth unemployment and provide non-AI replaceable jobs.",
+      "url": "https://www.theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs",
+      "points": [
+        "Scheme aims to tackle climate issues while offering employment to nearly 1 million Neets.",
+        "Nina Stubbington, now 24, faced job challenges due to chronic fatigue syndrome post-16.",
+        "The initiative seeks to provide jobs that cannot be automated by AI."
+      ]
+    },
+    {
+      "summary": "Cryptographic vulnerabilities in RSA keys of China's passport-issuing certificates allow for the recovery of private keys.",
+      "significance": "The discovery of insecure RSA keys in China's passport-issuing certificates highlights critical security vulnerabilities, affecting the cryptographic integrity of millions of passports.",
+      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "points": [
+        "20 certificates use RSA keys breakable by Fermat's factorization algorithm.",
+        "38 certificates share prime factors, weakening security.",
+        "Vulnerabilities reported to ICAO and CNCERT on October 24 and 26, 2026."
+      ]
+    },
+    {
+      "summary": "A software professional expresses exhaustion due to rapid changes in the industry driven by AI and increased work pressure.",
+      "url": "https://news.ycombinator.com/item?id=51083345",
+      "points": [
+        "The author has worked in software for 15 years and feels the industry's shift is chaotic and unnatural.",
+        "AI is changing how problems are solved, making processes faster but less collaborative and less satisfying.",
+        "The constant stream of ideas and the pressure to develop new apps are causing plain exhaustion without the satisfaction of traditional work."
+      ]
+    },
+    {
+      "summary": "After 30 years of using Linux, the author plans to migrate off Linux and Free/Open source software.",
+      "url": "https://chronicles.mad-scientist.club/tales/xxx/",
+      "points": [
+        "The author will start migrating fronting servers from NixOS to NetBSD this year.",
+        "By 2026, the author will no longer use Linux as a daily driver.",
+        "The author aims to build their own declarative operating system and package manager."
+      ]
+    },
+    {
+      "summary": "A game developer expresses frustration with AI's impact on game creation and decides to take a break from game development.",
+      "url": "https://ivysly.com/blog/i-give-up-on-games",
+      "points": [
+        "Developer feels AI undermines the meaning and skill in programming games.",
+        "Using AI for coding feels like outsourcing to someone who doesn't fully grasp the vision.",
+        "Developer decides to focus on music and other projects, taking a break from game development."
+      ]
+    },
+    {
+      "summary": "Game of Trees, a version control system, is integrated into OpenBSD's base system, replacing its previous port.",
+      "url": "https://www.undeadly.org/cgi?action=article;sid=20261227194742",
+      "points": [
+        "Changes to Game of Trees must first be committed to CVS before syncing to got.git.",
+        "Existing installations require adjustments for new UIDs/GIDs of user accounts.",
+        "Integration into the base system was suggested by deraadt@ and robert@."
+      ]
+    },
+    {
+      "summary": "A fully controlled FM radio cartridge for the Game Boy, named \"Orange FM,\" was developed over two years.",
+      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "points": [
+        "Took seven revisions of the circuit board to meet design requirements for good FM performance.",
+        "Features an ATmega328 microcontroller, flash memory, and a Silicon Labs SI4705 radio chip with dual antenna capability.",
+        "Capable of outputting sound directly to the Game Boy\u2019s speaker and through a headphone amplifier."
+      ]
+    },
+    {
+      "summary": "Article covers advancements in AI-driven kernel optimization for Huawei chips, AI systems' ability to handle uncertainty in scientific experiments, and a new AI startup aiming to redefine the frontier with thousands of models.",
+      "significance": "AscendGYM enables Chinese researchers to optimize Huawei chip performance independently, mitigating the impact of Western semiconductor export controls.",
+      "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+      "points": [
+        "Chinese researchers release AscendGYM, a benchmark for optimizing Huawei Ascend NPUs, with Opus 5 performing best in tests.",
+        "Lawrence Livermore National Laboratory introduces SciResearch-Eval, testing AI's ability to handle uncertainty in scientific experiments, with GPT-6 Astra and Claude Fable 5.2 showing reliability.",
+        "Stanford professors launch a new AI startup aiming to redefine the AI frontier with thousands of models."
+      ]
+    },
     {
       "summary": "Trump criticizes the Federal Reserve as a more dangerous enemy than China or Russia, demanding lower interest rates.",
       "significance": "Trump's criticism escalates pressure on the Federal Reserve, raising concerns over the central bank's independence and its ability to make unbiased monetary policy decisions.",
@@ -3595,175 +3761,6 @@
         "Only four teams have avoided relegation when bottom at Christmas during the Premier League era.",
         "Arsenal led 3-1 after the restart, with Kai Havertz scoring.",
         "Arsenal's win extends their lead over Manchester City to six points."
-      ]
-    },
-    {
-      "summary": "Protesters gathered in Melbourne to oppose the Victorian Coalition's plan to repeal the First Nations treaty.",
-      "significance": "The protest highlights public opposition to the Victorian Coalition's plan to repeal the First Nations treaty, potentially altering Indigenous rights and relationships.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
-      "points": [
-        "Protesters filled streets from Collins Street to La Trobe Street.",
-        "Premier Jess Wilson inaugurated the 61st parliament.",
-        "Thousands rallied against the plan to repeal Australia\u2019s first Indigenous treaty."
-      ]
-    },
-    {
-      "summary": "Traditional Christmas pudding sales are experiencing a significant increase at Waitrose, contrary to expectations of decline.",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/21/christmas-pudding-rises-to-the-occasion-waitrose",
-      "points": [
-        "Sales of Christmas puddings at Waitrose are up by a third compared to last year.",
-        "Smaller 100g versions are contributing to the revival of the tradition.",
-        "The increase challenges the belief that Britons are moving away from traditional stodgy treats."
-      ]
-    },
-    {
-      "summary": "A doctor banned from practicing in Canada, Viliam Makis, now has a license in Florida and promotes unproven treatments like industrial bleach for various illnesses.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
-      "points": [
-        "Viliam Makis lost his medical license in Canada in 2019.",
-        "Florida\u2019s surgeon general, Joseph Ladapo, has publicly supported Makis' research."
-      ]
-    },
-    {
-      "summary": "Japan's smartphone competition law has led to a decrease in app fees, but only a small percentage of users have switched their default browsers or search engines.",
-      "significance": "Japan's smartphone law reduces app fees but has minimal impact on user browser choices, affecting millions of users and tech giants' practices.",
-      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-      "points": [
-        "Apple and Google reduced their in-app purchase commissions to 26% and 25% respectively in Japan.",
-        "Only 4.1% of iPhone users and 5.0% of Android users switched their default browsers.",
-        "Several alternative app stores have launched on iOS, including AltStore and Aptoide."
-      ]
-    },
-    {
-      "summary": "A game developer details their journey in creating a multiplayer game engine using various technologies and protocols.",
-      "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
-      "points": [
-        "Developer experimented with different map generation techniques like Perlin Noise and Cellular Automatons.",
-        "The game engine is based on SDL3, with a cap of 10k clients and server messages limited to 16MB.",
-        "Network messages are uniquely identified by a 64-bit identifier, with client messages capped at 256 bytes."
-      ]
-    },
-    {
-      "summary": "Iskierka is a declarative programming language for generating synthetic data pairs of natural language and code.",
-      "url": "https://github.com/wojfil/iskierka",
-      "points": [
-        "IskierkaGen creates pseudorandom synthetic data for AI based on Iskierka codebase rules.",
-        "The system generates correlated pairs of natural language text and programming language code.",
-        "Initially designed by WojFil Games for Perun2 programming language code generation."
-      ]
-    },
-    {
-      "summary": "Datasette Lite, a web browser-based Datasette, is now easier to self-host via a new npm package.",
-      "significance": "The release of the datasette-lite npm package simplifies integrating Datasette Lite into web applications, making it easier to display database content in browsers.",
-      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
-      "points": [
-        "New npm package simplifies self-hosting of Datasette Lite.",
-        "Configuration tool offers UI for setting up Datasette Lite.",
-        "HTML for integrating Datasette Lite can be copied directly from the tool."
-      ]
-    },
-    {
-      "summary": "Jerusalem\u2019s Latin Patriarch led a pre-Christmas Mass in Gaza, calling for international action amid ongoing conflict.",
-      "significance": "Cardinal Pizzaballa's presence highlights the plight of Gaza's Christian community during conflict, urging international attention and aid.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-      "points": [
-        "Cardinal Pizzaballa led the pre-Christmas Mass in Gaza.",
-        "The Mass took place amid war, loss, and displacement.",
-        "The Patriarch called for international action to support Gaza\u2019s Christian community."
-      ]
-    },
-    {
-      "summary": "The article explores whether getting caught in the rain can cause a cold, referencing Jane Bennet from Pride and Prejudice.",
-      "url": "https://www.theguardian.com/wellness/2026/dec/20/cold-virus-rain-weather",
-      "points": [
-        "Jane Bennet catches a cold after getting drenched in a downpour in Pride and Prejudice.",
-        "The article aims to clarify if rain realistically increases the risk of catching a cold.",
-        "No further concrete points provided in the excerpt."
-      ]
-    },
-    {
-      "summary": "Mike Johnson defends overriding Trump's veto of the Epstein Files Transparency Act.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
-      "points": [
-        "Johnson, a Trump ally, voted to override the veto despite their alliance.",
-        "The override passed with a vote of 415-5, indicating strong bipartisan support.",
-        "Johnson stated the decision respected the \"equities of the House."
-      ]
-    },
-    {
-      "summary": "Five Australian states face a pre-Christmas heatwave with temperatures exceeding 40C.",
-      "significance": "The story matters as it alerts residents in five Australian states to prepare for extreme heat conditions before Christmas, with temperatures forecast to exceed 40C.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-      "points": [
-        "Melbourne forecast to reach 41C on Tuesday.",
-        "Heatwave warnings issued for NSW, Victoria, WA, SA, and Tasmania.",
-        "Temperatures to ease on Wednesday with a cool change."
-      ]
-    },
-    {
-      "summary": "A security researcher discovered a vulnerability in Google's Gemini chat app that allowed access to live feeds of chat titles from other users.",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "points": [
-        "The bug was marked as fixed by Google on November 19.",
-        "The researcher was able to access updates for chats that weren't their own by removing the filter for their account.",
-        "The vulnerability did not expose full chat histories, only the titles generated by Gemini."
-      ]
-    },
-    {
-      "summary": "Labour peers express reservations about Andy Burnham's plan to abolish the House of Lords by 2030.",
-      "significance": "The story matters as it highlights internal Labour Party discord over Prime Minister Andy Burnham's plan to abolish the House of Lords, questioning the priority and feasibility of the proposal.",
-      "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
-      "points": [
-        "Some Labour peers worry about the lack of detail in the proposals.",
-        "Burnham aims to replace the Lords with an elected chamber by 2030.",
-        "The plan is part of Burnham's 10-year agenda announced last week."
-      ]
-    },
-    {
-      "summary": "Andy Burnham's plans to scrap the House of Lords face opposition but highlight ongoing issues within the institution.",
-      "significance": "The story highlights persistent issues within the House of Lords, questioning if Burnham\u2019s reforms can succeed where previous attempts have failed, affecting the legitimacy and structure of the UK's legislative body.",
-      "url": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
-      "points": [
-        "Keir Starmer began criticizing the House of Lords in 2022.",
-        "Recent reports exposed peers working for corporate lobbying firms.",
-        "Attempts to reform the House of Lords have repeatedly failed."
-      ]
-    },
-    {
-      "summary": "3FS is a high-performance distributed file system designed for AI workloads, featuring strong consistency and high throughput.",
-      "significance": "3FS enables high-performance, efficient AI workloads by providing a scalable, consistent, and easy-to-use distributed file system.",
-      "url": "https://github.com/deepseek-ai/3fs",
-      "points": [
-        "3FS achieves an average read bandwidth of 0.96 TiB/s and peak of 4.67 TiB/s in a 240-node cluster.",
-        "In production, a 300-node 3FS instance stores ~100 PiB of KVCache with a median read latency of 14.7 ms.",
-        "The system supports high-throughput parallel checkpointing and eliminates the need for dataset prefetching or shuffling."
-      ]
-    },
-    {
-      "summary": "A 17-year-old macOS bug causes HFS-compressed files to appear empty despite containing data.",
-      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "points": [
-        "The bug has existed since macOS 2009.",
-        "The issue affects transparently compressed files, making them appear empty.",
-        "macOS\u2019s handling of filesystem compression is not entirely transparent to userspace."
-      ]
-    },
-    {
-      "summary": "Various predictions for 2027 include advancements in AI, robotics, and geopolitics, alongside continued AI-generated content evolution.",
-      "url": "https://news.ycombinator.com/item?id=50977627",
-      "points": [
-        "AI surpasses human capabilities in math and theoretical physics, including a novel reformulation of QFT or string theory.",
-        "Robots improve lab work efficiency, raising concerns about potential pandemic risks.",
-        "AI-generated content, including novels and music, becomes more sophisticated, challenging traditional creative industries."
-      ]
-    },
-    {
-      "summary": "Ruby 4.1 is the most memory-efficient version of Ruby, designed to adapt to the current era's memory constraints.",
-      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
-      "points": [
-        "Ruby 4.1.0-preview2 uses 96MB on railsbench, making it the most memory-efficient version since Ruby 3.2.",
-        "Memory improvements include reducing instruction sequence size by 13MB and optimizing hash memory usage by 0.25MB.",
-        "Ruby 4.1 introduces 12 different slot sizes for object allocation, ranging from 32 to 1024 bytes, to minimize memory waste."
       ]
     }
   ]
