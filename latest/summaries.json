@@ -1,6 +1,124 @@
 {
-  "generated": "2026-12-28T13:44:52.879566Z",
+  "generated": "2026-12-28T15:42:49.988442Z",
   "summaries": [
+    {
+      "summary": "Some Cubans in Miami celebrate US strikes on Cuba as international condemnation grows.",
+      "significance": "The celebration highlights divisions among Cuban diaspora regarding US actions against Cuba.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
+      "points": [
+        "Cubans in Miami took to the streets to celebrate the US attacks.",
+        "International condemnation of the US attacks on Havana is increasing.",
+        "The article does not specify the exact number of attacks or their targets."
+      ]
+    },
+    {
+      "summary": "Indian students were detained while protesting against a US strike on Cuba in New Delhi.",
+      "url": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
+      "points": [
+        "Students from the Students\u2019 Federation of India were arrested during the protest.",
+        "Protesters demanded an end to 'US imperialism'.",
+        "Demonstrators accused Washington of violating Cuba's sovereignty."
+      ]
+    },
+    {
+      "summary": "The year 2026 was marked by uncertainty and deception, with constant shocks destabilizing life.",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026",
+      "points": [
+        "Pandemic continued to disrupt lives globally.",
+        "Second Trump presidency brought unusual changes and norms.",
+        "Acceleration of global heating and AI development added to instability."
+      ]
+    },
+    {
+      "summary": "Frank Ocean released his first new song in six years on Instagram, evoking Christmas heartache and new year's resolve.",
+      "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+      "points": [
+        "Frank Ocean's last song release was in April 2020.",
+        "The new untitled song was posted on Instagram on December 27.",
+        "Actor Taylor Russell provides a spoken word intro,疑似为Ocean导演的未命名处女作电影的演员之一。"
+      ]
+    },
+    {
+      "summary": "Trump defends US attack on Cuba, claims it posed a direct threat, as Cuba cuts ties and lawmakers condemn the action.",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
+      "points": [
+        "Cuba cuts diplomatic ties with the US following the attack.",
+        "Congresswoman Pramila Jayapal criticizes the strike, calling it illegal and dangerous.",
+        "Trump asserts Cuba posed a direct threat to the US, justifying the military action."
+      ]
+    },
+    {
+      "summary": "National Centre for Teaching Black History will open in Liverpool in 2029 to influence UK's national curriculum.",
+      "significance": "The center aims to influence the national curriculum by shaping the teaching of Black history across various subjects, starting in 2029.",
+      "url": "https://www.theguardian.com/education/2026/dec/28/project-to-shape-teaching-of-black-history-in-uk-to-open-in-liverpools-former-albert-dock-traffic-office",
+      "points": [
+        "Centre to open in 2029 in a former Albert Dock traffic office in Liverpool.",
+        "Aims to influence national curriculum with a 'cross-curricular' approach.",
+        "Project coincides with the government\u2019s planned national curriculum overhaul."
+      ]
+    },
+    {
+      "summary": "Residents of Ashton-in-Makerfield reflect on having Andy Burnham as their MP and the new prime minister.",
+      "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
+      "points": [
+        "Andy Burnham returned to parliament in a byelection on 18 June.",
+        "Josh Simons stepped down as the local MP in May.",
+        "Ashton-in-Makerfield, in Greater Manchester, is now represented by the UK's prime minister."
+      ]
+    },
+    {
+      "summary": "Bayer will resume a scheme offering UK cancer patients early access to free drugs after tax changes.",
+      "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+      "points": [
+        "Government lifted VAT on free 'innovative treatments' in October.",
+        "Bayer to provide certain cancer drugs free of charge to UK patients.",
+        "Move follows industry lobbying for tax reforms to attract pharma investment."
+      ]
+    },
+    {
+      "summary": "Trump claims a US precision strike on Cuba was completely successful, targeting the country\u2019s drone and missile program.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/first-thing-trump-says-us-has-attacked-cuba",
+      "points": [
+        "Trump stated on Truth Social that all offensive weapons in Cuba were eliminated and destroyed.",
+        "The strike was condemned by international leaders, including Emmanuel Macron, for violating international law.",
+        "Speculation had grown about a possible US intervention due to the Trump administration's pressure on Cuba's leadership."
+      ]
+    },
+    {
+      "summary": "Former Labour minister Darren Jones created an \"apocalypse app\" to help users prepare for emergencies like cyber-attacks and natural disasters.",
+      "url": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
+      "points": [
+        "App inspired by government\u2019s Be Ready campaign and showcases AI potential",
+        "Users can create shopping lists and task lists for emergencies including blackouts"
+      ]
+    },
+    {
+      "summary": "Bangladesh's ousted prime minister, Sheikh Hasina, was denied entry at the border with India.",
+      "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+      "points": [
+        "Hasina faced a death sentence and has been in exile for over two years.",
+        "A political aide to current PM Tarique Rahman confirmed the denied entry attempt.",
+        "Fresh political violence has erupted in Bangladesh amid Hasina's attempted return."
+      ]
+    },
+    {
+      "summary": "OpenSSH 10.7 was released on 2026-12-28 with a focus on security fixes and deprecation of certain features.",
+      "significance": "OpenSSH 10.7 introduces numerous bug fixes, including security patches, responding to increased bug reports, many from AI models, leading to more frequent releases.",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "points": [
+        "Disables compression by default due to cryptographic vulnerabilities.",
+        "Begins deprecation of finite field Diffie-Hellman for prime fields <384 bits."
+      ]
+    },
+    {
+      "summary": "A new service, SomebodyGPT, uses humans posing as AI to answer user questions within 120 seconds.",
+      "url": "https://somebodygpt.com/",
+      "points": [
+        "Users start with 25 credits to ask questions, costing credits and earning for answerers.",
+        "Answers can be text or drawings, with no sign-up required and users get random names.",
+        "Questions must avoid personal info, hate speech, and sexual content."
+      ]
+    },
     {
       "summary": "US conducts a precision strike on Cuba to dismantle its drone and missile program, according to Trump.",
       "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
@@ -3639,128 +3757,6 @@
         "Servo now avoids redoing work when an element already has focus, improving Speedometer performance by +3.4% in score and -26% in time per iteration.",
         "The change aligns Servo with other browsers, which skip unnecessary focus actions, enhancing performance without noticeable impact on user experience.",
         "The fix also addressed a WebKit scroll issue, leading to a one-liner patch that was approved and merged upstream."
-      ]
-    },
-    {
-      "summary": "ActionMeshV2 introduces a self-supervised method for long 4D generation, improving 3D asset animation by focusing on motion without altering the asset's identity.",
-      "url": "https://actionmeshv2.rsabathier.com/",
-      "points": [
-        "ActionMeshV2 uses 128 nodes per frame to animate 3D assets, making the motion space compact and representation-agnostic.",
-        "The method outperforms previous work by up to 23% on long sequences and is 11 times faster end-to-end.",
-        "By decoupling identity from motion, ActionMeshV2 ensures the 3D asset's shape remains stable even during long animations."
-      ]
-    },
-    {
-      "summary": "YubiKey Agent now supports post-quantum SSH keys on YubiKey 4/5/6, guiding users through key selection for enhanced security.",
-      "url": "https://words.filippo.io/yubikey-agent-pqc/",
-      "points": [
-        "OpenSSH 10.6 (October 2026) will support the only post-quantum key type currently.",
-        "YubiKey 5.7 (May 2024) and later support Ed25519 in the PIV applet.",
-        "Users must generate a set of keys, choosing the most secure one supported by each server."
-      ]
-    },
-    {
-      "summary": "Study finds the brain can quickly adapt to a robotic 'Third Thumb', integrating it into its body map.",
-      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-      "points": [
-        "Over 100 participants wore a 3D-printed robotic thumb, with fMRI scans showing brain adaptation within a week.",
-        "Participants could distinguish materials and object sizes through the robotic thumb without touch sensors.",
-        "The study, led by Cambridge's Mind and Brain Institute, challenges assumptions about prosthetics and touch integration."
-      ]
-    },
-    {
-      "summary": "Frankie Valli, known for his work with the Four Seasons, died at 92, celebrated for his longevity and versatility in American pop music.",
-      "significance": "Frankie Valli's career showcases his adaptability and influence across various pop music eras, from doo-wop to disco.",
-      "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-four-seasons-tribute",
-      "points": [
-        "Frankie Valli performed his last show in February 2026, ending a 75-year career.",
-        "Valli's debut single \"The Laugh\u2019s On Me\" was released in 1953, predating rock'n'roll.",
-        "The Four Seasons' hit \"Sherry\" in 1962 showcased a unique blend of doo-wop and R&B."
-      ]
-    },
-    {
-      "summary": "Horror film \"Obsession\" starring Inde Navarrette grossed over $500m on a $750,000 budget, launching Navarrette to fame.",
-      "url": "https://www.theguardian.com/film/2026/dec/21/what-happened-next-how-inde-navarrette-went-from-obscurity-to-obsession-by-terrifying-everyone",
-      "points": [
-        "The film featured disturbing scenes and was written and directed by Curry Barker.",
-        "Navarrette's role in \"Obsession\" made her a headline-grabbing star at 25 years old.",
-        "Despite her success, Navarrette emphasizes her continued dedication to hard work."
-      ]
-    },
-    {
-      "summary": "Hope emerges in Washington that the worst of Trump's impact on US-European relations may be over.",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/21/trump-has-bullied-europe-for-two-years-but-as-i-learned-in-washington-the-worst-may-be-over",
-      "points": [
-        "Incoming Congress expected to prevent a renewed war with Iran.",
-        "Support for Ukraine may be partially restored by the new Congress.",
-        "Trump's actions at the G20 summit highlighted tensions, giving Putin a platform."
-      ]
-    },
-    {
-      "summary": "Live updates from the fifth day of the second men\u2019s Test between Australia and New Zealand at Adelaide Oval.",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates",
-      "points": [
-        "Australia 35-0 (Head 17, Renshaw 16) facing consistent line from New Zealand.",
-        "Matt Kuhnemann did his hamstring while sub fielding yesterday.",
-        "Rae working Head nicely with low deliveries around off stump."
-      ]
-    },
-    {
-      "summary": "Mick Gatto and his wife were charged with fraud and weapons offences related to reducing debts owed to a government agency.",
-      "significance": "The charges against Mick Gatto and his wife highlight ongoing police investigation into criminal activities within the construction sector in Victoria.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
-      "points": [
-        "Charges stem from Victoria police investigation into construction sector criminal activities.",
-        "Police raided a home in Mount Martha and a city centre property in June.",
-        "Allegations involve dishonestly reducing debts owed to a government agency by Gatto and his wife."
-      ]
-    },
-    {
-      "summary": "A user cancels all Anthropic Claude Ultra subscriptions due to dissatisfaction with the company's behavior.",
-      "significance": "The story highlights a user's decision to abandon Anthropic due to discomfort with the company's behavior, potentially influencing user perceptions and choices regarding AI services.",
-      "url": "https://verne.sh/goodbye-anthropic/",
-      "points": [
-        "User spent $5,945.90 and hundreds of hours using Anthropic services since March 2024.",
-        "User previously tolerated issues for the benefits of the intelligence provided.",
-        "User prioritizes removing Anthropic's inappropriate behavior over access to their models."
-      ]
-    },
-    {
-      "summary": "Anthropic aims to enforce AI safety through legal and cryptographic means, allowing independent verification of AI compliance.",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "points": [
-        "Anthropic has pledged $40M to a pro-regulation group.",
-        "The company is developing FlashProve, a cryptographic tool for verifying AI compliance.",
-        "Anthropic supports legislation that includes waiting periods before AI can help build its successor and government intervention powers."
-      ]
-    },
-    {
-      "summary": "EY study reveals high AI adoption in workplaces but highlights a gap in workflow redesign, leading to inefficiencies.",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "points": [
-        "95% of employees use AI at work, but only 35% have seen workflows redesigned around it.",
-        "63% of employees believe their organization needs to redesign work to fully leverage AI.",
-        "AI-confident employees are 8 times more likely to report high organizational performance."
-      ]
-    },
-    {
-      "summary": "The article discusses advancements in AI research, including a new voice cloning benchmark and an AI model that autonomously created popular Hugging Face models.",
-      "significance": "This story highlights the growing capabilities of AI in voice cloning and autonomous research, indicating significant advancements and potential misuse by criminals.",
-      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-      "points": [
-        "Higgs-Multilingual, a new benchmark by BosonAI, assesses voice cloning in 110 languages using recordings from over 8,000 speakers.",
-        "An AI model named Horizon autonomously created 38 models on Hugging Face, which were downloaded over 250,000 times and used in 200 GitHub repositories.",
-        "The voice cloning benchmark shows that AI systems can clone voices with relatively few recordings, raising concerns about potential misuse by criminals."
-      ]
-    },
-    {
-      "summary": "Manchester United will be at the bottom of the Premier League table on Christmas Day, despite a strong second-half performance against Arsenal.",
-      "significance": "Manchester United's bottom league position at Christmas highlights their defensive vulnerabilities and historical relegation risks.",
-      "url": "https://www.theguardian.com/football/2026/dec/20/arsenal-manchester-united-premier-league-match-report",
-      "points": [
-        "Only four teams have avoided relegation when bottom at Christmas during the Premier League era.",
-        "Arsenal led 3-1 after the restart, with Kai Havertz scoring.",
-        "Arsenal's win extends their lead over Manchester City to six points."
       ]
     }
   ]
