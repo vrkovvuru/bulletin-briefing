@@ -1,6 +1,53 @@
 {
-  "generated": "2026-12-27T23:40:43.317164Z",
+  "generated": "2026-12-28T01:41:43.617236Z",
   "summaries": [
+    {
+      "summary": "TUC warns that the government's approach to the cost of living crisis through real-terms pay cuts will not work.",
+      "significance": "The TUC warns that the government's approach to the cost of living crisis through real-terms pay cuts will not work, affecting workers' living standards.",
+      "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+      "points": [
+        "TUC states average worker's real pay is only £844 higher since 2008.",
+        "If wages kept pace, workers would earn £18,400 more annually now.",
+        "TUC calls for ending wage stagnation for workers to benefit from 2027 growth."
+      ]
+    },
+    {
+      "summary": "Tropical low off Queensland's coast unlikely to form into a cyclone but will bring heavy rain and wind.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+      "points": [
+        "Storm expected to cause heavy rainfall and flash flooding on Tuesday and possibly Wednesday.",
+        "Bureau of Meteorology states it is unlikely to reach cyclone strength before crossing the coast.",
+        "The system will still bring heavy rain and potentially damaging wind."
+      ]
+    },
+    {
+      "summary": "A powerful nor'easter is set to hit the US east coast, disrupting travel during the holiday season.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season",
+      "points": [
+        "The storm will affect at least 14 states and Washington DC, impacting around 60 million people.",
+        "The nor'easter is expected to bring heavy rain and strong winds to the region.",
+        "The storm is timed to hit during the last week of the year, disrupting holiday travel."
+      ]
+    },
+    {
+      "summary": "Donald Trump Jr. admits campaigning for the Republican party has become harder due to his father's waning influence.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
+      "points": [
+        "Donald Trump Jr. fears sacrificing his credibility while campaigning.",
+        "He suggests the president\u2019s endorsement no longer carries the same weight.",
+        "Trump Jr. spoke on the Charlie Kirk Show podcast, hosted by the Trump ally assassinated in September 2025."
+      ]
+    },
+    {
+      "summary": "Running Linux on a 16-inch MacBook Pro with M4 Max chip achieves up to 2.8 times the battery life compared to macOS.",
+      "significance": "The story matters because it demonstrates significant battery life improvements on Linux for MacBook Pro, affecting users seeking longer device usage on alternative operating systems.",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "points": [
+        "Battery life improvement: up to 2.8× on Linux vs. macOS.",
+        "Power draw: 2.38 W on Linux vs. 4.78 W on macOS at matching brightness.",
+        "Display hardware handles still images and video independently, reducing GPU usage."
+      ]
+    },
     {
       "summary": "Gaza doctor Hussam Abu Safia marks third year in Israeli detention without charge or trial.",
       "significance": "The detention of Gaza doctor Hussam Abu Safia highlights concerns over human rights abuses and prolonged detention without trial.",
@@ -3718,54 +3765,6 @@
         "Minogue collaborated with a young choir for a charity version.",
         "Revenue from the track supports Nordoff and Robbins, a music therapy charity.",
         "Last year, Minogue topped the charts with her original Xmas hit."
-      ]
-    },
-    {
-      "summary": "Stepson of 82-year-old explorer Ranulph Fiennes calls for changes to power of attorney system after court case.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
-      "points": [
-        "Court suspended Louise Millington-Cotes' lasting power of attorney over Fiennes.",
-        "Alex Millington-Cotes, Fiennes' stepson, argues the case was necessary despite being unfortunate.",
-        "Four of Fiennes' relatives applied to the court of protection over misuse of LPA."
-      ]
-    },
-    {
-      "summary": "The article criticizes Anthropic's efforts to restrict AI knowledge diffusion, arguing it's too late and the technology is already surpassing proprietary models.",
-      "significance": "The story highlights the inevitable decline of IP-heavy businesses due to AI advancements, affecting job markets and economic structures, despite current efforts to restrict AI diffusion.",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-      "points": [
-        "The author found 5 serious mistakes in their tax return using ChatGPT.",
-        "Open-source AI models can replace software engineers at 100x less cost.",
-        "The article claims the era of IP-heavy businesses in the US is ending due to AI advancements."
-      ]
-    },
-    {
-      "summary": "Michigan's outgoing congresswoman Haley Stevens says she would consider working for Trump despite being a Democrat.",
-      "significance": "Stevens' openness to working with Trump highlights divisions within the Democratic party.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
-      "points": [
-        "Stevens endorsed Republican Mike Rogers for Michigan Senate over Democrat Abdul El-Sayed.",
-        "She stated she would weigh any offer to work in Trump\u2019s administration.",
-        "The interview aired on NewsNation cable network on Saturday night."
-      ]
-    },
-    {
-      "summary": "Labor's popularity has plummeted since 2025, putting Anthony Albanese's position at risk.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
-      "points": [
-        "Labor had an election-winning lead one year ago Essential poll.",
-        "Popularity declined sharply following the Bondi terror attack.",
-        "Current polls suggest Albanese would lose if elections were held today."
-      ]
-    },
-    {
-      "summary": "A designer details the process of creating an early music player with an innovative fake alpha channel effect, making it appear translucent on the desktop.",
-      "significance": "The story illustrates a breakthrough in creating the illusion of alpha-channel windows on early Mac OS, affecting interface design and user experience.",
-      "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
-      "points": [
-        "Marcin Wichary, a UX designer, developed Audion's fake alpha channel effect in the late 1990s.",
-        "The technique involved capturing the desktop background and compositing it with the window to simulate transparency.",
-        "The hack sometimes caused visual glitches when underlying applications updated their appearance."
       ]
     }
   ]
