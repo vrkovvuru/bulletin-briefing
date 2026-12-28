@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-28T17:42:23.416464Z",
+  "generated": "2026-12-28T19:41:49.551954Z",
   "summaries": [
+    {
+      "summary": "Trump administration pressures Cuba with military threats, aiming for US control similar to Venezuela.",
+      "significance": "The story highlights the risky US attempt to exert control over Cuba, drawing parallels to the failed Venezuela intervention.",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover",
+      "points": [
+        "Trump administration bombed Havana on Monday in a \"precision\" strike.",
+        "US seeks indirect sovereign control over Cuba, similar to the Venezuela approach.",
+        "Pressure includes threats of escalating military attacks for US-led economic control."
+      ]
+    },
+    {
+      "summary": "Trump justifies US bombing of Cuba's naval shipyard, citing Cuba's drone and missile program as a threat.",
+      "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+      "points": [
+        "Trump claims Cuba\u2019s drone and missile program poses a maritime and aerial threat to the US.",
+        "The attack targeted a naval shipyard in Cuba.",
+        "Images provided by Trump include missiles, sea drones, and small delta-winged drones."
+      ]
+    },
+    {
+      "summary": "California faces a series of powerful storms this week, bringing intense rain and snow, and raising risks of flooding and mudslides.",
+      "significance": "The story matters as it warns of impending severe weather in California, potentially leading to flooding and mudslides, affecting state communities significantly.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/atmospheric-rivers-california-weather-storms",
+      "points": [
+        "National Weather Service forecasts heavy rainfall and snowfall in coastal and mountainous areas.",
+        "Storms will affect California throughout the week, increasing the danger of flooding and mudslides.",
+        "Northern and central parts of California will experience particularly heavy snow."
+      ]
+    },
+    {
+      "summary": "Budget retailer Poundstretcher is nearing administration, threatening over 3,000 jobs.",
+      "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+      "points": [
+        "Administration notice expected as early as Tuesday.",
+        "Retailer owned by a US private equity investor.",
+        "Over 3,000 jobs at risk due to potential administration."
+      ]
+    },
+    {
+      "summary": "Ansible Galaxy's production infrastructure was compromised due to a zero-day vulnerability, leading to the site being taken offline for investigation.",
+      "significance": "The breach of Ansible's official registry raises risks of malicious updates being distributed through trusted collections, affecting organizations' infrastructure management and automation.",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "points": [
+        "The attack occurred on December 7, 2026, and was discovered on December 26, 2026.",
+        "Organizations should verify the integrity of collections downloaded from Ansible Galaxy since December 7, 2026.",
+        "Ansible Galaxy has been offline since December 28, 2026, for the investigation."
+      ]
+    },
+    {
+      "summary": "A talk on QR codes explores their quirky design, usage, and creative potential, including cursed barcode art.",
+      "url": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
+      "points": [
+        "Talk covers how QR codes work and their creative applications.",
+        "Recommends Binary Eye app for Android users to scan QR codes.",
+        "The session includes German Sign Language interpretation and multiple language audio tracks."
+      ]
+    },
     {
       "summary": "Cuban Americans in Miami celebrated US strikes on Cuba with large street gatherings.",
       "significance": "The celebration highlights the divided loyalties and strong political sentiments of the Cuban American community in Miami regarding actions against Cuba.",
@@ -3701,64 +3758,6 @@
         "Total fire bans in Victoria, South Australia, and Tasmania due to expected 40+ degree temperatures.",
         "South Australia mobilized 40 firefighting aircraft in anticipation of severe conditions.",
         "Conditions could be the worst since the catastrophic 2019-20 black summer bushfires."
-      ]
-    },
-    {
-      "summary": "Anthropic argues that several historical decisions and conditions were crucial for human technological advancement, particularly in AI.",
-      "url": "https://simmsreeve.com/blog/lucky/",
-      "points": [
-        "Public sharing of scientific research was vital for the invention of transformers.",
-        "Public funding of CERN and ARPA was essential for the creation of the global web.",
-        "The dot-com boom was necessary for widespread web adoption.",
-        "The existence of the open-source community provided a funding mechanism for AI models.",
-        "Restrictive global copyright laws could have hindered the development of thinking computers."
-      ]
-    },
-    {
-      "summary": "GPT-Ada, an AI model, aids physicists in making significant progress on longstanding problems related to cosmic acceleration and particle simulation.",
-      "significance": "GPT-Ada aids physicists in advancing solutions to long-standing problems in theoretical physics, enhancing the precision of models related to cosmic acceleration and particle simulation.",
-      "url": "https://openai.com/index/gpt-ada-physics/",
-      "points": [
-        "Physicists used GPT-Ada to create the simplest model yet of an accelerating universe in M-theory, enhancing precision in calculations.",
-        "The AI helped simulate fundamental particles over time, preventing unwanted distortions in the Standard Model simulations.",
-        "Researchers including De Luca, Silverstein, and Torroba utilized GPT-Ada to balance quantum forces in their model of cosmic expansion."
-      ]
-    },
-    {
-      "summary": "A structural biologist, Mohammed AlQuraishi, reflects on the impact of AI on his field and advises mathematicians on adapting to similar disruptions.",
-      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-      "points": [
-        "AlphaFold, developed by DeepMind in 2018, made protein-folding predictions over 90% accurate by 2020, rendering traditional methods obsolete.",
-        "AlQuraishi predicts a bifurcation in scientific approaches: one focusing on AI-generated solutions, the other on human-interpretable narratives.",
-        "Mathematicians are facing a similar disruption with AI producing proofs for long-standing problems, raising concerns about interpretability and future research directions."
-      ]
-    },
-    {
-      "summary": "Andrew Mountbatten-Windsor testified that a man running towards his car in Sandringham was perceived as a \"hostile threat.\"",
-      "significance": "The testimony affects the trial outcome, potentially influencing the perception of threat and justifying Mountbatten-Windsor's fear.",
-      "url": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Alex Jenkinson, 39, is charged with threatening Mountbatten-Windsor near his home on May 6.",
-        "Prosecution revealed Jenkinson's car contained a rock, a balaclava, and a sledgehammer handle.",
-        "Jenkinson denies the charges and claims he approached the car because it nearly hit his dog."
-      ]
-    },
-    {
-      "summary": "Philippine President Ferdinand Marcos Jr. nominated former comedian and Senator Vicente Sotto as his vice president.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss",
-      "points": [
-        "Ferdinand Marcos Jr. chose Vicente Sotto after Sara Duterte\u2019s impeachment.",
-        "Sotto is a former comedian turned longtime Senator.",
-        "The nomination follows Sara Duterte\u2019s impeachment proceedings."
-      ]
-    },
-    {
-      "summary": "The crime-drama \"Furious\" has been voted the best TV show of 2026 for its innovative storytelling and powerful performances.",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/the-50-best-tv-shows-of-2026-no-1-furious",
-      "points": [
-        "Elizabeth Meriwether created the eight-episode series \"Furious.\"",
-        "Emmy Rossum, Lola Petticrew, and Quincy Tyler Bernstine lead the powerful cast.",
-        "The show explores themes of justice and trauma through a cat-and-mouse plot between a detective and a suspected serial killer."
       ]
     }
   ]
