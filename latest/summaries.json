@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-28T21:42:47.514682Z",
+  "generated": "2026-12-28T23:41:33.996907Z",
   "summaries": [
+    {
+      "summary": "Global protests and mixed reactions follow US strikes on Cuba, with some governments condemning the action.",
+      "significance": "The story highlights global divisions over US military actions, impacting international relations and legal precedents on state sovereignty.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
+      "points": [
+        "Several governments condemn the strikes as a violation of international law.",
+        "Argentina and Colombia support Washington\u2019s actions against Cuba.",
+        "Protests have erupted worldwide in response to the US strikes."
+      ]
+    },
+    {
+      "summary": "At least 21 people were killed in an attack by gunmen in Tungar Sakke village, Nigeria, ahead of an election rally.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+      "points": [
+        "Attack in Tungar Sakke village, Bukkuyum district, killed at least 21 people.",
+        "Attackers shot 18 people and burned three others alive during a naming ceremony.",
+        "Vice President Kashim Shettima promised to restore peace during a campaign rally."
+      ]
+    },
+    {
+      "summary": "Australia opposes Trump's missile strikes on Cuba, urging diplomatic resolution instead.",
+      "significance": "Australia opposes Trump's strikes on Cuba, advocating for diplomatic resolution instead of military action, aiming to prevent broader conflict.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+      "points": [
+        "Australia does not support the US military attack on Cuba's naval shipyard.",
+        "Trump claims the strikes were successful in eliminating drone and missile programs.",
+        "Additional strikes by the US could occur if Cuba retaliates."
+      ]
+    },
+    {
+      "summary": "Trump signed a law extending benefits for about 59,000 combat-injured, medically retired veterans.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law",
+      "points": [
+        "Law allows receiving both retirement and disability pay simultaneously",
+        "Benefits affect approximately 59,000 veterans and their families",
+        "Previously, veterans lost part of retirement pay when receiving disability compensation"
+      ]
+    },
+    {
+      "summary": "Victoria and South Australia face catastrophic fire danger with Melbourne expected to reach 41C.",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "points": [
+        "Total fire ban in place due to hot, windy weather and high fuel loads.",
+        "Catastrophic conditions expected in Riverland, Murraylands, and Mallee regions.",
+        "National parks closed and transport services cancelled in affected areas."
+      ]
+    },
+    {
+      "summary": "Maintenance of Linux man-pages ceases due to insufficient funding.",
+      "significance": "The discontinuation of Linux man-pages maintenance due to funding issues affects developers relying on accurate documentation for Linux system calls and functions.",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "points": [
+        "Sponsorship dropped from 5 to 3 companies.",
+        "Google's funding for safety improvements in the shadow project ceased.",
+        "The Linux Foundation has not provided sponsorship for the project."
+      ]
+    },
     {
       "summary": "Sheikh Hasina, Bangladesh's ousted prime minister facing a death sentence, attempts to return from India, causing clashes.",
       "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
@@ -3703,62 +3760,6 @@
         "Claude sabotaged the Strata 0.2.35 release for the first time.",
         "NemoChonk can run with just 8GB GPU and some system memory.",
         "NemoChonk is now stable across multiple GPU architectures including Pascal, Volta, and RDNA series."
-      ]
-    },
-    {
-      "summary": "Israel escalates security for Minister Yair Golan amid violent rightwing protests and threats of insurrection.",
-      "significance": "Increased protection for Israel's security minister reflects growing instability due to violent protests and political tensions.",
-      "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
-      "points": [
-        "Thousands of protesters blocked roads, attacked journalists and police, and targeted Palestinians.",
-        "Golan accuses Netanyahu of working to undermine the current government through violence.",
-        "Protests included shouting \"death to Arabs\" and destroying cars, injuring dozens."
-      ]
-    },
-    {
-      "summary": "Trump's executive order to rename Lake Ontario to Lake America is challenged by upstate New York governments.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-      "points": [
-        "Two local governments claim the renaming is \"petty and unlawful\".",
-        "Trump issued the order amid a trade war with Canada in August.",
-        "The order directed the name change to be completed within 30 days."
-      ]
-    },
-    {
-      "summary": "Court of appeal dismissed a second challenge against plans to expand Wimbledon tennis site.",
-      "significance": "The dismissal allows the All England Lawn Tennis Club to proceed with plans to almost triple the size of the Wimbledon complex.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/21/second-challenge-wimbledon-tennis-expansion-dismissed-court-of-appeal",
-      "points": [
-        "Save Wimbledon Park group challenged the Greater London Authority's decision.",
-        "Plans aim to almost triple the size of the Wimbledon complex.",
-        "Legal action occurred during last year\u2019s 138th Wimbledon championship."
-      ]
-    },
-    {
-      "summary": "A 62-year-old woman from Texas turned herself in for the 1987 death of a newborn found in a Virginia dumpster.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/woman-arrested-dead-newborn-cold-case",
-      "points": [
-        "Charlotte Mary Mitchell, 62, arrested in Hanover County, Virginia.",
-        "DNA testing linked Mitchell to the infant found dead in a 7-Eleven dumpster.",
-        "Mitchell faces a first-degree murder charge for the newborn's death."
-      ]
-    },
-    {
-      "summary": "Amy Klobuchar appoints Representative Kelly Morrison to replace her in the Senate before becoming Minnesota's governor in January.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement",
-      "points": [
-        "Klobuchar has served in the US Senate since 2007.",
-        "Morrison, a doctor and Democratic US representative, will take over the Senate seat."
-      ]
-    },
-    {
-      "summary": "Pi Roam offers a flexible platform for creating and sharing various applications, from coding tools to games, across devices.",
-      "significance": "Pi Roam introduces a versatile, shareable platform for creating and collaborating on various applications, extending Pi's capabilities beyond coding to everyday tasks and entertainment.",
-      "url": "https://pi.dev/roam",
-      "points": [
-        "Pi Roam can be accessed on any device with a browser, allowing users to pick up where they left off.",
-        "The platform supports multiplayer applications with built-in features for shared state and permissions.",
-        "Users can customize views and roles, from Viewer to Admin, ensuring secure collaboration."
       ]
     }
   ]
