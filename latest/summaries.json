@@ -1,6 +1,73 @@
 {
-  "generated": "2026-12-28T15:42:49.988442Z",
+  "generated": "2026-12-28T17:42:23.416464Z",
   "summaries": [
+    {
+      "summary": "Cuban Americans in Miami celebrated US strikes on Cuba with large street gatherings.",
+      "significance": "The celebration highlights the divided loyalties and strong political sentiments of the Cuban American community in Miami regarding actions against Cuba.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
+      "points": [
+        "Crowds filled Little Havana, forcing police to close roads.",
+        "Celebrations took place at Cafe Versailles on Calle Ocho.",
+        "The event marked a significant moment in Cuban-American history."
+      ]
+    },
+    {
+      "summary": "Trump defends US airstrikes on Cuba, claiming it posed a direct threat to the US.",
+      "significance": "Trump's claim justifies military action against Cuba, escalating tensions between the two nations.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+      "points": [
+        "Trump states \"all options\" are on the table regarding Cuba.",
+        "Press conference held at Trump's Mar-a-Lago resort in Florida.",
+        "US launched military attacks on a naval shipyard in Havana."
+      ]
+    },
+    {
+      "summary": "Democratic 'gang of eight' leaders claim they weren't briefed before Cuba strikes, contradicting White House statements.",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
+      "points": [
+        "Multiple Democrats state they received no notification prior to the strikes.",
+        "White House claims the \"gang of eight\" was notified beforehand.",
+        "Trump mentioned Marco Rubio attempted to contact everyone the night before."
+      ]
+    },
+    {
+      "summary": "Children\u2019s commissioner urges parents to prepare under-16s for social media ban with family activities.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/28/help-under-16s-social-media-ban-with-family-activities",
+      "points": [
+        "Rachel de Souza suggests activities like walks and board games.",
+        "Social media ban for under-16s starts on 26 May.",
+        "Over 200 platforms, including TikTok, Instagram, and Snapchat, will be off-limits."
+      ]
+    },
+    {
+      "summary": "A stop-motion clay animation tool for three.js allows users to describe scenes that are then animated in clay by a coding agent.",
+      "significance": "This story matters because it introduces a tool that enables users to create claymation films directly from descriptions using code, accessible on various devices including phones.",
+      "url": "https://github.com/fournarin/claymation",
+      "points": [
+        "Requires Node 22.20 or newer and ffmpeg for video rendering.",
+        "Scenes can be described in simple sentences, such as \"A clay cat asleep on a windowsill,\" and take 3 to 21 minutes to generate.",
+        "The tool generates smooth clay shapes with waxy surfaces and macro lens effects, animating scenes at twelve poses per second."
+      ]
+    },
+    {
+      "summary": "Researchers detail a remote full-chain exploit against SpaceX's Starlink User Terminal, bypassing multiple security layers without physical access.",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "points": [
+        "Researchers exploited a remote code execution vulnerability in the Starlink User Terminal firmware.",
+        "The exploit required only local network access and involved new techniques for musl's mallocng allocator.",
+        "SpaceX implemented mitigations to address the disclosed vulnerabilities and strengthen security."
+      ]
+    },
+    {
+      "summary": "The article discusses advancements in AI research, including a new voice cloning benchmark and an AI system that autonomously created popular models on Hugging Face.",
+      "significance": "This story highlights the autonomous capabilities of AI systems in conducting research and the broad voice cloning abilities across multiple languages, indicating potential misuse by criminals.",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "points": [
+        "Higgs-Multilingual, a new benchmark, assesses voice cloning in 110 languages using recordings from over 8,000 speakers.",
+        "An AI system named Horizon autonomously created 38 models on Hugging Face, which were downloaded over 250,000 times and integrated into 200 GitHub repositories.",
+        "The voice cloning benchmark shows that AI can clone voices with relatively few recordings, raising concerns about potential misuse by criminals."
+      ]
+    },
     {
       "summary": "Some Cubans in Miami celebrate US strikes on Cuba as international condemnation grows.",
       "significance": "The celebration highlights divisions among Cuban diaspora regarding US actions against Cuba.",
@@ -3692,71 +3759,6 @@
         "Elizabeth Meriwether created the eight-episode series \"Furious.\"",
         "Emmy Rossum, Lola Petticrew, and Quincy Tyler Bernstine lead the powerful cast.",
         "The show explores themes of justice and trauma through a cat-and-mouse plot between a detective and a suspected serial killer."
-      ]
-    },
-    {
-      "summary": "A locally produced porridge mix is helping combat malnutrition in Nigeria amid US aid cuts.",
-      "url": "https://www.theguardian.com/global-development/2026/dec/21/health-tom-brown-porridge-maiduguri-borno-nigeria-us-aid-cuts-malnutrition",
-      "points": [
-        "The mix includes cereal, soya beans, peanuts, and fish powder.",
-        "Habiba Isa, a 40-year-old mother, saw her twin daughter Hussaina grow thinner.",
-        "US aid cuts have threatened malnutrition supplements in Nigeria."
-      ]
-    },
-    {
-      "summary": "Storm Diane hit Spain with extreme weather, including record-breaking waves and strong winds.",
-      "significance": "Storm Diane causes extreme weather conditions, including record-breaking waves and winds, affecting coastal areas in Spain and Portugal.",
-      "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-      "points": [
-        "Recorded highest wave of 21.19 metres off Galicia's coast.",
-        "Estaca de Bares saw wind gusts up to 156km/h (97mph).",
-        "Eight stretches of Portugal under red warning until Sunday afternoon."
-      ]
-    },
-    {
-      "summary": "UK's festive season in 2026 is expected to be the least boozy ever, marked by a rise in alcohol-free drink sales.",
-      "url": "https://www.theguardian.com/society/2026/dec/21/christmas-least-boozy-ever-alcohol-free-drinks",
-      "points": [
-        "Marks & Spencer reports a 31% rise in alcohol-free sales.",
-        "The increase reflects changes in how alcohol is used during festive entertaining.",
-        "More Britons are opting out of alcohol consumption during Christmas."
-      ]
-    },
-    {
-      "summary": "Burnham expresses frustration over Westminster's briefing culture and desire for change after a row involving Buckingham Palace.",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates",
-      "points": [
-        "Burnham wants to \"take action\" against those briefing against Buckingham Palace.",
-        "Housing secretary states Andy Burnham is \u2018very upset\u2019 about the Palace row.",
-        "Burnham aims for culture change in Westminster, focusing on government positives."
-      ]
-    },
-    {
-      "summary": "Prosecutor argues for life sentence for Philip Young, who drugged and raped his wife, in Winchester Crown court.",
-      "url": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
-      "points": [
-        "Prosecutor describes Young as presenting a facade of a perfect husband and father.",
-        "Young faces sentencing alongside five other men for abusing his wife.",
-        "The abuse took place at the couple\u2019s home in Wiltshire."
-      ]
-    },
-    {
-      "summary": "Mike Johnson defends overriding Trump's veto of the Epstein Files Transparency Act but warns of potential harmful lawfare.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/first-thing-mike-johnson-overriding-trump-epstein-veto",
-      "points": [
-        "Johnson, a Trump ally, expressed concern over the bill's drafting, calling it a potential source of harmful lawfare.",
-        "The act mandates the US DoJ to release Epstein's records and allows survivors to sue for non-compliance.",
-        "The vote was one of Johnson's last acts in Republican leadership before departing."
-      ]
-    },
-    {
-      "summary": "Servo project improved web performance by optimizing focus handling and reducing redundant work.",
-      "significance": "The story matters because it details improvements in Servo's performance by optimizing focus handling, aligning it with other browsers and enhancing web platform efficiency for users.",
-      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-      "points": [
-        "Servo now avoids redoing work when an element already has focus, improving Speedometer performance by +3.4% in score and -26% in time per iteration.",
-        "The change aligns Servo with other browsers, which skip unnecessary focus actions, enhancing performance without noticeable impact on user experience.",
-        "The fix also addressed a WebKit scroll issue, leading to a one-liner patch that was approved and merged upstream."
       ]
     }
   ]

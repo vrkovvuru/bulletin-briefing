@@ -2,13 +2,31 @@
   "date": "2026-12-28",
   "stories": [
     {
-      "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
-      "source": "NPR",
+      "title": "Major airlines halt flights to Cuba after US air strikes",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+      "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
-      "alsoReportedBy": ["Al Jazeera"]
+      "summary": "FAA extends airspace restrictions after US attack; airlines reroute flights to avoid Cuban airspace.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+      "url": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
+      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Greece&#039;s migration minister defends his country’s policy to crackdown on asylum seekers and undocumented migrants.",
+      "alsoReportedBy": []
     },
     {
       "title": "What we know so far about US attack on Cuba",
@@ -17,33 +35,51 @@
       "category": "top",
       "categoryLabel": "Top Stories",
       "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "alsoReportedBy": ["Al Jazeera"]
-    },
-    {
-      "title": "Cubans in Miami celebrate US strikes on Cuba",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Cubans in Miami celebrate US strikes on Cuba",
-      "alsoReportedBy": ["The Guardian"]
-    },
-    {
-      "title": "UK 'concerned' after US military strike on Cuba",
-      "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "US President Donald Trump says Monday's strike on Havana was to destroy Cuba's \"offensive drone and missile program\".",
       "alsoReportedBy": []
     },
     {
-      "title": "Indian students detained during protest against US strike on Cuba",
-      "url": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
+      "title": "Macron and UN say US strikes on Cuba violated international law",
+      "url": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Displaced Darfur mothers sell children’s food paste to cover family needs",
+      "url": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Indian police detained students in New Delhi as they protested the US attack on Cuba.",
+      "summary": "In Sudanese displacement camp, destitute mothers divide and sell prescribed malnutrition paste to buy basic items.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
+      "source": "The Guardian",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack US attacks Cuba – live updates The Cuban exile community in the Miami neighborhood known as Little Havana filled the streets early on Monday to celebrate the US strike on their homeland, with police forced to close roads to contain the crowds. Hundreds in the south Florida Cuban-American stronghold west of downtown Miami gathered at the Cafe Versailles, the Cuban restaurant on Calle Ocho, the district’s main thoroughfare. Residents have traditionally assembled at the popular watering hole to mark significant moments in Cuban history, such as the death of dictator Fidel Castro in 2016. Continue reading...",
+      "alsoReportedBy": ["Al Jazeera"]
+    },
+    {
+      "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Trump hints at possible further US attacks on Cuba, saying ‘we’re not finished’ amid global condemnation – live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
+      "source": "The Guardian",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "President portrays Cuba as ‘direct threat’ as he defends attack and warns Havana not to retaliate; Cuba cuts diplomatic ties and world leaders condemn strike Trump claims Cuba posed ‘direct threat’ to US Limited attack baffles and angers Cubans Congresswoman Pramila Jayapal, who visited Cuba in April, has spoken out against Trump’s strike on the Communist nation. Posting on X , she’s written: Cuba poses absolutely no threat to the US, but Trump and Rubio are insistent on pulling us into another illegal war with potentially massive consequences for Cuban civilians, our troops and the American people. This illegal, dangerous escalation took place despite bipartisan warnings from Congress that Trump has no authority to undertake strikes against Cuba without authorization from Congress. Until a case has been made that Cuba directly threatens the safety of Americans, military action should not occur (without Congressional authorization). Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -56,39 +92,21 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
-      "url": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?",
+      "title": "Why has the US attacked Cuba, and what might happen next?",
+      "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "US strike on a military facility in Havana follows year-long pressure campaign by Trump administration US attacks Cuba - live updates Donald Trump has said the US military launched a “precision strike” against Cuba , marking the most dramatic escalation between Washington and Havana in many decades. Here is what happened and why, and what could come next. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
-      "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
-      "source": "The Guardian",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "(Self-released) Released on Instagram, this untitled lo-fi number is every bit the match of the run of classics he ended in 2020 For some people, Christmas genuinely is the most wonderful time of the year: noses are unironically lifted up to the smell of roasting chestnuts or pine needles, and Last Christmas is hollered like a terrace anthem. But along with new year and the time-dissolving “betwixtmas” week we’re currently in, Christmas can be troubling for others, who press their faces like Tiny Tim against the windows of people’s happy lives, their ambient loneliness pulled into sharp focus as another 12 months stretches out to who knows where. On the basis of his new song, you sense that Frank Ocean is a member of the latter group. Ocean, the great yearner of 21st-century R&B, hasn’t released any new songs since his Cayendo and Dear April singles in April 2020. Since then, there’s been an unreleased (but leaked) Rosalía collab and an unreleased song sampled on Drake’s Virginia Beach – plus plenty of expensive jewellery via his Homer luxury brand – but no new music, and in August, we passed the 10-year mark since his previous studio album Blonde. But on 27 December, he released a new untitled song on his Instagram account featuring a spoken word intro from actor Taylor Russell – believed to be the star of Ocean’s still-untitled debut as a film director, which reportedly wrapped this autumn (also starring British actor and new Black Panther David Jonsson ). Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
-      "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends attack and warns Havana not to retaliate – live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
-      "source": "The Guardian",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "President holds press conference after strike on military facility and naval shipyard in Port of Havana; Cuba cuts diplomatic ties Cuba’s president accuses US of ‘unjustified’ attack US lawmakers condemn ‘unprovoked’ US airstrikes on Cuba Congresswoman Pramila Jayapal, who visited Cuba in April, has spoken out against Trump’s strike on the Communist nation. Posting on X , she’s written: Cuba poses absolutely no threat to the US, but Trump and Rubio are insistent on pulling us into another illegal war with potentially massive consequences for Cuban civilians, our troops and the American people. This illegal, dangerous escalation took place despite bipartisan warnings from Congress that Trump has no authority to undertake strikes against Cuba without authorization from Congress. Until a case has been made that Cuba directly threatens the safety of Americans, military action should not occur (without Congressional authorization). Continue reading...",
+      "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana US attacks Cuba - live updates Donald Trump defended strikes on Cuba by claiming it had posed a “direct threat” to the US as he declared “all options” to be on the table. In a press conference at his Mar-a-Lago resort in Florida on Monday morning, the US president warned his officials were only prepared to talk to the regime in Havana for a short period of time. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -98,6 +116,51 @@
       "category": "world",
       "categoryLabel": "World",
       "summary": "Amid the wars, data shows Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year. Though overall support stays high, experts cite conflict fatigue.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Democratic ‘gang of eight’ members say they weren’t briefed before Cuba strikes",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "People familiar tell the Guardian senior leaders in Congress weren’t notified despite White House claiming they were US attacks Cuba – live updates Multiple Democratic members of the “gang of eight”, the senior leaders in Congress who are typically briefed on the most sensitive intelligence and military operations, say they were not briefed or consulted before Donald Trump ’s strikes on Cuba, despite the White House claiming the group had been notified. An administration official told the Wall Street Journal that the “gang of eight” had been notified before the early morning strikes. At a press conference at Mar-a-Lago on Monday morning, Trump said “Marco [Rubio] called everyone last night, some were not there, some didn’t pick up their phone, some did”, referring to his secretary of state. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Sudan accuses Ethiopia of civil war involvement, threatening regional stability",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability",
+      "source": "NPR World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Sudan accuses neighboring Ethiopia of involvement in its devastating civil war, raising fears of a dangerous new regional conflict in the Horn of Africa.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis Get our breaking news email , free app or daily news podcast Police are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbourne suburb as Victoria’s premier hinted at a crackdown on the use of the powerful leisure vessels. A group of people were in the ocean near Altona pier when two of them were struck at about 5.30pm on Monday, Victoria police said in a statement. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Help under-16s adapt to social media ban with family activities, says children’s commissioner",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/28/help-under-16s-social-media-ban-with-family-activities",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Rachel de Souza urges parents to listen to what children are worried about as platforms become off-limits The children’s commissioner has urged parents to help their children prepare for next year’s social media ban by organising more family activities such as walks and board games. Rachel de Souza said the ban was an opportunity for children to “rediscover activities that bring them together with friends and family”. From 26 May, 200 platforms including TikTok, Instagram and Snapchat will become off-limits for under-16s . Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "U.S. launches 'precision strikes' on Cuba and says more action is possible",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+      "source": "NPR World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Trump said the U.S. struck the military facility in Havana to \"eliminate its offensive drone and missile program.\" Cuba's president says the regime seeks to avoid military escalation, but vowed to defend the country.",
       "alsoReportedBy": []
     },
     {
@@ -119,66 +182,12 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-      "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Bayer to resume scheme giving UK patients early access to cancer drugs",
-      "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Moves follows Treasury decision to lift tax on free ‘innovative treatments’, as UK seeks pharma investment The drug company Bayer has said it will start accepting new patients again on a scheme to give free early access to medicines, after the government removed VAT charges following lobbying from the industry. The German pharmaceutical and agricultural chemicals company said it would be able to give out certain cancer drugs in the UK free of charge after the government changed tax laws in October to prevent VAT being charged on medicines donated free of charge. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Why has the US attacked Cuba, and what might happen next?",
-      "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "US strike on a military facility in Havana follows year-long pressure campaign by Trump administration US attacks Cuba - live updates Donald Trump has said the US military launched a “precision strike” against Cuba , marking the most dramatic escalation between Washington and Havana in many decades. Here is what happened and why, and what could come next. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "First Thing: Trump says US has attacked Cuba",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/first-thing-trump-says-us-has-attacked-cuba",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "President claims strike to eliminate ‘offensive drone and missile program’ was ‘completely successful’. Plus: powerful storm poised to hit US east coast • Don’t already get First Thing in your inbox? Sign up here Good morning. Donald Trump has said the ⁠US ​military launched a “precision strike” on Cuba to “eliminate” the country’s drone and missile program. What has Trump said about the strikes? “Our strike on Cuba was completely successful, and all offensive weapons, of which ⁠there were many, have been eliminated and destroyed,” Trump posted on Truth Social , adding that a military facility and a naval shipyard were ​hit. How did we get here? Speculation had mounted in recent weeks about a possible US military intervention in Cuba, as the Trump administration reportedly urged Cuban leaders to accept exile in Turkey or face a military intervention similar to the operation that ousted President Nicolás Maduro in Venezuela. How are international leaders reacting? Emmanuel Macron, the French president, condemned the strikes, posting on X that they had been “carried out in violation of international law”. The attack was also condemned by countries including China, Russia, Brazil and Mexico. This is a rapidly developing story. Follow our live coverage here . What is the legislation designed to do? Restrict the export of advanced AI chips to China and other countries of concern, install location-tracking in AI chips, and synchronize US export control laws with allies to prevent chip diversion. It passed the House of Representatives and Senate this month. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
-      "url": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AI The former cabinet minister Darren Jones has built an “apocalypse app” that lists preparations people should make for emergencies, saying he was concerned about increasing cyber-attacks. Jones, who was chief secretary to the prime minister under Keir Starmer, said he built the app within a few hours using an AI tool to help people build shopping lists and complete tasks to help prepare for natural disasters, cyber-attacks or blackouts. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-      "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return after more than two years in exile. A senior political aide to Bangladesh’s prime minister, Tarique Rahman, told the Guardian on Monday that Hasina had attempted to cross the border after completing departure formalities on the Indian side but had not entered Bangladeshi territory. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after US president Donald Trump celebrated “precision strikes” on Havana to “eliminate” the country’s drone and missile program. Federal politicians warned about the dangers of Australia’s US alliance, with the Greens leader, David Shoebridge, describing the strikes as “another criminal act” by the US military following its protracted campaign with Iran. Continue reading...",
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "source": "Hacker News",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "",
       "alsoReportedBy": []
     },
     {
@@ -191,17 +200,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "OpenSSH 10.7 Released",
+      "title": "OpenSSH 10.7",
       "url": "https://www.openssh.org/releasenotes.html",
-      "source": "Hacker News",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "SomebodyGPT – Humans Replace AI",
-      "url": "https://somebodygpt.com/",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -218,18 +218,18 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Game of Trees moves into OpenBSD base, port removed",
-      "url": "https://www.undeadly.org/cgi?action=article;sid=20261227194742",
-      "source": "Lobsters",
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
       "alsoReportedBy": []
     },
     {
-      "title": "I'm Exhausted",
-      "url": "https://news.ycombinator.com/item?id=51083345",
-      "source": "Hacker News",
+      "title": "Game of Trees moves into OpenBSD base, port removed",
+      "url": "https://www.undeadly.org/cgi?action=article;sid=20261227194742",
+      "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
@@ -263,7 +263,7 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
       "url": "https://twitter.com/centendwiz/status/2137249654743941211",
       "source": "Hacker News",
       "category": "engineering",
