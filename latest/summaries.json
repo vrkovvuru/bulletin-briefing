@@ -1,6 +1,64 @@
 {
-  "generated": "2026-12-29T13:43:34.502728Z",
+  "generated": "2026-12-29T15:42:20.429892Z",
   "summaries": [
+    {
+      "summary": "Protests occurred in nearly 100 US cities against President Trump's airstrikes on Havana.",
+      "significance": "Protests erupt in US cities in response to Trump's airstrikes on Cuba, indicating domestic opposition to the military action.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
+      "points": [
+        "Protests spanned almost 100 US cities.",
+        "Targeted President Trump\u2019s airstrikes on Havana.",
+        "Occurred on Monday."
+      ]
+    },
+    {
+      "summary": "A plane crash near Owerri airport in Nigeria killed four people, including a Ukrainian pilot.",
+      "significance": "This story matters as it highlights the tragic loss of lives in a Nigerian plane crash, including a Ukrainian pilot, prompting a thorough investigation into the incident.",
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "The aircraft, operated by XEJet, was flying from Abuja to Owerri.",
+        "The crash occurred on Monday at 21:53 local time, near Afiogu Village.",
+        "Nigeria's aviation minister stated that the co-pilot was the sole survivor.",
+        "President Bola Tinubu ordered a thorough investigation to prevent future accidents."
+      ]
+    },
+    {
+      "summary": "UK's rollout of electric car chargers slowed for the second year in a row in 2026, raising concerns about infrastructure.",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/uk-electric-car-charger-rollout-ev-sales-targets",
+      "points": [
+        "13,200 new public chargers installed in 2026, totaling 129,400.",
+        "Increase of 11% in 2026, down from 13% in 2025.",
+        "Companies focus on profitable locations due to uncertainty over government plans."
+      ]
+    },
+    {
+      "summary": "Google experienced a cyber intrusion on December 24-25, 2026, where an attacker copied code from Gemini 4 Hydrogen and Carbon models.",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "points": [
+        "The attack occurred on December 24 and 25, 2026, exploiting an employee credential.",
+        "No signs of model tampering, insider involvement, or unauthorized access to customer data.",
+        "Google is working with law enforcement to investigate and identify the attacker."
+      ]
+    },
+    {
+      "summary": "A paper claims proofs for several major mathematical conjectures including aspects of the Langlands program and the Riemann hypothesis.",
+      "significance": "The claimed proofs could validate longstanding conjectures in number theory and representation theory, affecting mathematicians and the foundational theories they explore.",
+      "url": "https://github.com/constantterm/gln/tree/main",
+      "points": [
+        "Claims proofs for Langlands reciprocity, grand Riemann hypothesis, and automorphy for motives.",
+        "Includes work on Maass forms and Fontaine\u2013Mazur conjecture for abelian varieties.",
+        "Explores cusp forms as covers and anabelian reciprocity, adding to the mathematical content."
+      ]
+    },
+    {
+      "summary": "Kanti TTS is an open-source, lightweight text-to-speech model designed for microcontrollers, emphasizing efficiency and small footprint.",
+      "url": "https://kantiai.com/",
+      "points": [
+        "Kanti Tiny requires 254KB (259,878 bytes) for voice, engine code, dictionary, and rules.",
+        "The model runs on an ESP32-C3 microcontroller, generating speech with a 6-second processing delay per second of speech.",
+        "An earlier 16 kHz voice model, not included in the repo, requires 240,790 bytes and runs on an ESP8266, taking 42 seconds to generate 1.6 seconds of speech."
+      ]
+    },
     {
       "summary": "Venezuelans celebrate New Year\u2019s Eve with specific rituals like wearing yellow underwear, eating hallacas, and consuming 12 grapes for good luck.",
       "significance": "The story highlights how Venezuelan New Year\u2019s Eve traditions maintain cultural connections for immigrants, reflecting on heritage and personal journeys.",
@@ -3700,63 +3758,6 @@
         "Elon Musk matched SpaceX's donation, giving two shares to each account holder.",
         "The donation was made to child investment accounts referred to as \"Trump accounts.\"",
         "Donald Trump described Elon Musk's action as \u201cvery spectacular.\u201d"
-      ]
-    },
-    {
-      "summary": "New Harry Potter TV series faces anticipation amid controversy over JK Rowling's stance on trans rights.",
-      "url": "https://www.theguardian.com/news/audio/2026/dec/22/harry-potter-and-the-row-over-jk-rowling",
-      "points": [
-        "Premiere set for Christmas Day.",
-        "Rowling's views on trans rights have divided fans.",
-        "First book in the series was published almost 30 years ago."
-      ]
-    },
-    {
-      "summary": "Victorian Premier Jess Wilson aims to pass six bills before Christmas, promising to work through Christmas Eve.",
-      "significance": "The story matters as it highlights the Victorian government's push for rapid legislative action, potentially bypassing thorough scrutiny, affecting the democratic process and public trust.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
-      "points": [
-        "Jess Wilson pledges to push through legislation despite opposition claims of insufficient scrutiny time.",
-        "Six bills target safer communities, tackling crime, and reducing costs.",
-        "Victoria\u2019s 61st parliament opened with Wilson vowing to \"get straight to work\" post-election."
-      ]
-    },
-    {
-      "summary": "Kimi K3.2 Flash, a faster and more affordable model, is introduced for everyday tasks, with a rollout expected within 12 hours.",
-      "significance": "Kimi K3.2 Flash introduces a faster, more affordable model for everyday tasks, expanding accessibility and efficiency for users in various fields.",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "points": [
-        "Kimi K3.2 Flash is optimized for chips like Huawei Ascend 950DT and T-Head Zhenwu M890.",
-        "The model is suitable for high-volume workloads and real-time applications like browser use.",
-        "K3.2 Flash can be used alongside K3.1 Pro for parallel tasks in software engineering and research."
-      ]
-    },
-    {
-      "summary": "Anthropic is lobbying for stricter AI regulations due to DeepSeek's competitive pricing, potentially hindering other AI models.",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "points": [
-        "Anthropic is advocating for government-imposed waiting periods and power to block AI model releases.",
-        "DeepSeek's OpenCode Go offers ~2.9 billion tokens for $10 monthly, undercutting competitors.",
-        "Four US states are pushing for court-mandated safety measures for \"high-risk AI\" models."
-      ]
-    },
-    {
-      "summary": "Sirens sounded in Kuwait City as the military responded to missile and drone threats from Iran.",
-      "significance": "The attack escalates tensions in the Gulf, potentially impacting regional stability and US military presence.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
-      "points": [
-        "Iran\u2019s Revolutionary Guard targeted a Kuwaiti base with US troops and US Patriot missile positions.",
-        "Attack was in response to alleged violations of Iranian airspace.",
-        "Sirens were activated across Kuwait City in response to the threats."
-      ]
-    },
-    {
-      "summary": "Alysson scored twice to help Aston Villa defeat Chelsea, despite red-card chaos in the second half.",
-      "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
-      "points": [
-        "Alysson scored both goals in the first half, exploiting Chelsea's defensive errors.",
-        "João Gomes was sent off early in the second half, reducing Villa to ten players.",
-        "Johan Manzambi provided two assists and Nicolas Jackson performed well against his former team."
       ]
     }
   ]
