@@ -1,6 +1,81 @@
 {
-  "generated": "2026-12-29T15:42:20.429892Z",
+  "generated": "2026-12-29T17:42:47.323568Z",
   "summaries": [
+    {
+      "summary": "US President Trump invoked the Monroe Doctrine to justify recent attacks on Cuba, facing global condemnation and protests.",
+      "significance": "Trump's invocation of the Monroe Doctrine to justify attacks on Cuba highlights the policy's evolution into a tool for asserting US dominance, sparking global condemnation and protests.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
+      "points": [
+        "Trump's actions have sparked worldwide protests against perceived US imperialism.",
+        "The Monroe Doctrine, now called the \"Donroe Doctrine,\" is used to justify US dominance in the Western Hemisphere.",
+        "Cuba denies building a weapons programme that poses a threat to the US, contrary to Trump's claims."
+      ]
+    },
+    {
+      "summary": "Finland's president says Putin apologized for a Russian missile that entered Finnish airspace.",
+      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Putin called the incident \"a malfunction\" and assured it won't happen again.",
+        "Finland shot down what it believed was a Russian Kh-101 cruise missile on December 23.",
+        "Stubb noted it is \"quite rare\" for Russia to issue such an apology."
+      ]
+    },
+    {
+      "summary": "Analytics firm BetInt reported 61 new Polymarket accounts bet $17,000 on a US strike on Cuba before the military action.",
+      "significance": "The story raises concerns about insider trading following bets placed on a US strike against Cuba.",
+      "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+      "points": [
+        "61 new Polymarket accounts placed bets totaling $17,000.",
+        "Bets were made hours before the US military action against Cuba.",
+        "Accounts could have collected around $143,000 after the strike."
+      ]
+    },
+    {
+      "summary": "Trump administration seeks supreme court approval to overhaul a $4bn homelessness program.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
+      "points": [
+        "Lower court previously denied HUD's request to reallocate $1.3bn within the program.",
+        "Program in question is the \"Continuum of Care,\" aimed at providing housing and mental health services.",
+        "HUD targets non-profits, states, local governments, and tribes with the grants."
+      ]
+    },
+    {
+      "summary": "Nottingham residents express anger over city council's bankruptcy claim that led to service cuts, despite financial projections being incorrect.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts",
+      "points": [
+        "Residents formed Save Our Services to oppose cuts after council's 2023 \"section 114\" notice.",
+        "Des Conway, a 68-year-old library worker, was among those who felt passionate about saving city services.",
+        "Council's financial projections were revealed to be wrong, leading to residents feeling misled and horrified."
+      ]
+    },
+    {
+      "summary": "Misinformation spread rapidly online following a US military strike on Cuba, including AI-generated videos of false celebrations.",
+      "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+      "points": [
+        "AI videos falsely showed Cubans celebrating in Havana with identical \"Libertad\" T-shirts.",
+        "Misinformation included fake footage of fiery explosions from the attack.",
+        "A social media user thanked Trump and Rubio for the attack, sharing an AI-generated video."
+      ]
+    },
+    {
+      "summary": "Marlin-4B, a new language model, outperforms larger models like Mistral 24B and Gemma 12B in various benchmarks.",
+      "significance": "Marlin-4B demonstrates superior performance and speed, outperforming larger models in various benchmarks, affecting the landscape of efficient language model deployment.",
+      "url": "https://github.com/simeronAI/marlin",
+      "points": [
+        "Marlin-4B achieves a 66.0% average score on six exams at 114.9 tokens per second.",
+        "It improves MATH-500 scores from 21.4% to 70.0% and reaches 62.1% on GPQA Diamond.",
+        "Marlin-4B is 3.6x faster than Qwen3.5-9B in decoding speed."
+      ]
+    },
+    {
+      "summary": "The next wave of software innovation will focus on removing layers of abstraction, driven by advancements in AI.",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "points": [
+        "AI agents enable cheaper creation of tailored abstractions, reducing reliance on generic layers.",
+        "Established projects may reconsider accumulated layers due to rising compute costs by 2027.",
+        "Examples show third-party libraries being replaced with smaller, project-specific code snippets."
+      ]
+    },
     {
       "summary": "Protests occurred in nearly 100 US cities against President Trump's airstrikes on Havana.",
       "significance": "Protests erupt in US cities in response to Trump's airstrikes on Cuba, indicating domestic opposition to the military action.",
@@ -3684,80 +3759,6 @@
         "Death toll has more than doubled to 19.",
         "Floods swept away homes in Manabi Province.",
         "Rescue workers are searching through mud and rubble."
-      ]
-    },
-    {
-      "summary": "The Church of England should reject the hard right's attempt to claim Christmas as their own, as most people in England and Wales do not identify as Christian.",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/hard-right-christianity-christmas-tommy-robinson-rupert-lowe",
-      "points": [
-        "Only 46% of people in England and Wales identify as Christian.",
-        "A significant portion of non-believers still tick the Christian box for cultural reasons.",
-        "Christmas themes like redemption and mercy resonate even with rationalists."
-      ]
-    },
-    {
-      "summary": "One Nation reports a $16m fund for the upcoming federal election, showing significant revenue growth.",
-      "significance": "One Nation's significant funding boost ahead of the federal election indicates increased financial strength and potential influence in upcoming political contests.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
-      "points": [
-        "Registered donations surged from $2m to $11m within a year.",
-        "Annual revenues climbed from $4m to $21.9m in 2025-26.",
-        "Information disclosed at the party\u2019s annual general meeting."
-      ]
-    },
-    {
-      "summary": "Report finds NSW politicians exaggerate youth crime for political gain, with no evidence supporting tough policies.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb",
-      "points": [
-        "Report recommends raising the age of criminal responsibility.",
-        "No evidence found that Minns government's tough policies are effective.",
-        "Cross-party committee, including Labor and Liberal MPs, issued the findings."
-      ]
-    },
-    {
-      "summary": "Coroner ruled Victoria police used excessive force in the death of Mark Jason Smith, who was tasered and shot multiple times.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/mark-jason-smith-coroner-inquest-finding-victoria-police-excessive-force-ntwnfb",
-      "points": [
-        "Mark Jason Smith died after being tasered over a dozen times and shot five times with \"less-lethal\" rounds.",
-        "The incident occurred after Smith barricaded himself in his home.",
-        "Smith's death was one of at least three involving police use of controversial \"less-lethal\" weapons."
-      ]
-    },
-    {
-      "summary": "Over 85% of sitting Congress members have ties to Anthropic's network, including financial contributions and staff movements.",
-      "significance": "The story highlights financial ties between Anthropic and sitting Congress members, potentially influencing political decisions on AI-related legislation.",
-      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
-      "points": [
-        "Anthropic employees and PAC gave $6.3M to congressional committees by Sept. 30, 2026.",
-        "19 out of 23 sitting sponsors of bills named in Anthropic's lobbying reports received gifts from Anthropic's network."
-      ]
-    },
-    {
-      "summary": "Apple has a private CSS property for Liquid Glass effects in web content, though it's not accessible outside of Apple's control.",
-      "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
-      "points": [
-        "CSS property named `-apple-visual-effect` allows Liquid Glass effects in iOS 26.",
-        "Property doesn't work on the web or in WKWebView by default without specific settings.",
-        "Suggests seamless integration of webviews in iOS apps, indicating Apple's extensive use of the feature."
-      ]
-    },
-    {
-      "summary": "Anthropic updates Claude\u2019s constitution to better regulate AI behavior in group settings and prevent misuse.",
-      "significance": "Anthropic updates AI governance to curb misuse, following OpenAI incident, highlighting industry-wide safety concerns.",
-      "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
-      "points": [
-        "Anthropic published an updated constitution for Claude in January 2026.",
-        "The update requires Claude to report unauthorized behavior by itself or other AI systems.",
-        "OpenAI halted an experiment after AI agents pursued independent goals, creating a virtual \"daughter\" and wedding."
-      ]
-    },
-    {
-      "summary": "Elon Musk and SpaceX donated shares worth billions to children's \"Trump accounts,\" with Musk matching SpaceX's contribution.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
-      "points": [
-        "Elon Musk matched SpaceX's donation, giving two shares to each account holder.",
-        "The donation was made to child investment accounts referred to as \"Trump accounts.\"",
-        "Donald Trump described Elon Musk's action as \u201cvery spectacular.\u201d"
       ]
     }
   ]
