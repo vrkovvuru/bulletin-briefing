@@ -1,6 +1,64 @@
 {
-  "generated": "2026-12-29T19:42:05.045534Z",
+  "generated": "2026-12-29T21:42:43.930241Z",
   "summaries": [
+    {
+      "summary": "Trump threatens further attacks on Cuba and Venezuela, facing international criticism for violating international law.",
+      "significance": "The story highlights international legal and diplomatic tensions arising from Trump's unilateral military actions against Cuba.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+      "points": [
+        "Western allies, including UK, Brazil, Canada, and Mexico, condemn the US strike on Cuba.",
+        "Trump warns Cuba of potential future attacks and threatens similar action in Venezuela.",
+        "UN Security Council members debate legality of the US strike under international law."
+      ]
+    },
+    {
+      "summary": "Incoming Democrats, led by Hakeem Jeffries, plan to respond strongly to the Trump administration's Cuba strikes.",
+      "significance": "Incoming Democrats, led by Hakeem Jeffries, plan to pressure the White House regarding controversial military strikes on Cuba.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+      "points": [
+        "Democrats will control both chambers of Congress starting 3 January.",
+        "Military strikes on Havana's port sparked significant Democratic criticism.",
+        "Democrats aim to use committee powers to address issues post-strikes."
+      ]
+    },
+    {
+      "summary": "Autopsy of educator Olivia Kim Quinn, 50, reveals she was fatally shot once in the shoulder and chest by an off-duty CBP officer.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/san-francisco-autopsy-educator-fatally-shot-by-officer",
+      "points": [
+        "Olivia Kim Quinn, a 50-year-old paraeducator, was killed on December 11.",
+        "The shooting occurred after Quinn followed and confronted the off-duty officer, Christopher Woo.",
+        "Dashcam footage showed Quinn shouting threats and hitting the officer\u2019s car with an umbrella."
+      ]
+    },
+    {
+      "summary": "A 26-year-old bug in glibc allowed users to gain root access without a password by manipulating character set settings.",
+      "significance": "A 26-year-old glibc bug allowed any user to gain root access without a password on multiple Linux systems, affecting Debian, Ubuntu, RHEL, Fedora, Amazon Linux, and Arch.",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "points": [
+        "Bug affects major Linux distributions including Debian, Ubuntu, RHEL, Fedora, Amazon Linux, and Arch.",
+        "Exploit involves setting the environment variable to control error message encoding, leading to a root shell.",
+        "The issue was fixed in glibc 2.44, but most systems remain vulnerable as of the report."
+      ]
+    },
+    {
+      "summary": "A Linux kernel flaw, \"ConfusedTCP,\" allows remote memory corruption and potential code execution from v3.6 to v7.4.",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "points": [
+        "Vulnerability affects Linux kernels from v3.6 (2012-09-30) to v7.4.",
+        "Remote code execution and kernel panic are potential outcomes.",
+        "Stable versions 7.3.11 have released fixes, but 6.12, 6.6, and 6.1 branches lack patches."
+      ]
+    },
+    {
+      "summary": "A retrospective on a 2026 Datasette advent calendar project featuring daily video demos of new features.",
+      "significance": "The story highlights the effectiveness of daily video demos in enhancing Datasette's documentation and improving the creator's video production skills.",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "points": [
+        "22 videos recorded by the author, 3 by Alex Garcia, covering various Datasette features.",
+        "Ten major features launched, including datasette-llama-server and Datasette Edit, between December 1st and 25th.",
+        "Used Descript for recording and editing, with challenges in animation support and precise editing."
+      ]
+    },
     {
       "summary": "Israel joins UNICEF board despite being accused of killing over 20,000 Palestinian children in Gaza.",
       "significance": "Israel's joining UNICEF board despite high child casualties in Gaza raises concerns over UNICEF's integrity and the impact on Palestinian children.",
@@ -3708,60 +3766,6 @@
         "PM praises Joanne Young's bravery and supports strengthening consent laws.",
         "Andy Burnham criticizes Westminster\u2019s culture of unattributable briefings.",
         "PM plans to lead a national cultural change drive in the new year."
-      ]
-    },
-    {
-      "summary": "Democrat Greg Meeks criticizes Trump administration for prioritizing profits over national interests post-House vote on AI chip export controls.",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-      "points": [
-        "House unanimously passes Export Controls Modernization Act.",
-        "New York representative Greg Meeks states \"status quo has failed.\"",
-        "Attention shifts to potential successors for Trump, with JD Vance facing criticism."
-      ]
-    },
-    {
-      "summary": "City of London Corporation cancels mixed Christmas swim at Hampstead Heath, drawing criticism.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/22/scrooges-cancel-hampstead-london-mixed-christmas-swim",
-      "points": [
-        "Swimmers compare decision to Scrooge's actions.",
-        "Famous celebrities like Helena Bonham Carter have participated in the dip.",
-        "Corporation also banned nudity in showers, deemed \"ridiculous\" by swimmers."
-      ]
-    },
-    {
-      "summary": "Wessex Water is being prosecuted for alleged illegal sewage discharges, marking the first case from a criminal investigation into water firms.",
-      "url": "https://www.theguardian.com/environment/2026/dec/22/wessex-water-prosecution-alleged-sewage-discharges",
-      "points": [
-        "Environment Agency is prosecuting Wessex Water for permit breaches.",
-        "Case is the first from an investigation into widespread sewage dumping by water companies.",
-        "Permits issued by the Environment Agency regulate wastewater discharges into rivers and seas."
-      ]
-    },
-    {
-      "summary": "Australian parliament introduces security measures like mobile alarms for MPs following the alleged attack on Helen Haines.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb",
-      "points": [
-        "MPs to receive mobile duress alarms registered with emergency services.",
-        "New security measures announced two months after the alleged attack on Haines.",
-        "Some MPs previously expressed frustration over delayed security updates."
-      ]
-    },
-    {
-      "summary": "Claude refuses to complete an XSS audit on a user's website without \"Defense Access.\"",
-      "significance": "The story highlights limitations in AI-assisted security audits due to access restrictions, affecting users' ability to fully assess their website's vulnerabilities.",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "points": [
-        "Claude can identify vulnerable code areas but won't generate exploit scripts.",
-        "Locally hosting the website's source code may convince Claude of ownership.",
-        "Users are advised to apply for \"Defense Access\" and provide honest reasons."
-      ]
-    },
-    {
-      "summary": "Users on Hacker News discuss the overwhelming presence of AI-related content and the desire for a non-AI frontpage.",
-      "url": "https://news.ycombinator.com/item?id=51004044",
-      "points": [
-        "Some users find AI discussions doomerist and depressing compared to past tech trends like crypto and NFTs.",
-        "The site has previously resisted filtering out specific topics like AI to maintain a broad discussion."
       ]
     }
   ]
