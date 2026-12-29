@@ -1,6 +1,34 @@
 {
-  "generated": "2026-12-29T21:42:43.930241Z",
+  "generated": "2026-12-29T23:41:39.683321Z",
   "summaries": [
+    {
+      "summary": "A driver died after their car caught fire on Sydney Harbour Bridge on Wednesday morning.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
+      "points": [
+        "Sole occupant found deceased inside the vehicle.",
+        "Incident occurred in the northbound lanes around 7:40am.",
+        "NSW police are investigating the car fire incident."
+      ]
+    },
+    {
+      "summary": "A discussion thread on Hacker News seeks recommendations for short, information-dense books.",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "points": [
+        "\"The Machinery of Life\" explains cellular processes in about 150 pages.",
+        "\"Symbolic Logic\" by Lewis Carroll is accessible yet thorough for learning logic.",
+        "\"A Very Short Introductions\" series by Oxford offers concise overviews on various topics."
+      ]
+    },
+    {
+      "summary": "A surge in browser game development is linked to increased usage of AI coding tools and the need to utilize subscription quotas before they expire.",
+      "significance": "The story highlights how AI tools and usage quotas influence creators to develop similar browser games, impacting social media content trends.",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "points": [
+        "Codex resets daily quota, incentivizing users to maximize usage by creating browser games.",
+        "The trend includes similar cyberpunk racing games, with some posts sharing identical phrasing.",
+        "AI model usage surged with GPT-6.3 Astra and Claude plans, doubling the usage quota for subscribers."
+      ]
+    },
     {
       "summary": "Trump threatens further attacks on Cuba and Venezuela, facing international criticism for violating international law.",
       "significance": "The story highlights international legal and diplomatic tensions arising from Trump's unilateral military actions against Cuba.",
@@ -3738,34 +3766,6 @@
         "Simba Rwanika fled DRC in 2024 with his wife and six children after family members were killed.",
         "Uganda hosts 2 million refugees but can only provide dwindling assistance.",
         "Refugees receive little food, soap, sugar, or cooking oil, surviving on $3 monthly."
-      ]
-    },
-    {
-      "summary": "Suspected Chinese spies hijacked a confidential tip line of a US national security news site, raising concerns over cyber espionage threats to journalism.",
-      "significance": "The story highlights growing cyber espionage threats to journalism, specifically targeting sensitive national security reporting.",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
-      "points": [
-        "Investigation by Hewa Network linked the attack to Chinese hacking tools.",
-        "The compromised account was on the encrypted messaging app Signal.",
-        "The incident occurred in July, affecting The Intercept, a New York-based outlet."
-      ]
-    },
-    {
-      "summary": "Iran vows revenge after a US strike killed three Iranians and one Iraqi militant in Iraq, escalating tensions.",
-      "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
-      "points": [
-        "Iran accused the US of terrorism and violating Iraqi sovereignty over the Monday attack.",
-        "Iraq\u2019s prime minister called the US strike a \u2018blatant violation of international law\u2019.",
-        "Iran attacked a US airbase in Kuwait with missiles, citing a separate US airspace violation."
-      ]
-    },
-    {
-      "summary": "UK PM expresses willingness to consider new laws to prevent third-party consent in response to Joanne Young's advocacy.",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
-      "points": [
-        "PM praises Joanne Young's bravery and supports strengthening consent laws.",
-        "Andy Burnham criticizes Westminster\u2019s culture of unattributable briefings.",
-        "PM plans to lead a national cultural change drive in the new year."
       ]
     }
   ]
