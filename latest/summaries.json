@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-29T17:42:47.323568Z",
+  "generated": "2026-12-29T19:42:05.045534Z",
   "summaries": [
+    {
+      "summary": "Israel joins UNICEF board despite being accused of killing over 20,000 Palestinian children in Gaza.",
+      "significance": "Israel's joining UNICEF board despite high child casualties in Gaza raises concerns over UNICEF's integrity and the impact on Palestinian children.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
+      "points": [
+        "Israel's appointment to the UNICEF board was made on April 8.",
+        "Over 10,000 children in Gaza have suffered life-altering injuries.",
+        "Israel killed nearly 22,000 children during its conflict in Gaza."
+      ]
+    },
+    {
+      "summary": "Collaboration between a foreign correspondent and data journalists revealed Russia's military death toll in Ukraine.",
+      "url": "https://www.theguardian.com/membership/2026/dec/29/combining-different-skills-to-investigate-russias-war-deaths",
+      "points": [
+        "Investigation found Russia lost over 460,000 soldiers since invading Ukraine.",
+        "Team analyzed a leaked cache of over 11 million death certificates.",
+        "Collaboration involved Pjotr Sauer and a London-based data journalism team."
+      ]
+    },
+    {
+      "summary": "US faces global condemnation at UN for attacking Cuba, seen as illegal.",
+      "significance": "The story highlights the US's diplomatic isolation following international condemnation of its attack on Cuba, showcasing a global breach of international law.",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "points": [
+        "UN Security Council members denounce US attack on Cuba as a violation of international law.",
+        "Protesters worldwide condemn US actions, burning American flags in multiple locations.",
+        "US stands isolated diplomatically as allies and world powers demand evidence justifying the bombing."
+      ]
+    },
+    {
+      "summary": "Severe weather, including a nor\u2019easter and powerful storms, hits both US coasts, causing deaths and power outages.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+      "points": [
+        "Three people killed in Virginia and New York due to fallen trees.",
+        "Nor\u2019easter brought heavy rain, strong winds, and snowfall to the east coast.",
+        "Multiple states experiencing power outages due to the severe weather."
+      ]
+    },
+    {
+      "summary": "Top conservative figures criticize Trump's Cuba strikes for lacking clarity.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/us-cuba-strikes-conservative-media-response",
+      "points": [
+        "Ben Shapiro and Steve Bannon question the rationale behind the military action.",
+        "Fox News conservatives remain supportive of the strikes.",
+        "The reactions highlight a divide among Republicans on foreign policy."
+      ]
+    },
+    {
+      "summary": "SBCL 2.7.0 release includes new features, enhancements, and bug fixes.",
+      "significance": "The release of SBCL 2.7.0 introduces platform support for breakpoints and enhances debugging and exception handling, affecting users and developers relying on SBCL for Lisp development.",
+      "url": "https://sbcl.org/news.html#2.7.0",
+      "points": [
+        "Added breakpoint support for riscv, loongarch, and arm, and fixed support on ppc, sparc, and mips.",
+        "Enhanced floating point exception handling on Windows, preserving LastError and errno.",
+        "Improved TTY debugger interface with STEP-IN and STEP-OUT commands."
+      ]
+    },
     {
       "summary": "US President Trump invoked the Monroe Doctrine to justify recent attacks on Cuba, facing global condemnation and protests.",
       "significance": "Trump's invocation of the Monroe Doctrine to justify attacks on Cuba highlights the policy's evolution into a tool for asserting US dominance, sparking global condemnation and protests.",
@@ -3705,60 +3762,6 @@
       "points": [
         "Some users find AI discussions doomerist and depressing compared to past tech trends like crypto and NFTs.",
         "The site has previously resisted filtering out specific topics like AI to maintain a broad discussion."
-      ]
-    },
-    {
-      "summary": "The article discusses the demise of Adobe Flash, attributing its death to Steve Jobs while highlighting the broader web standards movement's role.",
-      "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
-      "points": [
-        "Apple's iPhone, released in 2007, did not support Flash plugins, limiting website functionality on the device.",
-        "Steve Jobs is criticized for taking credit for Flash's demise, overshadowing the efforts of web developers pushing for browser standards.",
-        "Flash's decline was also due to security issues and the rise of more capable web technologies like JavaScript and HTML5."
-      ]
-    },
-    {
-      "summary": "Bosch introduces APIs for local and remote control of heat pumps and boilers.",
-      "url": "https://developer.bosch-homecomfortgroup.com/",
-      "points": [
-        "APIs enable reading live data and adjusting settings from applications.",
-        "Supports remote control and early error action for heat pumps and boilers.",
-        "Compliant with §14a EnWG for power data sharing and limitation."
-      ]
-    },
-    {
-      "summary": "UN appoints Catherine Pollard as caretaker chief due to stalled search for Antonio Guterres' successor.",
-      "significance": "The appointment of a caretaker chief signals ongoing discord within the Security Council, potentially disrupting UN leadership continuity.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
-      "points": [
-        "Catherine Pollard will serve as caretaker UN secretary-general starting January 1.",
-        "Security Council has failed to agree on a permanent successor to Antonio Guterres."
-      ]
-    },
-    {
-      "summary": "Families in Pakistan suspect a sophisticated plot behind recent blasphemy accusations against young people.",
-      "url": "https://www.theguardian.com/news/2026/dec/22/the-whatsapp-trap-have-hundreds-of-young-people-accused-of-blasphemy-in-pakistan-been-framed",
-      "points": [
-        "Since mid-2023, hundreds of young individuals like Daniyal have faced blasphemy charges.",
-        "Blasphemy in Pakistan can lead to the death penalty and has caused 104 deaths since the 1990s.",
-        "Accusations often involve shared images of nude women with religious text overlays."
-      ]
-    },
-    {
-      "summary": "Arwa Mahdawi presents 12 controversial opinions on Christmas traditions and debates.",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/ban-elf-on-the-shelf-keep-your-tree-up-until-march-12-hot-takes-christmas-arwa-mahdawi",
-      "points": [
-        "Mahdawi questions if Die Hard qualifies as a Christmas film.",
-        "Suggests banning the Elf on the Shelf tradition.",
-        "Proposes keeping Christmas trees up until March."
-      ]
-    },
-    {
-      "summary": "The death toll from flash floods in Ecuador has risen to 19 as rescue efforts continue in Manabi Province.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
-      "points": [
-        "Death toll has more than doubled to 19.",
-        "Floods swept away homes in Manabi Province.",
-        "Rescue workers are searching through mud and rubble."
       ]
     }
   ]
