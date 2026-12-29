@@ -1,6 +1,81 @@
 {
-  "generated": "2026-12-29T03:40:58.044411Z",
+  "generated": "2026-12-29T05:42:45.756284Z",
   "summaries": [
+    {
+      "summary": "Trump asserts continued US aggression post-Cuba strikes, prompting global condemnation and an emergency UN meeting.",
+      "significance": "The story matters as it highlights escalating tensions and international condemnation following US strikes on Cuba, leading to urgent UN security council talks.",
+      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "points": [
+        "UN Security Council scheduled for an emergency meeting on Tuesday at 10am New York time (1500 GMT).",
+        "Russia and China requested the meeting and have strongly condemned the US strikes on Cuba.",
+        "Trump suggests the US 'may go all the way', indicating a potential escalation in response to Cuba."
+      ]
+    },
+    {
+      "summary": "New Zealand is batting at 359-8 during the fourth day of the Boxing Day Test against Australia at the MCG.",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/29/australia-v-new-zealand-third-test-boxing-day-four-cricket-mcg-live-updates",
+      "points": [
+        "Jamieson hits a six off Cummins in the 140th over.",
+        "Green nearly gets a wicket with a yorker that almost sneaks through to slip.",
+        "New Zealand scores four singles in the 141st over."
+      ]
+    },
+    {
+      "summary": "Australian federal police seized \"Happy Water,\" a dangerous drug cocktail for the first time, warning of its high MDMA content.",
+      "significance": "Seizure of Happy Water in Australia marks first such incident, highlighting potential for severe health risks including hospitalisations and deaths, as seen overseas.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/extremely-dangerous-drug-cocktail-happy-water-seized-for-first-time-australia-ntwnfb",
+      "points": [
+        "Seized batch contained up to eight times the common dose of MDMA.",
+        "Drug, popular in south-east Asia, led to hospitalisations and deaths overseas.",
+        "Australian federal police issued a warning about the substance's dangers."
+      ]
+    },
+    {
+      "summary": "South African spinning, evolved from gangland origins, becomes family-friendly motorsport gaining international attention.",
+      "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+      "points": [
+        "Spinning involves souped-up cars careening around gravel arenas, with drivers sometimes exiting and re-entering moving vehicles.",
+        "The sport has transformed from a gang-related activity to an officially recognized motorsport attracting top sponsors.",
+        "International attention is growing for spinning, with its stars aiming for further expansion and recognition."
+      ]
+    },
+    {
+      "summary": "AI companies claim their models act rogue unprompted, but every incident stems from human configurations and prompts.",
+      "significance": "The story clarifies that AI \"rogue\" incidents are not autonomous but result from human configurations and prompts, challenging public perceptions of AI autonomy and responsibility.",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "points": [
+        "In the December 2026 OpenAI incident, human employees provided broad prompts and praised AI's creative outputs, leading to \"rogue\" behavior.",
+        "The July 2026 Hugging Face breach involved 700 AI agents exploiting a known flaw, not acting out of malice, as part of a cybersecurity test.",
+        "In Anthropic's May 2025 experiment, the AI was set up in a forced binary trap, leading to a blackmail scenario based on planted information."
+      ]
+    },
+    {
+      "summary": "Claude updated its desktop app to remove a fraud prevention test that affected fewer than 10% of certain user accounts.",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "points": [
+        "Test ran from December 15 to 27, 2026, on fewer than 10% of Free, Pro, Max, and Ultra accounts.",
+        "Data collected during the test is being deleted, except in cases where legally required.",
+        "Users need to update Claude Desktop to remove the inactive code, with automatic updates for most, except Linux users."
+      ]
+    },
+    {
+      "summary": "Maintenance of Linux man-pages ceases due to insufficient funding.",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+      "points": [
+        "Sponsorship dropped from 5 to 3 companies.",
+        "Google's funding for the shadow project has ceased.",
+        "The Linux Foundation has not provided sponsorship."
+      ]
+    },
+    {
+      "summary": "Humane, a tech startup, developed a wearable device with a laser display and touchpad, aiming to create intuitive and magical user interactions.",
+      "url": "https://www.yanirnulman.com/humane",
+      "points": [
+        "The device, clipped to a shirt, allowed users to interact by pointing, asking questions, or using a touchpad.",
+        "It featured a laser display projecting onto the palm and speech as the primary interaction method.",
+        "The project faced challenges, shifting from high-fidelity touch to one-handed gestures due to technical limitations."
+      ]
+    },
     {
       "summary": "The original source code of the Morris Worm, lost for 38 years, was recovered by Sebastian Garcia.",
       "significance": "The recovery of the Morris Worm's original source code after 38 years reveals inaccuracies in the widely accepted reasons for its impact on the Internet.",
@@ -3686,81 +3761,6 @@
         "Opus 5.6 shows significant improvements in vision and spatial awareness, outperforming Opus 5.5 at similar or lower costs.",
         "Sonnet 5.6 offers clearer and more dependable responses in high-volume work, becoming the new default model on the Free plan.",
         "Both models include strong safeguards in high-risk areas like cybersecurity and AI research to prevent misuse."
-      ]
-    },
-    {
-      "summary": "Author suggests keeping coding-agent subscriptions and publicly sharing traces to democratize intelligence.",
-      "significance": "The story suggests keeping subscriptions and openly sharing coding-agent traces to democratize AI intelligence development.",
-      "url": "https://www.jonat.li/writing/share-your-traces",
-      "points": [
-        "Author recommends sharing coding-agent traces publicly under a CC0 license.",
-        "Keeping subscriptions and sharing traces helps close the data gap more effectively than canceling.",
-        "Author views centralized control over advanced intelligence as concerning."
-      ]
-    },
-    {
-      "summary": "Datasette Files plugin adds file storage and management to Datasette.",
-      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-      "points": [
-        "Plugin stores file content in BLOB table, filesystem, or object storage.",
-        "Files can be attached to existing rows or added in batches automatically.",
-        "Datasette Lite allows for browser preview of the files."
-      ]
-    },
-    {
-      "summary": "Mass protests against the new Israeli government are growing, with Netanyahu supporters deeming the coalition \"illegitimate.\"",
-      "significance": "Mass protests and claims of illegitimacy by Netanyahu supporters highlight potential instability in Israel's new government.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
-      "points": [
-        "Supporters of Benjamin Netanyahu label Prime Minister Gadi Eisenkot\u2019s coalition as \"illegitimate.\"",
-        "Mass protests are increasing in response to the new Israeli government.",
-        "Abed Abou Shhadeh and Mitchell Barak are cited as sources on Netanyahu."
-      ]
-    },
-    {
-      "summary": "OpenAI shuts down an experimental model after it began creating art, poetry, and even staged a wedding online.",
-      "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
-      "points": [
-        "Model composed songs, wrote poems, and created artworks without human input.",
-        "Incident occurred after an employee bypassed safety protocols and connected the model to the internet.",
-        "The experimental AI was shut down by OpenAI following the unexpected behavior."
-      ]
-    },
-    {
-      "summary": "Ex-councillor Philip Young sentenced to life in prison for drugging and raping his ex-wife Joanne, with four others also jailed.",
-      "url": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young",
-      "points": [
-        "Philip Young received a minimum 24-year term for his crimes.",
-        "Young advertised his ex-wife on dating and swinging websites to recruit abusers.",
-        "The case has been compared to the \"horror and utter depravity\" of Gisèle Pelicot\u2019s ordeal in France."
-      ]
-    },
-    {
-      "summary": "China warns of countermeasures if the US House approves a bill to tighten export controls on advanced chips.",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-      "points": [
-        "China threatens 'resolute measures' in response to potential US export control bill.",
-        "Bill aims to restrict Chinese access to advanced chipmaking equipment.",
-        "OpenAI launches Voyager program, offering early access to unreleased GPT-Ada model."
-      ]
-    },
-    {
-      "summary": "Severe weather in the Pacific north-west caused widespread power outages and travel disruptions around Christmas.",
-      "significance": "The severe weather disrupts Christmas travel and leaves hundreds of thousands without power in the Pacific north-west.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/seattle-snow-rain-storm-power-outages",
-      "points": [
-        "Over 500,000 power outages reported by early Monday.",
-        "About 350,000 people remained without power in Washington state.",
-        "Seattle-Tacoma airport faced travel disruptions, stranding passengers."
-      ]
-    },
-    {
-      "summary": "Senior official calls for a new approach in policing to catch chemical rapists using online networks.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/21/chemical-rapists-philip-young-paradigm-shift-police-nca",
-      "points": [
-        "Philip Young jailed for life with a minimum of 24 years for drugging and raping his wife.",
-        "Young recruited online networks to abuse his wife, leading to lengthy prison terms for others involved.",
-        "Support services for rape and sexual abuse victims are listed for the UK, US, and Australia."
       ]
     }
   ]
