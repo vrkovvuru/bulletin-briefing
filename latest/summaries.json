@@ -1,6 +1,16 @@
 {
-  "generated": "2026-12-29T01:40:46.549535Z",
+  "generated": "2026-12-29T03:40:58.044411Z",
   "summaries": [
+    {
+      "summary": "The original source code of the Morris Worm, lost for 38 years, was recovered by Sebastian Garcia.",
+      "significance": "The recovery of the Morris Worm's original source code after 38 years reveals inaccuracies in the widely accepted reasons for its impact on the Internet.",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "points": [
+        "The code was found after contacting multiple individuals and agencies involved in the 1988 incident.",
+        "The recovered files included original binaries, decompilation, and encrypted files broken by Dean Krafft in 1988.",
+        "The discovery revealed that the worm's impact was not due to a reinfection ratio mistake, as commonly believed."
+      ]
+    },
     {
       "summary": "A 66-year-old man and a 16-year-old girl were killed by an out-of-control jetski at Altona beach in Melbourne.",
       "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
@@ -3751,16 +3761,6 @@
         "Philip Young jailed for life with a minimum of 24 years for drugging and raping his wife.",
         "Young recruited online networks to abuse his wife, leading to lengthy prison terms for others involved.",
         "Support services for rape and sexual abuse victims are listed for the UK, US, and Australia."
-      ]
-    },
-    {
-      "summary": "Fable 5.2 and Opus 5.5 are outperformed by other models in quality, cost, and speed.",
-      "significance": "The story indicates that Fable 5.2 and Opus 5.5 are outperformed on all metrics by other models, making their use unnecessary.",
-      "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
-      "points": [
-        "Opus 5.5 is outperformed by Gemini 4 Neon, which costs 46% less and finishes tasks 6 seconds faster.",
-        "Fable 5.2 is outperformed by GPT-6.3 Astra, which costs 47% less and finishes tasks 2.2 minutes faster.",
-        "Gemini Helium and GPT-6.3 Astra are noted as non-dominated models, excelling in multiple metrics."
       ]
     }
   ]
