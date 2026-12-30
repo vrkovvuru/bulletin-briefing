@@ -1,6 +1,53 @@
 {
-  "generated": "2026-12-30T19:42:10.812228Z",
+  "generated": "2026-12-30T21:41:58.844091Z",
   "summaries": [
+    {
+      "summary": "US strike on Cuba raises questions about potential shift in US stance on Taiwan, bolstering China\u2019s claims.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+      "points": [
+        "Trump's comments support Beijing on Taiwan issue.",
+        "US military strike against Cuba occurred just before the comments.",
+        "Shift would end decades of US strategic ambiguity on Taiwan."
+      ]
+    },
+    {
+      "summary": "Meta's AI chief, Alexandr Wang, apologized for derogatory remarks about humans and AI's impact on society.",
+      "significance": "Wang's apology addresses controversial remarks about AI's superiority and offensive language, impacting perceptions of AI leadership and ethics.",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+      "points": [
+        "Wang called humans \"stupid\" and \"retards\" at a private event.",
+        "He posted an apology on X, acknowledging his language was \"totally dumb and wrong.\"",
+        "Wang is 29 years old and serves as Meta's chief AI officer."
+      ]
+    },
+    {
+      "summary": "Aston Villa prepares for a Premier League match against Liverpool at Villa Park.",
+      "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
+      "points": [
+        "Matt Dony hopes for a less dramatic result, recalling Villa's 7-2 and 5-0 losses.",
+        "Andoni Iraola mentions Victor Muñoz's absence due to illness.",
+        "Iraola highlights Bradley Barcola's importance and aims for three points despite Villa's recent improvements."
+      ]
+    },
+    {
+      "summary": "US Secretary of State Marco Rubio contacted Raúl Guillermo Rodríguez Castro after a US attack on a Cuban military base to demand Cuba's economic opening to the US.",
+      "significance": "The story highlights the influential role of the Castro family in potential US-Cuba negotiations post-military attack.",
+      "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+      "points": [
+        "Marco Rubio phoned El Cangrejo hours after the US attack on a Cuban military base.",
+        "Rubio's message: \"Come to a deal or there will be more attacks.\"",
+        "The deal demands Cuba's economic opening to the US and a government reshuffle."
+      ]
+    },
+    {
+      "summary": "The article argues that RSS is superior to other social media platforms due to its slower, more deliberate nature.",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "points": [
+        "RSS allows for a more considered pace of content consumption compared to fast-moving social media.",
+        "RSS notifications are opt-in, promoting a more deliberate engagement with content.",
+        "The author prefers RSS for its charm and the ability to self-host content more easily than with ActivityPub."
+      ]
+    },
     {
       "summary": "Cuban president vows never to surrender amid global condemnation of Trump's airstrikes.",
       "significance": "The story highlights ongoing tensions and international condemnation of US actions against Cuba under Trump's administration.",
@@ -3717,53 +3764,6 @@
         "Judge Valerie Caproni issued the order on Monday.",
         "Law required advance notice before deactivating drivers in some cases.",
         "Ruling states the law interferes with companies' existing contracts, violating the US constitution."
-      ]
-    },
-    {
-      "summary": "Pulitzer Prize-winning author William Kennedy, known for his Albany novels, died at 98.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/william-kennedy-author-death",
-      "points": [
-        "Kennedy won the Pulitzer for his novel \"Ironweed\".",
-        "His son, Brendan Kennedy, noted he remained mentally sharp until a week before death.",
-        "Kennedy authored notable works including \"Ironweed\", \"Roscoe\", and \"Legs\"."
-      ]
-    },
-    {
-      "summary": "Annabel Olson created the first lunar map using stratigraphy principles in 1960, transforming the Moon into a geologic territory.",
-      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-      "points": [
-        "Olson's map was published in 1960 and used only Earth-based telescope photographs.",
-        "Her approach focused on the Moon's deeper structure through impact terms, not just surface features.",
-        "The map became a catalyst for the Space Age, aiding in the first Moon landing."
-      ]
-    },
-    {
-      "summary": "asgi-gzip 0.4 release updates to match Starlette's compression support, including threading for large responses.",
-      "significance": "asgi-gzip 0.4 updates to match Starlette's compression support, enabling thread-based compression for large responses except on Pyodide.",
-      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-      "points": [
-        "Release includes running compression tasks in threads for large responses.",
-        "Excludes threading support for Pyodide due to platform limitations.",
-        "Updates reflect the most recent implementation of gzip compression in Starlette."
-      ]
-    },
-    {
-      "summary": "A 17-year-old boy found dead with stab wounds after a car crash in Eltham, London.",
-      "significance": "Police investigating teenager's death as murder after he was found with fatal stab wounds following a car crash in London.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Teenager died at the scene on Eltham Road, Greenwich, around 00:35 GMT on Tuesday.",
-        "Police investigating as murder, no other vehicles involved in the crash.",
-        "Metropolitan Police seeking information, increased presence in the area."
-      ]
-    },
-    {
-      "summary": "Russian attacks on Zaporizhzhia and Kyiv have killed at least six people and injured nine.",
-      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-      "points": [
-        "At least six killed and nine injured in Zaporizhzhia during a three-hour Russian bombardment.",
-        "Zaporizhzhia, with a prewar population of 700,000, is near the frontline and on the Dnipro River.",
-        "Zelenskyy claims the attacks aim to split the city by destroying its bridges."
       ]
     }
   ]
