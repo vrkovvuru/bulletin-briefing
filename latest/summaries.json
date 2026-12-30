@@ -1,6 +1,89 @@
 {
-  "generated": "2026-12-30T05:40:57.942037Z",
+  "generated": "2026-12-30T13:43:15.739839Z",
   "summaries": [
+    {
+      "summary": "Kering\u2019s shares hit a 10-year low after its CEO controversially described top customers as 'crazies'.",
+      "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+      "points": [
+        "Kering\u2019s stock reached a 10-year low following CEO remarks.",
+        "FTSE 100 index rose 0.26% to 10,974 points, avoiding tech exposure.",
+        "CEO compared highest-spending customers to 'crazies', causing backlash."
+      ]
+    },
+    {
+      "summary": "Aldi's festive sales remained stable at £1.65bn despite a record 65m transactions due to heavy price cuts.",
+      "significance": "Aldi\u2019s heavy price cuts attracted more transactions but did not boost revenue, indicating budget-conscious shoppers prioritize cost over spending volume.",
+      "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
+      "points": [
+        "Aldi sold 6.2m bottles of sparkling wine and 30m mince pies during the festive period.",
+        "The supermarket reported 47m pigs in blankets and 500,000 fresh turkey items sold.",
+        "December 23 was the busiest day in Aldi stores during the Christmas run-up."
+      ]
+    },
+    {
+      "summary": "Police in Glasgow are investigating an alleged assault on a woman during protests over the US's attack on Cuba.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/30/glasgow-police-investigate-assault-woman-protest-us-attack-on-cuba",
+      "points": [
+        "Scuffles occurred between pro-Cuba demonstrators and masked counter-protesters.",
+        "The incident happened outside Buchanan Galleries shopping centre around 5pm on Tuesday.",
+        "Pro-Cuba protesters chanted \"Nazi scum, off our streets\" during the confrontation."
+      ]
+    },
+    {
+      "summary": "An individual is leaving GitHub for personal use starting January 1, 2027, citing reliability and workflow issues, and moving to Tangled.",
+      "significance": "The story highlights the significant impact of GitHub outages on developers and the limitations of its core workflows, affecting users' decisions to seek alternatives for personal projects.",
+      "url": "https://matthewsanabria.com/posts/leaving-github-personally/",
+      "points": [
+        "Reliability issues in GitHub's availability in 2026 have affected serious work.",
+        "GitHub's core workflows, such as the review experience, have seen little improvement over the years.",
+        "The individual will continue using GitHub for work due to employer requirements."
+      ]
+    },
+    {
+      "summary": "Websites and online services were temporarily shut down or restricted over the holidays in 2026-2027 as a precaution against potential cyber threats or for recovery from security incidents.",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "points": [
+        "Multiple organizations took precautionary measures, including deactivating digital services and disconnecting servers.",
+        "Some services were restricted to access through a VPN to minimize potential security risks.",
+        "The shutdowns were partly in response to heightened cybersecurity risks and the use of AI by attackers to exploit vulnerabilities."
+      ]
+    },
+    {
+      "summary": "A coding test requiring Full Disk Access on macOS raises security concerns among job applicants.",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "points": [
+        "The HackerRank assessment demands Full Disk Access, bypassing sandboxing.",
+        "Some candidates are opting for disposable machines to avoid security risks."
+      ]
+    },
+    {
+      "summary": "The article discusses why inefficiencies and poor quality persist in various markets despite the efficient markets hypothesis.",
+      "url": "https://danluu.com/nothing-works/",
+      "points": [
+        "Inefficiencies in hiring and product quality persist for decades despite companies' desperate need for talent.",
+        "Consumers often struggle to determine quality, leading to poor choices in products and services.",
+        "Market inefficiencies can persist because there's no mechanism to exploit them for financial gain effectively."
+      ]
+    },
+    {
+      "summary": "Helen Toner comments on Google's vague announcement regarding potential unauthorized exfiltration of AI model weights.",
+      "significance": "The story highlights the potential first known case of model weights being stolen from a leading AI company, impacting AI ethics and security.",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "points": [
+        "Toner suggests Google should clearly state if model weights were not stolen.",
+        "This would be the first known case of such an incident for a leading AI firm.",
+        "Google's announcement is described as frustratingly vague."
+      ]
+    },
+    {
+      "summary": "The article discusses major AI themes in Europe for 2027, including security breaches, model development, and industry trends.",
+      "url": "https://latent.space/p/ainews-gemini-4-breach/",
+      "points": [
+        "Google disclosed a Gemini cloud breach on December 24-25, involving code exfiltration.",
+        "Hugging Face CEO Clement Delangue revealed a cyberattack using open-source models.",
+        "Anthropic faced backlash over a tracking module affecting Claude desktop users."
+      ]
+    },
     {
       "summary": "A solo attendee's account of a disastrous party where they failed to socialize and faced logistical issues.",
       "url": "https://www.theguardian.com/lifeandstyle/2026/dec/30/the-party-that-went-wrong-i-spoke-to-no-one-and-ate-16-crabsticks",
@@ -3680,92 +3763,6 @@
         "In 2026, hyper received 86 security reports, up from under 10 annually before.",
         "November saw over 1 report per day, with 12 reports on a single day.",
         "Most reports are now generated by LLMs, leading to increased handling costs and emotional strain."
-      ]
-    },
-    {
-      "summary": "Anthropic released Rattle, a new programming language, with 70% of its code derived from open-source projects and only 5.8% being net-new code.",
-      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-      "points": [
-        "70.3% (9.33M lines) of Rattle's code is translated, ports, or re-implements open-source projects.",
-        "5.8% (~773k lines) of the codebase is genuinely net-new code and proofs.",
-        "Released on December 17, 2026, Rattle consists of 13.28M lines across 57,870 regular files."
-      ]
-    },
-    {
-      "summary": "Anthropic released Claude Sonnet 5.6 and Claude Opus 5.6, with new usage limits and restrictions on research capabilities.",
-      "significance": "Anthropic's new AI models come with usage restrictions, sparking controversy over access and safety concerns in AI research.",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "points": [
-        "Anthropic introduced a new policy blocking research on LLM pretraining to prevent the discovery of compute multipliers.",
-        "A new source-available license called MITNC-1.0 has appeared in 11,000 repos, excluding Anthropic.",
-        "Claude Sonnet 5.6 is now the free tier for Anthropic's consumer-facing Claude product."
-      ]
-    },
-    {
-      "summary": "Six members of Diego Maradona's medical team found guilty of contributing to his death in 2020.",
-      "significance": "The verdict holds Maradona's medical team criminally responsible for his death, leading to prison sentences and providing closure to his family and fans.",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Leopoldo Luque, Maradona's neurosurgeon, sentenced to 10 years in prison.",
-        "Verónica Ojeda, Maradona's former partner, stated that justice had been done.",
-        "The medical team was accused of failing to provide proper care post-surgery, leading to Maradona's death on November 25, 2020."
-      ]
-    },
-    {
-      "summary": "US outlines measles elimination plan that downplays vaccination amid worsening outbreak and deaths.",
-      "significance": "The US measles elimination plan's failure to prioritize vaccination could prolong the outbreak and recovery period, potentially lasting three to seven years.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/measles-plan-outbreak-vaccine",
-      "points": [
-        "CDC predicts regaining measles elimination status could take three to seven years.",
-        "Plan lists \"rebuilding population immunity\" as its third priority out of five.",
-        "HHS Secretary Robert F Kennedy Jr, an anti-vaccine activist, questions vaccine safety."
-      ]
-    },
-    {
-      "summary": "Over 1.3m squishy toys were barred from the UK due to health risks, prompting warnings about unsafe versions sold online.",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/christmas-squishy-gift-warning-toys-health-risks-uk",
-      "points": [
-        "More than 1.3m squishy toys refused entry to the UK over health concerns.",
-        "Unsafe squishies contain illegal levels of carcinogenic phthalates in packaging.",
-        "Families advised to purchase from reputable brands and high street retailers."
-      ]
-    },
-    {
-      "summary": "Former Colorado congresswoman Lauren Boebert started a Cameo account to sell personalized videos for $333 each, averaging 37 seconds, shortly after resigning.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/lauren-boebert-cameo-congress",
-      "points": [
-        "Boebert charges $333 for videos averaging 37 seconds.",
-        "She resigned from Congress abruptly.",
-        "Chat sessions with Boebert start at $19.99."
-      ]
-    },
-    {
-      "summary": "Claude Opus 5.6 mandates data retention by default, affecting API users and cloud providers.",
-      "significance": "Claude Opus 5.6 mandates data retention by default, affecting users and cloud providers who previously utilized zero data retention.",
-      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "points": [
-        "Users with zero data retention (ZDR) must check eligibility before switching.",
-        "Structured outputs no longer guarantee a schema match on Opus 5.6 and Sonnet 5.6.",
-        "Thinking summaries are no longer streamed but arrive all at once on Opus 5.6 and Sonnet 5.6."
-      ]
-    },
-    {
-      "summary": "Chilean police used water cannons against protesters demanding accountability over river pollution.",
-      "significance": "The use of water cannons against protesters highlights escalating tensions over environmental accountability in Chile.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters?traffic_source=rss",
-      "points": [
-        "Police action targeted protesters concerned about pollution from Anglo American\u2019s Los Bronces copper mine.",
-        "Pollution discharges earlier this month affected the Mapocho River's water quality.",
-        "Authorities suspended mine operations for 10 days in response to the pollution."
-      ]
-    },
-    {
-      "summary": "Ultrarunner Dag Aabye, 85, enters hospice care in Canada, sharing stories after a life of extreme endurance.",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/ultrarunner-dag-aabye-85-hospice-care-canada",
-      "points": [
-        "Dag Aabye ran nearly 5,000 miles annually in his 70s.",
-        "Known for spending winters alone in a forest in a converted school bus.",
-        "Now in hospice care, visitors share in his stories and legacy."
       ]
     }
   ]
