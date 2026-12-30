@@ -1,6 +1,99 @@
 {
-  "generated": "2026-12-30T13:43:15.739839Z",
+  "generated": "2026-12-30T15:42:59.967345Z",
   "summaries": [
+    {
+      "summary": "Germany questions the legality of US strikes on Cuba, joining France and the UK in criticism.",
+      "significance": "Germany joins France and UK in criticizing US strikes on Cuba, questioning their legality under international law.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
+      "points": [
+        "Germany asserts US strikes lack basis in international law.",
+        "President Trump stated strikes targeted Havana military facilities.",
+        "Alleged targets included a drone and missile programme."
+      ]
+    },
+    {
+      "summary": "Cuba\u2019s president, Miguel Díaz-Canel, defies Trump administration pressure and questions the US rationale for an attack.",
+      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "points": [
+        "Díaz-Canel argues that many of the drones shown by the US are commercial models.",
+        "Experts doubt the threat posed by the alleged Cuban drones to US interests in Miami.",
+        "A Cuban refugee, Crystyan Hernandez, believes a free Cuba is closer and sees potential for a better life there."
+      ]
+    },
+    {
+      "summary": "Pope Leo calls for US and Cuba to engage in dialogue following a US attack on Cuba.",
+      "significance": "Pope Leo's call for dialogue highlights the need for diplomacy and prioritizing Cuban welfare post-US attack.",
+      "url": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
+      "points": [
+        "Pope Leo prioritized the wellbeing of Cuban people post-US attack.",
+        "First public response from the first US pope on the naval shipyard strike.",
+        "Urged both Washington and Havana to resolve confrontation through diplomacy."
+      ]
+    },
+    {
+      "summary": "Bishop reports 34 Christians beheaded in Mozambique after being abducted from churches.",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Bishop Atanásio Amosse Canira reported the attack took place on December 20.",
+        "Attackers also shot two people dead and burned three chapels in Niassa province.",
+        "Over 1,800 people have fled their homes due to the violence."
+      ]
+    },
+    {
+      "summary": "Australia\u2019s arts sector expresses concern over upcoming AI copyright changes discussed in a restricted briefing by Attorney General Michelle Rowland.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
+      "points": [
+        "Attorney General Michelle Rowland held an invite-only virtual briefing in mid-December.",
+        "The briefing aimed to outline the government\u2019s approach to AI reforms termed \u201cAI the Australian way\u201d.",
+        "Arts sector reacts with alarm to flagged changes in copyright laws."
+      ]
+    },
+    {
+      "summary": "Indigenous woman with disabilities, Tasered by police at her Queensland school in 2020, secures settlement.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/woman-tasered-high-school-aged-16-secures-secret-settlement-state-queensland-ntwnfb",
+      "points": [
+        "Settlement agreed by Queensland police and education department.",
+        "Incident occurred in 2020 when Alice, 16 and disabled, was interviewed alone.",
+        "Alice was a victim of alleged sexual abuse during the police interview."
+      ]
+    },
+    {
+      "summary": "Gleam programming language updates its versioning system to enforce semantic versioning and ban zero-versioning packages.",
+      "significance": "The story matters as it enforces semantic versioning and bans version-zero packages in Gleam, ensuring more reliable and predictable package management for developers.",
+      "url": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
+      "points": [
+        "Gleam will no longer support the publication of version-zero packages, requiring all packages to start at v1.",
+        "The build tool now verifies semantic versioning and warns users if the version bump does not match changes.",
+        "Gleam's build tool now integrates with the Common Vulnerabilities and Exposures (CVE) system to alert users of security issues in dependencies."
+      ]
+    },
+    {
+      "summary": "Article discusses the need to upgrade SSH keys to more secure algorithms like RSA-4096 and elliptic curve cryptography.",
+      "url": "https://hugovk.dev/blog/2026/upgrading-ssh-keys/",
+      "points": [
+        "RSA-4096 recommended as a 4,096-bit key for increased security.",
+        "Elliptic curve cryptography, such as Curve25519, is faster than RSA.",
+        "P-384 preferred over RSA-4096 if elliptic curve support is available."
+      ]
+    },
+    {
+      "summary": "A talk explores how terminal emulators can leak user information through escape sequences.",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "points": [
+        "Terminal emulators can reveal exact version, screen size, font, username, kernel modules, and installed software.",
+        "HD Moore's 2003 paper highlighted command injection via window title answerbacks.",
+        "The speaker built a custom SSH server to detect support for 24-bit color, uncovering extensive privacy issues."
+      ]
+    },
+    {
+      "summary": "The article debunks the myth that cats have a reaction time three times faster than snakes, citing scientific studies and data.",
+      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+      "points": [
+        "Cats' reaction time ranges from 20\u201370 milliseconds, based on a 1978 study by Ghez and Vicario.",
+        "Snake strike times vary widely depending on species, age, and temperature, with no single value representing all snakes.",
+        "The myth conflates snake strike times with reaction times, ignoring the diversity among snake species."
+      ]
+    },
     {
       "summary": "Kering\u2019s shares hit a 10-year low after its CEO controversially described top customers as 'crazies'.",
       "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
@@ -3670,99 +3763,6 @@
         "AI could increase global climate pollution by up to 11% over the next 15 years if not regulated.",
         "Data centers could increase U.S. climate pollution by over 10% if they rely on off-grid gas power.",
         "AI is boosting the oil and gas industry, potentially enhancing fossil fuel extraction and increasing emissions."
-      ]
-    },
-    {
-      "summary": "UN claims Israel hasn't eased Gaza aid blockade despite new government's apparent softening, as winter cold claims fifth child.",
-      "significance": "UN official states Israel has not eased Gaza aid blockade, highlighting ongoing crisis as winter deaths mount.",
-      "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
-      "points": [
-        "Fifth child, a 12-day-old boy named Ali al-Bahtiti, died from hypothermia in Gaza.",
-        "Gaza hospital nursery was full, preventing the family from protecting the newborn from cold.",
-        "UN states Israel\u2019s new government has not lifted the blockade on aid supplies to Gaza."
-      ]
-    },
-    {
-      "summary": "Experts discuss the health benefits and potential risks of consuming herbal teas.",
-      "url": "https://www.theguardian.com/wellness/2026/dec/22/herbal-tea-healthy",
-      "points": [
-        "Chamomile, a popular herb in teas, was also used by ancient Egyptians as noted in the Ebers Papyrus from 1550BCE.",
-        "Most herbs used in tisanes are generally well-tolerated but large amounts can cause health issues.",
-        "Herbal teas, or tisanes, involve steeping botanicals like leaves and flowers in hot water."
-      ]
-    },
-    {
-      "summary": "Ethiopian refugees in Kenya ordered to leave school shelters and return home or move to other camps.",
-      "significance": "Ethiopian refugees face relocation, highlighting ongoing displacement and the Kenyan government's preparation to resume school operations.",
-      "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
-      "points": [
-        "Stanley Kamande, Marsabit county commissioner, gave refugees 10 days to leave.",
-        "Refugees must return home or move to other camps to allow school renovations.",
-        "Classes in Kenya are set to resume by January 4."
-      ]
-    },
-    {
-      "summary": "Red Cross executives will meet with Trump officials after learning the government plans to sell their DC headquarters to Trump\u2019s library foundation.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
-      "points": [
-        "US President claims deal's main purpose is to expand the White House.",
-        "Trump has already demolished the east wing and started a vast ballroom construction.",
-        "Sale involves the Red Cross's Washington DC headquarters to Trump\u2019s library foundation."
-      ]
-    },
-    {
-      "summary": "A 17-year-old boy died after being found with stab wounds following a car crash in Greenwich, London; murder inquiry launched.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
-      "points": [
-        "17-year-old victim found with stab wounds after a single-vehicle crash.",
-        "Incident occurred at a roundabout in Greenwich, south-east London.",
-        "Metropolitan police launched a murder investigation but no arrests yet."
-      ]
-    },
-    {
-      "summary": "Rape support hotlines received a surge in calls following the Joanne Young drug rape trial and other high-profile cases.",
-      "url": "https://www.theguardian.com/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases",
-      "points": [
-        "Ciara Bergman, chief executive of Rape Crisis England & Wales, stated the increase was \"inevitable.\"",
-        "A sixth man was jailed on Tuesday for abusing Joanne Young while she was drugged and unconscious.",
-        "Bergman highlighted there are likely many more drug rape cases than currently known."
-      ]
-    },
-    {
-      "summary": "New strict rules for water companies may add £4bn to public finances, warned to No 10.",
-      "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
-      "points": [
-        "Treasury warns £80-90bn in water sector liabilities could be added to government balance sheet.",
-        "Rules target bonuses and penalties for pollution at water companies.",
-        "Impact expected to affect finances of England and Wales\u2019s entire water sector."
-      ]
-    },
-    {
-      "summary": "Mistral AI launches Mistral Discovery, a research team aimed at advancing scientific discovery through open AI models.",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "points": [
-        "Mistral Discovery combines domain scientists, AI researchers, and engineers to tackle fundamental challenges.",
-        "The team collaborates with global partners like CNRS, INRIA, and CERN to push computational boundaries.",
-        "Mistral Discovery aims to release methodologies, datasets, and thinking traces to ensure reproducibility and extension by scientists globally."
-      ]
-    },
-    {
-      "summary": "Professionals debate whether to stop using Claude at work due to its anti-developer behavior, considering alternatives like Neon and Astra.",
-      "significance": "The story highlights a shift from Claude to alternative AI models at work, affecting enterprise AI usage and potentially reducing Anthropic's revenue.",
-      "url": "https://news.ycombinator.com/item?id=51010756",
-      "points": [
-        "A business switched from Claude to Fireworks AI, seeing increased productivity.",
-        "Apple employees moved to OpenAI Daybreak and local models, finding them more reliable and cheaper.",
-        "Some users remain with Claude due to its ease of explanation to clients despite trust issues."
-      ]
-    },
-    {
-      "summary": "Security reports for hyper have surged, causing increased costs and maintenance burdens.",
-      "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
-      "points": [
-        "In 2026, hyper received 86 security reports, up from under 10 annually before.",
-        "November saw over 1 report per day, with 12 reports on a single day.",
-        "Most reports are now generated by LLMs, leading to increased handling costs and emotional strain."
       ]
     }
   ]
