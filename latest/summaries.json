@@ -1,6 +1,53 @@
 {
-  "generated": "2026-12-30T15:42:59.967345Z",
+  "generated": "2026-12-30T17:42:02.248473Z",
   "summaries": [
+    {
+      "summary": "Trump claims Marco Rubio is having \"extremely good talks\" with Cuban officials, amid airstrikes and a push for a \"free Cuba\".",
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
+      "points": [
+        "Trump stated his patience with Cuba is \"not unlimited\".",
+        "Rubio reportedly speaks with Cuban officials daily, even hourly.",
+        "Airstrikes hit a military facility in Havana on Monday."
+      ]
+    },
+    {
+      "summary": "A car crashed into a Hobby Lobby craft store in Wheat Ridge, Colorado, causing minor injuries to three people.",
+      "significance": "The crash highlights potential risks of medical episodes among elderly drivers in public areas.",
+      "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "The 80-year-old driver and a passenger were unharmed.",
+        "Police are investigating if the driver had a medical episode.",
+        "Footage was released showing the car's path of destruction inside the store."
+      ]
+    },
+    {
+      "summary": "Prosecutors request jury sequestration and restrictions on courtroom video for Lindsay Clancy\u2019s upcoming March retrial.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court",
+      "points": [
+        "Prosecutors seek to ban live courtroom video streaming during Clancy's retrial.",
+        "Clancy, accused of killing her three children in 2023, faces retrial in March.",
+        "Previous trial ended in a mistrial due to the jury's inability to reach a unanimous verdict."
+      ]
+    },
+    {
+      "summary": "Ladybird browser's alpha version is now available for Windows, marking an earlier-than-planned release due to high demand.",
+      "significance": "Ladybird's early Windows release, prompted by user demand, expands accessibility to a broader audience, integrating native Windows services and gathering feedback to improve future updates.",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "points": [
+        "Available for x64 PCs, uses Direct3D for page drawing and GPU for video decoding.",
+        "Integrates with Windows services like spell checking and auto-updates.",
+        "Early version, users are encouraged to report bugs and crashes."
+      ]
+    },
+    {
+      "summary": "The article explains the workings of large language models (LLMs) through an intuitive and visual guide, focusing on the transition from bigram models to transformer-based architectures.",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "points": [
+        "Bigram models predict the next word using a table of probabilities derived from token pairs.",
+        "Transformer-based LLMs generate a new probability table for each input sequence, considering all previous tokens.",
+        "LLMs convert text into numerical embeddings, which are then processed through multiple transformer layers to generate context-aware predictions."
+      ]
+    },
     {
       "summary": "Germany questions the legality of US strikes on Cuba, joining France and the UK in criticism.",
       "significance": "Germany joins France and UK in criticizing US strikes on Cuba, questioning their legality under international law.",
@@ -3717,52 +3764,6 @@
         "Temperature forecast to drop by up to 20C across south-east Australia.",
         "Cooler conditions aiding firefighters in Victoria and Tasmania.",
         "Bushfires near Launceston, Ballarat, and South Australia\u2019s Riverland downgraded."
-      ]
-    },
-    {
-      "summary": "Family and supporters of Nolan Wells demand a congressional investigation into his death, six months after his body was found on a Mississippi island.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/nolan-wells-congressional-investigation",
-      "points": [
-        "Bernice King and NAACP members joined the Wells family at a press conference in Atlanta.",
-        "Mississippi grand jury declined to bring charges in Wells\u2019s case in September.",
-        "Two autopsies concluded the cause and manner of Wells\u2019s death were undetermined."
-      ]
-    },
-    {
-      "summary": "UK's power grid operator, Neso, may need additional funding due to rising costs of maintaining power balance.",
-      "url": "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
-      "points": [
-        "Neso anticipates needing extra liquidity before April.",
-        "The need arises from increased costs of balancing the power grid.",
-        "Claims of cover-ups and poor governance accompany the financial concerns."
-      ]
-    },
-    {
-      "summary": "OpenRouter launches \"Verified ZDR,\" a new tier ensuring higher data retention standards for providers.",
-      "significance": "OpenRouter's Verified ZDR program introduces stricter data retention standards and independent audits, affecting how user data is handled by AI providers.",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "points": [
-        "Modal is the first provider to join Verified ZDR, passing quarterly independent audits.",
-        "Providers must meet strict criteria, including not writing data to persistent storage or logs.",
-        "Audits are conducted by approved security firms every three months to maintain Verified status."
-      ]
-    },
-    {
-      "summary": "Users reminded to upvote interesting stories on Hacker News' /newest page to influence front page content.",
-      "url": "https://news.ycombinator.com/item?id=51008888",
-      "points": [
-        "Upvoting boosts points of stories on the /newest page.",
-        "/pool offers an alternative front page for those unsatisfied with the official one.",
-        "Users with 31 karma can flag content that breaks site rules."
-      ]
-    },
-    {
-      "summary": "Studies reveal that AI's impact on climate change is worse than previously understood, potentially increasing global emissions significantly.",
-      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "points": [
-        "AI could increase global climate pollution by up to 11% over the next 15 years if not regulated.",
-        "Data centers could increase U.S. climate pollution by over 10% if they rely on off-grid gas power.",
-        "AI is boosting the oil and gas industry, potentially enhancing fossil fuel extraction and increasing emissions."
       ]
     }
   ]
