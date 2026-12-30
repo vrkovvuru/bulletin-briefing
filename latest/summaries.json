@@ -1,6 +1,63 @@
 {
-  "generated": "2026-12-30T17:42:02.248473Z",
+  "generated": "2026-12-30T19:42:10.812228Z",
   "summaries": [
+    {
+      "summary": "Cuban president vows never to surrender amid global condemnation of Trump's airstrikes.",
+      "significance": "The story highlights ongoing tensions and international condemnation of US actions against Cuba under Trump's administration.",
+      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "points": [
+        "Miguel Díaz-Canel called the attack on Havana \"ridiculous.\"",
+        "Cuba's leaders refuse to \"kneel before the empire.\"",
+        "Global leaders condemn Trump administration's airstrikes."
+      ]
+    },
+    {
+      "summary": "Argentinian filmmaker Pablo Aparo's documentary \"The Victors\" about Falkland Islanders faced skepticism, taking eight years to complete.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/30/who-is-living-there-argentine-film-makers-passion-project-reveals-falkland-islanders-as-they-are",
+      "points": [
+        "Pablo Aparo spent eight years creating the 99-minute film.",
+        "Islanders initially suspected Aparo of being a British spy.",
+        "The film, titled \"Los Vencedores\" in Spanish, reveals life on the Falkland Islands."
+      ]
+    },
+    {
+      "summary": "New Year\u2019s Eve revellers in Scotland may experience snow and icy conditions.",
+      "significance": "The story matters as it alerts Hogmanay revellers to potential snow and ice, changing plans and conditions for New Year\u2019s Eve celebrations in Scotland.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/30/hogmanay-revellers-scotland-snow-new-years-eve",
+      "points": [
+        "Met Office issued a yellow weather warning for snow and ice on 31 December.",
+        "Warning covers much of Scotland, including Edinburgh and Glasgow.",
+        "Snow could fall despite December having some of the highest temperatures on record."
+      ]
+    },
+    {
+      "summary": "The NHS has relied on private ambulance firms to respond to millions of emergency 999 calls due to staffing shortages.",
+      "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
+      "points": [
+        "Private firms attended 2,183,250 emergency calls between April 2020 and March 2025.",
+        "The number of calls responded to by private providers rose 35% from 2021-22 to 2024-25.",
+        "In some areas, private ambulances attend up to 10% of all emergency callouts."
+      ]
+    },
+    {
+      "summary": "Gucci boss Luca de Meo's leaked comments about customers as 'crazies' led to a sell-off of Kering shares.",
+      "url": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
+      "points": [
+        "Leaked video of de Meo calling Gucci's top clients 'crazies' triggered share sell-off.",
+        "François-Henri Pinault chose de Meo for his turnaround expertise from car industry roles.",
+        "De Meo was brought in to address declining sales at the luxury brand Gucci."
+      ]
+    },
+    {
+      "summary": "The author details issues with USB-C devices and adapters, highlighting non-compliance and technical limitations.",
+      "significance": "The story highlights issues with USB-C compliance among manufacturers, affecting user experiences and emphasizing the importance of adhering to official specifications.",
+      "url": "https://chuck.is/usb-c/",
+      "points": [
+        "Cheap USB-C Ethernet switch from Amazon only works with USB-C to USB-A cable due to missing 5.1 kΩ resistors.",
+        "Reputable USB-C powered switches from Cudy and Cable Matters comply with USB-C standards and work with USB-C to USB-C cables.",
+        "USB-C to USB-A adapters can limit speeds to USB 2.0 levels if not oriented correctly, affecting performance of connected devices like Ethernet dongles."
+      ]
+    },
     {
       "summary": "Trump claims Marco Rubio is having \"extremely good talks\" with Cuban officials, amid airstrikes and a push for a \"free Cuba\".",
       "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
@@ -3707,63 +3764,6 @@
         "At least six killed and nine injured in Zaporizhzhia during a three-hour Russian bombardment.",
         "Zaporizhzhia, with a prewar population of 700,000, is near the frontline and on the Dnipro River.",
         "Zelenskyy claims the attacks aim to split the city by destroying its bridges."
-      ]
-    },
-    {
-      "summary": "A medication for managing missed miscarriages may soon be PBS-subsidised, reducing costs for thousands of women.",
-      "significance": "The story matters because it indicates potential PBS listing for medication managing missed miscarriages, making treatment more affordable for thousands of women.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
-      "points": [
-        "The Pharmaceutical Benefits Advisory Committee recommended MS-2 Step for PBS subsidy in November.",
-        "MS-2 Step combines mifepristone and misoprostol for at-home treatment.",
-        "Women could pay as little as $25 for the medication if listed on the PBS."
-      ]
-    },
-    {
-      "summary": "Trump warmly welcomes new Israeli PM Eisenkot to Mar-a-Lago for talks on Iran and regional tensions.",
-      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
-      "points": [
-        "Trump and Eisenkot meet at Mar-a-Lago for first discussions since Netanyahu's ouster.",
-        "Talks likely to focus on preventing Iran from acquiring nuclear weapons.",
-        "Trump signals unwillingness to support Netanyahu\u2019s protest campaign against new government."
-      ]
-    },
-    {
-      "summary": "Egyptian singer Mohamed Mounir, known for blending Nubian melodies with pop and other genres, died at 72.",
-      "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-      "points": [
-        "Egypt\u2019s culture ministry called Mounir a unique artist.",
-        "Mounir's music combined Nubian melodies with pop, jazz, and reggae.",
-        "He died on Monday at the age of 72."
-      ]
-    },
-    {
-      "summary": "Spritely Goblins v0.19.0 introduces an end-to-end encrypted relay system called \"prelay\".",
-      "url": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
-      "points": [
-        "Introduces \"prelay\" system for encrypted relays, allowing users on different servers to communicate.",
-        "Relay system requires minimal resources, deployable on cheap VPS or home computers.",
-        "Racket version of Goblins not updated yet, causing interoperability issues with Guile Goblins."
-      ]
-    },
-    {
-      "summary": "Anthony Barry, England's assistant manager, is close to becoming Ipswich's new manager after Gary O\u2019Neil's sacking.",
-      "significance": "Anthony Barry's potential appointment as Ipswich manager marks his first senior managerial role, following Gary O\u2019Neil's sacking and aiming to improve Ipswich's Premier League standing.",
-      "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
-      "points": [
-        "Gary O\u2019Neil sacked following Ipswich\u2019s 4-0 loss to Brighton.",
-        "Barry, 40, seeks his first senior managerial role at Ipswich.",
-        "Ipswich currently 19th in Premier League, near relegation zone."
-      ]
-    },
-    {
-      "summary": "Australia's south-east to experience a significant temperature drop and cooler conditions on Christmas Day, offering relief from bushfires.",
-      "significance": "Cooler weather provides relief for firefighters battling bushfires in Australia's southeast.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-      "points": [
-        "Temperature forecast to drop by up to 20C across south-east Australia.",
-        "Cooler conditions aiding firefighters in Victoria and Tasmania.",
-        "Bushfires near Launceston, Ballarat, and South Australia\u2019s Riverland downgraded."
       ]
     }
   ]
