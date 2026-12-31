@@ -1,6 +1,45 @@
 {
-  "generated": "2026-12-31T19:41:44.430678Z",
+  "generated": "2026-12-31T21:42:08.131723Z",
   "summaries": [
+    {
+      "summary": "Mary Bell, who killed two young boys in Newcastle in the 1960s, has died.",
+      "significance": "The death of Mary Bell, who killed two young boys in the 1960s, affects the victims' families who were only recently informed, providing potential closure after decades.",
+      "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Bell was 10 and 11 years old when she killed Martin Brown and Brian Howe in 1968.",
+        "She was given a new identity and anonymity upon release in 1980 and again in 2003.",
+        "Martin Brown's sisters were devastated to learn of Bell's death only by chance."
+      ]
+    },
+    {
+      "summary": "Trump states the US is working to evacuate Americans stranded in Cuba after disrupted flights following a US strike.",
+      "significance": "The story matters as it addresses the immediate impact of US military action on civilians, prioritizing the evacuation of stranded Americans from Cuba.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+      "points": [
+        "Trump told NBC News the US is working to get stranded Americans out of Cuba.",
+        "Commercial flights to Cuba were disrupted after the first US military action since 1961.",
+        "Reports indicate thousands of US citizens are stranded in Cuba."
+      ]
+    },
+    {
+      "summary": "Grok 5, a new AI model for coding and engineering, is launched in beta, showcasing superior performance in various benchmarks and real-world tasks.",
+      "significance": "Grok 5 surpasses existing models in engineering and coding tasks, significantly enhancing capabilities in complex problem-solving and creative projects.",
+      "url": "https://spacexsi.com/news/grok-5",
+      "points": [
+        "Grok 5 outperforms other models on SpaceX and Tesla engineering benchmarks.",
+        "During beta, API pricing is 50% off with higher usage limits.",
+        "Grok 5 successfully reconstructed San Francisco and Manhattan in 3D, using detailed data and generating millions of lines of code."
+      ]
+    },
+    {
+      "summary": "HS2, the UK's high-speed rail project, faces significant delays and cost overruns, with moon landings likely to occur before its completion.",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "points": [
+        "HS2's cost is now expected to be £87.7bn, a 42%-139% increase since 2013.",
+        "Services between Old Oak Common and Birmingham delayed until between May 2036 and October 2039.",
+        "The Artemis moon mission, costing £61bn, is set for early 2028, likely before HS2 completion."
+      ]
+    },
     {
       "summary": "Intensifying conflict in Sudan raises concerns of war spreading to neighboring countries.",
       "significance": "The intensifying conflict in Sudan raises concerns of regional spillover, affecting neighboring countries like Ethiopia.",
@@ -3727,43 +3766,6 @@
         "Letter led by Senator Peter Welch targets Israel\u2019s new prime minister.",
         "Request made less than two weeks into Eisenkot\u2019s tenure.",
         "Delivered a day after Eisenkot met with Donald Trump."
-      ]
-    },
-    {
-      "summary": "ICE officer fired after fatally shooting a Colombian man in Maine in July.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/ice-fires-agent-fatally-shot-colombian-maine",
-      "points": [
-        "David Brouillette dismissed for improperly using a database.",
-        "Johan Sebastián Durán Guerrero, 25, was shot on July 13 in Biddeford.",
-        "Durán Guerrero was not the intended target and lacked a removal order."
-      ]
-    },
-    {
-      "summary": "UAE official's entity donates 49% stake in Trump family's crypto venture to a charitable trust.",
-      "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
-      "points": [
-        "Entity backed by UAE's national security adviser, Sheikh Tahnoon bin Zayed al-Nahyan, made the donation.",
-        "Stake was gifted to a charitable trust overseen by a former Democratic US senator.",
-        "Donation occurred weeks before Democrats are set to take control of the US Congress."
-      ]
-    },
-    {
-      "summary": "A 1980s UM66T chip that plays Christmas melodies was reverse-engineered to reveal its internal structure and functionality.",
-      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "points": [
-        "The UM66T chip plays three Christmas songs: \"Jingle Bells,\" \"Santa Claus is Coming to Town,\" and \"We Wish You a Merry Christmas.\"",
-        "The chip is 1.8mm x 1.8mm in size and packaged in a 3-pin package resembling a transistor.",
-        "Reverse-engineering involved dissolving the epoxy package in boiling sulfuric acid to expose the silicon die."
-      ]
-    },
-    {
-      "summary": "SpaceX slowed Starlink speeds in Ukraine due to unauthorized drone use, disrupting military operations.",
-      "significance": "SpaceX's action highlights the tension between commercial and military uses of its technology, impacting Ukraine's military operations against Russia.",
-      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-      "points": [
-        "SpaceX imposed speed limits on Starlink in Ukraine in October.",
-        "Action taken after discovering US Air Force contract misuse for drone warfare.",
-        "Ukrainian officials stated this move disrupted military operations against Russia."
       ]
     }
   ]
