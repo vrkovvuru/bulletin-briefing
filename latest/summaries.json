@@ -1,6 +1,54 @@
 {
-  "generated": "2026-12-31T17:41:46.575951Z",
+  "generated": "2026-12-31T19:41:44.430678Z",
   "summaries": [
+    {
+      "summary": "Intensifying conflict in Sudan raises concerns of war spreading to neighboring countries.",
+      "significance": "The intensifying conflict in Sudan raises concerns of regional spillover, affecting neighboring countries like Ethiopia.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+      "points": [
+        "Sudanese army accuses Ethiopia of harboring Rapid Support Forces for attacks.",
+        "Ethiopia denies involvement, accuses Sudan of attempting to draw it into the conflict.",
+        "Experts discuss potential for regional spread of Sudan's internal conflict."
+      ]
+    },
+    {
+      "summary": "Cubans call for government change following a US attack on a Havana shipyard.",
+      "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "US attacked a shipyard in Havana, Cuba's capital.",
+        "Some Cubans believe nothing good comes from war.",
+        "Others desire significant change to improve their living conditions."
+      ]
+    },
+    {
+      "summary": "Cuba released dissident Manuel Cuesta Morúa, who was arrested and is now under house arrest.",
+      "significance": "Release of dissident Manuel Cuesta Morúa under house arrest eases fears of crackdown on activists in Cuba.",
+      "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+      "points": [
+        "Manuel Cuesta Morúa, 64, fined and placed under house arrest.",
+        "His arrest raised fears of a crackdown on activists in Cuba.",
+        "The Council for a Democratic Transition in Cuba announced his release."
+      ]
+    },
+    {
+      "summary": "Article recommends using RSA-4096 for encryption, arguing it is more trustworthy than alternatives tied to the NSA.",
+      "significance": "The story matters as it advises sysadmins to use RSA-4096 for security, highlighting distrust in NSA-recommended cryptography and the absence of practical quantum threats.",
+      "url": "https://just-use-rsa-4096-and-stop-caring.com/",
+      "points": [
+        "RSA-4096 has been publicly analyzed for nearly 50 years.",
+        "As of 2026, no quantum computer can factor RSA-2048 moduli.",
+        "FIPS 140-3 validation does not guarantee system security."
+      ]
+    },
+    {
+      "summary": "River-1-Base, a 2.66T-parameter model, outperforms larger models with less pretraining compute.",
+      "url": "https://river.ai/river-1-base",
+      "points": [
+        "River-1-Base achieves 52.8B active parameters per token with 50.4× sparsity.",
+        "Trained with 1.5T-token pretraining compute, it outperforms models with up to 33T-token compute.",
+        "Model is available on Hugging Face under a permissive license requiring \"River\" in downstream models."
+      ]
+    },
     {
       "summary": "Oil prices surged after reports suggested Trump was considering new military actions against Iran.",
       "significance": "The story matters as it highlights potential military tensions between the US and Iran that could significantly impact global oil prices and supply stability.",
@@ -3716,51 +3764,6 @@
         "SpaceX imposed speed limits on Starlink in Ukraine in October.",
         "Action taken after discovering US Air Force contract misuse for drone warfare.",
         "Ukrainian officials stated this move disrupted military operations against Russia."
-      ]
-    },
-    {
-      "summary": "A winter storm over 1,000 miles wide is intensifying, causing tornadoes, blizzard warnings, and power outages across the US.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-winter-storms-christmas",
-      "points": [
-        "At least one person died in Texas due to tornadoes.",
-        "26,106 homes and businesses in Texas were without power as of 12pm.",
-        "The storm is expected to strengthen on Wednesday as holiday travel begins."
-      ]
-    },
-    {
-      "summary": "Labour MP Al Carns urges thieves to return his military medals stolen in a Dorset burglary.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset",
-      "points": [
-        "Thieves stole all medals from Carns's 24 years of military service.",
-        "Carns served with Royal Marines commandos and the Special Boat Service.",
-        "He posted images of the stolen medals on social media to recover them."
-      ]
-    },
-    {
-      "summary": "Former Labour aide Matthew Torbitt sentenced for fraud related to parliamentary expenses.",
-      "url": "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
-      "points": [
-        "Matthew Torbitt admitted to two counts of fraud by false representation.",
-        "Torbitt, a former Labour aide, was sentenced on Wednesday.",
-        "He is a political commentator who appears on GB News."
-      ]
-    },
-    {
-      "summary": "Over 100 MPs earned a total of £8m from second jobs and freelance work, raising calls for income restrictions.",
-      "url": "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m",
-      "points": [
-        "Labour promised to ban MPs from paid advisory roles but dozens still work for multiple companies.",
-        "Kemi Badenoch\u2019s senior team includes members earning from lobbying, financial services, and AI firms.",
-        "Campaigners are advocating for curbs on MPs' outside income following the disclosure."
-      ]
-    },
-    {
-      "summary": "A 24-year-old woman was arrested for allegedly attacking two women with bleach powder on New York's subway.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/new-york-subway-bleach-attacks-arrest",
-      "points": [
-        "Davina Baldwin, 24, targeted a pregnant reality TV star and another woman.",
-        "The attacks occurred hours apart at different subway locations.",
-        "Recent incidents have heightened safety concerns on New York\u2019s subway system."
       ]
     }
   ]
