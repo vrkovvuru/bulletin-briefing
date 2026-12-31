@@ -1,6 +1,79 @@
 {
-  "generated": "2026-12-30T23:42:12.850472Z",
+  "generated": "2026-12-31T01:42:40.429915Z",
   "summaries": [
+    {
+      "summary": "Al Jazeera cameraman Al-Tayeb Hassan killed in a drone strike on a hotel in Gadarif, Sudan.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+      "points": [
+        "The attack occurred in Gadarif, a city about 410km southeast of Khartoum.",
+        "Sudanese military source indicated the drones belonged to the Rapid Support Forces (RSF)."
+      ]
+    },
+    {
+      "summary": "Report criticizes officials for failing to investigate abuse reports at Jeffrey Epstein's New Mexico ranch.",
+      "significance": "The report highlights failures in investigating abuse allegations at Epstein's ranch, impacting survivors and challenging law enforcement's response.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
+      "points": [
+        "Report from New Mexico Survivors\u2019 Truth Commission condemns law enforcement inaction.",
+        "Study, nearly a year-long, includes interviews with workers at Zorro Ranch.",
+        "Workers observed young women at the ranch but did not report underage or troubled individuals."
+      ]
+    },
+    {
+      "summary": "Ute driver charged with murder after allegedly hitting and killing a motorcyclist in Greta, NSW.",
+      "significance": "A driver charged with murder highlights consequences of alleged hit-and-run, affecting local community and setting a precedent for legal repercussions in similar cases.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
+      "points": [
+        "Brodie Trembath, 24, did not apply for bail during court appearance.",
+        "Incident occurred on Wednesday night around 11pm on High Street in Greta.",
+        "Motorcyclist, 28 years old, died at the scene despite paramedic treatment."
+      ]
+    },
+    {
+      "summary": "A federal judge denied Google, Meta, and TikTok's request to block California's new law limiting youth social media use.",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+      "points": [
+        "Judge Edward Davila rejected the preliminary injunction request in a 61-page order.",
+        "The law aims to prohibit 'psychologically exploitative features' starting 1 January.",
+        "Companies argued the law violates free speech and federal laws, deemed unlikely to succeed."
+      ]
+    },
+    {
+      "summary": "Fed officials indicate more rate hikes are needed in 2027 due to persistent inflation and economic growth.",
+      "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+      "points": [
+        "Nearly all officials agreed on further rate increases at the December meeting.",
+        "The Fed approved a quarter-point rate increase to a 4-4.25% range in their last meeting.",
+        "Officials are split between needing two or three more rate increases in the coming months."
+      ]
+    },
+    {
+      "summary": "Instructions for installing Anubis on SteamOS using system extensions.",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "points": [
+        "Anubis can be installed via a filesystem image downloaded from GitHub.",
+        "Use `sudo install -m 0644` to place the Anubis image in `/var/lib/extensions/`.",
+        "SteamOS uses a controlled mutability system, requiring specific steps to avoid boot issues."
+      ]
+    },
+    {
+      "summary": "A new quasihalting Turing Machine (TM) has set a record for BBB(3, 3), demonstrating unique behavior in its operation.",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "points": [
+        "The TM quasihalts by entering a single-step loop moving away from all marks, known as spinout.",
+        "When the TM spins out, the tape is left in a tidy condition, with a specific pattern.",
+        "The best known value for BBB(5,2) is approximately 10↑↑10, but this new TM may lead to higher estimates."
+      ]
+    },
+    {
+      "summary": "Amos Wenger reflects on his journey from coding to a broader role in invention.",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "points": [
+        "Wenger enjoyed coding in his twenties but feels he has moved beyond it.",
+        "He clarifies he never aspired to be a software engineer or an artisanal coder.",
+        "As a child, Wenger wanted to be an inventor, a goal he feels he is now achieving."
+      ]
+    },
     {
       "summary": "Russia launched a significant missile and drone attack on Ukraine just before a ceasefire was set to begin.",
       "significance": "The story highlights ongoing conflict despite diplomatic efforts for peace, affecting Ukraine's stability and international relations.",
@@ -3688,82 +3761,6 @@
         "Clint Eastwood's career spanned eight decades, showcasing versatility across genres.",
         "Known for iconic elements like \"The poncho, The cigar, The squint.\"",
         "Arnold Schwarzenegger led tributes to Eastwood, highlighting his cinematic impact."
-      ]
-    },
-    {
-      "summary": "North Korea criticizes Japan's new security strategy, calling it reckless and warning it could turn Japan into a war state.",
-      "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
-      "points": [
-        "North Korea claims Japan's military buildup diversifies its capability for preemptive strikes.",
-        "Japan recently announced a national security overhaul and increased its defense budget.",
-        "Pyongyang warns Japan's actions could make it a target."
-      ]
-    },
-    {
-      "summary": "WLBR, a non-profit supporting GIMP development, was founded by twelve members to ensure sustainable, community-driven software development.",
-      "significance": "WLBR, a non-profit supporting GIMP development, aims to sustain creative Free Software and its community-driven model, ensuring continued access to artistic tools.",
-      "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
-      "points": [
-        "Founded by twelve members, including Michael Natterer and Jehan, to support GIMP.",
-        "Aims to provide development grants and fund community events.",
-        "WLBR is an EU entity, with most contributors based in Europe."
-      ]
-    },
-    {
-      "summary": "UTM 5 introduces new features for Apple Virtualization, including snapshots, disposable VMs, and improved graphics support.",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "points": [
-        "Vulkan 1.3 and OpenGL 4.1 support added for Linux guests with VirtIO Venus drivers and Apple Core OpenGL backend.",
-        "Snapshots feature allows saving and restoring VM states, compatible with QEMU VMs on macOS and iOS 26, and Apple VMs on macOS 27.",
-        "Enhanced iPhone Duo support with a new laptop mode that turns the bottom half of the folded screen into a keyboard or touchpad."
-      ]
-    },
-    {
-      "summary": "Yemen\u2019s Houthis blame Saudi Arabia for a strike that killed at least 19 civilians, including children, and announce retaliatory attacks.",
-      "significance": "The story highlights the escalating conflict's impact on civilian casualties and potential retaliatory attacks, affecting regional stability and oil prices.",
-      "url": "https://www.theguardian.com/world/2026/dec/23/yemens-houthis-blame-saudi-strike-oil-prices-rise",
-      "points": [
-        "Houthis claim Saudi strike killed 19 civilians, including 12 children and three women, at a camp outside Sana\u2019a.",
-        "At least 35 people were also wounded in the attack on the minority group\u2019s encampment.",
-        "Houthis announced three retaliatory strikes on Saudi energy facilities in response to the incident."
-      ]
-    },
-    {
-      "summary": "Protest laws aimed at controlling Invasion Day rally were delayed due to opposition from Greens, Labor, and One Nation.",
-      "significance": "The story matters because it shows political opposition delaying controversial protest laws intended for Invasion Day, affecting potential regulations on public gatherings.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
-      "points": [
-        "Debate on move-on laws delayed until February.",
-        "Coalition government planned to pass six pieces of legislation before Christmas.",
-        "Laws intended for managing protests on January 26 Invasion Day rally."
-      ]
-    },
-    {
-      "summary": "Australian government bodies, including Asic, are shutting down online services during the Christmas break due to a series of cyber-attacks.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
-      "points": [
-        "Corporate regulator Asic apologizes for the disruption to businesses.",
-        "Medical records of blood donors at a research institute were exposed.",
-        "State Trustees Victoria faced a hack where people\u2019s bank details were accessed."
-      ]
-    },
-    {
-      "summary": "Legendary actor and director Clint Eastwood, known for his roles in Westerns and thrillers, has died at 96.",
-      "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
-      "points": [
-        "Eastwood's career in Hollywood lasted over eight decades.",
-        "He died on his ranch in Carmel, California.",
-        "Susie Arons, a family spokesperson, announced his death."
-      ]
-    },
-    {
-      "summary": "Cloudflare removed a statement from their Responsible AI page that they don't train LLMs on user data.",
-      "significance": "Cloudflare's update reflects their shift in AI practices, removing a statement that became factually inaccurate after they began training their own models.",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "points": [
-        "Cloudflare released models Clef and Clef-flash in October, which are fine-tuned versions of Qwen.",
-        "The statement was removed by December 15, as it became factually inaccurate when they started training their own models.",
-        "There is concern about potential legal implications of training on data obtained from sources like Common Crawl."
       ]
     }
   ]
