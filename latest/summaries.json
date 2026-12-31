@@ -1,6 +1,26 @@
 {
-  "generated": "2026-12-31T21:42:08.131723Z",
+  "generated": "2026-12-31T23:41:22.995371Z",
   "summaries": [
+    {
+      "summary": "U.S. raises tariffs on Canadian vehicles and auto parts to 35%.",
+      "significance": "The U.S. tariff increase on Canadian vehicles and auto parts to 35% escalates trade tensions and impacts auto supply chains and consumers on both sides of the border.",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+      "points": [
+        "Tariffs announced by President Trump on New Year's Eve 2024.",
+        "Aims to protect U.S. automotive industry and prioritize American workers.",
+        "Complicates integrated U.S.-Canada supply chains, impacting auto parts makers."
+      ]
+    },
+    {
+      "summary": "A history professor at UC Santa Cruz initiates a crowdsourced project to tackle historical problems using combined human and AI efforts.",
+      "significance": "The story matters as it introduces a collaborative platform for tackling historical problems, leveraging AI and collective human expertise, highlighting the potential for significant advancements in historical research.",
+      "url": "https://historyproblems.com/about",
+      "points": [
+        "The project, inspired by the Clay Mathematics Institute's millennium problems, focuses on historical challenges.",
+        "AI models like GPT-6 and Claude Opus 5.5 are used to explore historical archives, aiding in multilingual searches.",
+        "Collaboration between historians, archivists, and AI is highlighted as crucial for progress, especially in digitizing primary sources."
+      ]
+    },
     {
       "summary": "Mary Bell, who killed two young boys in Newcastle in the 1960s, has died.",
       "significance": "The death of Mary Bell, who killed two young boys in the 1960s, affects the victims' families who were only recently informed, providing potential closure after decades.",
@@ -3747,25 +3767,6 @@
         "Migrated in November 2026, costing 3\u20ac/month for 20GB of mail space.",
         "Chose mailbox.org for its good IMAP support despite web mailer limitations.",
         "Migration involved setting up MX, DKIM, DMARC records and enabling mail forwarding."
-      ]
-    },
-    {
-      "summary": "US judge temporarily halted the Trump administration's plan to deport over 4,400 Somali refugees.",
-      "significance": "A federal judge's temporary block halts the deportation of over 4,400 Somali refugees, responding to a legal challenge by advocacy groups.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-      "points": [
-        "Judge Myong Joun in Boston issued a temporary block.",
-        "The halt is in place until January 8th.",
-        "The decision affects more than 4,400 Somali immigrants admitted as refugees."
-      ]
-    },
-    {
-      "summary": "Over 20 Democratic senators urge Israel's PM Eisenkot to lift a ban preventing critically ill Gazan Palestinians from accessing East Jerusalem and West Bank hospitals.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
-      "points": [
-        "Letter led by Senator Peter Welch targets Israel\u2019s new prime minister.",
-        "Request made less than two weeks into Eisenkot\u2019s tenure.",
-        "Delivered a day after Eisenkot met with Donald Trump."
       ]
     }
   ]
