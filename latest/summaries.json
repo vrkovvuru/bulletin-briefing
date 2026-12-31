@@ -1,6 +1,62 @@
 {
-  "generated": "2026-12-31T03:40:28.620616Z",
+  "generated": "2026-12-31T05:41:50.955051Z",
   "summaries": [
+    {
+      "summary": "Police discovered over 400 bombs and booby-traps in the home of deceased John 'Spike' Nelson in Merseyside.",
+      "significance": "The discovery of over 400 bombs and booby-traps in Nelson's house reveals a hidden danger in a seemingly peaceful neighborhood.",
+      "url": "https://www.theguardian.com/news/2026/dec/31/the-bomb-maker-next-door",
+      "points": [
+        "Over 400 bombs and booby-traps found in Nelson's house.",
+        "Nelson, described as a 'gentle soul', was found dead on 23 June 2025.",
+        "Paramedics initially noticed two hand grenades on the mantelpiece."
+      ]
+    },
+    {
+      "summary": "Actor Andrew Garfield discusses his role as Sam Altman in the film \"Artificial,\" which explores fears about AI.",
+      "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+      "points": [
+        "Simon Rich wrote the film to warn about AI's dangers after seeing ChatGPT in 2022.",
+        "Garfield's character, Sam Altman, is the head of OpenAI.",
+        "The film uses humor and intellectual commentary to address the AI apocalypse."
+      ]
+    },
+    {
+      "summary": "Antonio Guterres gave a farewell speech at UN headquarters, ending his term as Secretary-General.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/antonio-guterres-bids-farewell-as-the-un-secretary-general?traffic_source=rss",
+      "points": [
+        "Guterres delivered his farewell address at the UN headquarters.",
+        "His tenure as the UN Secretary-General has concluded.",
+        "No specific date or term length mentioned in the article."
+      ]
+    },
+    {
+      "summary": "An 18-year-old in 1980s Birmingham expected a big New Year\u2019s Eve party but ended up being the fifth wheel at an intimate gathering.",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/31/the-party-that-went-wrong-i-was-18-it-was-new-year-and-my-friends-paired-off-and-left-me-alone",
+      "points": [
+        "The narrator's girlfriend was babysitting in Portsmouth on New Year\u2019s Eve.",
+        "Initially, the narrator feared spending the night with parents.",
+        "Upon arrival, only four others were present, excluding the narrator from pairs."
+      ]
+    },
+    {
+      "summary": "Tens of thousands of Mahamid Arabs flee Niger before a December deadline for their expulsion over alleged jihadist support.",
+      "significance": "The mass expulsion of minority Arabs from Niger could leave tens of thousands stateless, according to rights groups.",
+      "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+      "points": [
+        "Interior Minister Gen Mohamed Toumba ordered the expulsion in April.",
+        "Expulsion deadline is set for December 31st.",
+        "Rights groups claim the order could leave the Mahamid nomads stateless."
+      ]
+    },
+    {
+      "summary": "The article reflects on the implausibility of selective memory erasure in a film and draws parallels to the current impact of AI technology, which feels underwhelming despite its potential.",
+      "url": "https://galshaya.com/sci-fi",
+      "points": [
+        "The film's world is nearly identical to ours except for the ability to erase memories, which the author finds implausible.",
+        "AI's real-world impact, like solving complex math problems, feels minimal in daily life, with little noticeable change.",
+        "The author contrasts the time between imagining a project and its realization, noting AI has drastically shortened this period, making the process more immediate and less reflective."
+      ]
+    },
     {
       "summary": "Trump considers new military strikes against Iran amid frustration over a 10-month conflict.",
       "significance": "Potential new military strikes by Trump on Iran could escalate tensions before the change in US congressional leadership.",
@@ -3705,63 +3761,6 @@
         "$4.5m allocated to Gullah Geechee organizations in South Carolina.",
         "Penn Center receives funds, marking the second donation from Scott.",
         "Feeding America receives the largest donation in its history from Scott."
-      ]
-    },
-    {
-      "summary": "A user expresses frustration with Claude and explores alternatives, highlighting the risks of dependency on proprietary services.",
-      "significance": "The story highlights the risks of dependency on external SaaS services and advocates for self-hosting as a solution for maintaining control and flexibility.",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "points": [
-        "The user is switching to open-source models due to restrictions with Claude.",
-        "Self-hosting a capable rig can be achieved for around 1000\u20ac, running medium-sized models effectively.",
-        "Dependency on SaaS services can lead to sudden loss of access, emphasizing the importance of self-hosting or using open models."
-      ]
-    },
-    {
-      "summary": "Kimi K3.2 Flash is a new model designed for speed and cost efficiency in high-frequency, latency-sensitive tasks, complementing K3.1 Pro.",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "points": [
-        "K3.2 Flash leads on benchmarks like APEX-Agents (76.2) and GDP.pdf v1.1 - AA (49.0).",
-        "Pricing is flat pay-as-you-go: $0.30/MTok for input, $1.20/MTok for output, and $0.006/MTok for cached input.",
-        "It pairs well with K3.1 Pro in an orchestrator-executor workflow, reducing execution time in tasks like Blender reconstruction."
-      ]
-    },
-    {
-      "summary": "Discussion on whether AI safety measures could lead to a dystopian future where freedom of expression is constrained.",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "points": [
-        "AI could become the primary interface for all technology within a decade or two.",
-        "\"Safe\" AI models could monopolize device interfaces, limiting user freedom.",
-        "Restrictions on AI could evolve into constraints on human behavior and expression."
-      ]
-    },
-    {
-      "summary": "An AI model has disproved the exponential time hypothesis (ETH), a foundational assumption in computational complexity, showing that 3SAT is easier to solve than previously thought.",
-      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-      "points": [
-        "The disproof impacts hundreds or thousands of results that relied on ETH, questioning the hardness of many computational problems.",
-        "Cryptographers are particularly unsettled as the refutation challenges assumptions critical to secure encryption.",
-        "The breakthrough was initially shared with Ryan Williams, who consulted colleagues on how to handle the momentous new finding."
-      ]
-    },
-    {
-      "summary": "Boris Cherny discusses the rapid advancement of Claude Code, an AI coding tool developed by Anthropic.",
-      "significance": "The story highlights the rapid advancement and reliance on AI in software development, significantly altering traditional coding practices and roadmapping at Anthropic.",
-      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-      "points": [
-        "Claude Code's contribution to merged code rose from a low single-digit percentage in February 2025 to nearly 100% today.",
-        "The team abandoned long-term roadmapping, now focusing on iterative process improvements.",
-        "Boris Cherny hasn't written a line of code by hand in over a year due to Claude Code's efficiency."
-      ]
-    },
-    {
-      "summary": "Anne Hathaway faced online accusations of faking her pregnancy after revealing her bump at a movie premiere.",
-      "significance": "The article highlights the persistent scrutiny and disbelief directed at pregnant women, particularly celebrities, questioning the authenticity of their pregnancies.",
-      "url": "https://www.theguardian.com/film/2026/dec/23/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory",
-      "points": [
-        "Accusations involved Hathaway, 43, potentially using a prosthetic bump.",
-        "Similar scrutiny faced by Beyoncé and Meghan, Duchess of Sussex.",
-        "Social media saw hundreds of comments质疑哈特怀的是假孕肚。"
       ]
     }
   ]
