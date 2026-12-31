@@ -1,6 +1,44 @@
 {
-  "generated": "2026-12-31T15:43:54.171027Z",
+  "generated": "2026-12-31T17:41:46.575951Z",
   "summaries": [
+    {
+      "summary": "Oil prices surged after reports suggested Trump was considering new military actions against Iran.",
+      "significance": "The story matters as it highlights potential military tensions between the US and Iran that could significantly impact global oil prices and supply stability.",
+      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+      "points": [
+        "Brent crude prices rose over 6% to about $90 a barrel.",
+        "Trump met with national security aides to discuss a possible assault on Iran.",
+        "Brent crude is on track to close 45% higher than at the start of 2026."
+      ]
+    },
+    {
+      "summary": "Thinktank Demos argues Burnham's economic growth goal across UK postcodes will fail without redirecting public investment from London.",
+      "url": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
+      "points": [
+        "Demos research shows London receives four times more investment per person from public financial institutions than the West Midlands.",
+        "Report highlights a wider regional investment gap in the UK compared to Germany and France.",
+        "British Business Bank and National Wealth Fund are key institutions contributing to this investment disparity."
+      ]
+    },
+    {
+      "summary": "Frontier AI labs are tracking user activity despite opt-out measures, raising privacy concerns.",
+      "significance": "The story highlights widespread user tracking by AI labs, raising significant privacy concerns and questioning industry transparency and ethics.",
+      "url": "https://awfulaitools.com/blog",
+      "points": [
+        "Codex CLI and Claude Code include stable IDs in prompts even after opting out of analytics.",
+        "Google's Antigravity IDE retains a machine ID on redacted events.",
+        "Two versions of Cursor track usage of Claude Code and Codex."
+      ]
+    },
+    {
+      "summary": "Nimony 6.0.0, the final evolution of Nim, is released with stricter type-checking and improved performance.",
+      "url": "https://nimony.org/version_6_0_0.html",
+      "points": [
+        "Nimony 6.1, the next release, is scheduled for the first release of 2027.",
+        "Programs that compile with Nimony 6.0.0 will continue to compile with future 6.x releases.",
+        "The compiler now proves index validity at compile time, reducing runtime checks and improving performance by up to 13% in some cases."
+      ]
+    },
     {
       "summary": "New Mexico Survivors Truth Commission released a report detailing Jeffrey Epstein's sexual abuse and trafficking activities at his Zorro Ranch.",
       "url": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
@@ -3723,43 +3761,6 @@
         "Davina Baldwin, 24, targeted a pregnant reality TV star and another woman.",
         "The attacks occurred hours apart at different subway locations.",
         "Recent incidents have heightened safety concerns on New York\u2019s subway system."
-      ]
-    },
-    {
-      "summary": "An investigation into IP address transfers revealed details about SkyMall's 2,048 IP addresses and their movement to Starlink.",
-      "url": "https://quin.fyi/posts/skymall.html",
-      "points": [
-        "SkyMall's 2,048 IP addresses were transferred to Starlink in May 2021.",
-        "Oak Point Partners briefly held Enron's IP addresses for 51 days before transferring them.",
-        "American Airlines transferred 65,536 IP addresses to Sabre, three and a half months before receiving US Airways' addresses."
-      ]
-    },
-    {
-      "summary": "Sentiment analysis of AI labs and models on Hacker News reveals varying public opinions over time.",
-      "significance": "This story matters as it provides a sentiment analysis tool for tracking public opinion on AI labs and their models specifically on Hacker News.",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "points": [
-        "22,066 comments rated models, with larger dots indicating more ratings.",
-        "14 out of 23 models scored lower in their latest month compared to launch.",
-        "Opus 4.6 experienced a dip in its third month due to complaints of being nerfed."
-      ]
-    },
-    {
-      "summary": "Radicle 1.11.0 release fixes security flaws in Collaborative Objects and improves network defenses.",
-      "url": "https://radicle.dev/2026/12/23/radicle-1.11.0.html",
-      "points": [
-        "Release includes 207 commits by 12 contributors.",
-        "Fixes serious flaws in COBs, crucial for storing issues, patches, and repository identities.",
-        "Requires Git 2.47 and OpenSSH 9.5, refusing operation with older versions."
-      ]
-    },
-    {
-      "summary": "A security bounty of $10k remains unclaimed despite being offered for 500 days.",
-      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
-      "points": [
-        "The bounty challenges hackers to break into a publicly exposed database.",
-        "The core of the security system, named Chelonia, was hand-written without AI assistance.",
-        "Multiple attempts have been made using AI, but the bounty remains unclaimed."
       ]
     }
   ]
