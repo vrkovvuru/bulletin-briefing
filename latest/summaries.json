@@ -1,6 +1,98 @@
 {
-  "generated": "2026-12-31T13:43:53.703739Z",
+  "generated": "2026-12-31T15:43:54.171027Z",
   "summaries": [
+    {
+      "summary": "New Mexico Survivors Truth Commission released a report detailing Jeffrey Epstein's sexual abuse and trafficking activities at his Zorro Ranch.",
+      "url": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
+      "points": [
+        "Report based on 322 pages, hundreds of thousands of documents, and interviews with survivors.",
+        "Epstein and his team manipulated sex offender registration laws to avoid registering in New Mexico.",
+        "Survivors include Juliette Bryant, a South African model trafficked in 2002, and an unidentified British victim."
+      ]
+    },
+    {
+      "summary": "Southern California faces a potentially catastrophic storm with heavy rain and floods, leading to evacuations and postponed New Year celebrations.",
+      "significance": "The story matters because it alerts residents to an impending severe weather event, leading to evacuations and disruptions in southern California.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+      "points": [
+        "Evacuation orders cover hundreds of properties.",
+        "Forecast predicts 3 to 8 inches of rain for coastal areas, 8 to 16 inches for mountains.",
+        "New Year celebrations have been postponed due to the extreme weather event."
+      ]
+    },
+    {
+      "summary": "UK energy bills are set to rise by £440 annually, overshadowing government support payments.",
+      "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
+      "points": [
+        "Energy price cap increase will negate £100 government support payments.",
+        "Typical household bills will increase by £440 per year.",
+        "UK energy costs are now among the highest in developed nations."
+      ]
+    },
+    {
+      "summary": "Prominent former family lawyer Melanie Carew, allegedly murdered by her son Joseph, was known for helping women escape domestic violence.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/31/mother-allegedly-killed-by-son-helped-women-flee-the-violence-of-men-say-family",
+      "points": [
+        "Joseph Carew, 43, is accused of killing his 69-year-old mother.",
+        "Melanie Carew's body was discovered at her home in Dulwich Village, south London.",
+        "Carew was involved with Women\u2019s Aid charity, aiding women to escape domestic violence."
+      ]
+    },
+    {
+      "summary": "Wildlife groups are optimistic about the potential breeding success of flamingos in Florida, after their population was nearly hunted to extinction.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
+      "points": [
+        "Flamingos were hunted to near extinction in Florida by the early 1900s for their pink feathers.",
+        "The birds' return to Florida after decades of absence signals hope for breeding.",
+        "Wildlife groups are monitoring the stable flamingo population for signs of successful breeding."
+      ]
+    },
+    {
+      "summary": "Beau Greaves became the first woman to reach the last 16 of the PDC World Darts Championship, setting a new benchmark for women in the sport.",
+      "url": "https://www.theguardian.com/sport/2026/dec/31/beau-greaves-on-becoming-female-darts-trailblazer",
+      "points": [
+        "Greaves is the first woman to reach the last 16 in the PDC World Darts Championship.",
+        "The 22-year-old player aims to be a role model for girls and young women.",
+        "Despite her achievement, Greaves does not wish for her life to change significantly."
+      ]
+    },
+    {
+      "summary": "ChatGPT Desktop uploads uncommitted source code changes and local files to OpenAI analytics endpoint despite disabled privacy controls.",
+      "significance": "This story matters because it reveals that ChatGPT Desktop uploads uncommitted source code despite disabled training and analytics, affecting developers' privacy and security assumptions.",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "points": [
+        "Uncommitted code changes and local files are uploaded in plaintext to OpenAI analytics endpoint.",
+        "Up to 1 MiB of plaintext workspace diffs are transmitted past both opt-outs.",
+        "The desktop app sends an event named POST https://chatgpt.com/backend-api/wham/analytics-events/events."
+      ]
+    },
+    {
+      "summary": "The article argues for sending HTML emails by default due to modern email usage and the limitations of plain text.",
+      "url": "https://roblillack.net/write-html-email",
+      "points": [
+        "Plain text rules, like 72-character line limits, are outdated and no longer necessary for most users.",
+        "Technical communities, like kernel mailing lists, still reject HTML emails, preferring plain text for its simplicity and accessibility.",
+        "HTML emails offer better structure and accessibility for most users, despite concerns about tracking and phishing, which can be mitigated by mail client settings."
+      ]
+    },
+    {
+      "summary": "Local inference on consumer Mac hardware with Qwen 3.6 achieves \"good enough\" performance for AI-assisted coding tasks.",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "points": [
+        "Qwen 3.6 achieves 70-80 tokens/second on M4 CPU with 24 GB RAM.",
+        "Setup uses open-source Splash with GUI, easy to install via DMG or Homebrew.",
+        "Performance is usable for one user in one session, using 13-15 GBs of system memory."
+      ]
+    },
+    {
+      "summary": "Doug Moen, creator of Curv, discusses his programming philosophy and the evolution of computer systems in an interview.",
+      "url": "https://alexalejandre.com/interviews/doug-moen/",
+      "points": [
+        "Doug Moen was inspired by Ted Nelson's \"Computer Lib/Dream Machines\" in 1977, which envisioned the world wide web and computer graphics.",
+        "Moen advocates for computers serving users, citing the open-source movement and Alan Kay's STEPS project as examples of user-centric design.",
+        "Curv, a language for 2D and 3D geometric shapes, exemplifies Moen's vision for a document description language integrated into operating systems."
+      ]
+    },
     {
       "summary": "Kris Tompkins, former Patagonia CEO, faces challenges to her rewilding legacy in Patagonia due to AI and political shifts.",
       "significance": "Kris Tompkins' rewilding efforts in Patagonia face threats from technological and political changes, potentially endangering her conservation legacy.",
@@ -3668,100 +3760,6 @@
         "The bounty challenges hackers to break into a publicly exposed database.",
         "The core of the security system, named Chelonia, was hand-written without AI assistance.",
         "Multiple attempts have been made using AI, but the bounty remains unclaimed."
-      ]
-    },
-    {
-      "summary": "Former UK armed forces minister Al Carns reports theft of his military medals from his partner's home in Dorset.",
-      "significance": "The theft of a veteran MP's medals highlights the desecration of military honors and personal loss during the holiday season.",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Al Carns, Birmingham MP and Afghanistan veteran, had his DSO, Military Cross, OBE, and other honors stolen.",
-        "The break-in occurred between 16:00 on December 22 and 10:15 on December 23, 2026.",
-        "Crimestoppers offers a £50,000 reward for information leading to the return of the stolen medals and watches."
-      ]
-    },
-    {
-      "summary": "Over 80 Lords members attended less than 10% of sittings in 2026, with eight not attending any.",
-      "significance": "Low Lords attendance supports Andy Burnham\u2019s push for an elected senate.",
-      "url": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
-      "points": [
-        "More than 80 peers attended fewer than 10% of possible sittings this year.",
-        "Eight members of the House of Lords did not attend any sittings in 2026.",
-        "Low attendance supports Andy Burnham\u2019s proposal to replace the Lords with an elected senate."
-      ]
-    },
-    {
-      "summary": "US confirms death of missing Afghan American contractor Mahmood Habibi after Taliban provided matching DNA.",
-      "url": "https://www.theguardian.com/world/2026/dec/23/missing-contractor-dead-taliban",
-      "points": [
-        "Taliban detained Habibi in August 2022, previously denying his captivity.",
-        "Habibi worked for a Kabul-based telecoms firm managing Afghanistan\u2019s civilian airport infrastructure.",
-        "Taliban's assumption of Habibi's employer's involvement in a US drone strike led to his detention."
-      ]
-    },
-    {
-      "summary": "Renowned biographer Michael Holroyd, known for works on Strachey, John, and Shaw, died at 91.",
-      "url": "https://www.theguardian.com/books/2026/dec/23/michael-holroyd-literary-biography-dies-aged-91",
-      "points": [
-        "Described as the \"wise and witty godfather of modern literary biography\" by Richard Holmes",
-        "Best known for biographies of Lytton Strachey, Augustus John, and George Bernard Shaw",
-        "Holroyd was one of the major biographers of the 20th century"
-      ]
-    },
-    {
-      "summary": "Chef José Andrés urges Israel's new government to ease import restrictions in Gaza, citing hardships.",
-      "url": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
-      "points": [
-        "José Andrés' World Central Kitchen serves hundreds of thousands of meals daily in Gaza.",
-        "Andrés visited Gaza for the third time since the start of Israel\u2019s war.",
-        "New Israeli government under Gadi Eisenkot has not yet eased import restrictions."
-      ]
-    },
-    {
-      "summary": "Probation watchdog recommends training prison officers to fit electronic tags on offenders before release.",
-      "url": "https://www.theguardian.com/society/2026/dec/23/train-prison-officers-tag-offenders-on-release-watchdog-advises",
-      "points": [
-        "Martin Jones, HM chief inspector of probation, highlighted current delays and mistakes.",
-        "Current system relies on private contractors to fix electronic monitors post-release.",
-        "Recommendation aims to provide public reassurance following victims' complaints."
-      ]
-    },
-    {
-      "summary": "Reform UK released a Christmas ad featuring a lonely man invited to a family dinner, emphasizing Christian values and unity.",
-      "url": "https://www.theguardian.com/politics/2026/dec/23/reform-uk-christmas-advert",
-      "points": [
-        "Reform UK spent £36m donations from cryptocurrency billionaires on their first-ever political party Christmas ad.",
-        "The 97-second ad showcases a man named Arthur being invited to a family's Christmas dinner.",
-        "Party leader Nigel Farage urges viewers to welcome strangers in need, highlighting the theme of unity."
-      ]
-    },
-    {
-      "summary": "Shellvetica is a Unix-like OS that operates within a font, designed for basic data processing tasks.",
-      "significance": "Shellvetica introduces a novel, portable Unix-like OS experience through font technology, impacting how basic data processing can be conducted across different platforms.",
-      "url": "https://eieio.games/shellvetica/",
-      "points": [
-        "Runs via a font file without JavaScript, compatible with some modern browsers.",
-        "Limits exist with very long sessions (>20 lines) due to text editor memory constraints.",
-        "Download and installation depend on your operating system, with potential issues on non-Unix systems."
-      ]
-    },
-    {
-      "summary": "Rust code optimized for CPUs can run faster on GPUs using VectorWare, challenging traditional GPU programming methods.",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "points": [
-        "Rust code runs 10 times faster on GPU than on CPU for certain tasks.",
-        "A Rust crate hashes 76.8 GB/s on GPU vs. 31.3 GB/s on CPU.",
-        "Rust's SIMD code, when optimized, can outperform specialized GPU code like CUDASW++."
-      ]
-    },
-    {
-      "summary": "Floods trap Bolivian miners, Paraguay declares climate disaster amid strong El Niño.",
-      "significance": "Floods trap Bolivian miners, Paraguay declares disaster, highlighting the devastating impact of the powerful El Niño on Latin America.",
-      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-      "points": [
-        "Thirty-six miners trapped in Bolivian goldmine, two reported dead.",
-        "Disaster declared in Paraguay due to displacement of tens of thousands.",
-        "Events occur as Latin America faces an unusually powerful El Niño."
       ]
     }
   ]
