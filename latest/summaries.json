@@ -1,6 +1,54 @@
 {
-  "generated": "2027-01-01T21:42:20.204283Z",
+  "generated": "2027-01-01T23:41:48.593443Z",
   "summaries": [
+    {
+      "summary": "Tech jargon like 'vibe coding' and 'agentic' is confusing non-tech individuals in US tech hubs.",
+      "significance": "The story highlights the growing gap between tech jargon and public understanding, affecting communication and inclusivity in tech hubs.",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+      "points": [
+        "Commuters in New York and San Francisco struggle with ads using terms like \"auth for agents\".",
+        "Ads feature phrases such as \"always-on agents for finally launching pentesters\".",
+        "Public questions the meaning and purpose of such incomprehensible advertising copy."
+      ]
+    },
+    {
+      "summary": "Manhunt ends after public helps locate 37-year-old suspect in attack that led to one death and one hospitalization in Western Australia.",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
+      "points": [
+        "Tristan Lemuel Archer, 37, was sought by police following a \"serious incident\".",
+        "Incident occurred around 11am on Friday on a road between Wagin and Dumbleyung.",
+        "One woman died and another was hospitalized following the alleged attack."
+      ]
+    },
+    {
+      "summary": "Wisconsin governor commutes life sentence of Brendan Dassey, featured in 'Making a Murderer'.",
+      "significance": "The commutation reduces Brendan Dassey's prison time by 12 years, following his controversial conviction highlighted in 'Making a Murderer'.",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+      "points": [
+        "Brendan Dassey will leave prison in 2036 instead of 2048.",
+        "Dassey, 37, was convicted of rape and murder as a teenager.",
+        "Governor Tony Evers made the decision to commute the sentence."
+      ]
+    },
+    {
+      "summary": "Discussion on tools and strategies to avoid AI vendor lock-in in business infrastructure.",
+      "significance": "The story highlights the volatility in the AI market and the strategies developers use to avoid vendor lock-in, affecting business continuity and flexibility.",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "points": [
+        "nano-gpt offers access to various AI models without KYC, allowing flexible switching.",
+        "Using smaller, more controllable AI models reduces dependency on larger, more complex systems.",
+        "Regularly switching between different AI models and providers is advised to prevent lock-in."
+      ]
+    },
+    {
+      "summary": "Internet Archive releases an EPUB version of the 1931 \"Joy of Cooking\" among fifty public domain titles.",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "points": [
+        "Irma S. Rambauer's original 1931 \"Joy of Cooking\" is now available as an EPUB.",
+        "The EPUB includes accessibility features like resizeable text and a clickable index.",
+        "Fifty public domain titles, including Pearl S. Buck\u2019s works, are available in EPUB format."
+      ]
+    },
     {
       "summary": "UN peacekeepers start withdrawing from Lebanon after their mandate ended, with the process to be completed by the end of 2027.",
       "significance": "The withdrawal of UN peacekeepers from Lebanon after nearly 50 years marks a significant shift in the buffer between Israel and Lebanon, potentially affecting regional stability.",
@@ -3713,53 +3761,6 @@
         "The developer emphasizes the importance of saying \"no\" to unnecessary complexity.",
         "The article suggests a \"80/20\" solution approach to avoid overcomplicating projects.",
         "It advises against premature abstraction, recommending waiting until the system's shape is clearer."
-      ]
-    },
-    {
-      "summary": "A backdoor disguised as a \"nix-update\" service was found on a NixOS laptop, with connections to a flagged IP in Singapore.",
-      "significance": "The discovery of a sophisticated backdoor on a NixOS laptop highlights security vulnerabilities and potential silent installation methods, affecting users and security practices.",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "points": [
-        "The backdoor was installed silently on 2026-10-22, with no trace in bash history or logs.",
-        "The backdoor uses advanced features like file upload/download, remote execution, and port-forwarding.",
-        "The backdoor communicates with a Singapore Vultr IP (139.180.189.72) flagged as a C2 since 2025-01."
-      ]
-    },
-    {
-      "summary": "Catherine Pollard becomes the first female UN Secretary-General, but her term is limited to two months.",
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
-      "points": [
-        "Catherine Pollard is the first female to hold the position of UN Secretary-General.",
-        "Pollard's tenure as Secretary-General will last only two months."
-      ]
-    },
-    {
-      "summary": "Former Labour leader Neil Kinnock supports extending paid paternity leave, admitting regret over missing time with his children.",
-      "significance": "Former Labour leader Neil Kinnock's support for extended paid paternity leave highlights growing political pressure on the UK government to reform family leave policies.",
-      "url": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
-      "points": [
-        "Neil Kinnock urges Andy Burnham to overhaul current paternity leave policies.",
-        "Current UK policy offers only two weeks of paid leave at £184 per week.",
-        "Kinnock suggests looking at countries with more generous paternal leave policies."
-      ]
-    },
-    {
-      "summary": "Ruby 4.1.0 introduces ZJIT performance improvements, lower memory usage, and support for post-quantum cryptography.",
-      "significance": "Ruby 4.1.0 improves performance, memory usage, and supports post-quantum cryptography, affecting developers and applications built on Ruby.",
-      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-      "points": [
-        "ZJIT is faster than YJIT on 30 of 49 benchmarks, excluding microbenchmarks.",
-        "Ruby 4.1 uses 96 MB on railsbench, 16% less than Ruby 4.0.",
-        "Ruby 4.1 supports post-quantum cryptography in OpenSSL and RubyGems."
-      ]
-    },
-    {
-      "summary": "KFC Japan reports a data breach affecting up to 17.45 million app users.",
-      "url": "https://japan.kfc.co.jp/news_release/8208",
-      "points": [
-        "Up to 17.45 million app accounts were exposed.",
-        "Exposed information includes names, phone numbers, birthdates, and email addresses.",
-        "KFC card numbers and PINs were also compromised for some users."
       ]
     }
   ]
