@@ -2,21 +2,57 @@
   "date": "2027-01-01",
   "stories": [
     {
-      "title": "Israeli strikes in Gaza kill at least 14",
-      "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
-      "source": "The Guardian",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "At least seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 14 Palestinians in one of the bloodiest single days since the new government of Gadi Eisenkot took power in Israel early last month. Casualties included at least seven members of a single family killed in a series of strikes on and around an apartment in the Tuffah neighbourhood of Gaza City, near the “yellow line” that separates Israeli-controlled parts of Gaza from those controlled by Hamas. Continue reading...",
-      "alsoReportedBy": ["BBC News"]
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "alsoReportedBy": ["The Guardian"]
     },
     {
-      "title": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
+      "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Israeli tanks advance in southern Syria on first day of 2027",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "Dozens were arrested in Rotterdam on NYE as people attacked police with fireworks.",
+      "summary": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Chinese astronauts ring in 2027 from orbit",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Franklin expedition wreck dives paused: What it means for the mystery",
+      "url": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
       "alsoReportedBy": []
     },
     {
@@ -29,15 +65,6 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Doctors Without Borders President Isabelle Defourny has criticised Israel&#039;s appointment to UNICEF&#039;s executive board.",
-      "alsoReportedBy": []
-    },
-    {
       "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
       "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -45,24 +72,6 @@
       "categoryLabel": "Top Stories",
       "summary": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
       "alsoReportedBy": ["The Guardian"]
-    },
-    {
-      "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
-      "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Lebanese army says two people were arrested in connection with Thursday&#039;s Hezbollah protests in Beirut.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
-      "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "The Ukrainian military says six civilians have been killed since the 48-hour truce began on Wednesday evening.",
-      "alsoReportedBy": []
     },
     {
       "title": "I may not understand ‘mog-offs’ – but don’t teens have a right to be silly in public? | Gaby Hinsliff",
@@ -74,22 +83,22 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-      "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
-      "alsoReportedBy": ["NPR"]
-    },
-    {
-      "title": "Guardian Footballer of the Year Vozinha: ‘I always felt I would make it one day’",
-      "url": "https://www.theguardian.com/football/2027/jan/01/guardian-footballer-of-the-year-vozinha-cape-verde-colo-colo-interview",
+      "title": "Venezuela one year on: hopes of a swift return to democracy after Maduro’s downfall remain unfulfilled",
+      "url": "https://www.theguardian.com/world/2027/jan/01/venezuela-one-year-on-democracy-nicolas-maduro",
       "source": "The Guardian",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "The Cape Verde goalkeeper looks back on achieving worldwide fame at the World Cup after more than 20 years of hard work The Guardian Footballer of the Year is an award given to a player who has done something remarkable, whether by overcoming adversity, helping others or setting a sporting example by acting with exceptional honesty. Spain are putting pressure on Cape Verde in their opening game of the 2026 World Cup. The clock is ticking towards the 47th minute of the first half and Aymeric Laporte is certain he is about to give Spain the lead after directing his header towards the far post. It seems impossible to stop. But, then, across the goal scampers a 40-year-old goalkeeper who produces a finger-top save to deny the centre-back. Continue reading...",
+      "summary": "Belief in Trump has turned to frustration as US appears more interested in oil deals than ensuring the return of elections Tears filled Juraima Palacios’s eyes as she described what she and millions of fellow Venezuelans have been through in recent years as the oil-rich country descended into once unthinkable penury and despotism. The daily struggle to make ends meet as she went about her work as a teacher in Caucagua, a rundown farming town 62 miles (100km) east of the capital, Caracas. Continue reading...",
       "alsoReportedBy": []
+    },
+    {
+      "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the Communist party, and that free speech experts say is a blatant violation of the first amendment unlikely to withstand legal scrutiny. On Thursday, Trump invoked the 1954 Communist Control Act, which opens the door to federal prosecution of anyone affiliated with that party who tries to overthrow the government of the United States. Continue reading...",
+      "alsoReportedBy": ["Guardian World"]
     },
     {
       "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
@@ -101,12 +110,57 @@
       "alsoReportedBy": []
     },
     {
+      "title": "Powerful storm threatens second tornado near Los Angeles",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
+      "url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Party has ‘bulked up beyond belief’ according to one insider as Farage tries to reverse decline in polling figures How £72m from crypto billionaires is transforming Reform’s gameplan Reform UK has sharply increased its spending on online advertising and gone on a hiring spree since receiving £72m from two crypto billionaires, as the party seeks to reboot its flagging drive for power, Guardian analysis has found. Nigel Farage’s party appears to have rapidly raised its spending in the months since Christopher Harborne and Ben Delo each gave £36m in July , as it battles to reverse its plunge in the polls to lag behind Labour. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
+      "url": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Hiring spree focused on professionalising infrastructure and creating media operation as it bids to make comeback Reform rapidly increases online advertising and goes on hiring spree after £72m donation If 2026 was Nigel Farage’s political annus horribilis, at least he ended it on a personal high – by getting married for the third time. But he badly needs his party to make a political comeback in 2027. The last six months were particularly grim for Reform UK, which was polling eight points ahead of Labour as recently as June. Then came Labour’s recovery under Andy Burnham, Restore Britain’s emergence as a hard-right rival and signs of life in the Conservative party. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Police Christmas cards prompt suspects to hand themselves in",
+      "url": "https://www.theguardian.com/uk-news/2027/jan/01/bedfordshire-police-christmas-cards-prompt-wanted-suspects-to-hand-themselves-in",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Bedfordshire police sent cards to 50 people on wanted list urging them to surrender or be arrested A select few opened their Christmas cards to discover they were on a special list – their local police force’s most wanted. The list, put together by Bedfordshire police force, was considerably less festive than Santa Claus’s version. Under Operation Advent, police sent 50 Christmas cards to people wanted for a range of offences in the county, including possession of a weapon. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
       "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
       "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Groom reportedly wore blue tuxedo and union flag shoes and guests were not told in advance that it was a wedding Nigel Farage has married his longtime partner, Laure Ferrari, on New Year’s Eve, with his close ally the convicted fraudster George Cottrell as his best man. The Reform UK leader invited about 60 guests for a secret ceremony at the St Osyth Priory estate in Essex, with those attending not told in advance that it was a wedding, according to the Sun. Reform’s honorary treasurer, Nick Candy, was among those in attendance. Continue reading...",
+      "summary": "Groom reportedly wore blue tuxedo and union flag shoes and guests were not told in advance that it was a wedding Nigel Farage has married his longtime partner, Laure Ferrari, on New Year’s Eve, with his close ally the convicted fraudster George Cottrell as his best man. The Reform UK leader invited about 60 guests for a secret ceremony at the St Osyth Priory estate in Essex, with those attending not told in advance that it was a wedding, the Sun reported. Reform’s honorary treasurer, Nick Candy, was among the guests. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "GWR train drivers offered 18% pay rise and end to Sunday premium",
+      "url": "https://www.theguardian.com/uk-news/2027/jan/01/aslef-members-vote-pay-rise-gwr-train-drivers-sunday-working",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "DfT says cost of agreement would be mitigated by service no longer having to pay more for Sunday working The government has proposed an 18% pay increase for Great Western Railway (GWR) train drivers as part of a “buyout” deal in return for a change in “outdated” working practices. If the offer is accepted by members of the train drivers’ union Aslef, Sundays would be considered part of the working week, with drivers no longer paid a premium to work them. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -119,42 +173,6 @@
       "alsoReportedBy": []
     },
     {
-      "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
-      "url": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Dubai bookings plummet and prices cut for Turkey, Egypt and the Middle East – but almost a quarter of people plan no holiday this year, study finds British holidaymakers will find world events increasingly hard to leave behind this year, industry figures suggest, as the Iran war, the march of AI and the climate crisis influence where they go away. As the travel industry gears up for “Sunshine Saturday”, one of the busiest days of the year for booking trips, experts say Dubai has plummeted in popularity since the war began, while other Middle East resorts cut prices in an attempt lure more visitors. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Hundreds of people in Birmingham attend fake NYE fireworks – for third year",
-      "url": "https://www.theguardian.com/uk-news/2027/jan/01/hundreds-of-people-in-birmingham-attend-fake-nye-fireworks-for-third-year",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Despite explicit warnings from the council that no display was planned, crowds gathered in Centenary Square As predictable as the clock striking midnight, hundreds of people have been tricked into attending a non-existent New Year’s Eve fireworks display in Birmingham – for the third year running. Birmingham city council had warned revellers there would be no pyrotechnics in the city centre, as has been the case for nearly a decade. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs",
-      "url": "https://www.theguardian.com/stage/2027/jan/01/ballet-without-barriers-smart-fashion-evolving-wheelchair-dancers",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Tutus used to get caught in the wheels of Suzie Birchwood’s chair. Now costumes fitted with electrodes are freeing her to dance without fear Suzie Birchwood has spent years mastering classical ballet from her wheelchair, learning to use its movement as an extension of her body. She can glide across a stage and appear to hover, or tilt backwards before sweeping upright again. Pushing against the chair to stand, she stretches her body into long lines that would be the envy of an able-bodied ballet dancer. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "California starts new year drenched by powerful winter storm",
-      "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours that flooded streets and caused mudslides across southern areas, while more blinding snow fell in the mountains. After a brief respite following three days of thunderstorms, meteorologists warned that the strongest rain was expected to begin around the time revelers rang in the new year at midnight, and last through much of Friday. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
       "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
       "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -164,26 +182,17 @@
       "alsoReportedBy": []
     },
     {
-      "title": "After 30 years, is the ANC’s domination of South African politics fading?",
-      "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline. As the party prepares to choose a new leader next year, the former liberation movement has so far been unable to make the changes needed to turn its fortunes around. Voters across the country were fed up with the dire state of their municipalities , from water and power cuts to potholes and uncollected rubbish. That is on top of some of the world’s highest crime and unemployment rates and a drumbeat of corruption allegations involving top police officers and politicians. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
-      "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support for jihadists. The interior minister, Gen Mohamed Toumba, announced the expulsion of the Mahamid Arabs in April, alleging that some of them were supporting armed groups operating in the Lake Chad basin. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
       "title": "localhost has automatic subdomains",
       "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "source": "Hacker News",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -200,8 +209,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "url": "https://github.com/openai/codex/issues/71902",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -221,15 +230,6 @@
       "title": "I send HTML email, and you probably should, too",
       "url": "https://roblillack.net/write-html-email",
       "source": "Lobsters",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Tell HN: You can't ever change your Anthropic email",
-      "url": "https://news.ycombinator.com/item?id=51145835",
-      "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
@@ -263,12 +263,21 @@
       "alsoReportedBy": []
     },
     {
-      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "url": "https://thelastshelf.org/",
+      "title": "Public Domain Day 2027 in Literature",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "source": "Latent Space",
+      "category": "ai",
+      "categoryLabel": "AI & Agents",
+      "summary": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
       "alsoReportedBy": []
     },
     {
@@ -296,6 +305,15 @@
       "category": "ai",
       "categoryLabel": "AI & Agents",
       "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "categoryLabel": "AI & Agents",
+      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...] They even talked about their power usage during training: We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%. I got access to the Grok-5 beta in Grok Build. Here's a transcript for Generate an SVG of a pelican riding a bicycle . And River-1-Base from a former-xAI co-founder In related news, also releasing today is River-1-Base from newcomer River. River's CEO and co-founder is Igor Babuschkin , who previously co-founded xAI. River-1-Base is a \"2.66T-parameter open-weight model (52.8B active, 1M context)\": Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...] the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed) 2.66T parameters works out as 5.32 TB on Hugging Face, where it's released under an open weight license that requires that any downstream model clearly carry “River” in its name. I haven't tried River-1 yet - I'm waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant. It's refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab. Tags: ai , generative-ai , llms , training-data , grok , llm-release , xai",
       "alsoReportedBy": []
     },
     {
@@ -341,24 +359,6 @@
       "category": "ai",
       "categoryLabel": "AI & Agents",
       "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Quoting Helen Toner",
-      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "categoryLabel": "AI & Agents",
-      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
-      "url": "https://latent.space/p/ainews-gemini-4-breach/",
-      "source": "Latent Space",
-      "category": "ai",
-      "categoryLabel": "AI & Agents",
-      "summary": "",
       "alsoReportedBy": []
     }
   ]
