@@ -1,6 +1,63 @@
 {
-  "generated": "2027-01-01T17:43:04.631398Z",
+  "generated": "2027-01-01T19:42:07.848155Z",
   "summaries": [
+    {
+      "summary": "Israeli military vehicle attempts to run over journalists during a raid in the West Bank.",
+      "significance": "The incident highlights escalating tensions and violence against press in conflict zones, affecting journalists' safety and freedom of reporting.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+      "points": [
+        "Israeli army vehicle tries to run over journalists covering a West Bank raid.",
+        "Netanyahu defends soldiers accused of using Palestinians as human shields.",
+        "Six children witness their mother's arrest during the raid."
+      ]
+    },
+    {
+      "summary": "Experts discuss potential consequences of the ongoing global cost of living crisis.",
+      "url": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
+      "points": [
+        "Paolo von Schirach, President of the Global Policy Institute, weighs in on the crisis.",
+        "Jayati Ghosh, an economist at the University of Massachusetts Amherst, is involved in the discussion.",
+        "Ben Aris, founder of IntelliNews, contributes insights into the economic situation."
+      ]
+    },
+    {
+      "summary": "A box truck explosion in Manhattan's East Village injured at least three people.",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+      "points": [
+        "Explosion occurred at 11:31am EST outside 219 East 10th Street.",
+        "At least three individuals were hospitalized following the incident.",
+        "Police ruled out criminality as the cause of the explosion."
+      ]
+    },
+    {
+      "summary": "Virginia's governor declares a state of emergency to address increasing cyber threats, becoming the fifth state to do so in a month.",
+      "significance": "Virginia becomes fifth US state to declare emergency over cyber threats, enabling rapid resource deployment and defense coordination against AI-powered attacks.",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
+      "points": [
+        "Abigail Spanberger issued the declaration on 31 December.",
+        "The move aims to enhance defenses against AI-powered attacks on government agencies.",
+        "Virginia is the fifth US state to declare such an emergency in the past month."
+      ]
+    },
+    {
+      "summary": "OoOpsie is a new project that lets users step through a program's execution on a simulated CPU, showcasing how modern processors handle instructions out of order and predict branches.",
+      "significance": "OoOpsie provides a detailed, tick-by-tick visualization of how modern processors execute programs, affecting educators, programmers, and tech enthusiasts by enhancing understanding of CPU operations.",
+      "url": "https://ooopsie.dev/#program=sum-array",
+      "points": [
+        "OoOpsie simulates a CPU that runs instructions out of order and predicts branches to optimize performance.",
+        "Users can step through the program cycle by cycle, observing how the CPU handles cache and branch prediction.",
+        "The project was largely created by Claude, Anthropic\u2019s AI, with oversight from Matt Godbolt."
+      ]
+    },
+    {
+      "summary": "Qubes OS releases a technical preview of virtio-gpu, offering modern desktop features but with caveats on security and performance.",
+      "url": "https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790",
+      "points": [
+        "The preview lacks guarantees on security, reliability, robustness, performance, or hardware compatibility.",
+        "Users must update their system and install specific packages from the unstable repository to try it.",
+        "Known issues include performance problems with Intel GPUs, flickering in Vulkan apps, and limited sandboxing."
+      ]
+    },
     {
       "summary": "Israeli tanks advanced into southern Syria's Wadi al-Raqad area on January 1, 2027.",
       "significance": "The advance marks a continuation of Israeli incursions into southern Syria, following over 1,000 reported incursions in 2026.",
@@ -3703,61 +3760,6 @@
         "NSW bail division courts are among the few Australian institutions working on Christmas.",
         "Prisoners wait in police station cells for online hearings to determine their fates.",
         "Online courtrooms connect judges, lawyers, and prisoners from across the state."
-      ]
-    },
-    {
-      "summary": "Former civil service head Gus O\u2019Donnell advocates for AI to modernize state IT systems amid cyber threats.",
-      "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
-      "points": [
-        "O\u2019Donnell calls for sustained AI focus to address outdated IT.",
-        "Emphasis on increasing resilience against growing cyber threats."
-      ]
-    },
-    {
-      "summary": "Zelenskyy and European leaders advocate extending the Russia-Ukraine ceasefire for two weeks during Christmas.",
-      "significance": "The story matters as it highlights ongoing efforts for peace amid accusations of ceasefire violations between Ukraine and Russia.",
-      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-      "points": [
-        "Volodymyr Zelenskyy and European leaders propose a two-week ceasefire.",
-        "Initial 48-hour truce was violated by both Kyiv and Moscow within hours.",
-        "Three US-brokered ceasefires are set, starting at 11.01pm Kyiv time on Wednesday."
-      ]
-    },
-    {
-      "summary": "A cybersecurity engineer orders and modifies an e-ink keychain from a foreign site.",
-      "url": "https://abhi.now/blog/an-eink-keychain-thing/",
-      "points": [
-        "Ordered from Shellrus, a site selling e-ink tags and sapphire screen protectors",
-        "Keychain uses NFC signals from a phone to flash images on its e-ink screen",
-        "Engineer built a custom flashing app called Pinku after concerns over permissions"
-      ]
-    },
-    {
-      "summary": "Trump discusses increased communication with Cuba, calls it a \"failed nation,\" amid rising tensions.",
-      "significance": "Trump's comments and actions raise concerns over potential US military action against Cuba, escalating tensions between the two nations.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
-      "points": [
-        "Trump stated that Secretary of State Marco Rubio has been speaking to Cuba \"a lot.\"",
-        "Trump did not rule out regime change and described Cuba as a \"failed nation\" in a \"very weakened state.\"",
-        "The US Southern Command is conducting maritime and amphibious training exercises near Cuba."
-      ]
-    },
-    {
-      "summary": "Princess of Wales emphasizes the importance of human connection in her Christmas message.",
-      "significance": "Princess of Wales highlights increasing importance of human connection during Christmas message.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/24/kate-princess-wales-need-connection-never-greater-christmas-message",
-      "points": [
-        "Catherine highlights the universal impact of grief, illness, loneliness, and anxiety.",
-        "The message was delivered during her annual televised carol service.",
-        "She refers to supporting others as the \u201cgreatest gift.\u201d"
-      ]
-    },
-    {
-      "summary": "US Defense Secretary Pete Hegseth reportedly approves Pentagon support for ICE deportation flights.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
-      "points": [
-        "Pentagon memo approves 800 flight mission hours for ICE support next year.",
-        "Support involves aviation transportation for deportations from the US."
       ]
     }
   ]
