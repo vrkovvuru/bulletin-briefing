@@ -1,189 +1,198 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "stories": [
     {
-      "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
-      "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+      "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+      "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
       "source": "NPR",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "What the latest tariffs on Canadian imports will mean for the American car industry.",
-      "alsoReportedBy": ["BBC News", "The Guardian"]
+      "summary": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+      "alsoReportedBy": [
+        "NPR"
+      ]
     },
     {
-      "title": "At least 60 dead after avalanche buries Kashmir village",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+      "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "source": "The Guardian",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "However, the White House fell short of the president\u2019s previous threat to double tariffs on Canadian auto imports \u2060 Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the \u2060doubling of tariffs he \u2060had previously threatened. Canadian core \u200bautomobile parts will face a 35% ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under the US-Canada-Mexico Agreement on trade, the \u2060tariff will apply only to the value of non-US content in the vehicle or part, the White House said. Continue reading...",
+      "alsoReportedBy": [
+        "BBC News",
+        "NPR"
+      ]
+    },
+    {
+      "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+      "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-      "alsoReportedBy": ["The Guardian"]
+      "summary": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.",
+      "alsoReportedBy": []
     },
     {
-      "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+      "title": "Indian-administered Kashmir mourns avalanche victims",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Lana Del Rey reveals release date for two new albums",
+      "url": "https://www.bbc.co.uk/news/articles/c86229g1n7deo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "The US star has also shared the tracklists on what will be her first studio albums since 2023.",
+      "alsoReportedBy": [
+        "The Guardian"
+      ]
+    },
+    {
+      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
       "source": "NPR",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president.",
+      "summary": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress.",
       "alsoReportedBy": []
     },
     {
-      "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Tesla showcases humanoid robots amid growing fears over AI-related job losses.",
+      "title": "Ra\u00fal Castro expresses confidence that Cubans can \u2018overcome all obstacles\u2019",
+      "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Former president gives first message since US strikes, as Donald Trump predicts Castros will leave island Ra\u00fal Castro has expressed confidence that Cubans can \u201covercome all obstacles\u201d in his first public statement since the US military strikes on Havana. The former president said in a new year message published by state media on Friday that a population \u201cunited by duty and principles\u201d could move forward and make 2027 a good year. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "Experience: I spent new year trapped overnight in a cable car",
-      "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/experience-new-year-trapped-overnight-cable-car-albuquerque",
-      "source": "The Guardian",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "A storm raged, people started joking about making wills – and we waited to be rescued The Sandia Peak aerial tramway is a pretty famous tourist destination in Albuquerque – a 2.7 mile cable car ride that takes visitors from the edge of the city to the top of the 10,000-ft mountain that rises above it. I’d lived in Albuquerque for 15 years before I took the ride for the first time. I was on my way to a job interview in the mountaintop restaurant and remember looking out from the glass-sided car to take in the beautiful views, thinking, “This is going to be a wild daily commute.” By New Year’s Eve 2021, I’d been bartending on Sandia Peak for almost a year. I got on well with the rest of the team and we were looking forward to heading down into town to see in 2022 together. By the time our shift ended, we’d still have an hour left before midnight. The ride down the mountain only took 15 minutes and the bar we had in mind would be open until 4am. Continue reading...",
+      "title": "Russia violated New Year ceasefire killing six people, says Ukraine",
+      "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Army reports local attacks across frontline, as Zelenskyy praises Ukrainian resolve despite \u2018betrayal\u2019 by \u2018some people\u2019 Russia has violated a New Year ceasefire killing six people, Ukraine said on Friday, as Volodymyr Zelenskyy praised his country\u2019s resolve in the face of Russian aggression, despite what he called \u201cbetrayal\u201d by \u201csome people\u201d . The New Year ceasefire is due to end at 9.01pm GMT on Friday. It follows a two-day truce over Christmas, with a third ceasefire due to take place 6-8 January, to coincide with Christmas celebrations in Russia according to the Orthodox calendar. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
-      "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "From the FIFA Women&#039;s World Cup to the World Athletics Championships, Al Jazeera picks the key tournaments to watch.",
+      "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+      "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+      "source": "NPR World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
       "alsoReportedBy": []
     },
     {
-      "title": "The year ahead: What the world can expect in 2027",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
-      "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Outgoing governor sought to commute the sentences of all 548 prisoners.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Gucci has ‘unlimited aura’ online – so why aren’t people buying?",
-      "url": "https://www.theguardian.com/fashion/2027/jan/01/gucci-has-unlimited-aura-online-why-arent-people-buying",
-      "source": "The Guardian",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Gucci Morty meme was hugely popular but may reflect the brand’s shifting cultural clout Gucci finished up 2026 at the top of the news cycle – and the memes. On 15 December – two weeks before Luca de Meo, the CEO of Gucci parent company Kering, apologised for describing top customers as “crazies” whom the luxury fashion house has chosen to “milk like cows” – an internet character called Gucci Morty was named the No 2 meme of 2026. Gucci Morty was second only to Punch the Monkey , crowned No 1 by meme tracker meme.com. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "US, South America, UK and Europe welcome in 2027 as world celebrates New Year’s Eve – live",
-      "url": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
-      "source": "The Guardian",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Millions around the world celebrate new year with street parties and fireworks We now have some early images of the New Year’s Eve fireworks display in Auckland , New Zealand: Turning to Ukraine, where Moscow and Kyiv have begun a 48-hour ceasefire today to mark the new year. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "alsoReportedBy": ["Guardian World"]
+      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "alsoReportedBy": [
+        "Guardian World"
+      ]
     },
     {
-      "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the Communist party, and that free speech experts say is a blatant violation of the first amendment unlikely to withstand legal scrutiny. On Thursday, Trump invoked the 1954 Communist Control Act, which opens the door to federal prosecution of anyone affiliated with that party who tries to overthrow the government of the United States. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
-      "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria Get our breaking news email , free app or daily news podcast The mother of a 16-year-old girl killed by a jetski at a Melbourne beach this week has called for tougher regulations on the use of the water craft, but says she forgives the men arrested over the incident. Latoya Fulupualasi Tonuia and Hajj Walid Akoumi, 66, died and two others were injured after the jetski collided into them at Altona Beach on Monday. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
       "alsoReportedBy": []
     },
     {
-      "title": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
-      "url": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
+      "title": "US school group that educates children using AI prepares to open London branch",
+      "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Karen Maree Richardson, 56, who was allegedly entrusted to pay old friend’s bills, charged with 18 counts of fraud and denied bail Get our breaking news email , free app or daily news podcast A farmer who allegedly trusted an old friend to help pay his bills is seeking more than $1m in compensation after his accounts were systematically emptied. Karen Maree Richardson, 56, was refused bail in a virtual court on Friday after she was charged with 18 counts of fraud relating to her alleged access to the farmer’s bank accounts. Continue reading...",
+      "summary": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff \u2018guides\u2019 A US private school group that replaces teachers with motivational \u201cguides\u201d and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027. Alpha School, which relies on screen-based learning while charging US students up to \u00a355,000 a year, has been wining and dining groups of prospective parents at upmarket London restaurants, while embarking on a hiring spree to staff its operation. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
-      "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+      "title": "Darts player\u2019s amputated toe, pickled in vodka for 27 years, sells for \u00a35,000",
+      "url": "https://www.theguardian.com/uk-news/2027/jan/01/darts-players-amputated-toe-pickled-in-vodka-for-27-years-sells-for-5000",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email , free app or daily news podcast Chemist Warehouse has revealed that about 4,300 customers in Australia and New Zealand have had their personal information illegally accessed in a data breach. In a statement to Guardian Australia, a spokesperson said the attack affected “a small subset of Chemist Warehouse’s online records”. Those records contained data about “potentially fraudulent declined online payment attempts”, customer personal information, and “the last four digits and expiry dates of the credit cards used in the declined payments”. Continue reading...",
+      "summary": "Former champion Bobby George had kept toe in jar behind his home bar since it was removed because of genetic deformity They say that one person\u2019s trash is another one\u2019s treasure. And in the world of sporting memorabilia, it seems, that includes an amputated toe. Aaron Devitt, an insurance executive, has become the proud owner of the darts player Bobby George \u2019s pickled appendage after paying \u00a35,000 for it at auction. The toe, which was removed in 1999 because of a genetic deformity, has been preserved in vodka and kept behind George\u2019s home bar for 27 years. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
-      "url": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
+      "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
+      "url": "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Mike Newman says party would prevent datacentres being built near homes or on prime farmland if it won government at March state election Get our breaking news email , free app or daily news podcast One Nation’s leader in New South Wales has ruled out supporting datacentres near homes in a pitch to voters ahead of the March state election. Mike Newman said the party would not support datacentres “on prime agricultural land, near residential areas, or where they would consume large volumes of groundwater”, in a statement reported by the Sydney Morning Herald on Friday. Continue reading...",
+      "summary": "Judge says in newly emerged ruling that firm sought to avoid liability for rights that would have entitled engineers to sick pay and holiday Hundreds of Pimlico Plumbers engineers may have been deprived of benefits such as holiday and sickness pay for years after the supreme court confirmed they were entitled to them, it has emerged. Rather than respect the court\u2019s landmark 2018 decision that, one of its engineers was legally defined as a worker rather than being self-employed, an employment tribunal judge has said Pimlico Plumbers contrived a legal workaround designed to reimpose bogus self-employment. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "After 30 years, is the ANC’s domination of South African politics fading?",
+      "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Western Australian police are searching for Tristan Lemuel Archer, 37, in the Wagin and Dumbleyung area south of Perth Get our breaking news email , free app or daily news podcast A major manhunt is under way after an alleged attack left one woman dead and another seriously injured. Western Australian police are searching for Tristan Lemuel Archer, 37, following the \u201cserious incident\u201d about 11am on Friday on a section of road between the Wheatbelt towns of Wagin and Dumbleyung, southeast of Perth. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "After 30 years, is the ANC\u2019s domination of South African politics fading?",
       "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline. As the party prepares to choose a new leader next year, the former liberation movement has so far been unable to make the changes needed to turn its fortunes around. Voters across the country were fed up with the dire state of their municipalities , from water and power cuts to potholes and uncollected rubbish. That is on top of some of the world’s highest crime and unemployment rates and a drumbeat of corruption allegations involving top police officers and politicians. Continue reading...",
+      "summary": "Failure to improve people\u2019s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November\u2019s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline. As the party prepares to choose a new leader next year, the former liberation movement has so far been unable to make the changes needed to turn its fortunes around. Voters across the country were fed up with the dire state of their municipalities , from water and power cuts to potholes and uncollected rubbish. That is on top of some of the world\u2019s highest crime and unemployment rates and a drumbeat of corruption allegations involving top police officers and politicians. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
-      "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support for jihadists. The interior minister, Gen Mohamed Toumba, announced the expulsion of the Mahamid Arabs in April, alleging that some of them were supporting armed groups operating in the Lake Chad basin. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "url": "https://river.ai/river-1-base",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -191,9 +200,9 @@
       "alsoReportedBy": []
     },
     {
-      "title": "I send HTML email, and you probably should, too",
-      "url": "https://roblillack.net/write-html-email",
-      "source": "Lobsters",
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
@@ -209,8 +218,26 @@
       "alsoReportedBy": []
     },
     {
-      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "url": "https://thelastshelf.org/",
+      "title": "I send HTML email, and you probably should, too",
+      "url": "https://roblillack.net/write-html-email",
+      "source": "Lobsters",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "What are you doing this weekend?",
+      "url": "https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
+      "source": "Lobsters",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it\u2019s more than OK to do nothing at all too!",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -227,22 +254,15 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Sysadmins: Just use RSA-4096 and stop caring",
-      "url": "https://just-use-rsa-4096-and-stop-caring.com/",
-      "source": "Lobsters",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "",
-      "alsoReportedBy": []
-    },
-    {
       "title": "The Pragmatic Engineer in 2026",
       "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
       "source": "Pragmatic Engineer",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "This year&#8217;s most popular articles and podcast episodes &#8211; plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech",
-      "alsoReportedBy": ["Pragmatic Engineer"]
+      "alsoReportedBy": [
+        "Pragmatic Engineer"
+      ]
     },
     {
       "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
@@ -254,21 +274,12 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
-      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+      "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "NetBSD with hardware 3d acceleration is working on the Wii U",
-      "url": "https://mstdn.ca/@jmcneill/117878391142282560",
-      "source": "Lobsters",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "Jared McNeill has been hacking on the NetBSD port of the Wii U hardware and has been making tons of progress. Here he demo's hardware 3d acceleration and the ability to play ioquake3. Comments",
       "alsoReportedBy": []
     },
     {
@@ -277,7 +288,7 @@
       "source": "Simon Willison",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally. — Ben Collins Tags: ben-collins",
+      "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally. \u2014 Ben Collins Tags: ben-collins",
       "alsoReportedBy": []
     },
     {
@@ -295,7 +306,7 @@
       "source": "Latent Space",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (",
+      "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov\u2019s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (",
       "alsoReportedBy": []
     },
     {
@@ -304,7 +315,7 @@
       "source": "Latent Space",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+      "summary": "December 30, 2026 \u2014 Qwen Image 3.5 and Audio 4 TTS",
       "alsoReportedBy": []
     },
     {
@@ -349,7 +360,7 @@
       "source": "Simon Willison",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
+      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. \u2014 Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
       "alsoReportedBy": []
     },
     {
@@ -361,5 +372,7 @@
       "summary": "",
       "alsoReportedBy": []
     }
-  ]
+  ],
+  "durationSeconds": 199.8,
+  "voice": "af_heart"
 }
