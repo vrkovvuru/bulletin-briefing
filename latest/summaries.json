@@ -1,6 +1,62 @@
 {
-  "generated": "2026-12-31T23:41:22.995371Z",
+  "generated": "2027-01-01T01:42:20.875434Z",
   "summaries": [
+    {
+      "summary": "Kenya's refugee camps face severe hunger due to World Food Programme funding shortages.",
+      "significance": "Kenya aid cuts deepen hunger for over 625,000 refugees, risking survival and mental health in already vulnerable populations.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+      "points": [
+        "WFP warns of potential disruption to food assistance from March 2027, affecting over 625,000 refugees.",
+        "Refugees in Dadaab, Kakuma, and Kalobeyei camps receive as little as 20-60% of the minimum food basket.",
+        "Funding shortages have led to the cessation of cash assistance programs and increased reports of suicides."
+      ]
+    },
+    {
+      "summary": "New Year celebrations featured fireworks, drones, and traditional rituals across Asia, the Middle East, Africa, and Europe.",
+      "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Monks in Kyoto, Japan, rang a temple bell to welcome 2027.",
+        "In Chiang Mai, Thailand, lanterns were released into the sky.",
+        "Enormous fireworks and drone displays lit up night skies globally."
+      ]
+    },
+    {
+      "summary": "Trump directs his administration to use a 1950s anti-communist law to target supporters of the Cuban government.",
+      "significance": "Trump's move to use the 1950s anti-communist law against Cuban supporters could face legal challenges over first amendment rights.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+      "points": [
+        "Trump invoked the 1954 Communist Control Act to target pro-Cuba groups.",
+        "Free speech experts claim the law is a blatant violation of the first amendment.",
+        "The law allows federal prosecution of individuals affiliated with the Communist party trying to overthrow the U.S. government."
+      ]
+    },
+    {
+      "summary": "The fifth series of BBC's The Traitors, starting on New Year\u2019s Day, features 23 contestants including a professional poker player, a farmer, and a wrestler.",
+      "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler",
+      "points": [
+        "Among the 23 contestants is a deaf metal fabricator.",
+        "The Traitors is one of the most watched programmes in Britain."
+      ]
+    },
+    {
+      "summary": "The article discusses Richard Scarry's \"Busytown\" and its relevance to current fears about AI eliminating jobs.",
+      "significance": "The article suggests that despite technological advancements, including AI, many professions persist and adapt rather than disappear, challenging dire predictions of job elimination.",
+      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "points": [
+        "Richard Scarry's \"Busytown\" illustrates various jobs, showing the importance and absurdities of work.",
+        "AI experts predict mass job loss, but the article argues this view is unrealistic.",
+        "Despite technological changes, most jobs in \"Busytown\" like dentists and real estate agents remain, adapting rather than disappearing."
+      ]
+    },
+    {
+      "summary": "A long-time Mac user finds a Linux-based Framework laptop that mimics the Mac OS experience but without its flaws.",
+      "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+      "points": [
+        "The user praises the Framework laptop for its speed and stability compared to Mac OS.",
+        "Unlike Mac OS, the Framework laptop lacks unwanted AI integrations and ads for Apple services.",
+        "The article criticizes Golden Gate, a version of Mac OS, for its poor quality control and broken functionalities."
+      ]
+    },
     {
       "summary": "U.S. raises tariffs on Canadian vehicles and auto parts to 35%.",
       "significance": "The U.S. tariff increase on Canadian vehicles and auto parts to 35% escalates trade tensions and impacts auto supply chains and consumers on both sides of the border.",
@@ -3709,64 +3765,6 @@
         "Ganiev pleaded guilty to attempting to pervert justice in Victorian supreme court.",
         "Initial lie claimed 19-year-old Isla Bell had run off from his car.",
         "Incident occurred in 2024, involving concealment of Bell's remains."
-      ]
-    },
-    {
-      "summary": "Opus 5.6 surpasses Opus 5.5 in condescension based on a limited set of comparisons.",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "points": [
-        "Opus 5.6 leads Opus 5.5 by −0.3 to +66.1 condescension Elo points in 71 battles.",
-        "OpenAI and Gemini are rated \"good and not condescending,\" while Anthropic is \"good and condescending.\"",
-        "Astra 6.3 agreed with Jev's condescension assessments 50 out of 60 times in a double-check."
-      ]
-    },
-    {
-      "summary": "Semiconductor experts issue an open letter supporting ASML against proposed export restrictions that could aid China's semiconductor capabilities.",
-      "significance": "The story highlights how restrictions on ASML's operations in China could inadvertently accelerate China's ability to develop its own advanced semiconductor technology, undermining the effectiveness of export controls.",
-      "url": "https://lithowar.com/stand-with-asml/",
-      "points": [
-        "Proposals to ban ASML's sale and servicing of immersion DUV scanners to China could expedite China's technological catch-up.",
-        "ASML has complied with all previous export restrictions, including halting EUV shipments to China since 2019.",
-        "Chinese fabs have the capability to maintain and potentially reverse-engineer ASML's 350 installed scanners without ASML's involvement."
-      ]
-    },
-    {
-      "summary": "Datasette Edit offers a browser-based tool for creating, modifying, and cleaning SQLite databases with optional AI support.",
-      "significance": "Datasette Edit introduces browser-based tools for creating and modifying SQLite databases, expanding on Datasette Lite with private file manipulation capabilities.",
-      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-      "points": [
-        "Datasette Edit builds on Datasette Lite, using WebAssembly and Pyodide.",
-        "Tool supports private file manipulation entirely within the browser.",
-        "AI-powered features require an existing OpenRouter account for Datasette Agent backend."
-      ]
-    },
-    {
-      "summary": "Ohio governor calls for major reforms in child protection services after a family of 16 siblings was found in poor conditions.",
-      "significance": "Governor DeWine's call for changes follows a review of the failure to properly handle complaints about a family of 16 siblings, indicating systemic issues in Ohio\u2019s child protective services.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/ohio-governor-child-protection-services-reform",
-      "points": [
-        "Governor Mike DeWine recommended sweeping changes following a review.",
-        "Report found over a dozen complaints were mishandled in three counties.",
-        "State guidelines for child abuse cases were not adhered to, according to DeWine."
-      ]
-    },
-    {
-      "summary": "Sydney faces its coolest Christmas in 14 years, with temperatures 4.3C below average, following severe heatwaves.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
-      "points": [
-        "Sydney's Christmas Day max temp forecast at 21C, 4.3C below December average.",
-        "Cool change brings rain and thunderstorms to eastern Australia coasts.",
-        "Hazardous surf conditions warned along NSW coast by Bureau of Meteorology."
-      ]
-    },
-    {
-      "summary": "A Gmail user migrates to mailbox.org due to Google deprecating an essential feature.",
-      "significance": "The story matters as it provides a detailed guide for users migrating from Gmail to alternative email services, addressing technical challenges and solutions.",
-      "url": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
-      "points": [
-        "Migrated in November 2026, costing 3\u20ac/month for 20GB of mail space.",
-        "Chose mailbox.org for its good IMAP support despite web mailer limitations.",
-        "Migration involved setting up MX, DKIM, DMARC records and enabling mail forwarding."
       ]
     }
   ]
