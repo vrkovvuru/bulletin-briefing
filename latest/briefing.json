@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "stories": [
     {
       "title": "What we know about US and Israel's latest strikes on Iran",
@@ -8,105 +8,102 @@
       "category": "top",
       "categoryLabel": "Top Stories",
       "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-      "alsoReportedBy": ["NPR", "Al Jazeera"]
+      "alsoReportedBy": [
+        "NPR"
+      ]
     },
     {
-      "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
-      "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+      "title": "Rafael Benitez appointed relegation-threatened Ipswich Town\u2019s new manager",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Ex-Real Madrid boss Benitez will be tasked with navigating Ipswich out of the Premier League relegation zone.",
+      "alsoReportedBy": [
+        "BBC News"
+      ]
+    },
+    {
+      "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+      "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "As Iran retaliates, Palestinians in the occupied West Bank face missile and debris threats with few shelters.",
+      "alsoReportedBy": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "title": "Trump to hold news conference on renewed attacks on Iran",
+      "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
       "source": "NPR",
       "category": "top",
       "categoryLabel": "Top Stories",
-      "summary": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
+      "summary": "President Trump says he had a \"duty to act\" after the U.S. and Israel launched a wave of strikes that put the region on high alert and drew criticism from incoming Democratic leadership in Congress.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "How Trump calculated it was time to launch strikes against Iran again",
+      "url": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Trump enters &#039;lame duck&#039; era of his presidency - bringing an anticlimactic end to his last two years in the White House.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Think you\u2019re too old to meet someone new? Think again \u2026 we found love after 60",
+      "url": "https://www.theguardian.com/lifeandstyle/2027/jan/02/love-after-60-meet-someone-new-relationships-surprising-benefits",
+      "source": "The Guardian",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "From the sexual radical to the slow-burn romantics, late-life lovers reveal the surprising benefits of starting again \u201cNothing surprises me more than the life I am living right now,\u201d says Emmanuel. \u201cI thought I would grow old with my husband \u2013 we had a beautiful house in the country and a camper van. But I\u2019m on my own; I\u2019ve bought a house in Stroud, Gloucestershire, which has a very vibrant community, and I now identify as gender-queer and sexually queer.\u201d Emmanuel, who uses the pronouns she and they, spent the last weekend partying at the queer sex\u2011positive rave night Riot, where she and her girlfriend were \u201cdancing with hot young guys, on the pole, and having an awesome time\u201d. She also regularly goes to kink events such as Sunday Worship, \u201cwhich takes place in a dungeon\u201d \u2013 she attends as a dominatrix, while others sign up as \u201cworshippers\u201d. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "New snow and ice warnings issued as cold weather continues to grip UK",
+      "url": "https://www.bbc.co.uk/weather/articles/cmgqq3kwnpp2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Storm Eric has moved away from the UK but cold weather continues, with ice and snow set to bring more travel disruption for some.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Fate of Iran\u2019s supreme leader remains unclear as Tehran retaliates for US-Israeli attacks \u2013 live",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "source": "The Guardian",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Iran claims Mojtaba Khamenei not dead after Donald Trump says 50-70% chance assassination attempt was successful Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran \u201cmust end immediately\u201d. \u201cTrump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.\u201d Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "What to do if you're having trouble getting your estrogen patch",
+      "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+      "source": "NPR",
+      "category": "top",
+      "categoryLabel": "Top Stories",
+      "summary": "Do call your pharmacist and doctor \u2014 but don't just cut the patch in half.",
       "alsoReportedBy": []
     },
     {
       "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
       "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
+      "source": "BBC World",
+      "category": "world",
+      "categoryLabel": "World",
       "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Eyewitness captures moment US-Israel strike hits Iran",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "We're hearing sirens and seeing flares: BBC reporter in Jerusalem",
-      "url": "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Iran has vowed a response to US-Israel strikes and air raid sirens have been heard across Israel.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches.",
-      "alsoReportedBy": ["Al Jazeera"]
-    },
-    {
-      "title": "US-Israel strikes target Iran’s supreme leader and other officials",
-      "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
-      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-      "source": "The Guardian",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.” Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
-      "source": "NPR",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
-      "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
-      "source": "The Guardian",
-      "category": "top",
-      "categoryLabel": "Top Stories",
-      "summary": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 20 Palestinians, officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisenkot took power in Israel early last month. Casualties included at least seven members of a single family killed in a series of strikes on and around an apartment in the Tuffah neighbourhood of Gaza City, near the “yellow line” that separates Israeli-controlled parts of Gaza from those controlled by Hamas. Continue reading...",
-      "alsoReportedBy": ["BBC News"]
-    },
-    {
-      "title": "The U.S. and Israel have launched new strikes against Iran",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
-      "source": "NPR World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
-      "alsoReportedBy": ["Guardian World"]
-    },
-    {
-      "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
-      "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an opponent. But bombing two countries in a week may just be madness. Donald Trump declared on Friday that he was renewing his war on Iran in an incoherent rant on his Truth Social platform that consisted of 572 words – 56 of which were entirely in capital letters – and three exclamation marks. Continue reading...",
       "alsoReportedBy": []
     },
     {
@@ -119,6 +116,42 @@
       "alsoReportedBy": []
     },
     {
+      "title": "Burnham urged Trump to consider \u2018alternatives\u2019 to Iran attacks in call",
+      "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "British leader reiterated need for \u2018meaningful diplomacy\u2019 and \u2018restraint\u2019 in call with US president, No 10 says US and Israel attack Iran \u2013 latest updates Full report Andy Burnham attempted to persuade Donald Trump to consider \u201calternatives\u201d to attacking Iran during a telephone call before renewed US military action in Iran. The British prime minister\u2019s appeal for \u201crestraint\u201d went unheeded, with the US president confirming on Saturday morning that joint action with Israel had resumed . Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "DR Congo agrees one-month \u2018humanitarian\u2019 ceasefire with rebel groups",
+      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Agreement covers areas of country\u2019s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country\u2019s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a \u201chumanitarian pause\u201d, between the government and the Front for the Refoundation of the Nation (FRN), a rebel alliance, came into force late on Thursday and covers areas of North Kivu and South Kivu provinces. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "After 30 years, is the ANC\u2019s domination of South African politics fading?",
+      "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+      "source": "Guardian World",
+      "category": "world",
+      "categoryLabel": "World",
+      "summary": "Failure to improve people\u2019s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November\u2019s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline. As the party prepares to choose a new leader next year, the former liberation movement has so far been unable to make the changes needed to turn its fortunes around. Voters across the country were fed up with the dire state of their municipalities , from water and power cuts to potholes and uncollected rubbish. That is on top of some of the world\u2019s highest crime and unemployment rates and a drumbeat of corruption allegations involving top police officers and politicians. Continue reading...",
+      "alsoReportedBy": []
+    },
+    {
       "title": "For decades, this sculptor has carved the faces of famous Georgians in huge boulders",
       "url": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders",
       "source": "NPR World",
@@ -128,16 +161,16 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Perth hits 43C as extreme heatwave grips WA and northern Australia",
-      "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
-      "source": "Guardian World",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email , free app or daily news podcast Perth is sweltering through its hottest day of the summer so far, with temperatures exceeding 43C and heatwave warnings in place across western and northern Australia, while tropical lows develop off Queensland. The Bureau of Meteorology (BoM) has issued an extreme heatwave warning extending into Monday for the Kimberley in northern WA, and a severe warning for the Pilbara, where temperatures were forecast to reach the high 40s inland. Continue reading...",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "alsoReportedBy": []
     },
     {
-      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "title": "Cuba says drones targeted in US strikes were for defensive use",
       "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "world",
@@ -146,39 +179,21 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
-      "url": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+      "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
       "source": "Guardian World",
       "category": "world",
       "categoryLabel": "World",
-      "summary": "Australian PM steps up language criticising war, while Greens accuse US and Israel of ‘more unlawful bombing’ Get our breaking news email , free app or daily news podcast The Australian prime minister, Anthony Albanese, has called for an end to the Middle East conflict, describing the resumption of hostilities as “deeply concerning” and telling Iran to “immediately halt their continued attacks on commercial shipping and infrastructure”. The United States president, Donald Trump, announced the latest strikes – a joint attack with Israel – on Saturday morning, Australian time, re-escalating the ongoing war. Continue reading...",
+      "summary": "Days after the missile strike on Cuba \u2013 and days before the Democratic-controlled Congress starts \u2013 the president renewed his war on Iran with an incoherent rant US and Israel attack Iran \u2013 latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an opponent. But bombing two countries in a week may just be madness. Donald Trump declared on Friday that he was renewing his war on Iran in an incoherent rant on his Truth Social platform that consisted of 572 words \u2013 56 of which were entirely in capital letters \u2013 and three exclamation marks. Continue reading...",
       "alsoReportedBy": []
     },
     {
-      "title": "After 30 years, is the ANC’s domination of South African politics fading?",
-      "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline. As the party prepares to choose a new leader next year, the former liberation movement has so far been unable to make the changes needed to turn its fortunes around. Voters across the country were fed up with the dire state of their municipalities , from water and power cuts to potholes and uncollected rubbish. That is on top of some of the world’s highest crime and unemployment rates and a drumbeat of corruption allegations involving top police officers and politicians. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
-      "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-      "source": "Guardian World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support for jihadists. The interior minister, Gen Mohamed Toumba, announced the expulsion of the Mahamid Arabs in April, alleging that some of them were supporting armed groups operating in the Lake Chad basin. Continue reading...",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
-      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "categoryLabel": "World",
-      "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "source": "Lobsters",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "",
       "alsoReportedBy": []
     },
     {
@@ -191,8 +206,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "StarCraft Ghost Full Game Restored (Mostly)",
-      "url": "https://ghost.hack.build",
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "url": "https://42-decks.vercel.app/",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -200,7 +215,16 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Agents Don’t Hallucinate",
+      "title": "Thunderbolt: a runtime for the Bolt scripting language",
+      "url": "https://sr.ht/~sircmpwn/thunderbolt/",
+      "source": "Lobsters",
+      "category": "engineering",
+      "categoryLabel": "Engineering",
+      "summary": "You can find the actual announcement post with some web searching: it\u2019s genuinely a cool mashup/remixing in the scripting space. Sadly, the pro-VC mods got \u201ctired\u201d of the proletarian dissent and banned the creator\u2019s domain: Url is from banned origin drewdevault.com: I'm tired of merging hot takes, or cleaning up after the results of his trolling and sourcehut promotion. Quite a telling double-standard for that logic to not be equally fairly applied to lucumr.pocoo.org, simonwillison.net, et al. Comments",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "Agents Don\u2019t Hallucinate",
       "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
       "source": "Lobsters",
       "category": "engineering",
@@ -209,26 +233,8 @@
       "alsoReportedBy": []
     },
     {
-      "title": "Doing more with less in the age of AI",
-      "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
-      "source": "Lobsters",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "meta: Add a neutral \"I disagree\" flag",
-      "url": "https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag",
-      "source": "Lobsters",
-      "category": "engineering",
-      "categoryLabel": "Engineering",
-      "summary": "I think in a lot of cases flags tend to be the only way some people can use to disagree with some point. I often do the opposite though - up vote something I disagree with and reply to it. This is in the interest of making discourse surface the ideas that are interesting event when you don't agree with their premise or conclusions. Flags are tending to be used for this in ways that are more about punishing / shunning the comment / user. I wonder if an I Disagree flag, which is inherently neutral (or even positive) would help this. Obviously things that are offensive, unkind, etc. should be still flagged. But disagreement is a natural state of things where people have different perspectives. Right now the site steers people into unhealthy ways to communicate that.",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "url": "https://news.ycombinator.com/item?id=51147014",
+      "title": "CoMaps release 2026.12.27 \u2013 Indoor maps",
+      "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
       "source": "Hacker News",
       "category": "engineering",
       "categoryLabel": "Engineering",
@@ -251,7 +257,9 @@
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "This year&#8217;s most popular articles and podcast episodes &#8211; plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech",
-      "alsoReportedBy": ["Pragmatic Engineer"]
+      "alsoReportedBy": [
+        "Pragmatic Engineer"
+      ]
     },
     {
       "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
@@ -263,12 +271,21 @@
       "alsoReportedBy": []
     },
     {
-      "title": "2026 in LLMs: The year of tools in a loop",
-      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-      "source": "Hacker News",
+      "title": "How and why Windows 3.1 used VGA latches to draw window outlines",
+      "url": "https://www.vidarholen.net/contents/blog/vga-latches/",
+      "source": "Lobsters",
       "category": "engineering",
       "categoryLabel": "Engineering",
       "summary": "",
+      "alsoReportedBy": []
+    },
+    {
+      "title": "No more trivial problems",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "categoryLabel": "AI & Agents",
+      "summary": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming , coding-agents",
       "alsoReportedBy": []
     },
     {
@@ -277,16 +294,7 @@
       "source": "Latent Space",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "Quoting Ben Collins",
-      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "categoryLabel": "AI & Agents",
-      "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally. — Ben Collins Tags: ben-collins",
+      "summary": "December 31, 2026 \u2014 Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
       "alsoReportedBy": []
     },
     {
@@ -295,16 +303,16 @@
       "source": "Latent Space",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (",
+      "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov\u2019s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (",
       "alsoReportedBy": []
     },
     {
-      "title": "unkernel",
-      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "title": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
       "source": "Simon Willison",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM. The project launched in November but is already attracting a flurry of activity. It works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code. unkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs, using Wasmtime as the WebAssembly engine. Here's a uv one-liner to try that out: uv run --with unkernel-rs python -c ' import unkernel_rs print(unkernel_rs.Vm().shell(\"uname -a\").stdout_text)' I get this output: Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux I came across unkernel while digging into computerplease by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare's Durable Objects. Tags: javascript , linux , python , sandboxing , rust , cloudflare , webassembly , uv",
+      "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally. \u2014 Ben Collins Tags: ben-collins",
       "alsoReportedBy": []
     },
     {
@@ -313,7 +321,7 @@
       "source": "Latent Space",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+      "summary": "December 30, 2026 \u2014 Qwen Image 3.5 and Audio 4 TTS",
       "alsoReportedBy": []
     },
     {
@@ -344,22 +352,24 @@
       "alsoReportedBy": []
     },
     {
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "categoryLabel": "AI & Agents",
+      "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM. The project launched in November but is already attracting a flurry of activity. It works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code. unkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs, using Wasmtime as the WebAssembly engine. Here's a uv one-liner to try that out: uv run --with unkernel-rs python -c ' import unkernel_rs print(unkernel_rs.Vm().shell(\"uname -a\").stdout_text)' I get this output: Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux I came across unkernel while digging into computerplease by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare's Durable Objects. Tags: javascript , linux , python , sandboxing , rust , cloudflare , webassembly , uv",
+      "alsoReportedBy": []
+    },
+    {
       "title": "Grok 5 and River-1-Base",
       "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
       "source": "Simon Willison",
       "category": "ai",
       "categoryLabel": "AI & Agents",
-      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...] They even talked about their power usage during training: We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%. I got access to the Grok-5 beta in Grok Build. Here's a transcript for Generate an SVG of a pelican riding a bicycle . And River-1-Base from a former-xAI co-founder In related news, also releasing today is River-1-Base from newcomer River. River's CEO and co-founder is Igor Babuschkin , who previously co-founded xAI. River-1-Base is a \"2.66T-parameter open-weight model (52.8B active, 1M context)\": Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...] the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed) 2.66T parameters works out as 5.32 TB on Hugging Face, where it's released under an open weight license that requires that any downstream model clearly carry “River” in its name. I haven't tried River-1 yet - I'm waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant. It's refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab. Tags: ai , generative-ai , llms , training-data , grok , llm-release , xai",
-      "alsoReportedBy": []
-    },
-    {
-      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
-      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
-      "source": "Latent Space",
-      "category": "ai",
-      "categoryLabel": "AI & Agents",
-      "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...] They even talked about their power usage during training: We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5\u2019s training, the median rack ran at 86% of its rated power and our next model is already running at 91%. I got access to the Grok-5 beta in Grok Build. Here's a transcript for Generate an SVG of a pelican riding a bicycle . And River-1-Base from a former-xAI co-founder In related news, also releasing today is River-1-Base from newcomer River. River's CEO and co-founder is Igor Babuschkin , who previously co-founded xAI. River-1-Base is a \"2.66T-parameter open-weight model (52.8B active, 1M context)\": Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...] the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed) 2.66T parameters works out as 5.32 TB on Hugging Face, where it's released under an open weight license that requires that any downstream model clearly carry \u201cRiver\u201d in its name. I haven't tried River-1 yet - I'm waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant. It's refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab. Tags: ai , generative-ai , llms , training-data , grok , llm-release , xai",
       "alsoReportedBy": []
     }
-  ]
+  ],
+  "durationSeconds": 196.3,
+  "voice": "af_heart"
 }
