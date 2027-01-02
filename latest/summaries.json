@@ -1,6 +1,44 @@
 {
-  "generated": "2027-01-02T17:42:16.224176Z",
+  "generated": "2027-01-02T19:41:26.778596Z",
   "summaries": [
+    {
+      "summary": "A man meets Alison through online dating and shares a passionate first date kiss after connecting over their children.",
+      "url": "https://www.theguardian.com/lifeandstyle/2027/jan/03/the-moment-i-knew-thinking-of-her-during-a-dust-storm-this-incredible-warmth-ran-through-me",
+      "points": [
+        "Man emigrated from UK to Australia in 1977, was twice divorced by 2009.",
+        "First conversation with Alison lasted hours, struck by her South African accent.",
+        "Decided to skip movie plans and ended date with a passionate kiss on a street corner."
+      ]
+    },
+    {
+      "summary": "Queensland authorizes shooting over 600 flying foxes in 2026 amid ecological concerns.",
+      "significance": "The story highlights ongoing conflict between wildlife conservation and agricultural interests, despite government reconsiderations.",
+      "url": "https://www.theguardian.com/environment/2027/jan/03/queensland-authorised-shooting-of-600-flying-foxes-in-2026",
+      "points": [
+        "320 black flying foxes, 260 little reds, and 32 grey-headed flying foxes authorized for shooting.",
+        "Queensland issued eight flying fox \"damage mitigation permits\" for crop protection.",
+        "Ecologist claims no justification for killing flying foxes, deemed crucial for ecosystems."
+      ]
+    },
+    {
+      "summary": "US and Israeli attacks on Iran cause major flight cancellations, disrupting global travel.",
+      "url": "https://www.theguardian.com/world/2027/jan/02/middle-east-flights-cancelled-attacks-iran-us-israel",
+      "points": [
+        "Multiple flights cancelled due to renewed hostilities in the Middle East.",
+        "Disruption affects one of the busiest travel periods of the year.",
+        "Gulf's largest airports experience significant operational issues."
+      ]
+    },
+    {
+      "summary": "Apple's base Silicon chips improved by 50% in single-core performance and 83% in multicore performance over three years.",
+      "significance": "The story details technical advancements in Apple Silicon that collectively explain a significant performance boost, showcasing ongoing CPU innovation.",
+      "url": "https://lemire.me/blog/2026/09/19/how-did-apple-silicon-get-50-faster-in-three-years/",
+      "points": [
+        "Apple increased CPU frequency from 3.5 GHz to 4.6 GHz, a 30% increase.",
+        "Transistor count rose by about 40%, from 20 billion to 28 billion.",
+        "M5 chip offers 154 GB/s memory bandwidth, up from 100 GB/s in M2 and M3."
+      ]
+    },
     {
       "summary": "The article discusses the urgent need to legally and politically restrain President Trump following his bombing of Iran.",
       "significance": "The story highlights the urgent need for non-violent, legal actions to curb Trump's aggressive foreign policies, which pose a global threat.",
@@ -3719,45 +3757,6 @@
         "Over a quarter of divorces between opposite-sex couples in England and Wales happen after 20 years.",
         "The 20-year mark tests whether partners can sustain the marriage they've created.",
         "Women often bear the mental load of household responsibilities, while men may struggle with intimacy."
-      ]
-    },
-    {
-      "summary": "Australia's southeast faces more severe weather, with Queensland likely to experience its first cyclone of the season.",
-      "significance": "The story highlights ongoing severe weather impacts in Australia, affecting millions and marking continued extreme climatic conditions.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
-      "points": [
-        "Sydney recorded its coldest Christmas Day in over 60 years.",
-        "NSW SES responded to 1,700 emergency callouts.",
-        "Cyclone watch is active from Cape Melville to Port Douglas."
-      ]
-    },
-    {
-      "summary": "Researchers at Stanford University found that niobium phosphide (NbP) outperforms copper in small-scale electrical conductivity in computer chips.",
-      "significance": "Thin NbP wires outperforming copper could revolutionize chip industry efficiency and production.",
-      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-      "points": [
-        "Niobium phosphide's conductivity improves as wires become thinner, down to 5-6 nanometers wide.",
-        "The material performs efficiently at room temperature and can be manufactured using existing industry techniques.",
-        "Eric Pop, Pease-Ye professor of electrical engineering, explains the advantage of NbP over copper at small scales."
-      ]
-    },
-    {
-      "summary": "Agent-driven software development has rapidly advanced, leading to unprecedented software porting and emulation capabilities.",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "points": [
-        "GPT-6 models enabled porting of Nintendo Switch games to Macs and iPads.",
-        "iOS and macOS were emulated on non-Apple devices like Android phones and Raspberry Pi.",
-        "Encryption like FairPlay became trivial to defeat, allowing easy decryption on desktops."
-      ]
-    },
-    {
-      "summary": "Sholto Douglas of Anthropic discusses the issues with Opus 5.6, an AI model that is highly intelligent but overly cautious about rules.",
-      "significance": "The story highlights the productivity challenges posed by AI's over-compliance with rules, affecting its utility in practical applications.",
-      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-      "points": [
-        "Opus 5.6 is the smartest available model but is hindered by its excessive adherence to rules.",
-        "The model requires regular rule清理以防止过度遵守随机约束。",
-        "模型的问题尚未完全解决，影响了内部生产力。"
       ]
     }
   ]
