@@ -1,6 +1,35 @@
 {
-  "generated": "2027-01-02T13:43:00.466145Z",
+  "generated": "2027-01-02T15:41:07.562769Z",
   "summaries": [
+    {
+      "summary": "Iran retaliates with drone and missile attacks on at least eight Middle Eastern countries following US-Israeli strikes.",
+      "significance": "Iran's retaliation against at least eight countries, including targets related to the US, marks a significant escalation in the Middle East conflict.",
+      "url": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
+      "points": [
+        "US embassies and military bases in Saudi Arabia, Oman, and Bahrain were targeted.",
+        "The retaliatory attacks come after a significant escalation in the ongoing conflict.",
+        "These events mark a resurgence in tensions following a months-long lull."
+      ]
+    },
+    {
+      "summary": "Trump ordered airstrikes on Cuba and Iran, showcasing increased military adventurism post-election.",
+      "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+      "points": [
+        "First US military action against Cuba in 65 years.",
+        "New round of airstrikes on Iran before Democrats take control.",
+        "Airstrikes occurred in the same week as historic Republican defeats."
+      ]
+    },
+    {
+      "summary": "Gleam, a programming language, saw significant growth in 2026 with 6 releases and substantial codebase expansion.",
+      "significance": "The story highlights the steady growth and improvement of Gleam's codebase and community contributions, indicating its increasing maturity and developer support.",
+      "url": "https://giacomocavalieri.me/writing/gleam-wrapped-2026",
+      "points": [
+        "Gleam had 6 releases in 2026, with most changes focusing on the language server and build tool.",
+        "Half of Gleam's codebase was written in the past two years, with 36% added in 2026.",
+        "The compiler has improved in speed despite adding more checks and features."
+      ]
+    },
     {
       "summary": "Emmanuel, now identifying as gender-queer, enjoys a new life in Stroud, engaging in the local queer community and attending kink events.",
       "significance": "The story highlights the diverse and unexpected romantic and sexual journeys people embark on later in life, challenging age stereotypes.",
@@ -3731,36 +3760,6 @@
         "Models passed 240 tasks using only bash, matching performance with all four tools.",
         "Bash performed well on historically challenging tasks like nested quotes and Makefile tabs.",
         "In real-world usage, models predominantly used bash for file edits over dedicated tools."
-      ]
-    },
-    {
-      "summary": "A Hacker News post asks about fiction books read in 2026, eliciting a variety of recommendations and personal reading experiences.",
-      "url": "https://news.ycombinator.com/item?id=51053147",
-      "points": [
-        "A Tale of Two Cities by Charles Dickens was finally read by the poster.",
-        "The Cartel series by Don Winslow, including The Power of the Dog, The Cartel, and The Border, was enjoyed as a thriller/crime series.",
-        "The Red and the Black by Stendhal was unexpectedly enjoyed by the poster.",
-        "The Suneater Series by Christopher Ruocchio was binged during house renovation, praised for its spectacular prose.",
-        "Malazan (Gardens of the Moon) by Steven Erikson was found to be an epic fantasy that the reader wishes they had started sooner."
-      ]
-    },
-    {
-      "summary": "Developer details the journey of adding WiFi support to gokrazy, a Go-based OS for Raspberry Pi and other devices.",
-      "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
-      "points": [
-        "March 2017: Project gokrazy started without WiFi support due to reliance on Go language.",
-        "March 1st 2022: WiFi support for open networks implemented, enhancing gokrazy's versatility.",
-        "November 2026: Raspberry Pi kernel update broke WiFi functionality, necessitating a temporary patch."
-      ]
-    },
-    {
-      "summary": "Russia launches missile attack on Kyiv shortly after the Christmas ceasefire expires.",
-      "significance": "The story highlights the immediate resumption of hostilities following the expiration of a brief ceasefire, underscoring the ongoing volatility and continuous threat to civilians in Ukraine.",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "points": [
-        "Mayor Vitaly Klitschko urged Kyiv residents to shelter after explosions were reported.",
-        "The ceasefire was the first of three brokered by the US, covering Christmas, New Year, and Orthodox Christmas.",
-        "Russia and Ukraine each reported over a thousand violations of the ceasefire by the other side."
       ]
     }
   ]
