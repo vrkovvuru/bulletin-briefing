@@ -1,6 +1,25 @@
 {
-  "generated": "2027-01-02T01:41:46.425206Z",
+  "generated": "2027-01-02T03:40:41.363708Z",
   "summaries": [
+    {
+      "summary": "Trump renewed his war on Iran with an incoherent rant on social media, amid growing weakness at home.",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+      "points": [
+        "Trump's rant on Truth Social included 572 words, with 56 in all capital letters.",
+        "The rant came days after a missile strike on Cuba and before a Democratic-controlled Congress convenes.",
+        "Trump's actions suggest a \"madman theory\" approach to diplomacy, targeting two countries in a week."
+      ]
+    },
+    {
+      "summary": "Perth faces its hottest summer day with temperatures reaching 42C, as extreme heatwave warnings cover western and northern Australia.",
+      "significance": "Perth and northern Australia face extreme heatwave, with temperatures reaching up to 42C, amid warnings of flash flooding from tropical lows off Queensland.",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+      "points": [
+        "Temperatures in Perth forecast to reach 42C.",
+        "Extreme heatwave warnings in place for the Kimberley until Monday.",
+        "Severe warning for the Pilbara with temperatures expected in the high 40s."
+      ]
+    },
     {
       "summary": "Iran launches missile attacks on Israel in response to ongoing US-Israeli strikes.",
       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
@@ -3743,25 +3762,6 @@
         "2023: 43% of developers trust AI output; by 2024, this drops to 33%.",
         "Junior developers using LLMs can generate 10,000 lines of code in a day, often of poor quality.",
         "LLMs can help with simple tasks like remembering syntax or generating repetitive code but often fail with complex logic or edge cases."
-      ]
-    },
-    {
-      "summary": "The article draws an analogy between linguistic principles and software development, comparing analytic and synthetic languages to API design.",
-      "url": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin",
-      "points": [
-        "Analytic languages like Mandarin use strict word order and helper words, while synthetic languages like Latin use inflections.",
-        "English has simplified over time due to contact with other languages, similar to how software APIs evolve.",
-        "In API design, analytic approaches are fine-grained and require more steps, while synthetic approaches consolidate actions into fewer calls."
-      ]
-    },
-    {
-      "summary": "Wham!'s \"Last Christmas\" tops UK Christmas charts for third time on the 10th anniversary of George Michael's death.",
-      "significance": "Wham!'s \"Last Christmas\" achieves UK Christmas No. 1 for a third time, coinciding with the 10th anniversary of George Michael's death.",
-      "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
-      "points": [
-        "Wham! achieved the UK Christmas No. 1 spot for the third time with \"Last Christmas.\"",
-        "George Michael's death anniversary coincides with the chart achievement.",
-        "Wham! is the first act to reach No. 1 three times with the same recording."
       ]
     }
   ]
