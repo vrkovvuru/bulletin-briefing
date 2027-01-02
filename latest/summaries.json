@@ -1,6 +1,54 @@
 {
-  "generated": "2027-01-01T23:41:48.593443Z",
+  "generated": "2027-01-02T01:41:46.425206Z",
   "summaries": [
+    {
+      "summary": "Iran launches missile attacks on Israel in response to ongoing US-Israeli strikes.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+      "points": [
+        "Missiles were fired towards Tel Aviv but were intercepted.",
+        "US-Israeli strikes on Iran have resumed, prompting Iranian retaliation.",
+        "Footage of the missile interception above Tel Aviv was shared."
+      ]
+    },
+    {
+      "summary": "UK Prime Minister Andy Burnham urged alternatives to military action against Iran during a call with US President Trump, who had just ordered strikes on Iran.",
+      "significance": "Burnham's call for alternatives to military action against Iran highlights diplomatic efforts to avoid further conflict in the region.",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "points": [
+        "Burnham pressed for restraint and considered alternatives to military action during his call with Trump.",
+        "Trump confirmed US-led strikes on Iran, describing them as \"rarely seen in the Modern Day Military Era.\"",
+        "British embassy staff in Iran were temporarily withdrawn as a precautionary measure due to security concerns."
+      ]
+    },
+    {
+      "summary": "Trump announces major US strikes on Iran, amid escalating tensions and calls for the military campaign to end.",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "points": [
+        "Trump cites Iran's \"brazen conduct\" as justification for the airstrikes.",
+        "Incoming Senate Majority Leader Chuck Schumer calls for the military campaign to end immediately.",
+        "Schumer plans to use \"every constitutional tool\" to limit Trump's actions in the conflict."
+      ]
+    },
+    {
+      "summary": "US lawmakers, including Democrats and former Trump ally Marjorie Taylor Greene, criticize new US-Israel strikes on Iran.",
+      "significance": "The story matters as it highlights bipartisan criticism against US military actions in Iran, potentially influencing upcoming legislative efforts to end the conflict.",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+      "points": [
+        "Hakeem Jeffries, incoming House speaker, plans to advance legislation to end the Iran conflict early next week.",
+        "The strikes mark a return to major operations after a months-long pause in the 10-month-old conflict.",
+        "Democrats denounce the attack as a \"pathetic exercise in political distraction."
+      ]
+    },
+    {
+      "summary": "2026 marked significant advancements in LLMs, including a trillion-dollar IPO for Anthropic and transformative changes in software development.",
+      "significance": "2026 marks a transformative year for software engineering and AI capabilities, with LLMs achieving significant milestones in automation, cryptography, and self-improvement.",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "points": [
+        "Anthropic achieved a trillion-dollar IPO in 2026.",
+        "95% of code being AI-written became commonplace.",
+        "Imagination-class models emerged, capable of building any imaginable software."
+      ]
+    },
     {
       "summary": "Tech jargon like 'vibe coding' and 'agentic' is confusing non-tech individuals in US tech hubs.",
       "significance": "The story highlights the growing gap between tech jargon and public understanding, affecting communication and inclusivity in tech hubs.",
@@ -3714,53 +3762,6 @@
         "Wham! achieved the UK Christmas No. 1 spot for the third time with \"Last Christmas.\"",
         "George Michael's death anniversary coincides with the chart achievement.",
         "Wham! is the first act to reach No. 1 three times with the same recording."
-      ]
-    },
-    {
-      "summary": "Inference Cooperative offers user-controlled ethical AI services through a member-governed model.",
-      "significance": "The Inference Cooperative offers users controlled, ethical AI access through member governance, changing how AI services are managed and accessed.",
-      "url": "https://docs.inference.coop/",
-      "points": [
-        "Members pay dues on a sliding scale for AI chat and API access.",
-        "The project uses shared, cooperatively governed infrastructure for its services.",
-        "Details include a federated Matrix server for connectivity."
-      ]
-    },
-    {
-      "summary": "Discussion on whether Anthropic uses opted-out user data for training AI models and if subscription plans are subsidized.",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "points": [
-        "Users can opt out of having their data used for model training.",
-        "Anthropic retains opted-out data for 30 days and uses it for service improvement and research, excluding model training.",
-        "There is speculation about subscription plans being subsidized, but no concrete evidence is provided."
-      ]
-    },
-    {
-      "summary": "King Charles warns in his Christmas address about the potential harms of AI, emphasizing the importance of human values.",
-      "significance": "The king's address highlights the dual impact of AI, urging humanity to balance technological advancement with human values.",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
-      "points": [
-        "King Charles recorded his first seasonal broadcast at Highgrove House.",
-        "Queen Camilla did not attend the traditional Christmas Day service due to flu recovery.",
-        "Charles stresses that human compassion cannot be replicated by AI technology."
-      ]
-    },
-    {
-      "summary": "Australia's teen social media ban faces evasion issues as AI-driven cyber-attacks escalate.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
-      "points": [
-        "Under 16s social media ban introduced in December 2025.",
-        "Many teens evading the ban by early 2026.",
-        "AI-fuelled cyber-attacks dominate end of 2026, signaling challenges for 2027."
-      ]
-    },
-    {
-      "summary": "A self-described \"grug brain developer\" shares insights on managing software development complexity through humorous anecdotes and practical advice.",
-      "url": "https://grugbrain.dev/",
-      "points": [
-        "The developer emphasizes the importance of saying \"no\" to unnecessary complexity.",
-        "The article suggests a \"80/20\" solution approach to avoid overcomplicating projects.",
-        "It advises against premature abstraction, recommending waiting until the system's shape is clearer."
       ]
     }
   ]
